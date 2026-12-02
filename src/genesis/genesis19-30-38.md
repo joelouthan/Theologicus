@@ -139,7 +139,9 @@ He has come for us.
 
 He knows how to rescue.
 
-Do not despair - Christ is for you. The Almighty God is for you. The sins of others do not change his mind about you. Your sin does not cause God to 
+Do not despair - Christ is for you. The Almighty God is for you. The sins of others do not change his mind about you. Your sin does not cause God to hides his face -- he sees you with the righteousness of his Son.
+
+Remember in Revelation? The Bride,
 
 Blessed is he who comes in the name of the Lord.
 ## Afterthought
