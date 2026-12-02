@@ -123,9 +123,11 @@ Christ came to save him.
 
 God sees you are in distress. He sees your doubts. He sees you are in pain. Don't you know if he rescued Lot, whom God declared righteous and godly despite his wicked ways, won't he come rescue you? Won't he come and comfort you? Won't he sit in with you in your bleakest hour?
 
-He will do so because he has given sinners his only begotten Son, Jesus Christ our Lord.
+He will do so because he has given sinners his only begotten Son, Jesus Christ our Lord!
 
-In the children of God, God 
+In the children of God, the Triune God has made his home in us and dwells in us and is with us and will bring us all the way home!
+
+If God is for us, who can be against us? He 
 
 Sin is sin. We are born in sin. We sin all the time. If we broke one law, we have broken all the laws.
 
