@@ -47,21 +47,25 @@ The fact that we are able to do good keeps the term *total depravity* from downg
 
 Just because we can do good does not mean we always seek to do good.  Because we don't.
 
-> Romans 3:10-18 There is no one righteous, not even one.
-There is no one who understands;
-there is no one who seeks God.
-All have turned away;
-all alike have become worthless.
-There is no one who does what is good,
-not even one.
-Their throat is an open grave;
-they deceive with their tongues.
-Vipers’ venom is under their lips.
-Their mouth is full of cursing and bitterness.
-Their feet are swift to shed blood;
-ruin and wretchedness are in their paths,
-and the path of peace they have not known.
-There is no fear of God before their eyes.
+> Romans 3:10-18 There is no one righteous, 
+> 	not even one.
+> There is no one who understands;
+> 	there is no one who seeks God.
+> All have turned away;
+> 	all alike have become worthless.
+> There is no one who does what is good,
+> 	not even one.
+> Their throat is an open grave;
+> 	they deceive with their tongues.
+> Vipers’ venom is under their lips.
+> Their mouth is full of cursing and bitterness.
+> Their feet are swift to shed blood;
+> 	ruin and wretchedness are in their paths,
+> 	and the path of peace they have not known.
+> There is no fear of God before their eyes.
+
+That 
+
 ### The most condemnation 
 
 ## His Gospel
