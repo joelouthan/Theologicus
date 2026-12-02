@@ -42,8 +42,9 @@ Often I tell my congregation, "I am not a prophet but..." Then I predict what's 
 
 Hang out with Calvinists long enough and sooner or later, we will bring up the term *Total Depravity*. That is, by God's definition of good, mankind has none of it. Undoubtedly, mankind has done good things. Yet, in our innermost being, we good things for some gain and not from an actual, God-standard, perfectly pure heart.
 
-The fact that we are able to do good keeps the term *total depravity* from down
+The fact that we are able to do good keeps the term *total depravity* from downgrading to *utter depravity* -- the inability to do any good whatsoever. Again, we can do good things, but it is from an infected heart that is tinctured from 
 ### The most wicked 
+
 
 ### The most condemnation 
 
