@@ -68,9 +68,10 @@ That term *worthless* is always synonymous with *wicked*, *depraved*, and *sinfu
 
 >Romans 6:23 For the wages of sin is death ...
 
-You are expending your thoughts, words, and deeds that can only result in d
-
+You are expending your thoughts, words, and deeds that can only result in death. To chase after death is worthless.
 ### The most condemnation 
+
+I told my kids, "If you chose to do "
 
 ## His Gospel
 
