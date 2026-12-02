@@ -121,8 +121,6 @@ Christ came to save him.
 
 >2 Peter 2:4-10 For if God didn’t spare the angels who sinned but cast them into hell and delivered them in chains of utter darkness to be kept for judgment; and if he didn’t spare the ancient world, but protected Noah, a preacher of righteousness, and seven others, when he brought the flood on the world of the ungodly; and if he reduced the cities of Sodom and Gomorrah to ashes and condemned them to extinction, making them an example of what is coming to the ungodly; and if he rescued righteous Lot, distressed by the depraved behavior of the immoral (for as that righteous man lived among them day by day, his righteous soul was tormented by the lawless deeds he saw and heard) — then the Lord knows how to rescue the godly from trials and to keep the unrighteous under punishment for the day of judgment, especially those who follow the polluting desires of the flesh and despise authority.
 
-I had mentioned earlier in this chapter that I am no prophet. At that paragraph, I stopped writing (to be continued at a later time, then committed this file on Sunday, October 25, 2026 at 8:09 AM [^1]. On the same day, at the 11 AM service for LifeWorks Church (Wickcliffe, OH), Pastor Israel T. Ford proclaimed before God and his people that he had a second "wife." His first wife stood at the pulpit and introduced her "sister-in-marriage," as they have been living in a polygamous "marriage" for about three years. [^2026-polygamous-marriage]
-
 Just because you see your heroes of the faith doing something God has explicitly commanded us not to do does not give you or me permission to do so.
 
 Just because your pastor does something that God has explicitly commanded us not to do does not give you or me permission to do so.
@@ -137,7 +135,7 @@ He has come for us.
 
 Blessed is he comes in the name of the Lord.
 
-[^1]: [Commit 10304a6](https://github.com/joelouthan/Theologicus/commit/10304a6e8f451c300b60cc4c04ff3112fec3b247)
+I had mentioned earlier in this chapter that I am no prophet. At that paragraph, I stopped writing (to be continued at a later time, then committed this file on Sunday, October 25, 2026 at 8:09 AM [^1]. On the same day, at the 11 AM service for LifeWorks Church (Wickcliffe, OH), Pastor Israel T. Ford proclaimed before God and his people that he had a second "wife." His first wife stood at the pulpit and introduced her "sister-in-marriage," as they have been living in a polygamous "marriage" for about three years. [^2026-polygamous-marriage][Commit 10304a6](https://github.com/joelouthan/Theologicus/commit/10304a6e8f451c300b60cc4c04ff3112fec3b247)
 
 [^2026-polygamous-marriage]: “Pastor’s Wife Surprises Congregation by Introducing ‘Second Wife’ During Service, Describing It as ‘Polygamous Marriage,’” _People.Com_, last modified November 5, 2026, accessed November 18, 2026, [https://people.com/pastors-wife-surprises-congregation-by-introducing-second-wife-during-service-12202546](https://people.com/pastors-wife-surprises-congregation-by-introducing-second-wife-during-service-12202546).
 
