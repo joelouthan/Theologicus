@@ -143,7 +143,7 @@ Do not despair - Christ is for you. The Almighty God is for you. The sins of oth
 
 Remember in Revelation? The Bride, adorned in jewels, beauty and splendor? Who can be so beautiful?
 
-Who is the one who has washed her in the water of his word? Who has given her his own spotless of robe of righteousness? Who can wash away 
+Who is the one who has washed her in the water of his word? Who has given her his own spotless of robe of righteousness? Who can wash away my sin?
 
 Blessed is he who comes in the name of the Lord.
 ## Afterthought
