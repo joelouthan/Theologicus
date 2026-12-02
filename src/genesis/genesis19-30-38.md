@@ -93,7 +93,7 @@ Lust for self-protection, where he had easily given his daughters over to the do
 
 Lastly, lusted for hedonism -- which not only seeks maxed-out pleasure but does so, would avoid feeling any pain, discomfort, sadness, and grief. In other words, what do I have to do to avoid feeling the shame of avoiding conflict and confrontation, being dragged out of your home by God, and the death of your wife? 
 
-I know -- let me numb out. Let me 
+I know -- let me numb out. Let me get rid of these feelings. Let me not feel sadness. Let me not properly grieve this loss and pain. Let me drink until I can't feel feelings anymore.
 
 ## His Gospel
 
