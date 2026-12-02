@@ -121,7 +121,7 @@ Christ came to save him.
 
 >2 Peter 2:4-10 For if God didn’t spare the angels who sinned but cast them into hell and delivered them in chains of utter darkness to be kept for judgment; and if he didn’t spare the ancient world, but protected Noah, a preacher of righteousness, and seven others, when he brought the flood on the world of the ungodly; and if he reduced the cities of Sodom and Gomorrah to ashes and condemned them to extinction, making them an example of what is coming to the ungodly; and if he rescued righteous Lot, distressed by the depraved behavior of the immoral (for as that righteous man lived among them day by day, his righteous soul was tormented by the lawless deeds he saw and heard) — then the Lord knows how to rescue the godly from trials and to keep the unrighteous under punishment for the day of judgment, especially those who follow the polluting desires of the flesh and despise authority.
 
-God sees you are in distress. He sees your doubts. He sees you are in pain. Don't you know that 
+God sees you are in distress. He sees your doubts. He sees you are in pain. Don't you know if he rescued Lot, whom God declared righteous and godly despite his wicked ways, won't he come rescue you? Wont
 
 Sin is sin. We are born in sin. We sin all the time. If we broke one law, we have broken all the laws.
 
