@@ -81,7 +81,9 @@ And
 
 >James 2:10 For whoever keeps the entire law, and yet stumbles at one point, is guilty of breaking it all.
 
-We read the passage of Lot and his daughters. One of the most vile and most wicked depictions of sin in the Bible. Their lewd and heinous acts brought forth two separate nations of people that continued into sinful idolatry; hating and detesting the Lord their God
+We read the passage of Lot and his daughters. One of the most vile and most wicked depictions of sin in the Bible. Their lewd and heinous acts brought forth two separate nations of people that continued into sinful idolatry, hating and detesting the Lord their God
+
+And let the listener hear this clearly: I use the pronoun they. Some of you might think, "surely it is the sins of the daughter"
 
 ## His Gospel
 
