@@ -110,7 +110,9 @@ But if you did and do, you must, must know that this is the freest offering of t
 
 Sinners who may have said dang, heck, and chewed gum in church.
 
-But to the ones who are crippled by addiction, they repent, yet fall, and repent over and over again -- God says the righteous ones who believe in his only begotten Son, though they might fall time and time again, they only get up one more time than 
+But to the ones who are crippled by addiction, they repent, yet fall, and repent over and over again -- God says the righteous ones who believe in his only begotten Son, though they might fall time and time again, they only get up one more time compared to the wicked man.
+
+But to the ones who grew up, doing everything right and correct according to what their church told them to do -- don't have sex 
 ## Our Response
 
 >2 Peter 2:4-10 For if God didn’t spare the angels who sinned but cast them into hell and delivered them in chains of utter darkness to be kept for judgment; and if he didn’t spare the ancient world, but protected Noah, a preacher of righteousness, and seven others, when he brought the flood on the world of the ungodly; and if he reduced the cities of Sodom and Gomorrah to ashes and condemned them to extinction, making them an example of what is coming to the ungodly; and if he rescued righteous Lot, distressed by the depraved behavior of the immoral (for as that righteous man lived among them day by day, his righteous soul was tormented by the lawless deeds he saw and heard) — then the Lord knows how to rescue the godly from trials and to keep the unrighteous under punishment for the day of judgment, especially those who follow the polluting desires of the flesh and despise authority.
