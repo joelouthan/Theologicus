@@ -91,7 +91,9 @@ Lust for passivity kept him and his family in a precarious and dangerous situati
 
 Lust for self-protection, where he had easily given his daughters over to the dogs of Sodom in exchange for two strangers. No man, with a gun to his head, would have done what Lot would have done.
 
-Lastly, lusted for hedonism -- which not only seeks maxed-out pleasure but does so, would avoid feeling any pain, discomfort, sadness, and grief. In other words, what do I got to do to avoid feeling the 
+Lastly, lusted for hedonism -- which not only seeks maxed-out pleasure but does so, would avoid feeling any pain, discomfort, sadness, and grief. In other words, what do I have to do to avoid feeling the shame of avoiding conflict and confrontation, being dragged out of your home by God, and the death of your wife? 
+
+I know -- let me numb out. Let me 
 
 ## His Gospel
 
