@@ -127,7 +127,7 @@ He will do so because he has given sinners his only begotten Son, Jesus Christ o
 
 In the children of God, the Triune God has made his home in us and dwells in us and is with us and will bring us all the way home!
 
-If God is for us, who can be against us? He 
+What, then, are we to say about these things? If God is for us, who is against us? He did not even spare his own Son but gave him up for us all. How will he not also with him grant us everything? (Romans 8:31-32)
 
 Sin is sin. We are born in sin. We sin all the time. If we broke one law, we have broken all the laws.
 
@@ -136,6 +136,10 @@ Praise be to God that Mary gave birth to a child, and we call him Jesus because 
 For Christ has not come for the healthy but for the sick. He is not for the self-righteous, but he has come into the world to save sinners.
 
 He has come for us.
+
+He knows how to rescue.
+
+Do not despair - Christ is for you. The Almighty God is for you.
 
 Blessed is he who comes in the name of the Lord.
 ## Afterthought
