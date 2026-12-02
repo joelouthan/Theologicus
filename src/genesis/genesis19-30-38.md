@@ -64,7 +64,7 @@ Just because we can do good does not mean we always seek to do good.  Because we
 > 	and the path of peace they have not known.
 > There is no fear of God before their eyes.
 
-That 
+That term *worthless* is always synonymous *wicked*, *depraved*, and *sinful* -- again, in the eyes of a
 
 ### The most condemnation 
 
