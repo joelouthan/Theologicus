@@ -40,7 +40,7 @@ So when you read in the Bible about our heroes of the faith (Hebrews 11), and yo
 Often I tell my congregation, "I am not a prophet but..." Then I predict what's going to happen based on my understanding of the Scriptures, philosophy, and our modern world. This is one of those times. I am not a prophet, but mark my words -- the current world, here in America, due to so many people sitting under their own spiritual authority, is going to come to the conclusion that polygamy is allowed by the One Holy God. And do not be surprised -- this sudden "revelation" might be one of yours -- either your movement, denomination, church, or even your pastor. We live in the end times (Matthew 24). 
 ### The most depraved 
 
-Hang out with Calvinists long enough and sooner or later, we will bring up the term *Total Depravity*. That is, by God's definition of good, mankind has 
+Hang out with Calvinists long enough and sooner or later, we will bring up the term *Total Depravity*. That is, by God's definition of good, mankind has none of it. Undoubtedly, mankind has done good things. Yet, in our innermost being, we good things for some gain and not from an actual, God-defini
 
 ### The most wicked 
 
