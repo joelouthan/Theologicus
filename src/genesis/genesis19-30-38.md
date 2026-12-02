@@ -75,6 +75,10 @@ I told my kids, "If you chose to do certain things like drink or smoke, the effe
 
 We are already born in sin. From that birth, we choose to sin every day of our lives. Remember that even in the good we do, we are still marred and tainted by sin. Good deeds and good words with sinful thoughts -- then all the supposed good things are sin.
 
+>Galatians 5:9 A little leaven leavens the whole batch of dough.
+
+And
+
 
 
 ## His Gospel
