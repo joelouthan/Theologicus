@@ -133,10 +133,9 @@ For Christ has not come for the healthy but for the sick. He is not for the self
 
 He has come for us.
 
-Blessed is he comes in the name of the Lord.
+Blessed is he who comes in the name of the Lord.
+## Afterthought
 
-I had mentioned earlier in this chapter that I am no prophet. At that paragraph, I stopped writing (to be continued at a later time, then committed this file on Sunday, October 25, 2026 at 8:09 AM [^1]. On the same day, at the 11 AM service for LifeWorks Church (Wickcliffe, OH), Pastor Israel T. Ford proclaimed before God and his people that he had a second "wife." His first wife stood at the pulpit and introduced her "sister-in-marriage," as they have been living in a polygamous "marriage" for about three years. [^2026-polygamous-marriage][Commit 10304a6](https://github.com/joelouthan/Theologicus/commit/10304a6e8f451c300b60cc4c04ff3112fec3b247)
-
-[^2026-polygamous-marriage]: “Pastor’s Wife Surprises Congregation by Introducing ‘Second Wife’ During Service, Describing It as ‘Polygamous Marriage,’” _People.Com_, last modified November 5, 2026, accessed November 18, 2026, [https://people.com/pastors-wife-surprises-congregation-by-introducing-second-wife-during-service-12202546](https://people.com/pastors-wife-surprises-congregation-by-introducing-second-wife-during-service-12202546).
+I had mentioned earlier in this chapter that I am no prophet. At that paragraph, I stopped writing (to be continued at a later time, then committed this file on [Sunday, October 25, 2026 at 8:09 AM](https://github.com/joelouthan/Theologicus/commit/10304a6e8f451c300b60cc4c04ff3112fec3b247). On the same day, at the 11 AM service for LifeWorks Church (Wickcliffe, OH), Pastor Israel T. Ford proclaimed before God and his people that he had a second "wife." His first wife stood at the pulpit and introduced her "sister-in-marriage," as they have been living in a polygamous "marriage" for about three years. See: “Pastor’s Wife Surprises Congregation by Introducing ‘Second Wife’ During Service, Describing It as ‘Polygamous Marriage,’” _People.Com_, last modified November 5, 2026, accessed November 18, 2026, [https://people.com/pastors-wife-surprises-congregation-by-introducing-second-wife-during-service-12202546](https://people.com/pastors-wife-surprises-congregation-by-introducing-second-wife-during-service-12202546).
 
 
