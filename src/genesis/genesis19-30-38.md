@@ -97,7 +97,10 @@ I know -- let me numb out. Let me get rid of these feelings. Let me not feel sad
 
 We can see the most wicked sin and think, "by the grace of God, there go I." But deep in our core, we cannot possibly fathom committing anything close to that level of wickedness. Again, *total depravity*, not *utter depravity*.
 
-But what if you have lost your home, your li
+But what if you have lost your home, your job, your wife, and the only thing you had left in your life was shame, guilt, dishonor, and access to something to take away that pain?
+
+
+
 ## His Gospel
 
 >John 1:10-13 He was in the world, and the world was created through him, and yet the world did not recognize him. He came to his own, and his own people did not receive him. But to all who did receive him, he gave them the right to be children of God, to those who believe in his name, who were born, not of natural descent, or of the will of the flesh, or of the will of man, but of God.
