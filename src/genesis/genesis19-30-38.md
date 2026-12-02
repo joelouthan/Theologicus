@@ -66,7 +66,9 @@ Just because we can do good does not mean we always seek to do good.  Because we
 
 That term *worthless* is always synonymous with *wicked*, *depraved*, and *sinful* -- again, in the eyes of the just and righteous God. To chase after sin and sinful things, God would count us worthless. Why such a strong judgment?
 
-> 
+>Romans 6:23 For the wages of sin is death ...
+
+You are expending your thoughts, words, and deeds that can only result in d
 
 ### The most condemnation 
 
