@@ -87,7 +87,9 @@ And let the listener hear this clearly: I use the pronoun they. Some of you migh
 
 Lust for resources drew him and his family to Sodom.
 
-Lust for passivity kept him and i
+Lust for passivity kept him and his family in a precarious and dangerous situation.
+
+Lust for self-protection where he had easily given his daughters over to the dogs of Sodom in exchange 
 
 ## His Gospel
 
