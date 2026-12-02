@@ -73,7 +73,9 @@ You are expending your thoughts, words, and deeds that can only result in death.
 
 I told my kids, "If you chose to do certain things like drink or smoke, the effects are usually its own consequence." This is ultimately true with sin. 
 
-We are already born in sin. From that birth, we choose to sin every day of our lives. Remember that even in the good we do, we are st
+We are already born in sin. From that birth, we choose to sin every day of our lives. Remember that even in the good we do, we are still marred and tainted by sin. Good deeds and good words with sinful thoughts -- then all the supposed good things are sin.
+
+
 
 ## His Gospel
 
