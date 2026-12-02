@@ -79,7 +79,9 @@ We are already born in sin. From that birth, we choose to sin every day of our l
 
 And
 
+>James 2:10 For whoever keeps the entire law, and yet stumbles at one point, is guilty of breaking it all.
 
+We read the passage of Lot and his daughters. The vile and mo
 
 ## His Gospel
 
