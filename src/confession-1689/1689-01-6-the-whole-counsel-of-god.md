@@ -71,9 +71,9 @@ God's glory is according to Scripture alone.
 
 Our blessed salvation, faith and life? According to Scripture alone.
 
+### unto which nothing at any time is to be added, whether by new revelations of the Spirit, or traditions of men
 
-
-This is call reason and logic. Plain and simple. It might be a frightful thing because some Christians read this as to read the Bible with nothing but reason and logic. That is modern thought--where we can approach a supernatural text with modern reasoning and make sense out of it. That is not going to work out well for you at all. 
+This is called reason and logic. Plain and simple. It might be a frightful thing because some Christians read this as reading the Bible with nothing but reason and logic. That is modern thought--where we can approach a supernatural text with modern reasoning and make sense out of it. That is not going to work out well for you at all. 
 
 The Scriptures are clear: to understand God and things from God is going to take God dwelling in you and revealing these things to you.
 
@@ -123,7 +123,7 @@ Don't be afraid of disappointment of learning the truth. All truth is ours becau
 
 Don't despise preaching but test all things with other Christians and rejoice that all truth belongs to us.
 
-### Nevertheless we acknowledge the inward illumination of the Spirit of God to be necessary for the saving understanding of such things as are revealed in the Word
+### Nevertheless, we acknowledge the inward illumination of the Spirit of God to be necessary for the saving understanding of such things as are revealed in the Word
 
 >1 Corinthians 2:9–12  
 ><sup> 9 </sup> But as it is written, What no eye has seen, no ear has heard, and no human heart has conceived— God has prepared these things for those who love him. 
@@ -168,7 +168,7 @@ I am not saying circumstances and my own sin will not impact nor crush me. Regre
 
 Oh, when I see the face of my Savior, I will kiss his face with a million kisses because he loved me and saved me to himself.
 
-### and that there are some circumstances concerning the worship of God, and the government of the church, common to human actions and societies, which are to be ordered by the light of nature and Christian prudence, according to the general rules of the Word, which are always to be observed
+### and that there are some circumstances concerning the worship of God, and government of the church, common to human actions and societies, which are to be ordered by the light of nature and Christian prudence, according to the general rules of the Word, which are always to be observed
 
 From the Scriptures, we know how to worship of God--not just in church but with all of our lives. For:
 
