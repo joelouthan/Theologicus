@@ -300,7 +300,7 @@ Take these attributes of God--*immensity, eternal, incomprehensible, almighty*--
 
 >his glory fills the whole earth.
 
-R.C. Sproul is famous for correctly stating:
+R. C. Sproul is famous for correctly stating:
 
 >The Bible doesn't say God is "love, love, love," or "grace, grace, grace." The Bible says He is "holy, holy, holy."
 
@@ -688,7 +688,7 @@ Choose on this day whom you will serve.
 [^stott-brightest]: John Stott. The Cross of Christ. 109. 
 [^luke240]: Luke 2:40
 [^mark114]: Mark 1:14
-[^sproul-truths-holy-goodness]: R.C. Sproul. Truths We Confess. 46.
+[^sproul-truths-holy-goodness]: R. C. Sproul. Truths We Confess. 46.
 [^romans1215]: Romans 12:15
 [^stott-light]: Stott. 109.
 [^stott-five]: Stott. 104-111.

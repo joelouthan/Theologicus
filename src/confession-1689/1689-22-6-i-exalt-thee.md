@@ -49,7 +49,7 @@ Remember the previous paragraph:
 From that, what is ours to do?
 
 - read the Scriptures out loud
-- hear the Word of God
+- hear the word of God
 - teach and admonish one another in singing
 - pray together
 

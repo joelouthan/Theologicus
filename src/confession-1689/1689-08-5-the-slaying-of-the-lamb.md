@@ -66,7 +66,7 @@ Or take it from the book, *Mangiare Dio: Una storia dell’eucarestia*, which th
 
 Why is that so important to the Roman Catholic church? For the bread and the wine to physically turn into the body and blood of Christ, the priest is then able to crucify the Son of God again and again and again for the sins of the people.
 
-Latimer and Ridley, both ordained in the Roman Catholic church. Both born again by the Spirit and both possessed the indwelling of the Triune God within them. Both had their hearts of stone removed, given God's own heart, eyes opened and minds renewed in order to look up the Scriptures and know that the Catholic Church was, in fact, going against the very Word of God. It is the Roman Catholic church that is heretical.
+Latimer and Ridley, both ordained in the Roman Catholic church. Both born again by the Spirit and both possessed the indwelling of the Triune God within them. Both had their hearts of stone removed, given God's own heart, eyes opened and minds renewed in order to look up the Scriptures and know that the Catholic Church was, in fact, going against the very word of God. It is the Roman Catholic church that is heretical.
 
 And for the doctrine of atonement--that Christ died once for all time to cover the sins of his people and to satisfy the wrath of God--Latimer and Ridley were willing to die.
 

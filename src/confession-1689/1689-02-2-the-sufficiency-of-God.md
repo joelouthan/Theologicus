@@ -41,7 +41,7 @@ We cannot not imagine unbroken marriage. Sinless relationships. Complete joy-fil
 
 And why is that. To speak about God is that we cannot simply stop at "he is good" which he is. And he is blessedness or glory or life which he is all these things. But what sets him apart from his creation is that he is the fullness of these things. And if he is truly filled to the max, perfectly with these things, then he does not need anything.
 
-And if is filled with these things--all life, glory, goodness, blessedness--then what else does he need. He certainly did not need us. R.C. Sproul says it this way:
+And if is filled with these things--all life, glory, goodness, blessedness--then what else does he need. He certainly did not need us. R. C. Sproul says it this way:
 
 >“God is alone in and unto himself all-sufficient. God is all-sufficient not only in Himself, but also for Himself, in the absolute sense, needing nothing from any creature. Christians often use expressions that are well meaning but that, if analyzed carefully, approach blasphemy. For example, “I’m so glad that so-and-so allowed God to work through him,” or “Thank you for letting God work through you.” Does this mean that God cannot work through me unless I allow Him? God does not need our permission to do anything, any more than He needed Paul’s permission to appear to him on the Damascus road, or Judas’ to use him for His greater glory, or that of Balaam’s ass to speak prophetically. God is self-sufficient, both in Himself and for Himself.”
 >

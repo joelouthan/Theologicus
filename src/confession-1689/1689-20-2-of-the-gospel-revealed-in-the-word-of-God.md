@@ -18,7 +18,7 @@
 
 Within the last ten years or so, there are have been murmurings of those in the Middle East being called to salvation by what appears to be the Christ in their dreams. I say "murmurings" because I have never heard any more than, "Did you hear about those in the Middle East seeing Jesus in their dreams and being saved?" And that's it. That is the end of that. Nothing more in detail from that point on.
 
-As Dr. Renihan so aptly noted that this particular chapter in the confession is not defining the gospel *per se* but rather how is the gospel reaches all the peoples to the four corners of the earth.[^1] I mention Christ appearing in dreams and visions to the people living the Middle East could be a possibility. But unless that dream and vision points to the gospel revealed in the Word of God *alone* then it is all for not.
+As Dr. Renihan so aptly noted that this particular chapter in the confession is not defining the gospel *per se* but rather how is the gospel reaches all the peoples to the four corners of the earth.[^1] I mention Christ appearing in dreams and visions to the people living the Middle East could be a possibility. But unless that dream and vision points to the gospel revealed in the word of God *alone* then it is all for not.
 
 >Acts 4:12 There is salvation in no one else, for there is no other name under heaven given to people by which we must be saved.
 

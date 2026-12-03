@@ -37,7 +37,7 @@ How do we gather, as a people, to worship our sweet God? What can and should we 
 
 We turn to the Scriptures, the "mouth of God" (Matthew 4:4) and hear from God on how we should praise his holy name.
 
-But notice the confession and the Scriptures say. Nowhere in Scripture is the private reading of Scriptures trumps the public reading of Scriptures. The scriptures must be read aloud for this is the will of God because for the majority of the those in the Bible did not know how to read.
+But notice the confession and the Scriptures say. Nowhere in Scripture is the private reading of Scriptures trumps the public reading of Scriptures. The Scriptures must be read aloud for this is the will of God because for the majority of the those in the Bible did not know how to read.
 
 ### preaching, and hearing the Word of God
 
