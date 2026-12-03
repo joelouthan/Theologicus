@@ -71,17 +71,7 @@ I can list a few things off the top of my mind. Paul's account of a man caught u
 
 >I don't know. God knows.
 
-And I cannot tell you how many times throughout history people miss that and make the third heaven like a primary doctrine. Spoiler alert: it ain't.
-
-Or how about this:
-
->1 Corinthians 15:29 Otherwise what will they do who are being baptized for the dead? If the dead are not raised at all, then why are people baptized for them?
-
-Out of context, it sounds like the Bible teaches that we are to be baptized for the dead. In context of the Bible, we can clearly see that this is a rhetorical question because the Bible teaches no such thing.
-
-Trying to make doctrine out of rhetorical questions in the Bible and you can make your own religion like the Mormans. (Baptizing for the dead is doctrine for the Mormons.)
-
-The whole point of this is that difficult to understand things must be difficult to understand. Let the mystery of God stay the mystery of God.
+And I cannot tell you how many times throughout history people miss that and make the third heaven like a primary doctrine. Spoiler alert: it is not
 
 It does say:
 
