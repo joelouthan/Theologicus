@@ -10,11 +10,11 @@
 
 >Psalm 17:15 But I will see your face in righteousness; when I awake, I will be satisfied with your presence.
 
-## The Chapter
+## The Confession
 
 **This will of man is made perfectly and immutably free to good alone in the state of glory only.**
 
-## The Confession
+## A Thought
 
 >Ephesians 4:13 until we all reach unity in the faith and in the knowledge of God’s Son, growing into maturity with a stature measured by Christ’s fullness.
 

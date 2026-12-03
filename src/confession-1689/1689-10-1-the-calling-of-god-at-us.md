@@ -10,11 +10,11 @@
 
 >John 11:43-44 After he said this, he shouted with a loud voice, “Lazarus, come out! ” The dead man came out bound hand and foot with linen strips and with his face wrapped in a cloth. Jesus said to them, “Unwrap him and let him go.”
 
-## The Chapter
+## The Confession
 
 **Those whom God hath predestinated unto life, he is pleased in his appointed, and accepted time, effectually to call, by his Word and Spirit, out of that state of sin and death in which they are by nature, to grace and salvation by Jesus Christ; enlightening their minds spiritually and savingly to understand the things of God; taking away their heart of stone, and giving unto them a heart of flesh; renewing their wills, and by his almighty power determining them to that which is good, and effectually drawing them to Jesus Christ; yet so as they come most freely, being made willing by his grace.**
 
-## The Confession
+## A Thought
 
 ### Those whom God hath predestinated unto life, He is pleased in His appointed, and accepted time, effectually to call,
 

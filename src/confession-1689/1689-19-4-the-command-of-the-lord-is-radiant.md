@@ -10,11 +10,11 @@
 
 >Psalm 19:8b &#91;. . .&#93; the command of the LORD is radiant, making the eyes light up.
 
-## The Chapter
+## The Confession
 
 **To them also he gave sundry judicial laws, which expired together with the state of that people, not obliging any now by virtue of that institution; their general equity only being of moral use.**
 
-## The Confession
+## A Thought
 
 Let us talk Eschatology--the study of the End Times. You might be asking, "What does *sundry judicial laws* have anything to do with the end times?" Let me get to that in a moment.
 

@@ -22,11 +22,11 @@
 >but it will accomplish what I please
 >and will prosper in what I send it to do.”
 
-## The Chapter
+## The Confession
 
 **Although God knows whatsoever may or can come to pass, upon all supposed conditions, yet had he not decreed anything, because he foresaw it as future, or as that which would come to pass upon such conditions.**
 
-## The Confession
+## A Thought
 
 ### Although God knows whatsoever may or can come to pass, upon all supposed conditions
 

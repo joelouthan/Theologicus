@@ -41,11 +41,11 @@
 >with great fury,  
 >because he knows his time is short.
 
-## The Chapter
+## The Confession
 
 **This certainty is not a bare conjectural and probable persuasion grounded upon a fallible hope, but an infallible assurance of faith founded on the blood and righteousness of Christ revealed in the Gospel; and also upon the inward evidence of those graces of the Spirit unto which promises are made, and on the testimony of the Spirit of adoption, witnessing with our spirits that we are the children of God; and, as a fruit thereof, keeping the heart both humble and holy.**
 
-## The Confession
+## A Thought
 
 ### This certainty is not a bare conjectural and probable persuasion grounded upon a fallible hope, but an infallible assurance of faith
 

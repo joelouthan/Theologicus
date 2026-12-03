@@ -10,11 +10,11 @@
 
 >Ephesians 1:9-10 He made known to us the mystery of his will, according to his good pleasure that he purposed in Christ as a plan for the right time — to bring everything together in Christ, both things in heaven and things on earth in him.
 
-## The Chapter
+## The Confession
 
 **God, in his ordinary providence maketh use of means, yet is free to work without, above, and against them at his pleasure.**
 
-## The Confession
+## A Thought
 
 ### God
 

@@ -16,11 +16,11 @@
 >In addition, your servant is warned by them,  
 >and in keeping them there is an abundant reward.
 
-## The Chapter
+## The Confession
 
 **Neither are the aforementioned uses of the law contrary to the grace of the Gospel, but do sweetly comply with it, the Spirit of Christ subduing and enabling the will of man to do that freely and cheerfully which the will of God, revealed in the law, requireth to be done.**
 
-## The Confession
+## A Thought
 
 ### Neither are the aforementioned uses of the law contrary to the grace of the Gospel, but do sweetly comply with it
 

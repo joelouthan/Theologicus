@@ -10,11 +10,11 @@
 
 >Romans 7:18-20 For I know that nothing good lives in me, that is, in my flesh. For the desire to do what is good is with me, but there is no ability to do it. For I do not do the good that I want to do, but I practice the evil that I do not want to do. Now if I do what I do not want, I am no longer the one that does it, but it is the sin that lives in me.
 
-## The Chapter
+## The Confession
 
 **The corruption of nature, during this life, doth remain in those that are regenerated; and although it be through Christ pardoned and mortified, yet both itself, and the first motions thereof, are truly and properly sin.**
 
-## The Confession
+## A Thought
 
 ### The corruption of nature, during this life, does remain in those that are regenerated
 

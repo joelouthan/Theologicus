@@ -10,11 +10,11 @@
 
 >Genesis 6:5-6 When the LORD saw that human wickedness was widespread on the earth and that every inclination of the human mind was nothing but evil all the time, the LORD regretted that he had made man on the earth, and he was deeply grieved.
 
-## The Chapter
+## The Confession
 
 **From this original corruption, whereby we are utterly indisposed, disabled, and made opposite to all good, and wholly inclined to all evil, do proceed all actual transgressions.**
 
-## The Confession
+## A Thought
 
 ### From this original corruption, whereby we are utterly indisposed, disabled, and made opposite to all good, and wholly inclined to all evil
 

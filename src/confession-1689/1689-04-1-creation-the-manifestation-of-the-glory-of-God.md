@@ -10,11 +10,11 @@
 
 >Genesis 1:1-2 In the beginning God created the heavens and the earth. Now the earth was formless and empty, darkness covered the surface of the watery depths, and the Spirit of God was hovering over the surface of the waters.
 
-## The Chapter
+## The Confession
 
 **In the beginning it pleased God the Father, Son, and Holy Spirit, for the manifestation of the glory of his eternal power, wisdom, and goodness, to create or make the world, and all things therein, whether visible or invisible, in the space of six days, and all very good.**
 
-## The Confession
+## A Thought
 
 ### In the beginning it pleased God the Father, Son, and Holy Spirit
 

@@ -18,11 +18,11 @@ And
 
 >John 14:26 But the Counselor, the Holy Spirit, whom the Father will send in my name, will teach you all things and remind you of everything I have told you.
 
-## The Chapter
+## The Confession
 
 **We may be moved and induced by the testimony of the church of God to an high and reverent esteem of the Holy Scriptures; and the heavenliness of the matter, the efficacy of the doctrine, and the majesty of the style, the consent of all the parts, the scope of the whole (which is to give all glory to God), the full discovery it makes of the only way of man's salvation, and many other incomparable excellencies, and entire perfections thereof, are arguments whereby it doth abundantly evidence itself to be the Word of God; yet notwithstanding, our full persuasion and assurance of the infallible truth, and divine authority thereof, is from the inward work of the Holy Spirit bearing witness by and with the Word in our hearts.**
 
-## The Confession
+## A Thought
 
 About ten years ago, around 2010, pop-neo-atheism really became popular. Names like Christopher Hitchens, Richard Dawkins and Sam Harris may have not been household names but their books were hitting best seller lists. And because of the content of their books, that is, "There is no God", where did you think they were prominently displayed at your local bookstore? Yep, right next to Joel Osteen's *Your Best Life Now* and whatever Christian-lite self-help books were rolling out at the time.
 

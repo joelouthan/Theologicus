@@ -25,11 +25,11 @@
 >
 ><sup>21</sup> So I discover this law: When I want to do what is good, evil is present with me. 
 
-## The Chapter
+## The Confession
 
 **This sanctification is throughout the whole man, yet imperfect in this life; there abides still some remnants of corruption in every part, wherefrom arises a continual and irreconcilable war; the flesh lusting against the Spirit, and the Spirit against the flesh.**
 
-## The Confession
+## A Thought
 
 ### This sanctification is throughout the whole man
 

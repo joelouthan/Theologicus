@@ -14,11 +14,11 @@
 >
 >Jesus told her, “I, the one speaking to you, am he.”
 
-## The Chapter
+## The Confession
 
 **Neither prayer nor any other part of religious worship, is now under the gospel, tied unto, or made more acceptable by any place in which it is performed, or towards which it is directed; but God is to be worshipped everywhere in spirit and in truth; as in private families daily, and in secret each one by himself; so more solemnly in the public assemblies, which are not carelessly nor wilfully to be neglected or forsaken, when God by his word or providence calleth thereunto.**
 
-## The Confession
+## A Thought
 
 By no means are we trying to make man-made rules out of Scriptures and then super-impose them on the congregation. Yet, the order of worship locations should be noted.
 

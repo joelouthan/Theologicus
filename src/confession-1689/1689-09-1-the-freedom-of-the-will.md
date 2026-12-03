@@ -10,11 +10,11 @@
 
 >Genesis 1:27 So God created man in his own image; he created him in the image of God; he created them male and female.
 
-## The Chapter
+## The Confession
 
 **God hath endued the will of man with that natural liberty and power of acting upon choice, that it is neither forced, nor by any necessity of nature determined to do good or evil.**
 
-## The Confession
+## A Thought
 
 ### God hath endued the will of man with that natural liberty and power of acting upon choice
 

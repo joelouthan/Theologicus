@@ -10,11 +10,11 @@
 
 >1 Timothy 1:17 Now to the King eternal, immortal, invisible, the only God, be honor and glory forever and ever. Amen.
 
-## The Chapter
+## The Confession
 
 **By the decree of God, for the manifestation of his glory, some men and angels are predestinated, or foreordained to eternal life through Jesus Christ, to the praise of his glorious grace; others being left to act in their sin to their just condemnation, to the praise of his glorious justice.**
 
-## The Confession
+## A Thought
 
 ### By the decree of God
 

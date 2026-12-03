@@ -12,11 +12,11 @@
 >
 >The LORD answered Moses, “Is the LORD’s arm weak? Now you will see whether or not what I have promised will happen to you.”
 
-## The Chapter
+## The Confession
 
 **As the providence of God doth in general reach to all creatures, so after a more special manner it taketh care of his church, and disposeth of all things to the good thereof.**
 
-## The Confession
+## A Thought
 
 ### As the providence of God doth in general reach to all creatures
 

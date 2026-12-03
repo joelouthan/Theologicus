@@ -23,11 +23,11 @@
 >
 ><sup>7</sup> He touched my mouth with it and said: Now that this has touched your lips, your iniquity is removed and your sin is atoned for.
 
-## The Chapter
+## The Confession
 
 **The reading of the Scriptures, preaching, and hearing the Word of God, teaching and admonishing one another in psalms, hymns, and spiritual songs, singing with grace in our hearts to the Lord; as also the administration of baptism, and the Lord's supper, are all parts of religious worship of God, to be performed in obedience to him, with understanding, faith, reverence, and godly fear; moreover, solemn humiliation, with fastings, and thanksgivings, upon special occasions, ought to be used in an holy and religious manner.**
 
-## The Confession
+## A Thought
 
 How do we gather, as a people, to worship our sweet God? What can and should we do? What is forbidden and allowed?
 

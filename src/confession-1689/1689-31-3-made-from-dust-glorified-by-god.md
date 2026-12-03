@@ -12,11 +12,11 @@
 
 >Psalm 17:15 But I will see your face in righteousness; when I awake, I will be satisfied with your presence.
 
-## The Chapter
+## The Confession
 
 **The bodies of the unjust shall, by the power of Christ, be raised to dishonour; the bodies of the just, by his Spirit, unto honour, and be made conformable to his own glorious body.**
 
-## The Confession
+## A Thought
 
 >Acts 24:15 I have a hope in God, which these men themselves also accept, that there will be a resurrection, both of the righteous and the unrighteous.
 

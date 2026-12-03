@@ -10,11 +10,11 @@
 
 >Romans 10:14-17 How, then, can they call on him they have not believed in? And how can they believe without hearing about him? And how can they hear without a preacher? And how can they preach unless they are sent? As it is written: How beautiful are the feet of those who bring good news. But not all obeyed the gospel. For Isaiah says, Lord, who has believed our message? So faith comes from what is heard, and what is heard comes through the message about Christ.
 
-## The Chapter
+## The Confession
 
 **This promise of Christ, and salvation by him, is revealed only by the Word of God; neither do the works of creation or providence, with the light of nature, make discovery of Christ, or of grace by him, so much as in a general or obscure way; much less that men destitute of the revelation of Him by the promise or gospel, should be enabled thereby to attain saving faith or repentance.**
 
-## The Confession
+## A Thought
 
 Within the last ten years or so, there are have been murmurings of those in the Middle East being called to salvation by what appears to be the Christ in their dreams. I say "murmurings" because I have never heard any more than, "Did you hear about those in the Middle East seeing Jesus in their dreams and being saved?" And that's it. That is the end of that. Nothing more in detail from that point on.
 

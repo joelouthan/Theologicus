@@ -17,11 +17,11 @@
 >
 ><sup>3</sup> All have turned away; all alike have become corrupt. There is no one who does good, not even one.
 
-## The Chapter
+## The Confession
 
 **Good works are only such as God has commanded in his Holy Word, and not such as without the warrant thereof are devised by men out of blind zeal, or upon any pretense of good intentions.**
 
-## The Confession
+## A Thought
 
 ### Only God is Good: Good works are only such as God has commanded in his Holy Word
 

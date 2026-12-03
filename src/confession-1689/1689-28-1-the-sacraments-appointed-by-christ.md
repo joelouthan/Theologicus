@@ -12,11 +12,11 @@
 
 >1 Corinthians 11:26 For as often as you eat this bread and drink the cup, you proclaim the Lord’s death until he comes.
 
-## The Chapter
+## The Confession
 
 **Baptism and the Lord's Supper are ordinances of positive and sovereign institution, appointed by the Lord Jesus, the only lawgiver, to be continued in his church to the end of the world.**
 
-## The Confession
+## A Thought
 
 Get on social media, especially boards like Reddit, filled with anonymous users, and on the subject of church, they will be quick to give their opinion on what the church ought to do.
 

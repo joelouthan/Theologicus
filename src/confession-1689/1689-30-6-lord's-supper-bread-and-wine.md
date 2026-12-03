@@ -10,11 +10,11 @@
 
 >Acts 3:21 Heaven must receive him until the time of the restoration of all things, which God spoke about through his holy prophets from the beginning.
 
-## The Chapter
+## The Confession
 
 **That doctrine which maintains a change of the substance of bread and wine, into the substance of Christ's body and blood, commonly called transubstantiation, by consecration of a priest, or by any other way, is repugnant not to Scripture alone, but even to common sense and reason, overthroweth the nature of the ordinance, and hath been, and is, the cause of manifold superstitions, yea, of gross idolatries.**
 
-## The Confession
+## A Thought
 
 ### That doctrine which maintains a change of the substance of bread and wine, into the substance of Christ's body and blood, commonly called transubstantiation, by consecration of a priest, or by any other way, is repugnant not to Scripture alone
 

@@ -10,11 +10,11 @@
 
 >Ephesians 1:4-6 For he chose us in him, before the foundation of the world, to be holy and blameless in love before him. He predestined us to be adopted as sons through Jesus Christ for himself, according to the good pleasure of his will, to the praise of his glorious grace that he lavished on us in the Beloved One.
 
-## The Chapter
+## The Confession
 
 **God did from all eternity decree to justify all the elect, and Christ did in the fullness of time die for their sins, and rise again for their justification; nevertheless, they are not justified personally, until the Holy Spirit doth in time due actually apply Christ unto them.**
 
-## The Confession
+## A Thought
 
 ### God did from all eternity decree to justify all the elect
 

@@ -10,11 +10,11 @@
 
 >1 John 4:9–16 God’s love was revealed among us in this way: God sent his one and only Son into the world so that we might live through him. Love consists in this: not that we loved God, but that he loved us and sent his Son to be the atoning sacrifice for our sins. Dear friends, if God loved us in this way, we also must love one another. No one has ever seen God. If we love one another, God remains in us and his love is made complete in us. This is how we know that we remain in him and he in us: He has given us of his Spirit. And we have seen and we testify that the Father has sent his Son as the world’s Savior. Whoever confesses that Jesus is the Son of God—God remains in him and he in God. And we have come to know and to believe the love that God has for us. God is love, and the one who remains in love remains in God, and God remains in him.
 
-## The Chapter
+## The Confession
 
 **This office the Lord Jesus did most willingly undertake, which that he might discharge he was made under the law, and did perfectly fulfil it, and underwent the punishment due to us, which we should have borne and suffered, being made sin and a curse for us; enduring most grievous sorrows in his soul, and most painful sufferings in his body; was crucified, and died, and remained in the state of the dead, yet saw no corruption: on the third day he arose from the dead with the same body in which he suffered, with which he also ascended into heaven, and there sitteth at the right hand of his Father making intercession, and shall return to judge men and angels at the end of the world.**
 
-## The Confession
+## A Thought
 
 ### This office the Lord Jesus did most willingly undertake
 

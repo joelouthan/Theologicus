@@ -20,11 +20,11 @@
 
 ## The Prayer
 
-## The Chapter
+## The Confession
 
 **After God had made all other creatures, he created man, male and female, with reasonable and immortal souls, rendering them fit unto that life to God for which they were created; being made after the image of God, in knowledge, righteousness, and true holiness; having the law of God written in their hearts, and power to fulfil it, and yet under a possibility of transgressing, being left to the liberty of their own will, which was subject to change.**
 
-## The Confession
+## A Thought
 
 The *imago Dei*. The imagebearers of God. In other words, Mankind. The significance of the creation of Mankind cannot be overstated.
 

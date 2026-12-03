@@ -18,11 +18,11 @@
 >be to the one seated on the throne,  
 >and to the Lamb, forever and ever!
 
-## The Chapter
+## The Confession
 
 **The Lord Jesus, by his perfect obedience and sacrifice of himself, which he through the eternal Spirit once offered up unto God, hath fully satisfied the justice of God, procured reconciliation, and purchased an everlasting inheritance in the kingdom of heaven, for all those whom the Father hath given unto Him.**
 
-## The Confession
+## A Thought
 
 ### The Lord Jesus, by His perfect obedience and sacrifice of Himself, which He through the eternal Spirit once offered up to God, has fully satisfied the justice of God
 

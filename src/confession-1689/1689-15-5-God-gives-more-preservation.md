@@ -10,11 +10,11 @@
 
 >Revelation 12:10-12 (ESV) And I heard a loud voice in heaven, saying, “Now the salvation and the power and the kingdom of our God and the authority of his Christ have come, for the accuser of our brothers has been thrown down, who accuses them day and night before our God. And they have conquered him by the blood of the Lamb and by the word of their testimony, for they loved not their lives even unto death. Therefore, rejoice, O heavens and you who dwell in them! But woe to you, O earth and sea, for the devil has come down to you in great wrath, because he knows that his time is short!”
 
-## The Chapter
+## The Confession
 
 **Such is the provision which God hath made through Christ in the covenant of grace for the preservation of believers unto salvation; that although there is no sin so small but it deserves damnation; yet there is no sin so great that it shall bring damnation on them that repent; which makes the constant preaching of repentance necessary.**
 
-## The Confession
+## A Thought
 
 >Isaiah 1:16–18 “Wash yourselves. Cleanse yourselves. Remove your evil deeds from my sight. Stop doing evil. Learn to do what is good. Pursue justice. Correct the oppressor. Defend the rights of the fatherless. Plead the widow’s cause. “Come, let’s settle this,” says the LORD. “Though your sins are scarlet, they will be as white as snow; though they are crimson red, they will be like wool.
 

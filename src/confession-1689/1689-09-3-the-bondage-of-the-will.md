@@ -10,11 +10,11 @@
 
 >Hosea 6:6–7 For I desire faithful love and not sacrifice, the knowledge of God rather than burnt offerings. But they, like Adam, have violated the covenant; there they have betrayed me.
 
-## The Chapter
+## The Confession
 
 **Man, by his fall into a state of sin, hath wholly lost all ability of will to any spiritual good accompanying salvation; so as a natural man, being altogether averse from that good, and dead in sin, is not able by his own strength to convert himself, or to prepare himself thereunto.**
 
-## The Confession
+## A Thought
 
 ### Man, by his fall into a state of sin, has wholly lost all ability of will to any spiritual good accompanying salvation
 

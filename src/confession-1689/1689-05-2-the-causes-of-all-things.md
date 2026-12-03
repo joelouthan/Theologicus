@@ -10,11 +10,11 @@
 
 >John 1:1-3 In the beginning was the Word, and the Word was with God, and the Word was God. He was with God in the beginning. All things were created through him, and apart from him not one thing was created that has been created.
 
-## The Chapter
+## The Confession
 
 **Although in relation to the foreknowledge and decree of God, the first cause, all things come to pass immutably and infallibly; so that there is not anything befalls any by chance, or without his providence; yet by the same providence he ordereth them to fall out according to the nature of second causes, either necessarily, freely, or contingently.**
 
-## The Confession
+## A Thought
 
 ### Although in relation to the foreknowledge and decree of God, the first cause, all things come to pass immutably and infallibly
 

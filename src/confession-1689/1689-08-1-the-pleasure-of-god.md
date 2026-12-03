@@ -33,11 +33,11 @@
 >
 ><sup>11</sup> You reveal the path of life to me; in your presence is abundant joy; at your right hand are eternal pleasures.
 
-## The Chapter
+## The Confession
 
 **It pleased God, in His eternal purpose, to choose and ordain the Lord Jesus, his only begotten Son, according to the covenant made between them both, to be the mediator between God and man; the prophet, priest, and king; head and saviour of the church, the heir of all things, and judge of the world; unto whom he did from all eternity give a people to be his seed and to be by him in time redeemed, called, justified, sanctified, and glorified.**
 
-## The Confession
+## A Thought
 
 ### It pleased God, in His eternal purpose, to choose and ordain the Lord Jesus, His only begotten Son, according to the covenant made between them both, to be the mediator between God and man
 

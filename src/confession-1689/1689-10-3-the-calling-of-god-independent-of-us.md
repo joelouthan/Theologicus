@@ -10,11 +10,11 @@
 
 >Romans 1:18-19 For God’s wrath is revealed from heaven against all godlessness and unrighteousness of people who by their unrighteousness suppress the truth, since what can be known about God is evident among them, because God has shown it to them.
 
-## The Chapter
+## The Confession
 
 **Elect infants dying in infancy are regenerated and saved by Christ through the Spirit; who worketh when, and where, and how he pleases; so also are all elect persons, who are incapable of being outwardly called by the ministry of the Word.**
 
-## The Confession
+## A Thought
 
 >John 3:3–6 Jesus replied, “Truly I tell you, unless someone is born again, he cannot see the kingdom of God.” “How can anyone be born when he is old?” Nicodemus asked him. “Can he enter his mother’s womb a second time and be born?” Jesus answered, “Truly I tell you, unless someone is born of water and the Spirit, he cannot enter the kingdom of God. Whatever is born of the flesh is flesh, and whatever is born of the Spirit is spirit.
 

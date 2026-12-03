@@ -10,11 +10,11 @@
 
 >John 3:14–15 “Just as Moses lifted up the snake in the wilderness, so the Son of Man must be lifted up, so that everyone who believes in him may have eternal life.
 
-## The Chapter
+## The Confession
 
 **Those who do actually profess repentance towards God, faith in, and obedience to, our Lord Jesus Christ, are the only proper subjects of this ordinance.**
 
-## The Confession
+## A Thought
 
 >Mark 16:16 Whoever believes and is baptized will be saved, but whoever does not believe will be condemned.
 

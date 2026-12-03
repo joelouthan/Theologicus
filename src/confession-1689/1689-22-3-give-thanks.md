@@ -35,11 +35,11 @@
 >
 ><sup>28</sup> The grace of our Lord Jesus Christ be with you.
 
-## The Chapter
+## The Confession
 
 **Prayer, with thanksgiving, being one part of natural worship, is by God required of all men. But that it may be accepted, it is to be made in the name of the Son, by the help of the Spirit, according to his will; with understanding, reverence, humility, fervency, faith, love, and perseverance; and when with others, in a known tongue.**
 
-## The Confession
+## A Thought
 
 ### Prayer, with thanksgiving, being one part of natural worship, is by God required of all men
 

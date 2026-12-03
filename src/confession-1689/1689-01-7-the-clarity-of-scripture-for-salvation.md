@@ -33,11 +33,11 @@
 >
 ><sup> 43 </sup> And he said to him, “Truly I tell you, today you will be with me in paradise.”
 
-## The Chapter
+## The Confession
 
 **All things in Scripture are not alike plain in themselves, nor alike clear unto all; yet those things which are necessary to be known, believed and observed for salvation, are so clearly propounded and opened in some place of Scripture or other, that not only the learned, but the unlearned, in a due use of ordinary means, may attain to a sufficient understanding of them.**
 
-## The Confession
+## A Thought
 
 ### All things in Scripture are not alike plain in themselves, nor alike clear unto all
 

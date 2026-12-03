@@ -36,11 +36,11 @@
 >  
 >The four living creatures said, “Amen,” and the elders fell down and worshiped.  
 
-## The Chapter
+## The Confession
 
 **Religious worship is to be given to God the Father, Son, and Holy Spirit, and to him alone; not to angels, saints, or any other creatures; and since the fall, not without a mediator, nor in the mediation of any other but Christ alone.**
 
-## The Confession
+## A Thought
 
 >Matthew 4:9–10 And he said to him, “I will give you all these things if you will fall down and worship me.” Then Jesus told him, “Go away, Satan! For it is written: Worship the Lord your God, and serve only him.”
 

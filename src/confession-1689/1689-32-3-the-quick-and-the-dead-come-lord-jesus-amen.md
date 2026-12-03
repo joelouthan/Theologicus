@@ -24,11 +24,11 @@
 >
 >—The Athanasian Creed
 
-## The Chapter
+## The Confession
 
 **As Christ would have us to be certainly persuaded that there shall be a day of judgment, both to deter all men from sin, and for the greater consolation of the godly in their adversity, so will he have the day unknown to men, that they may shake off all carnal security, and be always watchful, because they know not at what hour the Lord will come, and may ever be prepared to say, Come Lord Jesus; come quickly. Amen.**
 
-## The Confession
+## A Thought
 
 >2 Corinthians 5:10–11 For we must all appear before the judgment seat of Christ, so that each may be repaid for what he has done in the body, whether good or evil. Therefore, since we know the fear of the Lord, we try to persuade people. What we are is plain to God, and I hope it is also plain to your consciences.
 
