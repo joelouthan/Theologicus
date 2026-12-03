@@ -682,13 +682,21 @@ But for his people--just his people--he will take them under his protective almi
 Choose on this day whom you will serve.
 
 [^renihan-ours]: Renihan, *Judicious and Impartial Reader*, 167.
+
 [^songs216]: Song of Songs 2:16
+
 [^stott-brightest]: John R. W. Stott, *The Cross of Christ*, 20th anniversary ed. (Downers Grove, IL: IVP Books, 2006), 109.
+
 [^luke240]: Luke 2:40
+
 [^mark114]: Mark 1:14
+
 [^sproul-truths-holy-goodness]: R. C. Sproul, *Truths We Confess: A Systematic Exposition of the Westminster Confession of Faith*, rev. ed. (Orlando: Reformation Trust, 2019), 46.
+
 [^romans1215]: Romans 12:15
+
 [^stott-light]: Stott, *Cross of Christ*, 109.
+
 [^stott-five]: Stott, *Cross of Christ*, 104–11.
 
 [^renihan-archetypal]: James M. Renihan, *To the Judicious and Impartial Reader: A Contextual-Historical Exposition of the Second London Baptist Confession of Faith*, Baptist Symbolics 2 (Cape Coral, FL: Founders Press, 2022), 162.

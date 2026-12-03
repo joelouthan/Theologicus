@@ -285,5 +285,7 @@ In his holiness and loveliness, he saved me.
 Therefore, I will forever praise his holy name. Amen.
 
 [^chatgpt-opentheism]: "*Could you explain to me Open Theism, please?*" ChatGPT (website). Access January 9, 2023. [https://chat.openai.com/chat](https://chat.openai.com/chat).
+
 [^matt5-9]: The quintessential difference between peacekeeping and peacemaking. See Matthew 5:9. But I digress. 
+
 [^packer-deathofdeath]: J.I. Packer. Essay, Introduction to John Owen's The Death of Death in the Death of Christ.

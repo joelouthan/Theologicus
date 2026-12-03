@@ -288,7 +288,9 @@ In his holiness and loveliness, he saved me.
 Therefore, I will forever praise his holy name. Amen.
 
 [^chatgpt-opentheism]: "Could you explain to me Open Theism, please?" prompt, ChatGPT, OpenAI, January 9, 2023, <https://chat.openai.com/chat>.
+
 [^matt5-9]: The quintessential difference between peacekeeping and peacemaking. See Matthew 5:9. But I digress. 
+
 [^packer-deathofdeath]: J. I. Packer, "Introductory Essay," in John Owen, *The Death of Death in the Death of Christ*.
 
 [^sproul-all-sufficient]: R. C. Sproul, *Truths We Confess: A Systematic Exposition of the Westminster Confession of Faith*, rev. ed. (Orlando: Reformation Trust, 2019), 55–57.
