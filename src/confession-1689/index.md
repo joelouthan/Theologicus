@@ -40,7 +40,7 @@ Adopted by the Ministers and Messengers of the general assembly which met in Lon
 
 The Holy Scripture is the only sufficient, certain, and infallible rule of all saving knowledge, faith, and obedience, although the light of nature, and the works of creation and providence do so far manifest the goodness, wisdom, and power of God, as to leave men inexcusable; yet are they not sufficient to give that knowledge of God and his will which is necessary unto salvation. Therefore it pleased the Lord at sundry times and in divers manners to reveal himself, and to declare that his will unto his church; and afterward for the better preserving and propagating of the truth, and for the more sure establishment and comfort of the church against the corruption of the flesh, and the malice of Satan, and of the world, to commit the same wholly unto writing; which maketh the Holy Scriptures to be most necessary, those former ways of God's revealing his will unto his people being now ceased.
 
->2 Timothy 3:15–17  and you know that from infancy you have known the sacred Scriptures, which are able to give you wisdom for salvation through faith in Christ Jesus. All Scripture is inspired by God and is profitable for teaching, for rebuking, for correcting, for training in righteousness,so that the man of God may be complete, equipped for every good work.
+>2 Timothy 3:15–17  and you know that from infancy you have known the sacred Scriptures, which are able to give you wisdom for salvation through faith in Christ Jesus. All Scripture is inspired by God and is profitable for teaching, for rebuking, for correcting, for training in righteousness, so that the man of God may be complete, equipped for every good work.
 
 >Isaiah 8:20  Go to God’s instruction and testimony! If they do not speak according to this word, there will be no dawn for them.
 
@@ -60,7 +60,7 @@ The Holy Scripture is the only sufficient, certain, and infallible rule of all s
 
 >Hebrews 1:1  Long ago God spoke to our ancestors by the prophets at different times and in different ways.
 
->Proverbs 22:19–21  I have instructed you today—even you— so that your confidence may be in the LORD.Haven’t I written for you thirty sayings about counsel and knowledge,in order to teach you true and reliable words, so that you may give a dependable report to those who sent you?
+>Proverbs 22:19–21  I have instructed you today—even you— so that your confidence may be in the LORD. Haven’t I written for you thirty sayings about counsel and knowledge, in order to teach you true and reliable words, so that you may give a dependable report to those who sent you?
 
 >Romans 15:4  For whatever was written in the past was written for our instruction, so that we may have hope through endurance and through the encouragement from the Scriptures.
 
@@ -70,7 +70,7 @@ The Holy Scripture is the only sufficient, certain, and infallible rule of all s
 
 Under the name of Holy Scripture, or the Word of God written, are now contained all the books of the Old and New Testaments, which are these:
 
-OF THE OLD TESTAMENT: Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, I Samuel, II Samuel, I Kings, II Kings, I Chronicles, II Chronicles, Ezra, Nehemiah, Esther, Job, Psalms, Proverbs, Ecclesiastes, The Song of Solomen, Isaiah, Jeremiah, Lamentations,Ezekiel, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Micah, Nahum, Habakkuk, Zephaniah, Haggai, Zechariah, Malachi
+OF THE OLD TESTAMENT: Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, I Samuel, II Samuel, I Kings, II Kings, I Chronicles, II Chronicles, Ezra, Nehemiah, Esther, Job, Psalms, Proverbs, Ecclesiastes, The Song of Solomon, Isaiah, Jeremiah, Lamentations, Ezekiel, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Micah, Nahum, Habakkuk, Zephaniah, Haggai, Zechariah, Malachi
 
 OF THE NEW TESTAMENT: Matthew, Mark, Luke, John, The Acts of the Apostles, Paul's Epistle to the Romans, I Corinthians, II Corinthians, Galatians, Ephesians, Philippians, Colossians, I Thessalonians, II Thessalonians, I Timothy, II Timothy, To Titus, To Philemon, The Epistle to the Hebrews, Epistle of James, The first and second Epistles of Peter, The first, second, and third Epistles of John, The Epistle of Jude, The Revelation
 
