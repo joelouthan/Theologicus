@@ -24,9 +24,9 @@ With that megachurch blessing me on my way out, God led me to a church that alig
 
 I started this commentary while attending a Calvinistic-Evangelical church in 2021. They were not overtly creedal. They were certainly not confessional. To be honest, I wanted to the challenge of writing commentary on something I had no experience with. My Reformed friends constantly mention their Confessions of Faith. A cursory glance at the Westminster Confession of Faith let me know this was deep work. A challenge of expounding each paragraph would be its own reward. With the Bible at hand  and R. C. Sproul's *[Truths We Confess](https://store.ligonier.org/products/truths-we-confess)* as a guideline, I began writing this commentary you are reading now to know my theology and doctrine deeply, which in turn would deepen my love for the Lord.
 
-Yet, through God's sovereign goodness, I ended up at a once-Calvary Chapel, now a Confessing 1689 little church in Kentucky. I had not just finished writing the first chapter on the WCF when I arrived in Kentucky, only then to find out that the WCF (along with the [Thirty-Nine Articles of Religion](https://www.anglicancommunion.org/resource/thirty-nine-articles-of-religion/)of the Anglican Church and [Savoy Declaration of Faith](https://reformedstandards.com/british/savoy) of the Congregationalist church) shared much in common with my local church's newly adopted 1689 Confession. (And by "much in common," what I mean is that each of these confessions is 90% copy-paste copies of one another. [^1] ) 
+Yet, through God's sovereign goodness, I ended up at a once-Calvary Chapel, now a Confessing 1689 little church in Kentucky. I had not just finished writing the first chapter on the WCF when I arrived in Kentucky, only then to find out that the WCF (along with the [Thirty-Nine Articles of Religion](https://www.anglicancommunion.org/resource/thirty-nine-articles-of-religion/) of the Anglican Church and [Savoy Declaration of Faith](https://reformedstandards.com/british/savoy) of the Congregationalist church) shared much in common with my local church's newly adopted 1689 Confession. (And by "much in common," what I mean is that each of these confessions is 90% copy-paste copies of one another. [^1] ) 
 
-With a minor edit to my work so far, I began walking through the 1689. 
+With a minor edits to what I have already writing, I pivoted to . 
 
 There is no way I could have chosen a tougher yet sweeter journey of faith. That has to be the grace of Christ for me. Praise be to his name.
 
@@ -34,4 +34,4 @@ This expository commentary is still one small part of my worship of the Christ w
 
 And I wrote this so that your joy and my joy may be completed in Christ (1 John 1:4).
 
-[^1]: From the Foreword: "and finding no defect in this regard in that fixed on by the Assembly, and, after them by those of the congregational way, we did readily conclude it best to retain the same order in our present Confession". In conclusion, as my Mimmaw loved to say, "if it ain't broke, don't fix it."
+[^1]: From the Foreword: "**and finding no defect in this regard in that fixed on by the Assembly, and, after them by those of the congregational way, we did readily conclude it best to retain the same order in our present Confession**". In conclusion, as my Mimmaw loved to say, "if it ain't broke, don't fix it."
