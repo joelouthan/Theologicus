@@ -12,11 +12,11 @@ The easy answer, the "crimson thread" of all of this, is the Lord our God.
 
 The longer answer is my own church testimony. 
 
-Within months of being saved, I encountered Calvinism through a Google search that led to [Wikipedia](https://en.wikipedia.org/wiki/Reformed_Christianity). No fib. One Wednesday night, I was hanging out with some friends, and I had mentioned that I often visit another church in the area on Sunday nights. One young lady remarked, "Oh, are you a Calvinist?" to which I responded, "What's a Calvinist?" Her answer: "They don't believe in free will." That was pretty odd belief because I was almost sure we had free will. 
+Within months of being saved, I encountered Calvinism through a Google search that led to [Wikipedia](https://en.wikipedia.org/wiki/Reformed_Christianity). No fib. One Wednesday night, I was hanging out with some friends, and I had mentioned that I often visit another church in the area on Sunday nights. One young lady remarked, "Oh, are you a Calvinist?" to which I responded, "What's a Calvinist?" Her answer: "They don't believe in free will." That was a pretty odd belief because I was almost sure we had free will. 
 
 I didn't think much about it until the next evening when curiosity got the best of me. Google search: "Calvinist," which led me to Wikipedia. I read the article, reflected on the points, and thought that was it. No more of this silliness.
 
-But that wasn't what the Spirit had for me. Through that generic article, God revealed his Doctrines of Grace to me -- what we call Calvinism. 
+But that wasn't what the Spirit had for me. Through that generic article, God started to reveal his Scriptures through this lense of what some call Calvinsim. 
 
 The first doctrine, Total Depravity, was clear—“All have sinned and come short of the glory of God.” Yet once I understood the Wikipedia basics of the other doctrines—Effectual Grace, Limited Atonement, Unmerited Favor, and Preservation of the Saints—and then read the Bible for the first time with the indwelling of the Holy Spirit, those doctrines leaped out at me. "Wow, that effectual grace!" "Wow, that is clearly Unmerited Favor!" John 3:16? The cornerstone of Limited Atonement. The effect of merely knowing these doctrines was unstoppable. While I would never mark up my Bible, it was as though these doctrines highlighted passages in Scripture over and over again. I can only guess that this was the work of the Holy Spirit (1 Cor. 1:21).
 
