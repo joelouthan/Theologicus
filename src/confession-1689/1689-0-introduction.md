@@ -20,7 +20,9 @@ But that wasn't what the Spirit had for me. Through that generic article, God re
 
 The first doctrine, Total Depravity, was clear—“All have sinned and come short of the glory of God.” Yet, once I had understood the Wikipedia basics of the other doctrines -- Effectual Grace, Limited Atonement, Unmerited Favor, and Preservation of the Saints -- and then reading the Bible for the first time with the indwelling of the Holy Spirit, those doctrines leaped out at me. "Wow, that effectual grace!" "Wow, that is clearly Unmerited Favor!" John 3:16? The cornerstone of Limited Atonement. The effect of merely knowing these doctrines was unstoppable. While I would never mark up my Bible, it was as though these doctrines highlighted passages in Scripture over and over again. I can only guess that this was the work of the Holy Spirit (1 Cor. 1:21).
 
-With the blessing of that megachurch, God led me to find a church that aligned more closely with my newfound but old beliefs.  At the start of this project, I was attending a Calvinistic-Evangelical church. By the time I completed it, I had been ordained as a pastor and elder in a 1689-confessing church in central Kentucky.
+With the blessing of that megachurch, God led me to find a church that aligned more closely with my newfound but old beliefs. And God's Spirit led me through a few churches that have blessed me deeply, and I praise God for them all.
+
+I started this commentary
 
 There is no way I could have chosen a tougher yet sweeter journey of faith. That has to be the grace of Christ for me. Praise be to his name.
 
