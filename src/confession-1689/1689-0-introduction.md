@@ -28,7 +28,7 @@ Yet, through God's sovereign goodness, I ended up at a once-Calvary Chapel, now 
 
 With a minor edits to what I have already writing, I pivoted to write on explaining my local church confession, the 1689. 
 
-There is no way I could have chosen a tougher yet sweeter journey of faith. That has to be the grace of Christ for me. Praise be to his name.
+I am not that bright nor that wise. There is no way I could have picked a better spiritual journey than what God had in store for me. That has to be the grace of Christ for me. Praise be to his name.
 
 This devotional commentary is still one small part of my worship of the Christ who loved me and gave himself up for me (Galatians 2:20).
 
