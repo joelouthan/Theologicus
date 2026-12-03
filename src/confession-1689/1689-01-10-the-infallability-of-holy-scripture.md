@@ -42,8 +42,10 @@ And all science and knowledge come from him, for:
 
 That is all fine and good, but what about the theory of evolution?
 
-We should be mindful, with all the advancements that mankind has been able to accomplished, this is at the sovereign kindness and mercy of God our Father and of the Lord Jesus Christ. In that end, we will always have theories. Yet, the truth, in due time, will come to light and we will have a better grasp on how our universe came into existence.
+We should be mindful that, with all the advancements that mankind has been able to accomplish, this is at the sovereign kindness and mercy of God our Father and of the Lord Jesus Christ. In that end, we will always have theories. Yet, in due time, the truth will come to light, and we will have a better grasp of how our universe came into existence.
 
-Christians know, without a shadow of a doubt, *theologically* that God created the heavens and the earth in six days. Someone has come along and said, "wait that is impossible--it must have taken billions of years." Interested theory. Let us depend on God to figure out how did God create the universe *scientifically*. It seems lofty to think that we will know that information on this side of heaven. But just in my lifetime, I am stand in amazement and awe over the advancements in science and technology. Because, as Paul said, everything that God provided is ours because we belong to Christ and Christ belongs to God.
+Christians know, without a shadow of a doubt, *theologically*, that God created the heavens and the earth in six days. Someone has come along and said, "wait that is impossible--it must have taken billions of years." Interesting theory. Let us depend on God to figure out how God created the universe *scientifically*. It seems lofty to think that we will know that information on this side of heaven. But just in my lifetime, I stand in amazement and awe over the advancements in science and technology. Because, as Paul said, everything that God provided is ours because we belong to Christ and Christ belongs to God.
+
+To that end, **our faith is finally resolved**. 
 
 [^mathison-copernicus]: A much better explanation of this whole ordeal can be found in Keith Mathison, "Luther, Calvin, and Copernicus: A Reformed Approach to Science and Scripture," Ligonier Ministries, June 1, 2012, <https://www.ligonier.org/learn/articles/luther-calvin-and-copernicus-reformed-approach-science-and-scripture>.
