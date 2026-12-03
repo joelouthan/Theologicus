@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 22.6 Worship: I Exalt Thee
+# 22.6 Worship God Alone: I Exalt Thee
 
 ## Table of Contents
 

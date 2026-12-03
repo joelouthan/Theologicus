@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 18.1 Certainly Assured by Christ
+# 18.1 Here is Love: Certainly Assured by Christ
 
 ## The Song of Praise
 

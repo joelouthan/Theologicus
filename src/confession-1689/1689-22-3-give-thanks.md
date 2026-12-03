@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 22.3 Worship: Give Thanks
+# 22.3 Worship God Alone: Give Thanks
 
 ## Table of Contents
 

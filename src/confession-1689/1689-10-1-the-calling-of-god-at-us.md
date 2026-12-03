@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 10.1 The Calling of God At Us
+# 10.1 The Calling of God at Us
 
 ## Table of Contents
 

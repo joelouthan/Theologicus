@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 22.7 Worship: Jesus Name Above All Names
+# 22.7 Worship God Alone: Jesus The Name Above All Names
 
 ## Table of Contents
 

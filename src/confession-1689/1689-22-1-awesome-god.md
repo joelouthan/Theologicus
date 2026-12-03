@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 22.1 Worship: Awesome God
+# 22.1 Worship God Alone: Awesome God
 
 ## Table of Contents
 

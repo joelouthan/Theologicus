@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 11.6 How Does God Justify Sinners? God Saves All of His People
+# 11.6 How Does God Justify Sinners? God Saves All
 
 ## Table of Contents
 

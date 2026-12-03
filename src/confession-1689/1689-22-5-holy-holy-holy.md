@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 22.5 Worship: Holy Holy Holy
+# 22.5 Worship God Alone: Holy Holy Holy
 
 ## Table of Contents
 

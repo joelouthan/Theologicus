@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 18.4 In Your Truth You Do Direct me: We Can Never Be Separate From The Love of God in Christ
+# 18.4 In Thy Truth Thou Dost Direct Me: We Can Never Be Separate From The Love of God
 
 ## The Song of Praise
 

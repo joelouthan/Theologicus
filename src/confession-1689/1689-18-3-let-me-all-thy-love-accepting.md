@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 18.3 The Spirit is Given Freely to Us in Christ
+# 18.3 Let Me All Thy Love Accepting: The Spirit is Given Freely to Us
 
 ## The Song of Praise
 
