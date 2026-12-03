@@ -24,7 +24,7 @@ With the blessing of that megachurch, God led me to find a church that aligned m
 
 I started this commentary while attending a Calvinistic-Evangelical church in 2021. They were not overtly Creedal. They were certainly not Confessional. To be honest, I wanted to the challenge of writing commentary on something I had no experience with. My Reformed friends constantly mention their Confessions of Faith. A cursory glance at the Westminster Confession of Faith let me know this was deep work. A challenge of expounding each paragraph would be its own reward.
 
-Yet, through God's sovereign goodness, I ended up at a once-Calvary Chapel, now a Confessing 1689 little church in Kentucky. With the Bible at hand  and R. C. Sproul's *Truths We Confess*
+Yet, through God's sovereign goodness, I ended up at a once-Calvary Chapel, now a Confessing 1689 little church in Kentucky. With the Bible at hand  and R. C. Sproul's *[Truths We Confess](https://store.ligonier.org/products/truths-we-confess)* 
 
 There is no way I could have chosen a tougher yet sweeter journey of faith. That has to be the grace of Christ for me. Praise be to his name.
 
