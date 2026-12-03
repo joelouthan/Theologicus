@@ -83,21 +83,9 @@ Consider this:
 
 >John 10:28–29  I give them eternal life, and they will never perish. No one will snatch them out of my hand. My Father, who has given them to me, is greater than all. No one is able to snatch them out of the Father’s hand.
 
+
+
 The whole counsel of God, expressed plainly in Scripture or deducible from Scripture by good and necessary consequence, is sufficient, basic, and complete for our salvation, faith, and life.
-
-Yet, we are called by God not to despise prophecies but to test them against Scripture. For:
-
->1 Thessalonians 5:19-21 Don’t stifle the Spirit. Don’t despise prophecies, but test all things. Hold on to what is good.
-
-And
-
->Acts 17:10-11 As soon as it was night, the brothers and sisters sent Paul and Silas away to Berea. Upon arrival, they went into the synagogue of the Jews. The people here were of more noble character than those in Thessalonica, since they received the word with eagerness and examined the Scriptures daily to see if these things were so.
-
-Now, herein lies the rub: we know we are to test everything that we hear from ministers against the word of God. But, and I say this as a Charismatic, we just don't want to. Mainly because that type of work is hard--and I am not just talking mentally but emotionally. What if you received good preaching that lit your heart and soul and you felt good but then the Holy Spirit led you into the reading of the word and it says the complete opposite. What do you do? Feel happy and go against Scripture? Or feel disappointed and abide in the word of God?
-
-Don't be afraid of disappointment of learning the truth. All truth is ours because truth comes from the Source of Truth which is Jesus Christ (1 Corinthians 3). Rejoice that Christ is yours, the Father is yours and the Spirit is yours. Rejoice that you have not been led astray and that the Father never loses his children. Rejoice that you are enough in Christ alone. Rejoice that you have not missed one blessing from God because you are in Christ alone. Rejoice that you cannot do it right or good or perfect because God sent his Son to live and and die for you so you can be his co-heir to his inheritance of all things (Hebrews 1:1-2 cf. Romans 8:14-17)
-
-Don't despise preaching but test all things with other Christians and rejoice that all truth belongs to us.
 
 ### Nevertheless, we acknowledge the inward illumination of the Spirit of God to be necessary for the saving understanding of such things as are revealed in the Word
 
