@@ -4,7 +4,7 @@
 
 ## A Personal Introduction
 
-I was truly blessed to be saved by God at an Evangelical megachurch in the Dallas/Fort Worth area, whose peak weekend attendance reached around 100,000. They were non-denominational, Evangelical, and Charismatic. This was back in 2007, when I was 32. I grew up in those kinds of churches all my life, yet my heart was not captured by God unto salvation until my riper years. I say it was a blessing because, looking back, I can see God's hand in that church for my good. They were not Confessional, barely Creedal, and certainly not Calvinist, as I have sat under more than a few anti-Doctrine of Grace sermons.
+I was truly blessed to be saved by God at an Evangelical megachurch in the Dallas/Fort Worth area, whose peak weekend attendance reached around 100,000. They were non-denominational, evangelical, and charismatic. This was back in 2007, when I was 32. I grew up in those kinds of churches all my life, yet my heart was not captured by God unto salvation until my riper years. I say it was a blessing because, looking back, I can see God's hand in that church for my good. They were not Confessional, barely Creedal, and certainly not Calvinist, as I have sat under more than a few anti-Doctrine of Grace sermons.
 
 So, nearly twenty years later, how did I end up here? How did a 30s-something fresh convert get from "fire tunnels" and "prosperity gospel-lite" preaching to me, sitting here, writing a devotional commentary on the quite old, Second London Baptist Confession, finished in 1677 and made public in 1689?
 
@@ -14,7 +14,7 @@ The longer answer is my own church testimony.
 
 Within months of being saved, I encountered Calvinism through a Google search that led to [Wikipedia](https://en.wikipedia.org/wiki/Reformed_Christianity). No fib. One Wednesday night, I was hanging out with some friends, and I had mentioned that I often visit another church in the area on Sunday nights. One young lady remarked, "Oh, are you a Calvinist?" to which I responded, "What's a Calvinist?" Her answer: "They don't believe in free will." That was a pretty odd belief because I was almost sure we had free will. 
 
-I didn't think much about it until the next evening when curiosity got the best of me. Google search: "Calvinist," which led me to Wikipedia. I read the article, reflected on the points, and thought that was it. No more of this silliness.
+I didn't think much about it until the next evening when curiosity got the best of me. I googled "Calvinist," which led me to Wikipedia. I read the article, reflected on the points, and thought that was it. No more of this silly doctrine.
 
 But that wasn't what the Spirit had for me. Through that generic article, God started to reveal His Scriptures through this lens of what some call Calvinism and yet others affectionately call the Doctrines of Grace. 
 
