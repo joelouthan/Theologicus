@@ -16,7 +16,9 @@ Within months of being saved, I encountered Calvinism through a Google search th
 
 I didn't think much about it until the next evening when curiosity got the best of me. Google search: "Calvinist," which led me to Wikipedia. I read the article, reflected on the points, and thought that was it. No more of this silliness.
 
-But that wasn't what the Spirit had for me. Through that generic article, God revealed his Doctrines of Grace to me -- what we call Calvinism. Total depravity was clear—“All have sinned and come short of the glory of God.” Yet, once I saw effectual grace, limited atonement, unmerited favor, and preservation of the saints began to leap off the page, as obvious and plain as the nose on my face, there was no way I could "unsee" these wonderful doctrines.
+But that wasn't what the Spirit had for me. Through that generic article, God revealed his Doctrines of Grace to me -- what we call Calvinism. 
+
+The first doctrine, Total Depravity, was clear—“All have sinned and come short of the glory of God.” Yet, once I saw Effectual Grace, Limited Atonement, Unmerited Favor, and Preservation of the Saints began to leap off the page, as obvious and plain as the nose on my face, there was no way I could "unsee" these wonderful doctrines.
 
 I was attending an Acts 29 church in Oklahoma when I began this writing project in 2021. With no affiliation nor intention of becoming Presbyterian, I wanted to write this for the sheer joy of learning deeply. (This was in line with my tendency to initiate writing projects, only to discover that R.C. Sproul had already written it. Ergo, his commentary on the Westminster Confession of Faith, *[Truths We Confess](https://heritagebooks.org/products/truths-we-confess-a-systematic-exposition-of-the-westminster-confession-of-faith-sproul.html)*.)
 
