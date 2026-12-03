@@ -4,7 +4,7 @@
 
 ## An Introduction
 
-I have the real blessing of being saved by God in a 
+I have the real blessing of being saved by God in an Evangelical megachurch in the Dallas/Fort Worth area, whose peak weekend attendance reached around 100,000. 
 
 My upbringing was charismatic: I attended a mega-Assemblies of God church in Fort Worth, TX, with my grandma, and listened to Word of Faith preachers on TV. However, I did not get saved until I was 32, when God opened my eyes to my sin and gave me the gift of repentance.
 
