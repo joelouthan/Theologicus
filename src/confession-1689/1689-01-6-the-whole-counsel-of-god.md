@@ -53,9 +53,9 @@
 
 TODO Possible rewrite on 1.6
 
-There is, in fact, some mysteries and some hard to understand things in the Bible. For:
+There are, in fact, some mysteries and some hard-to-understand things in the Bible. For:
 
->Proverbs 25:2 It is the glory of God to conceal a matter and the glory of kings to investigate a matter.
+>Proverbs 25:2 It is the glory of God to conceal a matter, and the glory of kings to investigate a matter.
 
 And
 
@@ -77,31 +77,9 @@ Our blessed salvation, faith and life? According to Scripture alone.
 
 This is called reason and logic. Plain and simple. It might be a frightful thing because some Christians read this as reading the Bible with nothing but reason and logic. That is modern thought--where we can approach a supernatural text with modern reasoning and make sense out of it. That is not going to work out well for you at all. 
 
-The Scriptures are clear: to understand God and things from God is going to take God dwelling in you and revealing these things to you.
+The Scriptures are clear: understanding God and things from God will require God to dwell in you and reveal these things to you.
 
-That said, we don't have flush reason and logic down the toilet when approaching Scripture. In R. C. Sproul's *Truths We Confess*,[^sproul-truths-commandment] he uses the example of the 5th commandment: "Honor your father and mother." If that is a command from God, we can deduct that if we were to dishonor our parents, there would be consequences to that action. Going opposite of God's commands is called a sin and the wages of sin is death (Romans 6:23).
-
-I have even a better example that I heard from Sproul many years ago and involves the most famous verse in all of Scripture:
-
->John 3:16  For God loved the world in this way: He gave his one and only Son, so that everyone who believes in him will not perish but have eternal life.
-
-Read that once more.
-
-Apply reason and logic to it. We can deduct that the John 3:16 certainly does not mean this:
-
-"For God loved the world in this way: He gave his one and only Son, so that everyone *who believes and does not believe* in him will not perish but have eternal life."
-
-You might think, "That is so silly--we know it doesn't say that." But then, if it is so silly and obvious, why do we say that Christ died for the whole world to be saved? Because of 1 John 2:2?
-
->1 John 2:2  He himself is the atoning sacrifice for our sins, and not only for ours, but also for those of the whole world.
-
-But 1 John 2:2 does not stand alone. Continue on to verse 3:
-
->1 John 2:3  This is how we know that we know him: if we keep his commands.
-
->John 3:36  The one who believes in the Son has eternal life, but the one who rejects the Son will not see life; instead, the wrath of God remains on him.
-
-God did not save the whole world. That might be a harsh truth. The good news is that the invitation to come be in Christ is open to all. And as we read in John 6, those whom the Father brings to the Christ is saved.
+That said, we don't have a flush reason and logic down the toilet when approaching Scripture. In R. C. Sproul's *Truths We Confess*,[^sproul-truths-commandment] he uses the example of the 5th commandment: "Honor your father and mother." If that is a command from God, we can deduce that if we were to dishonor our parents, there would be consequences to that action. Going opposite of God's commands is called a sin, and the wages of sin are death (Romans 6:23).
 
 And if God saves you, it is a done deal forever:
 
