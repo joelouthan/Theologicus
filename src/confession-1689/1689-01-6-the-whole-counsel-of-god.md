@@ -85,9 +85,7 @@ And if God saves you, it is a done deal forever:
 
 >John 10:28–29  I give them eternal life, and they will never perish. No one will snatch them out of my hand. My Father, who has given them to me, is greater than all. No one is able to snatch them out of the Father’s hand.
 
-The whole counsel of God, expressed plainly in Scriptures or by good and necessary consequence may be deduced from Scripture is sufficient and basic and complete for our salvation, faith, and life.
-
-I wanted to add some clarification to Sproul's example of using Charismatics. *Some* Charismatics believe that they can receive a new revelation by the Holy Spirit and it does not have to be tested or tried by the Bible. Most Charismatics could pass the orthodoxy pop quiz by asking them this question, "Do you believe you could receive revelation by the Holy Spirit that would add to the Scriptures?" and they would say, "Of course not." I would add on, "Because are not Mormons or Jehovah Witnesses."
+The whole counsel of God, expressed plainly in Scripture or deducible from Scripture by good and necessary consequence, is sufficient, basic, and complete for our salvation, faith, and life.
 
 Yet, we are called by God not to despise prophecies but to test them against Scripture. For:
 
