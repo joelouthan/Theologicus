@@ -111,9 +111,7 @@ Because we have the Christ! We possess him because he holds fast to us!
 
 >Oh close and blessed union! Justified by God, accepted in Christ, condemnation there cannot be. I stand in the Divine presence as Joshua stood before the Lord, or as the woman stood before the Savior, charged, accused, guilty; but I am in the presence of him who, though now he sits upon the throne as my Judge, once hung upon the cross as my Savior. And, investing me with his own spotless robe, he proceeds to pronounce the sentence- "NO CONDEMNATION!"
 >
->"These things write I unto you that your joy may be full."
->
->Octavius Winslow. No Condemnation in Christ Jesus. 191.
+>"These things write I unto you that your joy may be full."[^winslow-joy]
 
 Our God is most glorious. Only God would come up with a redemption so simple and so perfect. We want to tack on more laws and more stipulations and more back breaking works just to prove we are salvation.
 
@@ -132,3 +130,5 @@ You doubt God has saved you? God doesn't keep the kids who are have lots of fait
 Because that faith doesn't come from within us but it was God who gave us that to faith to believe and trust his only begotten Son.
 
 Praise be to his name!
+
+[^winslow-joy]: Octavius Winslow, *No Condemnation in Christ Jesus: As Unfolded in the Eighth Chapter of the Epistle to the Romans* (Edinburgh: Banner of Truth Trust, 1991), 191.

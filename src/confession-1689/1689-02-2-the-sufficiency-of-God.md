@@ -43,9 +43,7 @@ And why is that. To speak about God is that we cannot simply stop at "he is good
 
 And if is filled with these things--all life, glory, goodness, blessedness--then what else does he need. He certainly did not need us. R. C. Sproul says it this way:
 
->“God is alone in and unto himself all-sufficient. God is all-sufficient not only in Himself, but also for Himself, in the absolute sense, needing nothing from any creature. Christians often use expressions that are well meaning but that, if analyzed carefully, approach blasphemy. For example, “I’m so glad that so-and-so allowed God to work through him,” or “Thank you for letting God work through you.” Does this mean that God cannot work through me unless I allow Him? God does not need our permission to do anything, any more than He needed Paul’s permission to appear to him on the Damascus road, or Judas’ to use him for His greater glory, or that of Balaam’s ass to speak prophetically. God is self-sufficient, both in Himself and for Himself.”
->
->R. C. Sproul. Truths We Confess. 55-57.
+>“God is alone in and unto himself all-sufficient. God is all-sufficient not only in Himself, but also for Himself, in the absolute sense, needing nothing from any creature. Christians often use expressions that are well meaning but that, if analyzed carefully, approach blasphemy. For example, “I’m so glad that so-and-so allowed God to work through him,” or “Thank you for letting God work through you.” Does this mean that God cannot work through me unless I allow Him? God does not need our permission to do anything, any more than He needed Paul’s permission to appear to him on the Damascus road, or Judas’ to use him for His greater glory, or that of Balaam’s ass to speak prophetically. God is self-sufficient, both in Himself and for Himself.”[^sproul-all-sufficient]
 
 ### all-sufficient, not standing in need of any creature which he hath made, nor deriving any glory from them
 
@@ -289,6 +287,8 @@ In his holiness and loveliness, he saved me.
 
 Therefore, I will forever praise his holy name. Amen.
 
-[^chatgpt-opentheism]: "*Could you explain to me Open Theism, please?*" ChatGPT (website). Access January 9, 2023. [https://chat.openai.com/chat](https://chat.openai.com/chat).
+[^chatgpt-opentheism]: "Could you explain to me Open Theism, please?" prompt, ChatGPT, OpenAI, January 9, 2023, <https://chat.openai.com/chat>.
 [^matt5-9]: The quintessential difference between peacekeeping and peacemaking. See Matthew 5:9. But I digress. 
-[^packer-deathofdeath]: J.I. Packer. Essay, Introduction to John Owen's The Death of Death in the Death of Christ.
+[^packer-deathofdeath]: J. I. Packer, "Introductory Essay," in John Owen, *The Death of Death in the Death of Christ*.
+
+[^sproul-all-sufficient]: R. C. Sproul, *Truths We Confess: A Systematic Exposition of the Westminster Confession of Faith*, rev. ed. (Orlando: Reformation Trust, 2019), 55–57.

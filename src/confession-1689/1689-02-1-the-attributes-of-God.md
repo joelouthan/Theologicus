@@ -24,9 +24,7 @@ And the Historical Confessions (Westminster, Savoy Declaration, and London Bapti
 
 Another way of seeing these attributes organized is Richard Muller defined it. In *To the Judicious and Impartial Reader: Baptist Symbolics Volume 2*, Dr. Renihan attributes the following terms from Richard Muller's *Dictionary of Latin and Greek Theological Terms (2nd edition)*:
 
->“*Archetypal theology* is “the infinite knowledge of God known only to God himself” while *ectypal theology* is “all true finite theology, defined as a reflection of the divine archetype.”
->
->Renihan. Baptist Symbolics Volume 2. 162.
+>“*Archetypal theology* is “the infinite knowledge of God known only to God himself” while *ectypal theology* is “all true finite theology, defined as a reflection of the divine archetype.”[^renihan-archetypal]
 
 To learn these attributes, we must examine them bit by bit and connect them with the appropriate declaration from Scripture.
 
@@ -683,12 +681,14 @@ But for his people--just his people--he will take them under his protective almi
 
 Choose on this day whom you will serve.
 
-[^renihan-ours]: Renihan. Baptist Symbolics Volume 2. 167
+[^renihan-ours]: Renihan, *Judicious and Impartial Reader*, 167.
 [^songs216]: Song of Songs 2:16
-[^stott-brightest]: John Stott. The Cross of Christ. 109. 
+[^stott-brightest]: John R. W. Stott, *The Cross of Christ*, 20th anniversary ed. (Downers Grove, IL: IVP Books, 2006), 109.
 [^luke240]: Luke 2:40
 [^mark114]: Mark 1:14
-[^sproul-truths-holy-goodness]: R. C. Sproul. Truths We Confess. 46.
+[^sproul-truths-holy-goodness]: R. C. Sproul, *Truths We Confess: A Systematic Exposition of the Westminster Confession of Faith*, rev. ed. (Orlando: Reformation Trust, 2019), 46.
 [^romans1215]: Romans 12:15
-[^stott-light]: Stott. 109.
-[^stott-five]: Stott. 104-111.
+[^stott-light]: Stott, *Cross of Christ*, 109.
+[^stott-five]: Stott, *Cross of Christ*, 104–11.
+
+[^renihan-archetypal]: James M. Renihan, *To the Judicious and Impartial Reader: A Contextual-Historical Exposition of the Second London Baptist Confession of Faith*, Baptist Symbolics 2 (Cape Coral, FL: Founders Press, 2022), 162.

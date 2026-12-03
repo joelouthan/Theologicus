@@ -26,9 +26,7 @@ No! We have not known because we don't know who is elect! Who all has God chosen
 
 Spurgeon said it definitively:
 
->If God would have painted a yellow stripe on the backs of the elect I would go around lifting shirts. But since He didn’t I must preach “whosoever will” and when “whatsoever” believes I know that he is one of the elect.
->
->Charles Spurgeon. The Metropolitan Tabernacle Pulpit. Volume 1. London: Passmore & Alabaster, 1855.
+>If God would have painted a yellow stripe on the backs of the elect I would go around lifting shirts. But since He didn’t I must preach “whosoever will” and when “whatsoever” believes I know that he is one of the elect.[^spurgeon-yellow-stripe]
 
 We don't know whom has he elected. I believe in Christ and that faith that God has given me has been counted to me as righteousness of Christ. Therefore, logic dictates that I am his elected.
 
@@ -209,3 +207,5 @@ Do you want God? Do you want to believe? Do you trust and believe that God has d
 Today, you can believe, Today, you can trust in Christ. Today marks your day of salvation. I don't care what your life was like before. Believe and trust in the one who has done it all for you.
 
 Ask God for God and you will have God. Why? Because you have God.
+
+[^spurgeon-yellow-stripe]: Charles H. Spurgeon, *The Metropolitan Tabernacle Pulpit*, vol. 1 (London: Passmore & Alabaster, 1855).

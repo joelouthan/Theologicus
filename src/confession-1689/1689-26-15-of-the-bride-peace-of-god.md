@@ -54,4 +54,4 @@ To the unknowing, this distinctive might seem divisive--as something that keeps 
 
 I don't have the same convictions concerning preaching, doctrine or church government like Presbyterians, Methodists, Charismatics, or even most Baptists. So let me be in an association with those who do and let me love those other brothers and sisters in Christ because we are forever in Christ.
 
-[^WCF]: Westminster Confession of Faith. Chapter 31 "Of Synods and Councils". Paragraph 2. Accessed January 3, 2025. https://learn.ligonier.org/articles/westminster-confession-faith
+[^WCF]: *Westminster Confession of Faith* 31.2, "Of Synods and Councils," Ligonier Ministries, accessed January 3, 2025, <https://learn.ligonier.org/articles/westminster-confession-faith>.

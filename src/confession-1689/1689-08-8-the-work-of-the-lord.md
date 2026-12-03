@@ -145,9 +145,7 @@ We know of the story of David and Goliath. But do you know of the other giants i
 
 We are to fight against our enemies in the spiritual war.
 
->We are more than conquerors through his grace who loved us in the very circumstances that threaten to overwhelm. Fear not, then, the darkest cloud, nor the proudest waves, nor the deepest needs- in these very things you shall, through Christ, prove triumphant. Nor shrink from the battle with the "last enemy." Death received a death-wound when Christ died. You face a conquered foe. He stands at your side a crownless king, and waving a broken scepter. Your death shall be another victory over the believer's last foe. Planting your foot of faith upon his prostrate neck, you shall spring into glory, more than a conqueror, through him that loved you. Thus passing to glory in triumph, you shall go to swell the ranks of the "noble army of martyrs"- those Christian heroes of whom it is recorded, "THEY OVERCAME HIM BY THE BLOOD Of THE LAMB."
->
->Octavius Winslow. No Condemnation in Christ Jesus. 229.
+>We are more than conquerors through his grace who loved us in the very circumstances that threaten to overwhelm. Fear not, then, the darkest cloud, nor the proudest waves, nor the deepest needs- in these very things you shall, through Christ, prove triumphant. Nor shrink from the battle with the "last enemy." Death received a death-wound when Christ died. You face a conquered foe. He stands at your side a crownless king, and waving a broken scepter. Your death shall be another victory over the believer's last foe. Planting your foot of faith upon his prostrate neck, you shall spring into glory, more than a conqueror, through him that loved you. Thus passing to glory in triumph, you shall go to swell the ranks of the "noble army of martyrs"- those Christian heroes of whom it is recorded, "THEY OVERCAME HIM BY THE BLOOD Of THE LAMB."[^winslow-conquerors]
 
 Even if we die, we win for to live is Christ but to die is behold the risen Christ!
 
@@ -213,3 +211,5 @@ We cannot earn the grace of God. We cannot earn the favor of God. We cannot earn
 God gives grace.
 
 In other words, God saves sinners.
+
+[^winslow-conquerors]: Octavius Winslow, *No Condemnation in Christ Jesus: As Unfolded in the Eighth Chapter of the Epistle to the Romans* (Edinburgh: Banner of Truth Trust, 1991), 229.

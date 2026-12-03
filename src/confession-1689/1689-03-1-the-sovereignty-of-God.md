@@ -160,10 +160,10 @@ Consider that God is the only being ever in existence that will state what he in
 
 Paul's use of the past tense, "glorified", was not a grammatical mistake. Because Christ has died, we ere saved unto him. Our salvation happened on Golgotha over 2,000 years ago.
 
->Let us muse upon the fact that Jesus was conducted without the gates of the city. It was the common place of death. That little rising ground, which perhaps was called Golgotha, the place of a skull, from its somewhat resembling the crown of a man's skull, was the common place of execution. It was one of Death's castles; here he stored his gloomiest trophies; he was the grim lord of that stronghold. Our great hero, the destroyer of Death, bearded the lion in his den, slew the monster in his own castle, and dragged the dragon captive from his own den. Methinks Death thought it a splendid triumph when he saw the Master impaled and bleeding in the dominions of destruction; little did he know that the grave was to be rifled, and himself destroyed, by that crucified Son of man.
->
->Charles Spurgeon. The Procession of Sorrow. [Sermon 497](https://archive.spurgeon.org/sermons/0497.php). March 1, 1863.
+>Let us muse upon the fact that Jesus was conducted without the gates of the city. It was the common place of death. That little rising ground, which perhaps was called Golgotha, the place of a skull, from its somewhat resembling the crown of a man's skull, was the common place of execution. It was one of Death's castles; here he stored his gloomiest trophies; he was the grim lord of that stronghold. Our great hero, the destroyer of Death, bearded the lion in his den, slew the monster in his own castle, and dragged the dragon captive from his own den. Methinks Death thought it a splendid triumph when he saw the Master impaled and bleeding in the dominions of destruction; little did he know that the grave was to be rifled, and himself destroyed, by that crucified Son of man.[^spurgeon-procession]
 
 My beloved, we were saved on Good Friday.
 
 Therefore, we will be glorified because of all that Christ has done.
+
+[^spurgeon-procession]: Charles H. Spurgeon, "The Procession of Sorrow" (sermon 497, March 1, 1863), in *The Metropolitan Tabernacle Pulpit Sermons*, vol. 9 (London: Passmore & Alabaster, 1863), <https://archive.spurgeon.org/sermons/0497.php>.

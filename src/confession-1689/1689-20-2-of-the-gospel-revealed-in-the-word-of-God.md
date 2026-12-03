@@ -76,4 +76,4 @@ Nothing that we have ever done, even perhaps have a soft heart for the things of
 
 >Romans 1:16–17 For I am not ashamed of the gospel, because it is the power of God for salvation to everyone who believes, first to the Jew, and also to the Greek. For in it the righteousness of God is revealed from faith to faith, just as it is written: The righteous will live by faith.
 
-[^1]: James M. Renihan, To the Judicious and Impartial Reader: Baptist Symbolics Volume 2. (Founders Press. 2022), 396-397.
+[^1]: James M. Renihan, *To the Judicious and Impartial Reader: A Contextual-Historical Exposition of the Second London Baptist Confession of Faith*, Baptist Symbolics 2 (Cape Coral, FL: Founders Press, 2022), 396–97.

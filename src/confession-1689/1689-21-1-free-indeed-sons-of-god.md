@@ -106,9 +106,7 @@ Let me let Octavius Winslow expound on this blessed truth:
 
 Winslow continues:
 
->We are more than conquerors through his grace who loved us in the very circumstances that threaten to overwhelm. Fear not, then, the darkest cloud, nor the proudest waves, nor the deepest needs- in these very things you shall, through Christ, prove triumphant. Nor shrink from the battle with the “last enemy.” Death received a death-wound when Christ died. You face a conquered foe. He stands at your side a crownless king, and waving a broken scepter. Your death shall be another victory over the believer’s last foe. Planting your foot of faith upon his prostrate neck, you shall spring into glory, more than a conqueror, through him that loved you. Thus passing to glory in triumph, you shall go to swell the ranks of the “noble army of martyrs”- those Christian heroes of whom it is recorded, “THEY OVERCAME HIM BY THE BLOOD Of THE LAMB.”
->
->Octavius Winslow. No Condemnation in Christ Jesus. 229.
+>We are more than conquerors through his grace who loved us in the very circumstances that threaten to overwhelm. Fear not, then, the darkest cloud, nor the proudest waves, nor the deepest needs- in these very things you shall, through Christ, prove triumphant. Nor shrink from the battle with the “last enemy.” Death received a death-wound when Christ died. You face a conquered foe. He stands at your side a crownless king, and waving a broken scepter. Your death shall be another victory over the believer’s last foe. Planting your foot of faith upon his prostrate neck, you shall spring into glory, more than a conqueror, through him that loved you. Thus passing to glory in triumph, you shall go to swell the ranks of the “noble army of martyrs”- those Christian heroes of whom it is recorded, “THEY OVERCAME HIM BY THE BLOOD Of THE LAMB.”[^winslow-conquerors]
 
 ### as also in their free access to God, and their yielding obedience unto Him, not out of slavish fear
 
@@ -153,3 +151,5 @@ You and I are in the Christ. No matter what is going on in your life and when yo
 You and I are sons of God. We shall suffer like the Son but we will be glorified like the Son.
 
 >Romans 8:18-21 For I consider that the sufferings of this present time are not worth comparing with the glory that is going to be revealed to us. For the creation eagerly waits with anticipation for God’s sons to be revealed. For the creation was subjected to futility — not willingly, but because of him who subjected it — in the hope that the creation itself will also be set free from the bondage to decay into the glorious freedom of God’s children.
+
+[^winslow-conquerors]: Octavius Winslow, *No Condemnation in Christ Jesus: As Unfolded in the Eighth Chapter of the Epistle to the Romans* (Edinburgh: Banner of Truth Trust, 1991), 229.

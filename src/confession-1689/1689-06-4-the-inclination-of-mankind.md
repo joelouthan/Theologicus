@@ -24,9 +24,7 @@
 
 We, as humans, as the only sons of Adam, cannot hope on our best day, be able to approach the holy throne of God. We are infected, tinctured, shaped, molded, and developed in sin by sin.
 
->So sin cannot approach God, and God cannot tolerate sin.
->
->John Stott, The Cross of Christ. 107-111
+>So sin cannot approach God, and God cannot tolerate sin.[^stott-sin-cannot-approach]
 
 John Stott further expounds five ways in which God and sin cannot coexist together:
 
@@ -51,3 +49,5 @@ From this corruption, all we do is sin. Now, you might push back and say, "Unbel
 >Isaiah 64:6 All of us have become like something unclean, and all our righteous acts are like a polluted garment; all of us wither like a leaf, and our iniquities carry us away like the wind.
 
 All of our good and righteous acts are filthy rags before a holy God. Why is that? Because whatever good we attempt to do is born out of corruption. It is never done from a pure source of good. Remember, God alone is the pure source of goodness. He alone does good.
+
+[^stott-sin-cannot-approach]: John R. W. Stott, *The Cross of Christ*, 20th anniversary ed. (Downers Grove, IL: IVP Books, 2006), 107–11.

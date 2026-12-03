@@ -28,9 +28,7 @@ There are two destinations for the imagebearers of God: either with God or under
 
 So you see, death is either the first or last point of pain. First for unbelievers as they are stay under the wrath of God for their sins against God. Or last for the believers as they are finally called home to be with their Father.
 
->We are more than conquerors through his grace who loved us in the very circumstances that threaten to overwhelm. Fear not, then, the darkest cloud, nor the proudest waves, nor the deepest needs- in these very things you shall, through Christ, prove triumphant. Nor shrink from the battle with the "last enemy." Death received a death-wound when Christ died. You face a conquered foe. He stands at your side a crownless king, and waving a broken scepter. Your death shall be another victory over the believer's last foe. Planting your foot of faith upon his prostrate neck, you shall spring into glory, more than a conqueror, through him that loved you. Thus passing to glory in triumph, you shall go to swell the ranks of the "noble army of martyrs"- those Christian heroes of whom it is recorded, "THEY OVERCAME HIM BY THE BLOOD Of THE LAMB."
->
->Octavius Winslow. No Condemnation in Christ Jesus. 229.
+>We are more than conquerors through his grace who loved us in the very circumstances that threaten to overwhelm. Fear not, then, the darkest cloud, nor the proudest waves, nor the deepest needs- in these very things you shall, through Christ, prove triumphant. Nor shrink from the battle with the "last enemy." Death received a death-wound when Christ died. You face a conquered foe. He stands at your side a crownless king, and waving a broken scepter. Your death shall be another victory over the believer's last foe. Planting your foot of faith upon his prostrate neck, you shall spring into glory, more than a conqueror, through him that loved you. Thus passing to glory in triumph, you shall go to swell the ranks of the "noble army of martyrs"- those Christian heroes of whom it is recorded, "THEY OVERCAME HIM BY THE BLOOD Of THE LAMB."[^winslow-conquerors]
 
 And then, for the believer, we will have the fullness of joy--unlimited pure real joy because we will be with our God and Savior.
 
@@ -41,3 +39,5 @@ That's the end goal, the finish line, the prize, the crown, the end game: get to
 You don't think you are strong enough? No worries. It is not on yours or my feeble strength. For it is the Almighty God in his great gospel that will bring us all the way home for the glory of his name and our joy forevermore.
 
 Amen.
+
+[^winslow-conquerors]: Octavius Winslow, *No Condemnation in Christ Jesus: As Unfolded in the Eighth Chapter of the Epistle to the Romans* (Edinburgh: Banner of Truth Trust, 1991), 229.

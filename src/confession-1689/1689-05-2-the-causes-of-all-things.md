@@ -48,6 +48,6 @@ What if something he does and all down the line, sin happens? Answer the direct 
 
 What is really going to blow your mind is that it is the God of the Universe who created not just the material but the situation and the circumstance that crucified our beloved Messiah:
 
->So completely was Jesus bent upon saving sinners by the sacrifice of himself, he created the tree upon which he was to die, and nurtured from infancy the men who were to nail him to the accursed wood.
->
->Octavius Winslow. The Life of Christ. 1855.
+>So completely was Jesus bent upon saving sinners by the sacrifice of himself, he created the tree upon which he was to die, and nurtured from infancy the men who were to nail him to the accursed wood.[^winslow-life-of-christ]
+
+[^winslow-life-of-christ]: Octavius Winslow, *The Life of Christ* (1855).

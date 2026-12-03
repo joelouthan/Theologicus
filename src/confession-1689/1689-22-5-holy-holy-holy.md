@@ -196,6 +196,6 @@ We worship the Lamb of Glory in this right way because he was the Worthy Lamb Wh
 >Holy, holy, holy! Lord God Almighty!  
 >All Thy works shall praise Thy name in earth and sky and sea  
 >Holy, holy, holy, merciful and mighty!  
->God in three Persons, blessed Trinity!
->
->Reginald Heber. Holy Holy Holy. 1826.
+>God in three Persons, blessed Trinity![^heber-holy]
+
+[^heber-holy]: Reginald Heber, "Holy, Holy, Holy! Lord God Almighty," 1826.

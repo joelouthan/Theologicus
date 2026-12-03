@@ -150,4 +150,4 @@ Christ did it all. And the word of God testifies that Christ did it all of us.
 
 Salvation is of the Lord for he alone is mighty to save. Amen
 
-[^hitchens-portland-monthly]: [The Hitchens Transcript: The complete interview between the renowned atheist Christopher Hitchens and Unitarian minister Marilyn Sewell](https://www.pdxmonthly.com/news-and-city-life/2009/12/christopher-hitchens)
+[^hitchens-portland-monthly]: Christopher Hitchens, interview by Marilyn Sewell, "The Hitchens Transcript," *Portland Monthly*, December 2009, <https://www.pdxmonthly.com/news-and-city-life/2009/12/christopher-hitchens>.
