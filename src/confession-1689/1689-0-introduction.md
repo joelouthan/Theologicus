@@ -34,4 +34,4 @@ This expository commentary is still one small part of my worship of the Christ w
 
 And I wrote this so that your joy and my joy may be completed in Christ (1 John 1:4).
 
-[^1]: From the Foreword: "and finding no defect in this regard in that fixed on by the Assembly, and, after them by those of the congregational way, we did readily conclude it best to retain the same order in our present Confession"
+[^1]: From the Foreword: "and finding no defect in this regard in that fixed on by the Assembly, and, after them by those of the congregational way, we did readily conclude it best to retain the same order in our present Confession". In conclusion, as my Mimmaw loved to say, "if it ain't broke, don't fix it."
