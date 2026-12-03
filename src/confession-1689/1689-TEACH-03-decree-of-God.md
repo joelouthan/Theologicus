@@ -181,7 +181,7 @@ But in his great love for us, while we were all sinners, God predestined his Son
 
 Back to the Confession:
 
-**Although God knows whatsoever may or can come to pass, upon all supposed conditions, yet had he not decreed anything, because he foresaw it as future, or as that which would come to pass upon such conditions.**
+**Although God knoweth whatsoever may or can come to pass, upon all supposed conditions, yet hath he not decreed anything, because he foresaw it as future, or as that which would come to pass upon such conditions.**
 
 >Romans 5:8 But God proves his own love for us in that while we were still sinners, Christ died for us.
 

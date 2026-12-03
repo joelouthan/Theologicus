@@ -94,7 +94,7 @@ See what David sings in Psalm 119.
 
 But listen, your heart might be broken and you might repent. But will it be broken all the way for all time? No! Will you repent sincerely enough? Of course not--you were once a slave to sin. That slave is no more because of Christ. But remember, as Martin Luther once said, "the dead man float." But because you are in Christ, and you are a child of the Father, you are going to love what he loves and hate what he hates because you have his heart. 
 
-### and in that condition they usually do not have the light of his countenance restored to them, until they humble themselves, beg pardon, and renew their faith and repentance.
+### and in that condition they usually do not have the light of his countenance restored to them, until they humble themselves, confess their sins, beg pardon, and renew their faith and repentance.
 
 >Psalm 32:5 Then I acknowledged my sin to you and did not conceal my iniquity. I said, “I will confess my transgressions to the LORD,” and you forgave the guilt of my sin. Selah
 

@@ -832,7 +832,7 @@ The Lord Jesus, by his perfect obedience and sacrifice of himself, which he thro
 
 Although the price of redemption was not actually paid by Christ till after his incarnation, yet the virtue, efficacy, and benefit thereof were communicated to the elect in all ages, successively from the beginning of the world, in and by those promises, types, and sacrifices wherein he was revealed, and signified to be the seed which should bruise the serpent's head; and the Lamb slain from the foundation of the world, being the same yesterday, and to-day and for ever.
 
->1 Corinthians 4:10 We are fools for Christ, but you are wise in Christ! We are weak, but you are strong! You are distinguished, but we are dishonored!
+>1 Corinthians 10:4 and all drank the same spiritual drink. For they drank from the spiritual rock that followed them, and that rock was Christ.
 
 >Hebrews 4:2 For we also have received the good news just as they did. But the message they heard did not benefit them, since they were not united with those who heard it in faith.
 
@@ -1382,7 +1382,7 @@ These good works, done in obedience to God’s commandments, are the fruits and 
 
 ### [16.3 God Gives Abundantly: Spirit](1689-16-3-abundance-Spirit.md)
 
-Their ability to do good works is not all of themselves, but wholly from the Spirit of Christ; and that they may be enabled thereunto, besides the graces they have already received, there is necessary an actual influence of the same Holy Spirit, to work in them and to will and to do of his good pleasure; yet they are not bound to perform any duty, unless upon a special motion of the Spirit, but they ought to be diligent in stirring up the grace of God that is in them.
+Their ability to do good works is not all of themselves, but wholly from the Spirit of Christ; and that they may be enabled thereunto, besides the graces they have already received, there is necessary an actual influence of the same Holy Spirit, to work in them and to will and to do of his good pleasure; yet are they not hereupon to grow negligent, as if they were not bound to perform any duty, unless upon a special motion of the Spirit, but they ought to be diligent in stirring up the grace of God that is in them.
 
 >John 15:4–5 Remain in me, and I in you. Just as a branch is unable to produce fruit by itself unless it remains on the vine, neither can you unless you remain in me. I am the vine; you are the branches. The one who remains in me and I in him produces much fruit, because you can do nothing without me.
 
@@ -1438,7 +1438,7 @@ Yet notwithstanding the persons of believers being accepted through Christ, thei
 
 ### [16.7 God Gives Abundantly: Grace](1689-16-7-abundance-grace.md)
 
-Works done by unregenerate men, although for the matter of them they may be things which God commands, and of good use both to themselves and to others; yet because they proceed not from a heart purified by faith, nor are done in a right manner according to the Word, nor to a right end, the glory of God, they are therfore sinful, and cannot please God, nor make a man meet to receive the grace from God, and yet their neglect for them is more sinful and displeasing to God.
+Works done by unregenerate men, although for the matter of them they may be things which God commands, and of good use both to themselves and to others; yet because they proceed not from a heart purified by faith, nor are done in a right manner according to the Word, nor to a right end, the glory of God, they are therefore sinful, and cannot please God, nor make a man meet to receive the grace from God, and yet their neglect for them is more sinful and displeasing to God.
 
 >2 Kings 10:30 Nevertheless, the LORD said to Jehu, “Because you have done well in carrying out what is right in my sight and have done to the house of Ahab all that was in my heart, four generations of your sons will sit on the throne of Israel.”
 
@@ -1770,7 +1770,7 @@ The liberty which Christ hath purchased for believers under the gospel, consists
 
 >1 John 4:18 There is no fear in love; instead, perfect love drives out fear, because fear involves punishment. So the one who fears is not complete in love.
 
->Galatians 3:9–14 Consequently, those who have faith are blessed with Abraham, who had faith. For all who rely on the works of the law are under a curse, because it is written, Everyone who does not do everything written in the book of the law is cursed. Now it is clear that no one is justified before God by the law, because the righteous will live by faith. But the law is not based on faith; instead, the one who does these things will live by them. Christ redeemed us from the curse of the law by becoming a curse for us, because it is written, Cursed is everyone who is hung on a tree. The purpose was that the blessing of Abraham would come to the Gentiles by Christ Jesus, so that we could receive the promised Spirit through faith.
+>Galatians 3:9, 14 Consequently, those who have faith are blessed with Abraham, who had faith. . . . The purpose was that the blessing of Abraham would come to the Gentiles by Christ Jesus, so that we could receive the promised Spirit through faith.
 
 >John 7:38–39 The one who believes in me, as the Scripture has said, will have streams of living water flow from deep within him.” He said this about the Spirit. Those who believed in Jesus were going to receive the Spirit, for the Spirit had not yet been given because Jesus had not yet been glorified.
 
@@ -1784,13 +1784,13 @@ God alone is Lord of the conscience, and hath left it free from the doctrines an
 
 >Romans 14:4 Who are you to judge another’s household servant? Before his own Lord he stands or falls. And he will stand, because the Lord is able to make him stand.
 
->Acts 4:19–29 Peter and John answered them, “Whether it’s right in the sight of God for us to listen to you rather than to God, you decide; for we are unable to stop speaking about what we have seen and heard.” After threatening them further, they released them. They found no way to punish them because the people were all giving glory to God over what had been done. For this sign of healing had been performed on a man over forty years old. After they were released, they went to their own people and reported everything the chief priests and the elders had said to them. When they heard this, they raised their voices together to God and said, “Master, you are the one who made the heaven, the earth, and the sea, and everything in them. You said through the Holy Spirit, by the mouth of our father David your servant: Why do the Gentiles rage and the peoples plot futile things? The kings of the earth take their stand and the rulers assemble together against the Lord and against his Messiah. “For, in fact, in this city both Herod and Pontius Pilate, with the Gentiles and the people of Israel, assembled together against your holy servant Jesus, whom you anointed, to do whatever your hand and your will had predestined to take place. And now, Lord, consider their threats, and grant that your servants may speak your word with all boldness,
+>Acts 4:19, 29 Peter and John answered them, “Whether it’s right in the sight of God for us to listen to you rather than to God, you decide . . .” . . . “And now, Lord, consider their threats, and grant that your servants may speak your word with all boldness . . .”
 
 >1 Corinthians 7:23 You were bought at a price; do not become slaves of people.
 
 >Matthew 15:9 They worship me in vain, teaching as doctrines human commands.”
 
->Colossians 2:20–23 If you died with Christ to the elements of this world, why do you live as if you still belonged to the world? Why do you submit to regulations: “Don’t handle, don’t taste, don’t touch”? All these regulations refer to what is destined to perish by being used up; they are human commands and doctrines. Although these have a reputation for wisdom by promoting self-made religion, false humility, and severe treatment of the body, they are not of any value in curbing self-indulgence.
+>Colossians 2:20, 22–23 If you died with Christ to the elements of this world, why do you live as if you still belonged to the world? Why do you submit to regulations . . . ? All these regulations refer to what is destined to perish by being used up; they are human commands and doctrines. Although these have a reputation for wisdom by promoting self-made religion, false humility, and severe treatment of the body, they are not of any value in curbing self-indulgence.
 
 >1 Corinthians 3:5 What then is Apollos? What is Paul? They are servants through whom you believed, and each has the role the Lord has given.
 
@@ -1826,7 +1826,7 @@ Religious worship is to be given to God the Father, Son, and Holy Spirit, and to
 
 >Matthew 4:9–10 And he said to him, “I will give you all these things if you will fall down and worship me.” Then Jesus told him, “Go away, Satan! For it is written: Worship the Lord your God, and serve only him.”
 
->John 6:23 Some boats from Tiberias came near the place where they had eaten the bread after the Lord had given thanks.
+>John 5:23 so that all people may honor the Son just as they honor the Father. Anyone who does not honor the Son does not honor the Father who sent him.
 
 >Matthew 28:19 Go, therefore, and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit,
 
@@ -2296,7 +2296,7 @@ Saints by profession are bound to maintain an holy fellowship and communion in t
 
 ## [Chapter XXVIII. Of Baptism and the Lord's Supper](1689-28-0-index.md)
 
-### [28.1 The Sacraments: Appointed by Christ](1689-28-1-the-sacraments-appointed-by-christ.md)
+### [28.1 The Ordinances: Appointed by Christ](1689-28-1-the-sacraments-appointed-by-christ.md)
 
 Baptism and the Lord's Supper are ordinances of positive and sovereign institution, appointed by the Lord Jesus, the only lawgiver, to be continued in his church to the end of the world.
 
@@ -2304,7 +2304,7 @@ Baptism and the Lord's Supper are ordinances of positive and sovereign instituti
 
 >1 Corinthians 11:26 For as often as you eat this bread and drink the cup, you proclaim the Lord’s death until he comes.
 
-### [28.2 The Sacraments: Commission by Christ](1689-28-2-the-sacraments-commission-by-christ.md)
+### [28.2 The Ordinances: Commission by Christ](1689-28-2-the-sacraments-commission-by-christ.md)
 
 These holy appointments are to be administered by those only who are qualified and thereunto called, according to the commission of Christ.
 
@@ -2412,7 +2412,7 @@ That doctrine which maintains a change of the substance of bread and wine, into 
 
 >Acts 3:21 Heaven must receive him until the time of the restoration of all things, which God spoke about through his holy prophets from the beginning.
 
->Luke 14:6–35 They could find no answer to these things. He told a parable to those who were invited, when he noticed how they would choose the best places for themselves: “When you are invited by someone to a wedding banquet, don’t sit in the place of honor, because a more distinguished person than you may have been invited by your host. The one who invited both of you may come and say to you, ‘Give your place to this man,’ and then in humiliation, you will proceed to take the lowest place. “But when you are invited, go and sit in the lowest place, so that when the one who invited you comes, he will say to you, ‘Friend, move up higher.’ You will then be honored in the presence of all the other guests. For everyone who exalts himself will be humbled, and the one who humbles himself will be exalted.” He also said to the one who had invited him, “When you give a lunch or a dinner, don’t invite your friends, your brothers or sisters, your relatives, or your rich neighbors, because they might invite you back, and you would be repaid. On the contrary, when you host a banquet, invite those who are poor, maimed, lame, or blind. And you will be blessed, because they cannot repay you; for you will be repaid at the resurrection of the righteous.” When one of those who reclined at the table with him heard these things, he said to him, “Blessed is the one who will eat bread in the kingdom of God!” Then he told him, “A man was giving a large banquet and invited many. At the time of the banquet, he sent his servant to tell those who were invited, ‘Come, because everything is now ready.’ “But without exception they all began to make excuses. The first one said to him, ‘I have bought a field, and I must go out and see it. I ask you to excuse me.’ “Another said, ‘I have bought five yoke of oxen, and I’m going to try them out. I ask you to excuse me.’ “And another said, ‘I just got married, and therefore I’m unable to come.’ “So the servant came back and reported these things to his master. Then in anger, the master of the house told his servant, ‘Go out quickly into the streets and alleys of the city, and bring in here the poor, maimed, blind, and lame.’ “ ‘Master,’ the servant said, ‘what you ordered has been done, and there’s still room.’ “Then the master told the servant, ‘Go out into the highways and hedges and make them come in, so that my house may be filled. For I tell you, not one of those people who were invited will enjoy my banquet.’ ” Now great crowds were traveling with him. So he turned and said to them, “If anyone comes to me and does not hate his own father and mother, wife and children, brothers and sisters—yes, and even his own life—he cannot be my disciple. Whoever does not bear his own cross and come after me cannot be my disciple. “For which of you, wanting to build a tower, doesn’t first sit down and calculate the cost to see if he has enough to complete it? Otherwise, after he has laid the foundation and cannot finish it, all the onlookers will begin to ridicule him, saying, ‘This man started to build and wasn’t able to finish.’ “Or what king, going to war against another king, will not first sit down and decide if he is able with ten thousand to oppose the one who comes against him with twenty thousand? If not, while the other is still far off, he sends a delegation and asks for terms of peace. In the same way, therefore, every one of you who does not renounce all his possessions cannot be my disciple. “Now, salt is good, but if salt should lose its taste, how will it be made salty? It isn’t fit for the soil or for the manure pile; they throw it out. Let anyone who has ears to hear listen.”
+>Luke 24:6, 39 “He is not here, but he has risen! Remember how he spoke to you when he was still in Galilee . . .” . . . “Look at my hands and my feet, that it is I myself! Touch me and see, because a ghost does not have flesh and bones as you can see I have.”
 
 >1 Corinthians 11:24–25 and when he had given thanks, broke it, and said, “This is my body, which is for you. Do this in remembrance of me.” In the same way also he took the cup, after supper, and said, “This cup is the new covenant in my blood. Do this, as often as you drink it, in remembrance of me.”
 

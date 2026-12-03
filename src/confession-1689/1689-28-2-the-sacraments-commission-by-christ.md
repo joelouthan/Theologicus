@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 28.2 The Sacraments: Commission by Christ
+# 28.2 The Ordinances: Commission by Christ
 
 ## Table of Contents
 

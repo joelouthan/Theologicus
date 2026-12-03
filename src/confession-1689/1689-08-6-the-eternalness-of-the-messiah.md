@@ -20,7 +20,7 @@
 
 ### Although the price of redemption was not actually paid by Christ until after His incarnation, yet the virtue, efficacy, and benefit thereof were communicated to the elect in all ages, successively from the beginning of the world, in and by those promises, types, and sacrifices wherein He was revealed, and signified to be the seed which should bruise the serpent's head
 
->1 Corinthians 4:10 We are fools for Christ, but you are wise in Christ! We are weak, but you are strong! You are distinguished, but we are dishonored!
+>1 Corinthians 10:4 and all drank the same spiritual drink. For they drank from the spiritual rock that followed them, and that rock was Christ.
 
 >Hebrews 4:2 For we also have received the good news just as they did. But the message they heard did not benefit them, since they were not united with those who heard it in faith.
 

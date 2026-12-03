@@ -73,7 +73,7 @@ God's glory is according to Scripture alone.
 
 Our blessed salvation, faith and life? According to Scripture alone.
 
-### unto which nothing at any time is to be added, whether by new revelations of the Spirit, or traditions of men
+### unto which nothing at any time is to be added, whether by new revelation of the Spirit, or traditions of men
 
 This is called reason and logic. Plain and simple. It might be a frightful thing because some Christians read this as reading the Bible with nothing but reason and logic. That is modern thought that is built on hubris: we cannot simply approach something supernatural, like the Bible, with logic and reason *alone*. The Scriptures are clear: understanding God and things from God will require God to dwell in you and reveal these things to you.
 
@@ -85,7 +85,7 @@ Consider this:
 
 TODO 1.6 explain
 
-The whole counsel of God, expressed plainly in Scripture or deducible from Scripture by good and necessary consequence, is sufficient, basic, and complete for our salvation, faith, and life.
+The whole counsel of God, either expressly set down or necessarily contained in Scripture, is sufficient, basic, and complete for our salvation, faith, and life.
 
 ### Nevertheless, we acknowledge the inward illumination of the Spirit of God to be necessary for the saving understanding of such things as are revealed in the Word
 

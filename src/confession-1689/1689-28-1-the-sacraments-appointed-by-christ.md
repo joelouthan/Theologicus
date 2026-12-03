@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 28.1 The Sacraments: Appointed by Christ
+# 28.1 The Ordinances: Appointed by Christ
 
 ## Table of Contents
 

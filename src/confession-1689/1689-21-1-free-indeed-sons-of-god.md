@@ -124,7 +124,7 @@ Just like man and God are nothing alike, so too are the fear of man and fear of 
 
 ### All which were common also to believers under the law for the substance of them
 
->Galatians 3:9–14 Consequently, those who have faith are blessed with Abraham, who had faith. For all who rely on the works of the law are under a curse, because it is written, Everyone who does not do everything written in the book of the law is cursed. Now it is clear that no one is justified before God by the law, because the righteous will live by faith. But the law is not based on faith; instead, the one who does these things will live by them. Christ redeemed us from the curse of the law by becoming a curse for us, because it is written, Cursed is everyone who is hung on a tree. The purpose was that the blessing of Abraham would come to the Gentiles by Christ Jesus, so that we could receive the promised Spirit through faith.
+>Galatians 3:9, 14 Consequently, those who have faith are blessed with Abraham, who had faith. . . . The purpose was that the blessing of Abraham would come to the Gentiles by Christ Jesus, so that we could receive the promised Spirit through faith.
 
 If you are not in Christ, you are still under the curse of the law. The law only brings judgment upon your head. Once more, it does not save you. You cannot be saved by obeying the law because it is impossible for you and me, the sons of Adam, born in sin and continuously sin and have sin and therefore broken all of the law, to obey the law and to live righteous.
 

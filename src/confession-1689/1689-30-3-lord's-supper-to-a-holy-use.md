@@ -20,4 +20,4 @@ In the past, I have definitely administered communion when I was not ordained by
 
 Reminder that these are my convictions and not necessarily the convictions of other Christians.
 
-[^1]: [28.2 The Sacraments: Commission by Christ](1689-28-2-the-sacraments-commission-by-christ.md)
+[^1]: [28.2 The Ordinances: Commission by Christ](1689-28-2-the-sacraments-commission-by-christ.md)
