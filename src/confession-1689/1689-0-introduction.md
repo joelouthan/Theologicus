@@ -22,7 +22,7 @@ The first doctrine, Total Depravity, was clear—“All have sinned and come sho
 
 With the blessing of that megachurch, God led me to find a church that aligned more closely with my newfound but old beliefs. And God's Spirit led me through a few churches that have blessed me deeply, and I praise God for them all.
 
-I started this commentary
+I started this commentary while attending a Calvinistic-Evangelical church in 2021. They were not overtly Creedal. They were certainly not Confessional. To be honest, I wanted to the challenge of writi
 
 There is no way I could have chosen a tougher yet sweeter journey of faith. That has to be the grace of Christ for me. Praise be to his name.
 
