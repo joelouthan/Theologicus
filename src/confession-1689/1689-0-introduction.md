@@ -8,6 +8,10 @@ I have the real blessing of being saved by God in an Evangelical megachurch in t
 
 So, nearly twenty years later, how did I end up here? How did a 30s-something fresh convert get from "fire tunnels" and "prosperity gospel-lite" preaching to me sitting here, writing a devotional commentary on the very old, Second London Baptist Confession, finished in 1677 and made public in 1689?
 
+The easy answer, the "crimson thread" of all of this, is the Lord our God.
+
+The longer answer is my own church testimony.
+
 My upbringing was charismatic: I attended a mega-Assemblies of God church in Fort Worth, TX, with my grandma, and listened to Word of Faith preachers on TV. However, I did not get saved until I was 32, when God opened my eyes to my sin and gave me the gift of repentance.
 
 Within months of being saved, I encountered Calvinism through a Google search that led to [Wikipedia](https://en.wikipedia.org/wiki/Reformed_Christianity). I read the article, reflecting on the points, and didn't think much about it. However, that is not what the Spirit had for me. Through that generic article, God revealed his doctrines of grace to me. Total depravity was clear—“All have sinned and come short of the glory of God.” Yet, once I saw effectual grace, limited atonement, unmerited favor, and preservation of the saints began to leap off the page, as obvious and plain as the nose on my face, there was no way I could "unsee" these wonderful doctrines.
