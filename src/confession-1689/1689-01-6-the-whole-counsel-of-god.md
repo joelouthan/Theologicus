@@ -75,11 +75,9 @@ Our blessed salvation, faith and life? According to Scripture alone.
 
 ### unto which nothing at any time is to be added, whether by new revelations of the Spirit, or traditions of men
 
-This is called reason and logic. Plain and simple. It might be a frightful thing because some Christians read this as reading the Bible with nothing but reason and logic. That is modern thought that is built on hubris: we cannot simply approach something supernatural, like the Bible, with a logic and reason *alone*
+This is called reason and logic. Plain and simple. It might be a frightful thing because some Christians read this as reading the Bible with nothing but reason and logic. That is modern thought that is built on hubris: we cannot simply approach something supernatural, like the Bible, with logic and reason *alone*. The Scriptures are clear: understanding God and things from God will require God to dwell in you and reveal these things to you.
 
-The Scriptures are clear: understanding God and things from God will require God to dwell in you and reveal these things to you.
-
-That said, we don't have to flush reason and logic down the toilet when approaching Scripture. In R. C. Sproul's *Truths We Confess*,[^sproul-truths-commandment] he uses the 5th commandment as an example: "Honor your father and mother." If that is a command from God, we can deduce that dishonoring our parents would have consequences. Going against God's commands is called a sin, and the wages of sin are death (Romans 6:23).
+That said, we don't have to flush reason and logic down the toilet when we read the Scriptures. It can and must be and/both. The supernatural and the natural. God dwelling in us and . In R. C. Sproul's *Truths We Confess*,[^sproul-truths-commandment] he uses the 5th commandment as an example: "Honor your father and mother." If that is a command from God, we can deduce that dishonoring our parents would have consequences. Going against God's commands is called a sin, and the wages of sin are death (Romans 6:23).
 
 And if God saves you, it is a done deal forever:
 
