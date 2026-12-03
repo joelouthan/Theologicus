@@ -20,9 +20,7 @@ But that wasn't what the Spirit had for me. Through that generic article, God re
 
 The first doctrine, Total Depravity, was clear—“All have sinned and come short of the glory of God.” Yet, once I had understood the Wikipedia basics of the other doctrines -- Effectual Grace, Limited Atonement, Unmerited Favor, and Preservation of the Saints -- and then reading the Bible for the first time with the indwelling of the Holy Spirit, those doctrines leaped out at me. "Wow, that effectual grace!" "Wow, that is clearly Unmerited Favor!" John 3:16? The cornerstone of Limited Atonement. The effect of merely knowing these doctrines was unstoppable. While I would never mark up my Bible, it was as though these doctrines highlighted passages in Scripture over and over again. I can only guess that this was the work of the Holy Spirit (1 Cor. 1:21).
 
-As you can imagine, God lead me out, with the belss
-
-In the summer of 2021, my wife and I decided to move to Kentucky for family reasons. Once upon a time, not that long ago, there were four A29 churches in the area we were considering. By 2021, there were none. I took this as an indication by God that he was leading from one denomination/association to another. From that, given our deep theological and doctrinal convictions, we were led by God's Spirit to a small Calvary Chapel church in Lexington, KY. This was no ordinary Calvary Chapel church. They said they were a part of Calvary Chapel. But a quick summary of their website led me to conclude, "They are Reformed--they just don't know it yet." I was half-right. When we joined the church, they were on their way to voting in and adopting the 1689 Second London Baptist Confession.
+With the blessing of that megachurch, God led me out to find a church 
 
 At the start of this project, I was attending a Calvinistic-Evangelical church. By the time I completed it, I had been ordained as a pastor and elder in a 1689-confessing church in central Kentucky.
 
