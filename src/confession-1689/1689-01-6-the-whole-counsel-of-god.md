@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 1.6 The Whole Counsel of God Within Scripture
+# 1.6 The Whole Counsel of God Within Scripture
 
 ## Table of Contents
 

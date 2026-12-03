@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 4.1 Creation--The Manifestation of the Glory of God
+# 4.1 Creation--The Manifestation of the Glory of God
 
 ## Table of Contents
 

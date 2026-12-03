@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 5.3 The Freedom of God
+# 5.3 The Freedom of God
 
 ## Table of Contents
 

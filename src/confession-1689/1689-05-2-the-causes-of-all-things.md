@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 5.2 The Causes of All Things
+# 5.2 The Causes of All Things
 
 ## Table of Contents
 

@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 7.3 The Preaching of the First Gospel
+# 7.3 The Preaching of the First Gospel
 
 ## Table of Contents
 

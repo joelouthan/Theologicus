@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 1.5 The Inward Work of the Holy Spirit Concerning the Scriptures
+# 1.5 The Inward Work of the Holy Spirit Concerning the Scriptures
 
 ## Table of Contents
 

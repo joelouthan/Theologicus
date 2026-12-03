@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 7.2 The Covenant of Grace
+# 7.2 The Covenant of Grace
 
 ## Table of Contents
 

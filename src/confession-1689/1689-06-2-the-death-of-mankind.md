@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 6.2 The Death of Mankind
+# 6.2 The Death of Mankind
 
 ## Table of Contents
 

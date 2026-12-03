@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 5.5 The Discipline of God
+# 5.5 The Discipline of God
 
 ## Table of Contents
 

@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 1.4 The Authority of Holy Scripture 
+# 1.4 The Authority of Holy Scripture
 
 ## Table of Contents
 

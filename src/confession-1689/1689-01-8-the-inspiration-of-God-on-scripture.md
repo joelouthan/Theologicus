@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 1.8 The Inspiration of God on Holy Scripture
+# 1.8 The Inspiration of God on Holy Scripture
 
 ## Table of Contents
 

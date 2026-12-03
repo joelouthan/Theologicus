@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 8.4 The Cross of Christ
+# 8.4 The Cross of Christ
 
 ## Table of Contents
 

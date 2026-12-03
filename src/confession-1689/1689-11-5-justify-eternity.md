@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 11.5 How Does God Justify Sinners? God Gives Eternity
+# 11.5 How Does God Justify Sinners? God Gives Eternity
 
 ## Table of Contents
 

@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 6.5 The Nature of Mankind
+# 6.5 The Nature of Mankind
 
 ## Table of Contents
 

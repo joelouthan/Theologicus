@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 8.10 The Prophet, Priest and King
+# 8.10 The Prophet, Priest and King
 
 ## Table of Contents
 

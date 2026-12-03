@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 3.3 The Predestination & Foreordination of God
+# 3.3 The Predestination & Foreordination of God
 
 ## Table of Contents
 

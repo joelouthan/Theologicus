@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 6.4 The Inclination of Mankind
+# 6.4 The Inclination of Mankind
 
 ## Table of Contents
 

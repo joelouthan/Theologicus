@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 2.3 The Triune God
+# 2.3 The Triune God
 
 ## Table of Contents
 

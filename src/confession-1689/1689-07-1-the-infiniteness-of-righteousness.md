@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 7.1 The Infiniteness of Righteousness
+# 7.1 The Infiniteness of Righteousness
 
 ## Table of Contents
 

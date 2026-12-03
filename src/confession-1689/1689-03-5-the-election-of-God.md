@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 3.5 The Election of God
+# 3.5 The Election of God
 
 ## Table of Contents
 

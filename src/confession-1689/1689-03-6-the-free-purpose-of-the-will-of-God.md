@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 3.6 The Free Purpose of the Will of God
+# 3.6 The Free Purpose of the Will of God
 
 ## Table of Contents
 

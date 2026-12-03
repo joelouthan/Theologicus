@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 11.2 How Does God Justify Sinners? God Gives Faith
+# 11.2 How Does God Justify Sinners? God Gives Faith
 
 ## Table of Contents
 

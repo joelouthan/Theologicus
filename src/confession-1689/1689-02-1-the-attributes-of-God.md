@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 2.1 The Attributes of God
+# 2.1 The Attributes of God
 
 ## Table of Contents
 

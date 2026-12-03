@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 1.7 The Clarity of Holy Scripture for Salvation
+# 1.7 The Clarity of Holy Scripture for Salvation
 
 ## Table of Contents
 

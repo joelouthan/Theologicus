@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 9.4 The Rescue of the Will
+# 9.4 The Rescue of the Will
 
 ## Table of Contents
 

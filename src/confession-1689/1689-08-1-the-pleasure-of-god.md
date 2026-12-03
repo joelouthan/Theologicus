@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 8.1 The Pleasure of God
+# 8.1 The Pleasure of God
 
 ## Table of Contents
 

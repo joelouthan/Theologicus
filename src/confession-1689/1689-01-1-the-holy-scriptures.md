@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 1.1 The Holy Scriptures
+# 1.1 The Holy Scriptures
 
 ## Table of Contents
 
@@ -19,7 +19,7 @@
 
 ## A Thought
 
-Lets walk through the points:
+Let's walk through the points:
 
 ### The Holy Scripture is the only sufficient, certain, and infallible rule of all saving knowledge, faith, and obedience, although the light of nature, and the works of creation and providence do so far manifest the goodness, wisdom, and power of God, as to leave men inexcusable
 
@@ -33,11 +33,11 @@ Lets walk through the points:
 
 >Romans 2:1 Therefore, every one of you who judges is without excuse. For when you judge another, you condemn yourself, since you, the judge, do the same things.
 
-In an CNN Red Chair Interview, Richard Dawkins was asked what would he say if he met God after his death:
+In a CNN Red Chair Interview, Richard Dawkins was asked what he would say if he met God after his death:
 
 >What's going to happen when I die, if I met god in the unlikely event after I died, I think the first thing I would say is well, which one are you? Are you Zeus? Are you Thor? Are you Baal? Are you Mithras? Are you Yahweh? Which god are you?
 
-Which is a bit peculiar, to say the least. But that bit of end-of-ones-life banter with the Holy Almighty God is leading up to what Dawkins really wants to ask and I quote:
+Which is a bit peculiar, to say the least. But that bit of end-of-life banter with the Holy Almighty God is leading up to what Dawkins really wants to ask, and I quote:
 
 >And why did you take such great pains to conceal yourself and to hide away from us? 
 >

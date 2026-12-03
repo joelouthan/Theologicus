@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 4.3 The Law of God
+# 4.3 The Law of God
 
 ## Table of Contents
 

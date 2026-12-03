@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 9.5 The Glorification of the Will
+# 9.5 The Glorification of the Will
 
 ## Table of Contents
 

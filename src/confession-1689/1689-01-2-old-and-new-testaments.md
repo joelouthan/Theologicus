@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 1.2 The Old and New Testaments of Holy Scripture
+# 1.2 The Old and New Testaments of Holy Scripture
 
 ## Table of Contents
 
