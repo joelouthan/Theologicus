@@ -41,7 +41,7 @@
 
 ### All things in Scripture are not alike plain in themselves, nor alike clear unto all
 
-Different translations have differing reading grade levels. I pulled this list from [ChristianBook.com](https://www.christianbook.com/page/bibles/about-bibles/bible-translation-reading-levels)
+Different translations have differing reading grade levels. I pulled this list from Christianbook.[^christianbook-levels]
 
 - KJV — 12
 - RSV — 12
@@ -132,3 +132,5 @@ The criminal called upon Christ. And Christ saved him.
 The criminal had nowhere else to go. No baptism. No conference. No church service. No ministry. No tithing. No offering. No seminary. No bible study. 
 
 Saved by faith and faith alone in Christ who is the author and finisher of our faith.
+
+[^christianbook-levels]: "Bible Translation Reading Levels," Christianbook, <https://www.christianbook.com/page/bibles/about-bibles/bible-translation-reading-levels>.

@@ -33,11 +33,9 @@ The Apocrypha consisting of the following:
 - 1 Maccabees
 - 2 Maccabees
 
-These books are not canon because they are not wholly inspired by God in their writings. Despite them being not canon, we don't reject them wholesale. They are literature of great historical importance. R.C. Sproul says it this way:
+These books are not canon because they are not wholly inspired by God in their writings. Despite them being not canon, we don't reject them wholesale. They are literature of great historical importance. R. C. Sproul says it this way:
 
->Although the Apocrypha are not part of the canon of the Scripture, these books need not be completely ignored or discarded. We do not throw away the letters of Clement, Ignatius, or other church fathers, which are of historical interest. The confession makes the point only that the books of the Apocrypha are not inspired and therefore do not belong in the canon.
->
-> R.C. Sproul. Truths We Confess. 12.
+>Although the Apocrypha are not part of the canon of the Scripture, these books need not be completely ignored or discarded. We do not throw away the letters of Clement, Ignatius, or other church fathers, which are of historical interest. The confession makes the point only that the books of the Apocrypha are not inspired and therefore do not belong in the canon.[^sproul-truths-apocrypha]
 
 To believe that the Bible is inspired--breathed out--by God himself through the mind, education, and hand of human authors is one thing. (2 Timothy 3:16) To believe that all sixty-six books, from Genesis to Revelation, contains all that there is revealed nature of Triune God--out of the sovereign grace of the Father through the atoning sacrifice and death-killing resurrection of the Lord Jesus Christ, by the Almighty power of the Spirit--is a belief that has to be completely supernatural from God on high. Yet, we look at all of history, from the creation of Adam through various prophecies, through all of Church history, the thought that the Bible contains all that there is revealed about God is a difficult concept to comprehend. If it were easy, then heresies, sects, and cults, and false teachings wouldn't be a thing. Reformations would not be necessarily sovereignly course corrected by God himself.
 
@@ -52,3 +50,5 @@ We don't need to seek out other good news outside the revelation of God in Chris
 Repent, for the kingdom of God is now.
 
 >Galatians 1:6-10 I am amazed that you are so quickly turning away from him who called you by the grace of Christ and are turning to a different gospel— not that there is another gospel, but there are some who are troubling you and want to distort the gospel of Christ. But even if we or an angel from heaven should preach to you a gospel contrary to what we have preached to you, a curse be on him! As we have said before, I now say again: If anyone is preaching to you a gospel contrary to what you received, a curse be on him! For am I now trying to persuade people, or God? Or am I striving to please people? If I were still trying to please people, I would not be a servant of Christ.
+
+[^sproul-truths-apocrypha]: R. C. Sproul, *Truths We Confess: A Systematic Exposition of the Westminster Confession of Faith*, rev. ed. (Orlando: Reformation Trust, 2019), 12.

@@ -77,7 +77,7 @@ This is called reason and logic. Plain and simple. It might be a frightful thing
 
 The Scriptures are clear: to understand God and things from God is going to take God dwelling in you and revealing these things to you.
 
-That said, we don't have flush reason and logic down the toilet when approaching scripture. In R.C. Sproul's [Truths We Confess](<https://www.goodreads.com/book/show/50024945-truths-we-confess?ac=1&from_search=true&qid=ssTkBgIFwE&rank=1>), he uses the example of the 5th commandment: "Honor your father and mother." If that is a command from God, we can deduct that if we were to dishonor our parents, there would be consequences to that action. Going opposite of God's commands is called a sin and the wages of sin is death (Romans 6:23).
+That said, we don't have flush reason and logic down the toilet when approaching Scripture. In R. C. Sproul's *Truths We Confess*,[^sproul-truths-commandment] he uses the example of the 5th commandment: "Honor your father and mother." If that is a command from God, we can deduct that if we were to dishonor our parents, there would be consequences to that action. Going opposite of God's commands is called a sin and the wages of sin is death (Romans 6:23).
 
 I have even a better example that I heard from Sproul many years ago and involves the most famous verse in all of Scripture:
 
@@ -179,3 +179,5 @@ And even overseeing the church. How do we even start there?
 How do we do these things? By what God has revealed in Scriptures, by His revealed order (think nature) and with Christian wisdom.
 
 He has not left us alone to figure out how we should worship to him. We are not like the prophet Aaron that was bullied and peer-pressured into making idols that we can form with our hands. God has shown us the way because he knows we are from dust and he knows the inclination of hearts. He knows that we will go play in our own vomit like dogs if left alone. God has shown us how to live and how to worship. He is a good Father like that.
+
+[^sproul-truths-commandment]: R. C. Sproul, *Truths We Confess: A Systematic Exposition of the Westminster Confession of Faith*, rev. ed. (Orlando: Reformation Trust, 2019).

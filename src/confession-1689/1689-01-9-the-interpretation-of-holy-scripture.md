@@ -26,19 +26,19 @@ Using reading comprehension, and using not only the context of 1st Corinthians a
 
 You and I know this because we have never sat in a church that taught this.  You and I know this because we can use basic reading comprehension and clearly see that this is asking rhetorical.
 
-In 1840, a man by the name of Joseph Smith chose to read this verse and take it out of context and create an entire doctrine. This and many other Scriptures out of context were used to form what is now the Mormon Church or the Church of the Latter-Day Saints. Joseph Smith would go on to write Mormon scriptures that will contradict or add on to what was already taught in the 66 books of canon.
+In 1840, a man by the name of Joseph Smith chose to read this verse and take it out of context and create an entire doctrine. This and many other Scriptures out of context were used to form what is now the Mormon Church or the Church of the Latter-Day Saints. Joseph Smith would go on to write Mormon scriptures that will contradict or add on to what was already taught in the sixty-six books of canon.
 
 To take standalone Scriptures, out of context, and try to teach or preach for that lack of understanding is called biblicism. 
 
 Now biblicism might sound awesome. Here is one definition:
 
->adherence to the letter of the Bible.
+>adherence to the letter of the Bible.[^mw-biblicism]
 
 Man, I want to do that. But when we do that, without consider what the Bible teaches as whole, we will always go off in error, if not heresy, if not creating cults and sects that twist the Scriptures concerning the grace of our God.
 
 500 years ago, the Reformers saw this abuse widespread through out the church. They taught and defended that we must use Scripture to interpret Scripture. All the commentaries we write, the sermons we teach, the classes we teach are not the authority of interpreting the meaning of Scripture. Only Scripture interprets Scripture.
 
-The Reformers would call this tenet, sola Scriptura, in Latin, meaning, "according to Scriptures alone." Not prooftexting or taking out of context, but all 66 books, every word, every jot, every tittle perfectly and completely explaining what God has said to us.
+The Reformers would call this tenet, sola Scriptura, in Latin, meaning, "according to Scriptures alone." Not prooftexting or taking out of context, but all sixty-six books, every word, every jot, every tittle perfectly and completely explaining what God has said to us.
 
 Now, what if, we do our homework, and we cannot find the meaning of something that is "hard to understand" (as Peter describes some of Paul's writing in 2 Peter 3:16)?
 
@@ -64,7 +64,7 @@ And
 
 >1 Timothy 1:15–17 This saying is trustworthy and deserving of full acceptance: “Christ Jesus came into the world to save sinners”—and I am the worst of them. But I received mercy for this reason, so that in me, the worst of them, Christ Jesus might demonstrate his extraordinary patience as an example to those who would believe in him for eternal life. Now to the King eternal, immortal, invisible, the only God, be honor and glory forever and ever. Amen.
 
-So lets take the passage I originally gave at the beginning of this exposition:
+So let's take the passage I originally gave at the beginning of this exposition:
 
 >1 John 2:2 He himself is the atoning sacrifice for our sins, and not only for ours, but also for those of the whole world.
 
@@ -88,7 +88,7 @@ You don't think Christ talked about hell? There are five more passages like that
 
 But someone will come back with the "sin of disbelief". "Well, the only sin that Christ did not atone for was the sin of disbelief."
 
-My good friend, lets go back to the Johannine passage once more:
+My good friend, let's go back to the Johannine passage once more:
 
 >1 John 2:2 He himself is the atoning sacrifice for our sins, and not only for ours, but also for those of the whole world.
 
@@ -103,3 +103,5 @@ But let me encourage each one of us: for us to understand the Scriptures--a docu
 Sola Scriptura, like the other four Doctrines of Grace, reveals that we are as utterly dependent on God for God. Fortunately, if we ask for wisdom, God gives. We ask for salvation, God gives. We ask for Christ, God gives. We turn to God, run to God, ask God for God, we will get God. All the time with no delay.
 
 Praise be to God.
+
+[^mw-biblicism]: *Merriam-Webster.com Dictionary*, s.v. "biblicism," <https://www.merriam-webster.com/dictionary/biblicism>.

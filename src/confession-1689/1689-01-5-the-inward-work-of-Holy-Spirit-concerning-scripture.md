@@ -130,6 +130,6 @@ But it is only dependent on God who wills us to understanding and maturity:
 
 What can we do? Pray and ask God to mature us and conform us to the image of His Son so that we might see him clearer and clearer every day.
 
-[^calvin-scriptures]: John Calvin. [Institutes of the Christian Religion: Calvin's Own 'Essentials' Edition](https://www.goodreads.com/book/show/23306187-institutes-of-the-christian-religion). 199.
+[^calvin-scriptures]: John Calvin, *Institutes of the Christian Religion: Calvin's Own "Essentials" Edition*, trans. Robert White (Edinburgh: Banner of Truth Trust, 2014), 199.
 
-[^spurgeon-psalms46]: Charles H. Spurgeon. [The Treasury of David: Psalm 46](https://www.christianity.com/bible/commentary.php?com=spur&b=19&c=46). 1871.
+[^spurgeon-psalms46]: Charles H. Spurgeon, *The Treasury of David* (1871), on Psalm 46:5, <https://www.christianity.com/bible/commentary.php?com=spur&b=19&c=46>.

@@ -39,9 +39,7 @@ In a CNN Red Chair Interview, Richard Dawkins was asked what he would say if he 
 
 Which is a bit peculiar, to say the least. But that bit of end-of-life banter with the Holy Almighty God is leading up to what Dawkins really wants to ask, and I quote:
 
->And why did you take such great pains to conceal yourself and to hide away from us? 
->
-> Richard Dawkins. CNN Red Chair Interview. September 5, 2012. [CNN](https://www.cnn.com/videos/living/2012/09/05/orig-red-chair-richard-dawkins.cnn)
+>And why did you take such great pains to conceal yourself and to hide away from us?[^dawkins-red-chair]
 
 But God did not hide himself. Not even close. I would even give Mr. Dawkins a fair shake if Christ came in as a nobody and left as a nobody and then all of sudden myth after myths started coming up about some son of a carpenter in the Palestinian Middle East some 2000 years ago.
 
@@ -91,7 +89,7 @@ But you and I know that the Bible is not a mere literary text--although it conta
 
 This Bible, all sixty-six books contain thereof, are completely, perfectly inspired by the Holy Spirit that work through some 40+ authors, through their mind, written abilities, and the like to give us the written word we have today.
 
-If this book, made up 66 books, is inspired by God, *breathed out* by God, do you think that mankind, in our born sin nature and we by nature continuously sin against God, can understand this book?
+If this book, made up sixty-six books, is inspired by God, *breathed out* by God, do you think that mankind, in our born sin nature and we by nature continuously sin against God, can understand this book?
 
 What if have the highest IQ? What if we have the greatest education? Scratch that, what about the greatest Christian education--from preschool, to the finest private Christian School, to the best Bible College, to the most conservative theological Seminary and spent a lifetime doing nothing but study the word of God? Maybe we can understand the word of God on our own--if we just tried hard enough?
 
@@ -145,7 +143,7 @@ God in his own time, according to his own will, for his own glory reveal his wil
 
 >Isaiah 8:19–20 When they say to you, “Inquire of the mediums and the spiritists who chirp and mutter,” shouldn’t a people inquire of their God? Should they inquire of the dead on behalf of the living? Go to God’s instruction and testimony! If they do not speak according to this word, there will be no dawn for them.
 
-But now we have the Christ, Son of God, who is God. God the Father, decided, in one history changing moment, revealed his only begotten Son--the Hebrew-scriptures-concealed Messiah and Savior of the world alongside the New Testament-revealed Worthy Lamb Who was Slain.
+But now we have the Christ, Son of God, who is God. God the Father, decided, in one history changing moment, revealed his only begotten Son--the Hebrew-Scriptures-concealed Messiah and Savior of the world alongside the New Testament-revealed Worthy Lamb Who was Slain.
 
 Glory, glory to Him alone!
 
@@ -244,3 +242,5 @@ Christ, in his preaching at Satan, said this:
 In other words, the word of God--the Bible--is the mouth of God. God has spoken and has done so in his word. Are we listening?
 
 [^strawman]: I do hate this seemingly strawman argument from Cessationists against the Charismatics because no Charismatic would claim that they are the ones who healed the sick or performed miracles. If they did make that claim, they would be false shepherds. But I digress.
+
+[^dawkins-red-chair]: Richard Dawkins, "Red Chair Interview," CNN, September 5, 2012, video, <https://www.cnn.com/videos/living/2012/09/05/orig-red-chair-richard-dawkins.cnn>.
