@@ -4,7 +4,7 @@
 
 ## A Personal Introduction
 
-I was truly blessed to be saved by God at an Evangelical megachurch in the Dallas/Fort Worth area, whose peak weekend attendance reached around 100,000. They were non-denominational, Evangelical, and Charismatic. This was back in 2007, when I was 32. I grew up in those kinds of churches all my life, yet I wasn't captured by God until my riper years. I say it was a blessing because, looking back, I can see God's hand in that church for my good. They were not Confessional, barely Creedal, and certainly not Calvinist, as I have sat under more than a few anti-Doctrine of Grace sermons.
+I was truly blessed to be saved by God at an Evangelical megachurch in the Dallas/Fort Worth area, whose peak weekend attendance reached around 100,000. They were non-denominational, Evangelical, and Charismatic. This was back in 2007, when I was 32. I grew up in those kinds of churches all my life, yet my heart was not captured by God unto salvation until my riper years. I say it was a blessing because, looking back, I can see God's hand in that church for my good. They were not Confessional, barely Creedal, and certainly not Calvinist, as I have sat under more than a few anti-Doctrine of Grace sermons.
 
 So, nearly twenty years later, how did I end up here? How did a 30s-something fresh convert get from "fire tunnels" and "prosperity gospel-lite" preaching to me, sitting here, writing a devotional commentary on the quite old, Second London Baptist Confession, finished in 1677 and made public in 1689?
 
