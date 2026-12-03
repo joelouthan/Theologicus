@@ -26,7 +26,7 @@
 
 See what God has done for the world. Hear what God has proclaimed since the moment sin entered into the world. Reach out for this free gift of God!
 
-### wherein He freely offers unto sinners life and salvation by Jesus Christ, requiring of them faith in Him, that they may be saved
+### wherein he freely offereth unto sinners life and salvation by Jesus Christ, requiring of them faith in him, that they may be saved
 
 >Romans 8:3 For what the law could not do since it was weakened by the flesh, God did. He condemned sin in the flesh by sending his own Son in the likeness of sinful flesh as a sin offering,
 
@@ -46,7 +46,7 @@ And yet, your loved ones who give you gifts don't and can't love you as much God
 >
 >The Valley of Vision.
 
-### and promising to give unto all those that are ordained unto eternal life, His Holy Spirit, to make them willing and able to believe
+### and promising to give unto all those that are ordained unto eternal life, his Holy Spirit, to make them willing and able to believe
 
 You say that you cannot believe. You say that this gift is too fantastic. It's too wild. It's too gracious. It's too good to be true. Then I say that you are beginning to believe! You are beginning to see the glory of God. You are beginning to see the beauty of the gospel. You are beginning to see the wonder of the cross. There are people who have gone to church their entire lives just numbed to the good news. There are people walking this earth thinking that God owes them something other than himself.
 

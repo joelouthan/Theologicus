@@ -166,7 +166,7 @@ I don't know what our glorification will completely look like except for one thi
 
 So what can we say about these things? Indeed.
 
-### who is not to be divided in nature and being but distinguished by several peculiar relative properties and personal relations
+### who is not to be divided in nature and being, but distinguished by several peculiar relative properties and personal relations
 
 There is a new-old heresy being circulated around that fired up about ten years ago then sort of fizzled like a fart in church, called the Eternal Submission of the Son (ESS). Those who are spouting out such nonsense are always those who fall so far into hard **Complementarianism** camp (those who believe genders of mankind are different but equal) that they are indistinguishable from Patriarchy (men are always right and women need to shut up and stay quiet.) There one verse that they have built their house of cards upon is:
 
@@ -201,7 +201,7 @@ Christ perfectly glorifies the Father. The Father perfectly and rightfully glori
 
 Glory be his name. Amen!
 
-### which doctrine of the Trinity is the foundation of all our communion with God and comfortable dependence on him
+### which doctrine of the Trinity is the foundation of all our communion with God, and comfortable dependence on him
 
 Especially in today's culture, we struggle with a lust for power--mostly because we don't want to be hurt or forgotten or abused.  And I get that. But because of how we would run the world around us cannot be put on the perfection of the Triune God. God is the source of all good, all wisdom, and is holy and righteous. And God is love. And God is perfect in love and in all things good. That is the glory of God.
 

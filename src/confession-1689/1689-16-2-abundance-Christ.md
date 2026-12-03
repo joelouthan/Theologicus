@@ -16,7 +16,7 @@
 
 ## A Thought
 
-### Only Christ is Good: These good works, done in obedience to God’s commandments, are the fruits and evidences of a true and lively faith;
+### Only Christ is Good: These good works, done in obedience to God’s commandments, are the fruits and evidences of a true and lively faith
 
 >James 2:18 But someone will say, “You have faith, and I have works.” Show me your faith without works, and I will show you faith by my works.
 
@@ -26,7 +26,7 @@ But when the morally good does good things, we often fall in the trap of "I am g
 
 >Matthew 7:17–18 In the same way, every good tree produces good fruit, but a bad tree produces bad fruit. A good tree can’t produce bad fruit; neither can a bad tree produce good fruit.
 
-### Only Christ is Good: and by them believers manifest their thankfulness,
+### Only Christ is Good: and by them believers manifest their thankfulness
 
 >Psalm 116:12–13 How can I repay the LORD for all the good he has done for me? I will take the cup of salvation and call on the name of the LORD.
 

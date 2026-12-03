@@ -24,7 +24,7 @@
 
 ## A Thought
 
-### The Lord Jesus, by His perfect obedience and sacrifice of Himself, which He through the eternal Spirit once offered up to God, has fully satisfied the justice of God
+### The Lord Jesus, by his perfect obedience and sacrifice of himself, which he through the eternal Spirit once offered up unto God, hath fully satisfied the justice of God
 
 >Hebrews 9:14 how much more will the blood of Christ, who through the eternal Spirit offered himself without blemish to God, cleanse our consciences from dead works so that we can serve the living God?
 
@@ -70,7 +70,7 @@ Latimer and Ridley, both ordained in the Roman Catholic church. Both born again 
 
 And for the doctrine of atonement--that Christ died once for all time to cover the sins of his people and to satisfy the wrath of God--Latimer and Ridley were willing to die.
 
-### procured reconciliation, and purchased an everlasting inheritance in the kingdom of heaven, for all those whom the Father has given unto Him
+### procured reconciliation, and purchased an everlasting inheritance in the kingdom of heaven, for all those whom the Father hath given unto Him
 
 >John 17:2 since you gave him authority over all people, so that he may give eternal life to everyone you have given him.
 

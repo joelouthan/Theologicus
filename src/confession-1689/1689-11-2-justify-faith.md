@@ -20,7 +20,7 @@
 
 When we speak of justification, right from the get go, we have to deal with the supposed contradiction between Paul and James.
 
-### Faith thus receiving and resting on Christ and his righteousness, is the alone instrument of justification;
+### Faith thus receiving and resting on Christ and his righteousness, is the alone instrument of justification
 
 Paul says:
 
@@ -50,7 +50,7 @@ Two, when we try to do any good works to please God, it is rightfully judged as 
 
 >Isaiah 64:6 All of us have become like something unclean, and all our righteous acts are like a polluted garment; all of us wither like a leaf, and our iniquities carry us away like the wind. [^rags]
 
-### yet is not alone in the person justified, but is ever accompanied with all other saving graces, and is no dead faith, but works by love.
+### yet it is not alone in the person justified, but is ever accompanied with all other saving graces, and is no dead faith, but worketh by love.
 
 >Galatians 5:6 For in Christ Jesus neither circumcision nor uncircumcision accomplishes anything; what matters is faith working through love.
 

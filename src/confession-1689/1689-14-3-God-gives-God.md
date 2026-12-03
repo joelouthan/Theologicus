@@ -16,7 +16,7 @@
 
 ## A Thought
 
-### This faith, although it be in different stages, and may be weak or strong
+### This faith, although it be different in degrees, and may be weak or strong
 
 >Hebrews 5:13–14 For everyone who lives on milk is inexperienced with the message about righteousness, because he is an infant. But solid food is for the mature—for those whose senses have been trained to distinguish between good and evil.
 

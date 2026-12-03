@@ -27,7 +27,7 @@
 
 ## A Thought
 
-### Although temporary believers and other unregenerate men, may vainly deceive themselves with false hopes and carnal presumptions of being in the favor of God and in a state of salvation, which hope of theirs shall perish
+### Although temporary believers, and other unregenerate men, may vainly deceive themselves with false hopes and carnal presumptions of being in the favour of God and state of salvation, which hope of theirs shall perish
 
 >Job 8:13–14 Such is the destiny of all who forget God; the hope of the godless will perish. His source of confidence is fragile; what he trusts in is a spider’s web.
 

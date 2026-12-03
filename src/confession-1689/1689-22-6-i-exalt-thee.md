@@ -85,7 +85,7 @@ Personal time. Quiet time. Devotional time. Whatever you want to call it, you li
 
 Don't be dogmatic. You are going to not be consistent. Again, if we consistently obeyed the Father, we would not need the Christ.
 
-### so more solemnly in the public assemblies, which are not carelessly nor wilfully to be neglected or forsaken, when God by his word or providence calls thereunto
+### so more solemnly in the public assemblies, which are not carelessly nor wilfully to be neglected or forsaken, when God by his word or providence calleth thereunto
 
 >Hebrews 10:25 not neglecting to gather together, as some are in the habit of doing, but encouraging each other, and all the more as you see the day approaching.
 

@@ -45,7 +45,7 @@ All the money, the time, and resources will not keep you insulated from the worl
 
 So now what. Since you know bad things are going to happen, are you going to keep believing the Christ? Are you going to be strong enough?
 
-### by falling into some special sin which wounds the conscience and grieves the Spirit, by some sudden or vehement temptation
+### by falling into some special sin which woundeth the conscience and grieveth the Spirit; by some sudden or vehement temptation
 
 >Psalm 51:8–14 Let me hear joy and gladness; let the bones you have crushed rejoice. Turn your face away from my sins and blot out all my guilt. God, create a clean heart for me and renew a steadfast spirit within me. Do not banish me from your presence or take your Holy Spirit from me. Restore the joy of your salvation to me, and sustain me by giving me a willing spirit. Then I will teach the rebellious your ways, and sinners will return to you. Save me from the guilt of bloodshed, God— God of my salvation— and my tongue will sing of your righteousness.
 

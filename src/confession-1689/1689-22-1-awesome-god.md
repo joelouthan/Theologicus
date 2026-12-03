@@ -33,7 +33,7 @@
 
 ## A Thought
 
-### The light of nature shows that there is a God, who has lordship and sovereignty over all; is just, good and does good to all; and is therefore to be feared, loved, praised, called upon, trusted in, and served, with all the heart and all the soul, and with all the might
+### The light of nature shews that there is a God, who hath lordship and sovereignty over all; is just, good and doth good unto all; and is therefore to be feared, loved, praised, called upon, trusted in, and served, with all the heart and all the soul, and with all the might
 
 >Jeremiah 10:7 Who should not fear you, King of the nations? It is what you deserve. For among all the wise people of the nations and among all their kingdoms, there is no one like you.
 

@@ -16,7 +16,7 @@
 
 ## A Thought
 
-### This effectual call is of God's free and special grace alone, not from anything at all foreseen in man, nor from any power or agency in the creature,
+### This effectual call is of God's free and special grace alone, not from anything at all foreseen in man, nor from any power or agency in the creature
 
 >2 Timothy 1:9 He has saved us and called us with a holy calling, not according to our works, but according to his own purpose and grace, which was given to us in Christ Jesus before time began.
 
@@ -43,7 +43,7 @@ What does God know about all who were born of Adam?
 
 What God knows about each of us born of Adam--that is the entire human race--that we were running from him, we denied him, we hated him and wanted nothing from him.
 
-### being wholly passive therein, being dead in sins and trespasses, until being quickened and renewed by the Holy Spirit;
+### being wholly passive therein, being dead in sins and trespasses, until being quickened and renewed by the Holy Spirit
 
 >1 Corinthians 2:14 But the person without the Spirit does not receive what comes from God’s Spirit, because it is foolishness to him; he is not able to understand it since it is evaluated spiritually.
 

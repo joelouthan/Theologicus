@@ -50,7 +50,7 @@ And
 
 There is only one response to this absolute and blessed truth: praise be to God! We get to worship the Lord *our* God all because of what his Son has done for us. Today is the day we give thanks to him for he alone is good and his steadfast love endures forever.
 
-### is but one 
+### is but one
 
 >1 Corinthians 8:4–6 About eating food sacrificed to idols, then, we know that “an idol is nothing in the world,” and that “there is no God but one.” For even if there are so-called gods, whether in heaven or on earth—as there are many “gods” and many “lords”—yet for us there is one God, the Father. All things are from him, and we exist for him. And there is one Lord, Jesus Christ. All things are through him, and we exist through him.
 
@@ -64,7 +64,7 @@ Certainly, Satan rules the air. Demons, or principalities, rule regions. From th
 
 In terms of power, holiness, righteousness, sinlessness, perfection, merciful, kind, gracious, patience, deliver, savior, and of course, love, there is only one and he is the Triune God--Father, Son, and Spirit--who reigns forever and ever. Amen
 
-### only living true God
+### only living and true God
 
 >Jeremiah 10:10 But the LORD is the true God; he is the living God and eternal King. The earth quakes at his wrath, and the nations cannot endure his fury.
 
@@ -538,7 +538,7 @@ And God knew. God knew. The Father and the Son knew this before they spent one o
 
 This is the rest that Christ has given to his people. We never have to earn his love. We have it in full. We have it in full because we have Christ forever.
 
-### forgiving iniquity, transgression and sin
+### forgiving iniquity, transgression, and sin
 
 >Psalm 103
 
@@ -606,7 +606,7 @@ There are no other guarantees in life. Just God. You seek him you will find him.
 
 We know this to be a fact because it is a historical fact. Jesus Christ came into this world a little over 2,000 years ago to save sinners.
 
-### and withal, most just and terrible in his judgments
+### and withal most just and terrible in his judgments
 
 >John 3:36 The one who believes in the Son has eternal life, but the one who rejects the Son will not see life; instead, the wrath of God remains on him.
 

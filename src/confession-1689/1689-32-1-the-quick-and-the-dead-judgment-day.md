@@ -23,7 +23,7 @@
 
 ## A Thought
 
-### God has appointed a day wherein he will judge the world in righteousness, by Jesus Christ
+### God hath appointed a day wherein he will judge the world in righteousness, by Jesus Christ
 
 >Acts 17:31 because he has set a day when he is going to judge the world in righteousness by the man he has appointed. He has provided proof of this to everyone by raising him from the dead.”
 

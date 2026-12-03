@@ -16,7 +16,7 @@
 
 ## A Thought
 
-### Those whom God hath predestinated unto life, He is pleased in His appointed, and accepted time, effectually to call,
+### Those whom God hath predestinated unto life, he is pleased in his appointed, and accepted time, effectually to call
 
 >Romans 8:30 And those he predestined, he also called; and those he called, he also justified; and those he justified, he also glorified.
 
@@ -99,7 +99,7 @@ Goodness, pleasure, righteousness--God alone.
 
 Affections, desires, love, thoughts, our new hearts? God alone.
 
-### by His Word and Spirit, out of that state of sin and death in which they are by nature, to grace and salvation by Jesus Christ;
+### by his Word and Spirit, out of that state of sin and death in which they are by nature, to grace and salvation by Jesus Christ
 
 >Ephesians 2:1–6 And you were dead in your trespasses and sins in which you previously walked according to the ways of this world, according to the ruler of the power of the air, the spirit now working in the disobedient. We too all previously lived among them in our fleshly desires, carrying out the inclinations of our flesh and thoughts, and we were by nature children under wrath as the others were also. But God, who is rich in mercy, because of his great love that he had for us, made us alive with Christ even though we were dead in trespasses. You are saved by grace! He also raised us up with him and seated us with him in the heavens in Christ Jesus,
 
@@ -121,7 +121,7 @@ God saw us in our vain, debased, depravity, and wickedness. He saw that no one w
 
 Who is like our God and who can compare to him? He alone is worthy.
 
-### enlightening their minds spiritually and savingly to understand the things of God;
+### enlightening their minds spiritually and savingly to understand the things of God
 
 >Acts 26:18 to open their eyes so that they may turn from darkness to light and from the power of Satan to God, that they may receive forgiveness of sins and a share among those who are sanctified by faith in me.’
 
@@ -135,13 +135,13 @@ Knowing God is not a intellectual pursuit. It is not based on what you know. For
 
 If someone who is not righteous, does not understand, does not seek after God but in fact, turned away from God, is worthless before God, does not do good **and** yet, for us to see God and understand God is good in the sight of God, how is this possible?
 
-### taking away their heart of stone, and giving to them a heart of flesh;
+### taking away their heart of stone, and giving unto them a heart of flesh
 
 >Ezekiel 36:26 I will give you a new heart and put a new spirit within you; I will remove your heart of stone and give you a heart of flesh.
 
 Swapping our old dead, rock hearts for a new soft heart with new desires for him. And a new heart is not complete without his Spirit inside of us to give us life and keep us alive to him forever.
 
-### renewing their wills, and by His almighty power determining them to that which is good, and effectually drawing them to Jesus Christ;
+### renewing their wills, and by his almighty power determining them to that which is good, and effectually drawing them to Jesus Christ
 
 >Deuteronomy 30:6 The LORD your God will circumcise your heart and the hearts of your descendants, and you will love him with all your heart and all your soul so that you will live.
 
@@ -153,7 +153,7 @@ Does the Spirit does this saving work over the course of one's life or in a mome
 
 >John 16:7–11 Nevertheless, I am telling you the truth. It is for your benefit that I go away, because if I don’t go away the Counselor will not come to you. If I go, I will send him to you. When he comes, he will convict the world about sin, righteousness, and judgment: About sin, because they do not believe in me; about righteousness, because I am going to the Father and you will no longer see me; and about judgment, because the ruler of this world has been judged.
 
-### yet so as they come most freely, being made willing by His grace.
+### yet so as they come most freely, being made willing by his grace.
 
 >Psalm 18:17-19 He rescued me from my powerful enemy  
 >and from those who hated me,  

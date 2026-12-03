@@ -16,7 +16,7 @@
 
 ## A Thought
 
-### The grace of faith, whereby the elect are enabled to believe to the saving of their souls, is the work of the Spirit of Christ in their hearts,
+### The grace of faith, whereby the elect are enabled to believe to the saving of their souls, is the work of the Spirit of Christ in their hearts
 
 >2 Corinthians 4:13 And since we have the same spirit of faith in keeping with what is written, I believed, therefore I spoke, we also believe, and therefore speak.
 
@@ -30,7 +30,7 @@ So why is it, that even with the most Reformed amongst us, we are still conditio
 
 Life does not state that. God has never stated that. And the Bible overly confirms that it is God who saw as sinners and then he came to rescue us from our sins.
 
-### and is ordinarily wrought by the ministry of the Word; 
+### and is ordinarily wrought by the ministry of the Word
 
 >Romans 10:14–17 How, then, can they call on him they have not believed in? And how can they believe without hearing about him? And how can they hear without a preacher? And how can they preach unless they are sent? As it is written: How beautiful are the feet of those who bring good news. But not all obeyed the gospel. For Isaiah says, Lord, who has believed our message? So faith comes from what is heard, and what is heard comes through the message about Christ.
 

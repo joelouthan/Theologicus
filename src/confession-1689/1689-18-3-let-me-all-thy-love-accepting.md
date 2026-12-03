@@ -23,11 +23,11 @@
 
 ## The Confession
 
-**This infallible assurance doth not so belong to the essence of faith, but that a true believer may wait long, and conflict with many difficulties before he be partaker of it; yet being enabled by the Spirit to know the things which are freely given him of God, he may, without extraordinary revelation, in the right use of means, attain thereunto: and therefore it is the duty of every one to give all diligence to make his calling and election sure, that thereby his heart may be enlarged in peace and joy in the Holy Spirit, in love and thankfulness to God, and in strength and cheerfulness in the duties of obedience, the proper fruits of this assurance; -so far is it from inclining men to looseness.**
+**This infallible assurance doth not so belong to the essence of faith, but that a true believer may wait long, and conflict with many difficulties before he be partaker of it; yet being enabled by the Spirit to know the things which are freely given him of God, he may, without extraordinary revelation, in the right use of means, attain thereunto: and therefore it is the duty of every one to give all diligence to make his calling and election sure, that thereby his heart may be enlarged in peace and joy in the Holy Spirit, in love and thankfulness to God, and in strength and cheerfulness in the duties of obedience, the proper fruits of this assurance;—so far is it from inclining men to looseness.**
 
 ## A Thought
 
-### This infallible assurance does not so belong to the essence of faith, but that a true believer may wait long, and struggle with many difficulties before he be partaker of it
+### This infallible assurance doth not so belong to the essence of faith, but that a true believer may wait long, and conflict with many difficulties before he be partaker of it
 
 >Isaiah 50:10 Who among you fears the LORD and listens to his servant? Who among you walks in darkness, and has no light? Let him trust in the name of the LORD; let him lean on his God.
 
@@ -129,7 +129,7 @@ Hebrews 1 declares that the Son of God, by his perfect obedience to the Father, 
 
 We are going to suffer in some way like our Christ. But we are being conformed to the image of our Christ. Those are unbreakable promises by our Father carried out in his Son by the power of the Spirit. Amen.
 
-### and therefore it is the duty of every one to give all diligence to make his calling and election sure, that thereby his heart may be enlarged in peace and joy in the Holy Spirit, in love and thankfulness to God, and in strength and cheerfulness in the duties of obedience, the proper fruits of this assurance
+### and therefore it is the duty of every one to give all diligence to make his calling and election sure, that thereby his heart may be enlarged in peace and joy in the Holy Spirit, in love and thankfulness to God, and in strength and cheerfulness in the duties of obedience, the proper fruits of this
 
 >Romans 5:1–5 Therefore, since we have been justified by faith, we have peace with God through our Lord Jesus Christ. We have also obtained access through him by faith into this grace in which we stand, and we boast in the hope of the glory of God. And not only that, but we also boast in our afflictions, because we know that affliction produces endurance, endurance produces proven character, and proven character produces hope. This hope will not disappoint us, because God’s love has been poured out in our hearts through the Holy Spirit who was given to us.
 
@@ -141,7 +141,7 @@ This is not a call to try to look inwardly and try to figure out if you are save
 
 And guess what--since the Spirit raised you and I from death in our trespasses and sins, we are not purposeless but have a purpose and a goal: glorify God. Whatever task you are called to do, do it well. Love God and love your neighbor as yourself just as Christ did. It doesn't have to be spectacular or over the top. Your purpose is to live the life you have to the glory of his name.
 
-### so far is it from inclining men to looseness
+### far is it from inclining men to looseness
 
 >Romans 6:1-2 What should we say then? Should we continue in sin so that grace may multiply Absolutely not! How can we who died to sin still live in it?
 

@@ -23,7 +23,7 @@
 
 ## A Thought
 
-### God Saves By His Will Alone:  This perseverance of the saints depends not upon their own free will, but upon the immutability of the decree of election
+### God Saves By His Will Alone: This perseverance of the saints depends not upon their own free will, but upon the immutability of the decree of election
 
 >Romans 8:30 And those he predestined, he also called; and those he called, he also justified; and those he justified, he also glorified.
 

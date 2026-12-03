@@ -20,7 +20,7 @@
 
 >Luke 24:6, 39 “He is not here, but he has risen! Remember how he spoke to you when he was still in Galilee . . .” . . . “Look at my hands and my feet, that it is I myself! Touch me and see, because a ghost does not have flesh and bones as you can see I have.”
 
-### but even to common sense and reason, overthrows the nature of the ordinance, and has been, and is, the cause of manifold superstitions, yea, of gross idolatries
+### but even to common sense and reason, overthroweth the nature of the ordinance, and hath been, and is, the cause of manifold superstitions, yea, of gross idolatries
 
 >1 Corinthians 11:24–25 and when he had given thanks, broke it, and said, “This is my body, which is for you. Do this in remembrance of me.” In the same way also he took the cup, after supper, and said, “This cup is the new covenant in my blood. Do this, as often as you drink it, in remembrance of me.”
 

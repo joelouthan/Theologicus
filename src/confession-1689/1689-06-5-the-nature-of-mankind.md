@@ -16,7 +16,7 @@
 
 ## A Thought
 
-### The corruption of nature, during this life, does remain in those that are regenerated
+### The corruption of nature, during this life, doth remain in those that are regenerated
 
 >Romans 7:18 For I know that nothing good lives in me, that is, in my flesh. For the desire to do what is good is with me, but there is no ability to do it.
 

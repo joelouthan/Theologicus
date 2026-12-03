@@ -16,7 +16,7 @@
 
 ## A Thought
 
-### God hath decreed in himself from all eternity
+### God hath decreed in himself, from all eternity
 
 >Isaiah 46:10 I declare the end from the beginning, and from long ago what is not yet done, saying: my plan will take place, and I will do all my will.
 
@@ -88,7 +88,7 @@ God, in his compassion and mercy, willfully saved us from our sins. The book of 
 
 What did these particular set of people of do?
 
-### yet so as thereby is God neither the author of sin nor hath fellowship with any therein nor is violence offered to the will of the creature
+### yet so as thereby is God neither the author of sin nor hath fellowship with any therein; nor is violence offered to the will of the creature
 
 >James 1:13 No one undergoing a trial should say, “I am being tempted by God,” since God is not tempted by evil, and he himself doesn’t tempt anyone.
 

@@ -16,7 +16,7 @@
 
 ## A Thought
 
-### Man, by his fall into a state of sin, has wholly lost all ability of will to any spiritual good accompanying salvation
+### Man, by his fall into a state of sin, hath wholly lost all ability of will to any spiritual good accompanying salvation
 
 >Romans 5:6 For while we were still helpless, at the right time, Christ died for the ungodly.
 

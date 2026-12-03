@@ -52,7 +52,7 @@ g { color: Green }
 
 ## A Thought
 
-### The Lord Jesus, in His human nature thus united to the divine, in the person of the Son, was sanctified and anointed with the Holy Spirit above measure
+### The Lord Jesus, in his human nature thus united to the divine, in the person of the Son, was sanctified and anointed with the Holy Spirit above measure
 
 >Psalm 45:7 You love righteousness and hate wickedness; therefore God, your God, has anointed you with the oil of joy more than your companions.
 
@@ -251,7 +251,7 @@ It was only because of what Christ did so that we could be made holy, harmless, 
 
 >2 Corinthians 5:21 He made the one who did not know sin to be sin for us, so that in him we might become the righteousness of God.
 
-### He might be throughly furnished to execute the office of mediator and surety
+### he might be throughly furnished to execute the office of mediator and surety
 
 >Hebrews 7:22 Because of this oath, Jesus has also become the guarantee of a better covenant.
 
@@ -271,13 +271,13 @@ Now we lavish in the Covenant of Grace--which was established before the foundat
 
 The previous covenants were good and holy. But they were for a moment in time until Christ came to fulfilled what God preached the good news starting in Genesis 3:15--I will rescue my people.
 
-### which office He took not upon himself, but was thereunto called by His Father
+### which office he took not upon himself, but was thereunto called by his Father
 
 >Hebrews 5:5 In the same way, Christ did not exalt himself to become a high priest, but God who said to him, You are my Son; today I have become your Father,
 
 Christ did not do this alone. He did not ascend to any of the offices on his own. He was sent here by the Father and he did only what he saw his Father do. Christ is perfectly and eternally begotten of the Father. The Father and the Son are always in perfect lock step and they glorify one another.
 
-### who also put all power and judgement in His hand, and gave Him commandment to execute the same
+### who also put all power and judgement in his hand, and gave him commandment to execute the same
 
 >John 5:22–27 The Father, in fact, judges no one but has given all judgment to the Son, so that all people may honor the Son just as they honor the Father. Anyone who does not honor the Son does not honor the Father who sent him. “Truly I tell you, anyone who hears my word and believes him who sent me has eternal life and will not come under judgment but has passed from death to life. “Truly I tell you, an hour is coming, and is now here, when the dead will hear the voice of the Son of God, and those who hear will live. For just as the Father has life in himself, so also he has granted to the Son to have life in himself. And he has granted him the right to pass judgment, because he is the Son of Man.
 

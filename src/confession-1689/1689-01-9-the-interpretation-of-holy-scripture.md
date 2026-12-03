@@ -22,7 +22,7 @@ TODO Re-write 1.9
 
 ### and therefore when there is a question about the true and full sense of any Scripture (which is not manifold, but one)
 
-### it must be searched by other places that speak more clearly.**
+### it must be searched by other places that speak more clearly
 
 Let's take a verse from the Bible:
 

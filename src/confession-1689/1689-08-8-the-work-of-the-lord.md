@@ -20,7 +20,7 @@
 
 ## A Thought
 
-### To all those for whom Christ has obtained eternal redemption, He does certainly and effectually apply and communicate the same, making intercession for them
+### To all those for whom Christ hath obtained eternal redemption, he doth certainly and effectually apply and communicate the same, making intercession for them
 
 >John 6:37 Everyone the Father gives me will come to me, and the one who comes to me I will never cast out.
 
@@ -68,7 +68,7 @@ When God speaks about his steadfast love for us never ceasing, when the grip of 
 
 >Matthew 1:21 She will give birth to a son, and you are to name him Jesus, because he will save his people from their sins.”
 
-### uniting them to Himself by His Spirit, revealing to them, in and by His Word, the mystery of salvation, persuading them to believe and obey
+### uniting them to himself by his Spirit, revealing unto them, in and by his Word, the mystery of salvation, persuading them to believe and obey
 
 >John 17:6 “I have revealed your name to the people you gave me from the world. They were yours, you gave them to me, and they have kept your word.
 
@@ -100,7 +100,7 @@ Christ calls us to seek the kingdom of God and his righteousness. And yet:
 
 The gospel, the Bible, the understanding, the wisdom, the obedience, your spirit, your faith, your heart all of it comes not from you but completely, definitely perfectly from God. This faith is not simply rational, intellectual, or emotional--although it definitely contains all of those things. It is spiritual. It is supernatural. It is a miracle.
 
-### governing their hearts by His Word and Spirit
+### governing their hearts by his Word and Spirit
 
 >Romans 8:9–14 You, however, are not in the flesh, but in the Spirit, if indeed the Spirit of God lives in you. If anyone does not have the Spirit of Christ, he does not belong to him. Now if Christ is in you, the body is dead because of sin, but the Spirit gives life because of righteousness. And if the Spirit of him who raised Jesus from the dead lives in you, then he who raised Christ from the dead will also bring your mortal bodies to life through his Spirit who lives in you. So then, brothers and sisters, we are not obligated to the flesh to live according to the flesh, because if you live according to the flesh, you are going to die. But if by the Spirit you put to death the deeds of the body, you will live. For all those led by God’s Spirit are God’s sons.
 
@@ -118,7 +118,7 @@ And make no mistake: God does not need you to do anything for him. He needs noth
 
 To love others because of God in you.
 
-### and overcoming all their enemies by His almighty power and wisdom
+### and overcoming all their enemies by his almighty power and wisdom
 
 >Psalm 110:1 This is the declaration of the LORD to my Lord: “Sit at my right hand until I make your enemies your footstool.”
 
@@ -153,7 +153,7 @@ We cannot lose! We are more than conquerors!
 
 Christ has put Satan and demons to open shame. The war is won. The satanic forces are in retreat. Christ who has conquered has made us more than conquerers. So stop fighting against people who are not your enemy but love them. And wage war against the enemy of your soul.
 
-### in such manner and ways as are most consonant to His wonderful and unsearchable dispensation; and all of free and absolute grace, without any condition foreseen in them to procure it
+### in such manner and ways as are most consonant to his wonderful and unsearchable dispensation; and all of free and absolute grace, without any condition foreseen in them to procure it
 
 >John 3:8 The wind blows where it pleases, and you hear its sound, but you don’t know where it comes from or where it is going. So it is with everyone born of the Spirit.”
 

@@ -36,7 +36,7 @@ And within the office of Savior, Messiah, King, Lord, and Christ, the Son of God
 
 >Hebrews 12:2b For the joy that lay before him, he endured the cross, despising the shame, and sat down at the right hand of the throne of God.
 
-### which that He might discharge He was made under the law
+### which that he might discharge he was made under the law
 
 >Galatians 4:4 When the time came to completion, God sent his Son, born of a woman, born under the law,
 
@@ -62,7 +62,7 @@ Not only that, the saints of old rejoiced in seeing the day of Christ arrived:
 
 The prophecy of the Christ is fully contingent on he was being born as mankind. Whatever God was going to do, he would do so in the flesh.
 
-### and did perfectly fulfill it, and underwent the punishment due to us, which we should have born and suffered
+### and did perfectly fulfil it, and underwent the punishment due to us, which we should have borne and suffered
 
 >Galatians 3:13 Christ redeemed us from the curse of the law by becoming a curse for us, because it is written, Cursed is everyone who is hung on a tree.
 
@@ -74,7 +74,7 @@ The prophecy of the Christ is fully contingent on he was being born as mankind. 
 
 >2 Corinthians 5:21 He made the one who did not know sin to be sin for us, so that in him we might become the righteousness of God.
 
-### enduring most grievous sorrows in His soul, and most painful sufferings in His body
+### enduring most grievous sorrows in his soul, and most painful sufferings in his body
 
 >Matthew 26:37–38 Taking along Peter and the two sons of Zebedee, he began to be sorrowful and troubled. He said to them, “I am deeply grieved to the point of death. Remain here and stay awake with me.”
 
@@ -114,7 +114,7 @@ In the religions of the world, we have two of that are close to Christianity: Je
 
 The foolishness of the Gentiles: the theories and myths are endless. For myth of the Muslim in order to make sense of Jesus, who to them is a great and mighty prophet, to die on the cross only means one thing to them. That Jesus didn't actually die but suffer for three days. The Muslim contradict the Scriptures say that Jesus did die and did not see decay.
 
-### on the third day He arose from the dead
+### on the third day he arose from the dead
 
 >1 Corinthians 15:3–4 For I passed on to you as most important what I also received: that Christ died for our sins according to the Scriptures, that he was buried, that he was raised on the third day according to the Scriptures,
 
@@ -134,7 +134,7 @@ The proof was delayed--three days. Christ told the disciples:
 
 He told them that he would have to die. He told them he will rise. The death part came. The disciples saw it happen. But they couldn't believe it came to past. But it did. And for a moment, they were in despair even though Christ told them of his own resurrection. 
 
-### with the same body in which He suffered
+### with the same body in which he suffered
 
 >John 20:25–27 So the other disciples were telling him, “We’ve seen the Lord!” But he said to them, “If I don’t see the mark of the nails in his hands, put my finger into the mark of the nails, and put my hand into his side, I will never believe.” A week later his disciples were indoors again, and Thomas was with them. Even though the doors were locked, Jesus came and stood among them and said, “Peace be with you.” Then he said to Thomas, “Put your finger here and look at my hands. Reach out your hand and put it into my side. Don’t be faithless, but believe.”
 
@@ -142,7 +142,7 @@ The same physical body that Jesus died in is the same body he was resurrected in
 
 >Romans 8:11 And if the Spirit of him who raised Jesus from the dead lives in you, then he who raised Christ from the dead will also bring your mortal bodies to life through his Spirit who lives in you.
 
-### with which He also ascended into heaven
+### with which he also ascended into heaven
 
 >Mark 16:19 So the Lord Jesus, after speaking to them, was taken up into heaven and sat down at the right hand of God.
 
@@ -158,7 +158,7 @@ With his resurrection, he fulfills the covenant of grace as the Worthy Lamb of G
 
 With his ascension, he is glorified as King of kings and Lord of lords.
 
-### and there sits at the right hand of His Father making intercession
+### and there sitteth at the right hand of his Father making intercession
 
 >Romans 8:34 Who is the one who condemns? Christ Jesus is the one who died, but even more, has been raised; he also is at the right hand of God and intercedes for us.
 

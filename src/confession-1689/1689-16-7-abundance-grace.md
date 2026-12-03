@@ -16,7 +16,7 @@
 
 ## A Thought
 
-### The Grace Upon Grace of God: Works done by unregenerate men, although for the matter of them they may be things which God commands, and of good use both to themselves and to others;
+### The Grace Upon Grace of God: Works done by unregenerate men, although for the matter of them they may be things which God commands, and of good use both to themselves and to others
 
 >2 Kings 10:30 Nevertheless, the LORD said to Jehu, “Because you have done well in carrying out what is right in my sight and have done to the house of Ahab all that was in my heart, four generations of your sons will sit on the throne of Israel.”
 
@@ -75,7 +75,7 @@ Just because anybody does something that God has commanded them to do does not e
 
 Creation will do the will of the Father. But what have we preached time and time again: we are not saved by what we have done but everything that God has done. We are saved by grace alone through faith alone in Christ alone.
 
-### The Grace Upon Grace of God: yet because they proceed not from a heart purified by faith,
+### The Grace Upon Grace of God: yet because they proceed not from a heart purified by faith
 
 >Genesis 4:5 but he did not have regard for Cain and his offering. Cain was furious, and he looked despondent.
 

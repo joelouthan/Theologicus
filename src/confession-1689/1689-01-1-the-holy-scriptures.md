@@ -113,7 +113,7 @@ For you to know and embrace the salvation of God, God must first give you a new 
 
 To know God is a supernatural work of God in his people. There are no exceptions to this.
 
-### Therefore it pleased the Lord at sundry times and in divers manners to reveal himself, and to declare that his will unto his church 
+### Therefore it pleased the Lord at sundry times and in divers manners to reveal himself, and to declare that his will unto his church
 
 >Hebrews 1:1 Long ago God spoke to our ancestors by the prophets at different times and in different ways.
 
@@ -161,7 +161,7 @@ The gospel was given to one another by preaching it. The gospel was given to one
 
 And the word of God lives forever. Burn all the Bibles and destroy all of the Internet and it will live forever. But the Bible is not of this world. It is the breathed out words of the Almighty Creator God of the Universe.
 
-### which maketh the Holy Scriptures to be most necessary 
+### which maketh the Holy Scriptures to be most necessary
 
 >2 Timothy 3:15 and you know that from infancy you have known the sacred Scriptures, which are able to give you wisdom for salvation through faith in Christ Jesus.
 

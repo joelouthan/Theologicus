@@ -16,7 +16,7 @@
 
 ## A Thought
 
-### Our God Saves In His Power Alone: Those whom God has accepted in the beloved, effectually called and sanctified by his Spirit, and given the precious faith of his elect unto, can neither totally nor finally fall from the state of grace, but shall certainly persevere therein to the end, and be eternally saved, seeing the gifts and callings of God are without repentance, from which source he still begets and nourishes in them faith, repentance, love, joy, hope, and all the graces of the Spirit unto immortality
+### Our God Saves In His Power Alone: Those whom God hath accepted in the beloved, effectually called and sanctified by his Spirit, and given the precious faith of his elect unto, can neither totally nor finally fall from the state of grace, but shall certainly persevere therein to the end, and be eternally saved, seeing the gifts and callings of God are without repentance, whence he still begets and nourisheth in them faith, repentance, love, joy, hope, and all the graces of the Spirit unto immortality
 
 >John 10:28–29 I give them eternal life, and they will never perish. No one will snatch them out of my hand. My Father, who has given them to me, is greater than all. No one is able to snatch them out of the Father’s hand.
 
@@ -68,7 +68,7 @@ My only response with is the same all emcompassing message of the Bible:
 
 Our God saves! Our God saves! Our God saves!
 
-### Our God Saves In His Power Alone: yet he is still the same, and they shall be sure to be kept by the power of God unto salvation, where they shall enjoy their purchased possession, they being engraved upon the palm of his hands, and their names having been written in the book of life from all eternity.
+### Our God Saves In His Power Alone: yet he is still the same, and they shall be sure to be kept by the power of God unto salvation, where they shall enjoy their purchased possession, they being engraven upon the palm of his hands, and their names having been written in the book of life from all eternity.
 
 >Malachi 3:6 “Because I, the LORD, have not changed, you descendants of Jacob have not been destroyed.
 

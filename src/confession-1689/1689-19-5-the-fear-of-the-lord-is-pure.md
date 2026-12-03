@@ -16,7 +16,7 @@
 
 ## A Thought
 
-### The moral law does for ever bind all, as well justified persons as others, to the obedience thereof
+### The moral law doth for ever bind all, as well justified persons as others, to the obedience thereof
 
 >Romans 13:8–10 Do not owe anyone anything, except to love one another, for the one who loves another has fulfilled the law. The commandments, Do not commit adultery; do not murder; do not steal; do not covet; and any other commandment, are summed up by this commandment: Love your neighbor as yourself. Love does no wrong to a neighbor. Love, therefore, is the fulfillment of the law.
 
@@ -38,7 +38,7 @@ You might think that those who would twist the law or ignore the law is not a re
 
 Within each of us, born of Adam, do our best to suppress the knowledge of God. We know he is real but without God dwelling in us, all of us are prone to suppress what we know of God. We have to. We have to some way sear our conscience in order that we can freely sin against God and against one another. We have to ignore the guilt, shame, and pain. But because we were created in the image of God, and even despite our brokenness, our mind, soul, heart, and body knows sin and the its effects. This is what we call trauma.
 
-### neither does Christ in the Gospel any way dissolve, but much strengthen this obligation
+### neither doth Christ in the Gospel any way dissolve, but much strengthen this obligation
 
 >Matthew 5:17–19 “Don’t think that I came to abolish the Law or the Prophets. I did not come to abolish but to fulfill. For truly I tell you, until heaven and earth pass away, not the smallest letter or one stroke of a letter will pass away from the law until all things are accomplished. Therefore, whoever breaks one of the least of these commands and teaches others to do the same will be called least in the kingdom of heaven. But whoever does and teaches these commands will be called great in the kingdom of heaven.
 

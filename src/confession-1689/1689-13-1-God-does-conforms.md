@@ -16,7 +16,7 @@
 
 ## A Thought
 
-### They who are united to Christ, effectually called, and regenerated, having a new heart and a new spirit created in them through the virtue of Christ's death and resurrection, are also farther sanctified, really and personally,
+### They who are united to Christ, effectually called, and regenerated, having a new heart and a new spirit created in them through the virtue of Christ's death and resurrection, are also farther sanctified, really and personally
 
 >Acts 20:32 “And now I commit you to God and to the word of his grace, which is able to build you up and to give you an inheritance among all who are sanctified.
 
@@ -32,7 +32,7 @@ Many have stated, "No wait... why didn't Paul include the process of sanctificat
 
 It is God who will not only elect his people, call his people, and justify his people but he will sanctify his people. How does he do this?
 
-### through the same virtue, by his Word and Spirit dwelling in them;
+### through the same virtue, by his Word and Spirit dwelling in them
 
 >John 17:17 Sanctify them by the truth; your word is truth.
 
@@ -42,7 +42,7 @@ It is God who will not only elect his people, call his people, and justify his p
 
 By the almighty power of the Holy Spirit, he will conform us to the image of his only begotten Son. The same Son, who shed his blood, have perfectly ransomed his people from their sins, once and for all time through his cross.
 
-### the dominion of the whole body of sin is destroyed,
+### the dominion of the whole body of sin is destroyed
 
 >Romans 6:14 For sin will not rule over you, because you are not under the law but under grace.
 

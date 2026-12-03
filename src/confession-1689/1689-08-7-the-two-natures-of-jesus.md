@@ -16,7 +16,7 @@
 
 ## A Thought
 
-### Christ, in the work of mediation, acts according to both natures, by each nature doing that which is proper to itself; yet by reason of the unity of the person
+### Christ, in the work of mediation, acteth according to both natures, by each nature doing that which is proper to itself; yet by reason of the unity of the person
 
 >John 3:13 No one has ascended into heaven except the one who descended from heaven—the Son of Man.
 

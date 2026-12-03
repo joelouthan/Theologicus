@@ -16,7 +16,7 @@
 
 ## A Thought
 
-### The Covering of Christ: Yet notwithstanding the persons of believers being accepted through Christ, their good works also are accepted in him;
+### The Covering of Christ: Yet notwithstanding the persons of believers being accepted through Christ, their good works also are accepted in him
 
 >Ephesians 1:5 He predestined us to be adopted as sons through Jesus Christ for himself, according to the good pleasure of his will,
 

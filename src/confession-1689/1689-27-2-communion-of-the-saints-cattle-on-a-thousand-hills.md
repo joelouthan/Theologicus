@@ -14,7 +14,7 @@
 
 ## A Thought
 
-### Saints by profession are bound to maintain a holy fellowship and communion in the worship of God, and in performing such other spiritual services as tend to their mutual edification
+### Saints by profession are bound to maintain an holy fellowship and communion in the worship of God, and in performing such other spiritual services as tend to their mutual edification
 
 >Hebrews 10:24–25 And let us consider one another in order to provoke love and good works, not neglecting to gather together, as some are in the habit of doing, but encouraging each other, and all the more as you see the day approaching.
 
@@ -32,7 +32,7 @@
 
 >1 Corinthians 12:14–27 Indeed, the body is not one part but many. If the foot should say, “Because I’m not a hand, I don’t belong to the body,” it is not for that reason any less a part of the body. And if the ear should say, “Because I’m not an eye, I don’t belong to the body,” it is not for that reason any less a part of the body. If the whole body were an eye, where would the hearing be? If the whole body were an ear, where would the sense of smell be? But as it is, God has arranged each one of the parts in the body just as he wanted. And if they were all the same part, where would the body be? As it is, there are many parts, but one body. The eye cannot say to the hand, “I don’t need you!” Or again, the head can’t say to the feet, “I don’t need you!” On the contrary, those parts of the body that are weaker are indispensable. And those parts of the body that we consider less honorable, we clothe these with greater honor, and our unrespectable parts are treated with greater respect, which our respectable parts do not need. Instead, God has put the body together, giving greater honor to the less honorable, so that there would be no division in the body, but that the members would have the same concern for each other. So if one member suffers, all the members suffer with it; if one member is honored, all the members rejoice with it. Now you are the body of Christ, and individual members of it.
 
-### yet, as God offers opportunity, is to be extended to all the household of faith, even all those who in every place call upon the name of the Lord Jesus; nevertheless their communion one with another as saints, does not take away or infringe the title or propriety which each man has in his goods and possessions
+### yet, as God offereth opportunity, is to be extended to all the household of faith, even all those who in every place call upon the name of the Lord Jesus; nevertheless their communion one with another as saints, doth not take away or infringe the title or propriety which each man hath in his goods and possessions
 
 >Acts 5:4 Wasn’t it yours while you possessed it? And after it was sold, wasn’t it at your disposal? Why is it that you planned this thing in your heart? You have not lied to people but to God.”
 

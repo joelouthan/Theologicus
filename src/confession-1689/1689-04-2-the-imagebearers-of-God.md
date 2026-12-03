@@ -106,7 +106,7 @@ They could worship God and they did worship God *perfectly* because they were pe
 
 >Genesis 1:26 Then God said, “Let us make man in our image, according to our likeness. They will rule the fish of the sea, the birds of the sky, the livestock, the whole earth, and the creatures that crawl on the earth.”
 
-### having the law of God written in their hearts, and power to fulfill it
+### having the law of God written in their hearts, and power to fulfil it
 
 >Romans 2:14–15 So, when Gentiles, who do not by nature have the law, do what the law demands, they are a law to themselves even though they do not have the law. They show that the work of the law is written on their hearts. Their consciences confirm this. Their competing thoughts either accuse or even excuse them
 

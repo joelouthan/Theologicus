@@ -16,7 +16,7 @@
 
 ## A Thought
 
-### They who upon pretence of Christian liberty do practice any sin, or cherish any sinful lust, as they do thereby pervert the main design of the grace of the gospel to their own destruction
+### They who upon pretense of Christian liberty do practice any sin, or cherish any sinful lust, as they do thereby pervert the main design of the grace of the gospel to their own destruction
 
 >Romans 6:1–2 What should we say then? Should we continue in sin so that grace may multiply? Absolutely not! How can we who died to sin still live in it?
 

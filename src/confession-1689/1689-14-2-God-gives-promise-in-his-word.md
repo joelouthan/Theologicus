@@ -16,7 +16,7 @@
 
 ## A Thought
 
-### By this faith a Christian believes to be true whatsoever is revealed in the Word for the authority of God himself
+### By this faith a Christian believeth to be true whatsoever is revealed in the Word for the authority of God himself
 
 >Acts 24:14 But I admit this to you: I worship the God of my ancestors according to the Way, which they call a sect, believing everything that is in accordance with the law and written in the prophets.
 
@@ -30,7 +30,7 @@ We were dead in our trespasses and sins. Because of Christ, we are now fully ali
 
 >John 6:68-69 Simon Peter answered, “Lord, to whom will we go? You have the words of eternal life. We have come to believe and know that you are the Holy One of God.”
 
-### and also apprehends an excellency therein above all other writings and all things in the world
+### and also apprehendeth an excellency therein above all other writings and all things in the world
 
 >Psalm 27:7–10 LORD, hear my voice when I call; be gracious to me and answer me. My heart says this about you: “Seek his face.” LORD, I will seek your face. Do not hide your face from me; do not turn your servant away in anger. You have been my helper; do not leave me or abandon me, God of my salvation. Even if my father and mother abandon me, the LORD cares for me.
 
@@ -56,7 +56,7 @@ Just because someone can articulate the gospel, write lectures, preach sermons, 
 
 >James 2:19 You believe that God is one. Good! Even the demons believe—and they shudder.
 
-### as it bears forth the glory of God in his attributes, the excellency of Christ in his nature and offices, and the power and fullness of the Holy Spirit in his workings and operations: and so is enabled to cast his soul upon the truth consequently believed
+### as it bears forth the glory of God in his attributes, the excellency of Christ in his nature and offices, and the power and fullness of the Holy Spirit in his workings and operations: and so is enabled to cast his soul upon the truth thus believed
 
 >2 Timothy 1:12 and that is why I suffer these things. But I am not ashamed, because I know whom I have believed and am persuaded that he is able to guard what has been entrusted to me until that day.
 
@@ -74,7 +74,7 @@ But unlike our earthly parents, God never tires of you coming back to him. He is
 
 >Romans 5:8 But God proves his own love for us in that while we were still sinners, Christ died for us.
 
-### and also acts differently upon that which each particular passage thereof contains; yielding obedience to the commands
+### and also acteth differently upon that which each particular passage thereof containeth; yielding obedience to the commands
 
 >John 15:14 You are my friends if you do what I command you.
 
@@ -116,7 +116,7 @@ And here is the good news:
 
 >Romans 5:6 For while we were still helpless, at the right time, Christ died for the ungodly.
 
-### but the principle acts of saving faith have immediate relation to Christ, accepting, receiving, and resting upon him alone for justification, sanctification, and eternal life, by virtue of the covenant of grace.
+### but the principal acts of saving faith have immediate relation to Christ, accepting, receiving, and resting upon him alone for justification, sanctification, and eternal life, by virtue of the covenant of grace.
 
 >John 1:12 But to all who did receive him, he gave them the right to be children of God, to those who believe in his name,
 

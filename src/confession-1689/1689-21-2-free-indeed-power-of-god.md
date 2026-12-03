@@ -22,7 +22,7 @@
 
 >Romans 14:4 Who are you to judge another’s household servant? Before his own Lord he stands or falls. And he will stand, because the Lord is able to make him stand.
 
-### and has left it free from the doctrines and commandments of men which are in any thing contrary to his word, or not contained in it
+### and hath left it free from the doctrines and commandments of men which are in any thing contrary to his word, or not contained in it
 
 >Acts 4:19, 29 Peter and John answered them, “Whether it’s right in the sight of God for us to listen to you rather than to God, you decide . . .” . . . “And now, Lord, consider their threats, and grant that your servants may speak your word with all boldness . . .”
 

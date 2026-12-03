@@ -16,7 +16,7 @@
 
 ## A Thought
 
-### Those whom God effectually calls, he also freely justifies,
+### Those whom God effectually calleth, he also freely justifieth
 
 >Romans 3:24 they are justified freely by his grace through the redemption that is in Christ Jesus.
 
@@ -56,7 +56,7 @@ Do we know what that number is? As much as I love my Jehovah's Witnesses neighbo
 
 This glorious doctrine, that is, whom God effectually calls, he also freely justifies, is historically summed in the doctrine of Limited Atonement. That is, God has perfectly saved his people from their sins. How do we know he has already accomplished this? Because he sent his Son to live and die and resurrected for his people. And the fact that Jesus has done this is not a myth or a theory, but rather, an historical fact that happened over 2000 years ago.
 
-### not by infusing righteousness into them, but by pardoning their sins, and by accounting and accepting their persons as righteous;
+### not by infusing righteousness into them, but by pardoning their sins, and by accounting and accepting their persons as righteous
 
 >Romans 4:5–8 But to the one who does not work, but believes on him who justifies the ungodly, his faith is credited for righteousness. Likewise, David also speaks of the blessing of the person to whom God credits  righteousness apart from works: Blessed are those whose lawless acts are forgiven and whose sins are covered. Blessed is the person the Lord will never charge with sin.
 
@@ -108,7 +108,7 @@ In order for Christ to save his people from their sins, he must live for his peo
 
 >Hebrews 9:24-28 For Christ did not enter a sanctuary made with hands (only a model of the true one) but into heaven itself, so that he might now appear in the presence of God for us. He did not do this to offer himself many times, as the high priest enters the sanctuary yearly with the blood of another. Otherwise, he would have had to suffer many times since the foundation of the world. But now he has appeared one time, at the end of the ages, for the removal of sin by the sacrifice of himself. <bgy>And just as it is appointed for people to die once — and after this, judgment — so also Christ, having been offered once to bear the sins of many, will appear a second time, not to bear sin, but to bring salvation to those who are waiting for him.</bgy>
 
-### not for anything wrought in them, or done by them, but for Christ's sake alone;
+### not for anything wrought in them, or done by them, but for Christ's sake alone
 
 >1 Corinthians 1:30–31 It is from him that you are in Christ Jesus, who became wisdom from God for us—our righteousness, sanctification, and redemption —in order that, as it is written: Let the one who boasts, boast in the Lord.
 

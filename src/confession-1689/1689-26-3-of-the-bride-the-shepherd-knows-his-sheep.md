@@ -78,7 +78,7 @@ What would it look like if you did preach a message that was not dependent on yo
 
 Because to understand and believe the gospel is not a natural act on the part of the speaker nor the hearer but upon the supernatural act of the Holy Spirit.
 
-### nevertheless Christ always has had, and ever shall have a kingdom in this world, to the end thereof, of such as believe in him, and make profession of his name
+### nevertheless Christ always hath had, and ever shall have a kingdom in this world, to the end thereof, of such as believe in him, and make profession of his name
 
 >Matthew 16:18 And I also say to you that you are Peter, and on this rock I will build my church, and the gates of Hades will not overpower it.
 

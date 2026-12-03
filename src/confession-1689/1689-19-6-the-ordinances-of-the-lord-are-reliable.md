@@ -18,7 +18,7 @@
 
 ## A Thought
 
-### Although true believers are not under the law as a covenant of works, to be thereby justified or condemned
+### Although true believers be not under the law as a covenant of works, to be thereby justified or condemned
 
 >Romans 6:14 For sin will not rule over you, because you are not under the law but under grace.
 
@@ -73,7 +73,7 @@ It is very popular teaching in churches that what Paul was saying here in Romans
 
 Full stop. Did you catch that? Show me a unbeliever who delights in the law of God. No unbeliever ever rightly delighted in the law of God. Verse 22 alone tells us the struggle of Paul and every believer with ongoing sin in their own life. This makes complete sense if you have been a believer for longer than a day. We know the struggle. We know the anguish. We repent and we fall again. We get up and we keep pressing forward. But there are some days that we feel like we have taken a million steps back.
 
-### together with a clearer sight of the need they have of Christ and the perfection of his obedience; it is likewise of use to the regenerate to restrain their corruptions, in that it forbids sin; and the threatenings of it serve to show what even their sins deserve, and what afflictions in this life they may expect for them, although freed from the curse and unallayed rigour thereof. The promises of it likewise show them God's approbation of obedience, and what blessings they may expect upon the performance thereof, though not as due to them by the law as a covenant of works; so as man's doing good and refraining from evil, because the law encourages to the one and deters from the other, is no evidence of his being under the law and not under grace.
+### together with a clearer sight of the need they have of Christ and the perfection of his obedience; it is likewise of use to the regenerate to restrain their corruptions, in that it forbids sin; and the threatenings of it serve to shew what even their sins deserve, and what afflictions in this life they may expect for them, although freed from the curse and unallayed rigour thereof. The promises of it likewise shew them God's approbation of obedience, and what blessings they may expect upon the performance thereof, though not as due to them by the law as a covenant of works; so as man's doing good and refraining from evil, because the law encourageth to the one and deterreth from the other, is no evidence of his being under the law and not under grace.
 
 But what how does God see his people in their walk with him? Every sin, every remorse, every repentance, every grief over sin, every setback. How does God see his people? How does God see you?
 

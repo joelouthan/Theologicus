@@ -24,7 +24,7 @@ God is the first cause of all things. What does that mean? From his most wise an
 
 We have seen this His bringing about all of Creation. But what happens when sin breaks the world? Is the God still the first cause? Yes. Does everything he wants to happen, happen? Yes. Does everything he wants to happen, happen without fail? Yes. Does it happen without being altered or changed in anyway or failing in anyway? Yes.
 
-### so that there is not anything befalls any by chance or without his providence
+### so that there is not anything befalls any by chance, or without his providence
 
 >Proverbs 16:33 The lot is cast into the lap, but its every decision is from the LORD.
 

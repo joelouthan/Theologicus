@@ -28,13 +28,13 @@ God's election of his people unto salvation is the glorification of his people e
 
 His predestined is called is justified is glorified.
 
-### and Christ did in the fullness of time die for their sins, and rise again for their justification;
+### and Christ did in the fullness of time die for their sins, and rise again for their justification
 
 >Romans 4:25 He was delivered up for our trespasses and raised for our justification.
 
 And that salvation of his people was on Good Friday--the day in history when Jesus of Nazareth was hung upon that tree.
 
-### nevertheless, they are not justified personally, until the Holy Spirit in time does actually apply Christ to them.
+### nevertheless, they are not justified personally, until the Holy Spirit doth in time due actually apply Christ unto them.
 
 >Colossians 1:21 Once you were alienated and hostile in your minds as expressed in your evil actions.
 
