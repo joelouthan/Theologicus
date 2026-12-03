@@ -32,6 +32,6 @@ There is no way I could have chosen a tougher yet sweeter journey of faith. That
 
 This devotional commentary is still one small part of my worship of the Christ who loved me and gave himself up for me (Galatians 2:20).
 
-Why did I write this? Ulti I wrote this for you and me so that your joy and my joy may be completed in Christ (1 John 1:4).
+To answer the question, why write this? I wrote this for you and me so that your joy and my joy may be completed in Christ (1 John 1:4).
 
 [^1]: From the Foreword: "**and finding no defect in this regard in that fixed on by the Assembly, and, after them by those of the congregational way, we did readily conclude it best to retain the same order in our present Confession**". In conclusion, as my Mimmaw loved to say, "if it ain't broke, don't fix it."
