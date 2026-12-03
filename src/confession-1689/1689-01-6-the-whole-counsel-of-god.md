@@ -81,9 +81,9 @@ That said, we don't have to flush reason and logic down the toilet when we read 
 
 Consider this:
 
->John 10:28–29  I give them eternal life, and they will never perish. No one will snatch them out of my hand. My Father, who has given them to me, is greater than all. No one is able to snatch them out of the Father’s hand.
+>John 10:28–29  I give them eternal life, and they will never perish. No one will snatch them out of my hand. My Father, who has given them to me, is greater than all. No one is able to snatch them out of the Father’s hand,
 
-
+TODO 1.6 explain
 
 The whole counsel of God, expressed plainly in Scripture or deducible from Scripture by good and necessary consequence, is sufficient, basic, and complete for our salvation, faith, and life.
 
