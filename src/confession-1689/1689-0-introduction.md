@@ -4,7 +4,7 @@
 
 ## An Introduction
 
-Although my roots are deeply planted in church life, I approach the historical confessions of faith as a newcomer. So why dive into an exposition on the 1689? That has been quite a journey.
+I have the real blessing of being saved by God in a 
 
 My upbringing was charismatic: I attended a mega-Assemblies of God church in Fort Worth, TX, with my grandma, and listened to Word of Faith preachers on TV. However, I did not get saved until I was 32, when God opened my eyes to my sin and gave me the gift of repentance.
 
