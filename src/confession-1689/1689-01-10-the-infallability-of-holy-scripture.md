@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1.10 The Infallibility of Holy Scripture
+# 1.10 The Supreme Judge: Holy Scripture
 
 ## Table of Contents
 

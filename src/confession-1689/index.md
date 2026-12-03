@@ -134,7 +134,7 @@ All things in Scripture are not alike plain in themselves, nor alike clear unto 
 
 >Psalm 119:130  The revelation of your words brings light and gives understanding to the inexperienced.
 
-### [1.8 The Inspiration of God on Holy Scripture](1689-01-8-the-inspiration-of-God-on-scripture.md)
+### [1.8 The Preservation and Translation of Holy Scripture](1689-01-8-the-inspiration-of-God-on-scripture.md)
 
 The Old Testament in Hebrew (which was the native language of the people of God of old), and the New Testament in Greek (which at the time of the writing of it was most generally known to the nations), being immediately inspired by God, and by his singular care and providence kept pure in all ages, are therefore authentic; so as in all controversies of religion, the church is finally to appeal to them. But because these original tongues are not known to all the people of God, who have a right unto, and interest in the Scriptures, and are commanded in the fear of God to read and search them, therefore they are to be translated into the vulgar language of every nation unto which they come, that the Word of God dwelling plentifully in all, they may worship him in an acceptable manner, and through patience and comfort of the Scriptures may have hope.
 
@@ -158,7 +158,7 @@ The infallible rule of interpretation of Scripture is the Scripture itself; and 
 
 >Acts 15:15–16 And the words of the prophets agree with this, as it is written: After these things I will return and rebuild David’s fallen tent. I will rebuild its ruins and set it up again,
 
-### [1.10 The Infallibility of Holy Scripture](1689-01-10-the-infallability-of-holy-scripture.md)
+### [1.10 The Supreme Judge: Holy Scripture](1689-01-10-the-infallability-of-holy-scripture.md)
 
 The supreme judge, by which all controversies of religion are to be determined, and all decrees of councils, opinions of ancient writers, doctrines of men, and private spirits, are to be examined, and in whose sentence we are to rest, can be no other but the Holy Scripture delivered by the Spirit, into which Scripture so delivered, our faith is finally resolved.
 
