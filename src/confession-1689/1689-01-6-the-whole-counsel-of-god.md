@@ -79,7 +79,7 @@ This is called reason and logic. Plain and simple. It might be a frightful thing
 
 The Scriptures are clear: understanding God and things from God will require God to dwell in you and reveal these things to you.
 
-That said, we don't have a flush reason and logic down the toilet when approaching Scripture. In R. C. Sproul's *Truths We Confess*,[^sproul-truths-commandment] he uses the example of the 5th commandment: "Honor your father and mother." If that is a command from God, we can deduce that if we were to dishonor our parents, there would be consequences to that action. Going opposite of God's commands is called a sin, and the wages of sin are death (Romans 6:23).
+That said, we don't have to flush reason and logic down the toilet when approaching Scripture. In R. C. Sproul's *Truths We Confess*,[^sproul-truths-commandment] he uses the 5th commandment as an example: "Honor your father and mother." If that is a command from God, we can deduce that dishonoring our parents would have consequences. Going against God's commands is called a sin, and the wages of sin are death (Romans 6:23).
 
 And if God saves you, it is a done deal forever:
 
