@@ -44,7 +44,7 @@
     - [1.7 The Clarity of Holy Scripture for Salvation](confession-1689/1689-01-7-the-clarity-of-scripture-for-salvation.md)
     - [1.8 The Preservation and Translation of Holy Scripture](confession-1689/1689-01-8-the-inspiration-of-God-on-scripture.md)
     - [1.9 The Interpretation of Holy Scripture](confession-1689/1689-01-9-the-interpretation-of-holy-scripture.md)
-    - [1.10 The Supreme Judge: Holy Scripture](confession-1689/1689-01-10-the-infallability-of-holy-scripture.md)
+    - [1.10 The Supreme Judge: Holy Scripture](confession-1689/1689-01-10-the-supreme-judge.md)
   - [2 Of God and the Holy Trinity](confession-1689/1689-02-0-index.md)
     - [2.1 The Attributes of God](confession-1689/1689-02-1-the-attributes-of-God.md)
     - [2.2 The Sufficiency of God](confession-1689/1689-02-2-the-sufficiency-of-God.md)

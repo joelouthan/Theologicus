@@ -473,8 +473,8 @@ Every passage of Scripture cited in this book, in canonical order, with the page
 - **Joshua 7** — [IX. Finished Work of Christ](doctrine-christ-saves/09-finished-work-of-christ.md)
 - **Joshua 7:19** — [XV. Spirit Gives Us Life Forever](doctrine-christ-saves/15-spirit-gives-us-life-forever.md)
 - **Joshua 9:15** — [1680 An Orthodox Catechism: Being the Sum of Christian Religion, Contained in the Law and Gospel](catechism-1680/index.md)
-- **Joshua 10** — [1.10 The Supreme Judge: Holy Scripture](confession-1689/1689-01-10-the-infallability-of-holy-scripture.md)
-- **Joshua 10:13** — [1.10 The Supreme Judge: Holy Scripture](confession-1689/1689-01-10-the-infallability-of-holy-scripture.md)
+- **Joshua 10** — [1.10 The Supreme Judge: Holy Scripture](confession-1689/1689-01-10-the-supreme-judge.md)
+- **Joshua 10:13** — [1.10 The Supreme Judge: Holy Scripture](confession-1689/1689-01-10-the-supreme-judge.md)
 - **Joshua 22:22** — [VI. The Power of God](doctrine-christ-saves/06-the-power-of-god.md)
 - **Joshua 24:15** — [9.2 The Power of the Will](confession-1689/1689-09-2-the-power-of-the-will.md) · [Genesis 13 The Gospel Life](genesis/genesis13.md) · [1 Timothy 6:1-2 Christ Our Lord](pastorals/1-timothy6-1-2.md)
 
@@ -728,7 +728,7 @@ Every passage of Scripture cited in this book, in canonical order, with the page
 - **Job 40:11–14** — [Luke 20-21 Christ Has All Authority](luke/luke20-21.md)
 - **Job 41:25** — [VI. The Power of God](doctrine-christ-saves/06-the-power-of-god.md)
 - **Job 42:1–6** — [15.1 God Gives More: Repentance](confession-1689/1689-15-1-God-gives-more-repentance.md)
-- **Job 42:2** — [1.10 The Supreme Judge: Holy Scripture](confession-1689/1689-01-10-the-infallability-of-holy-scripture.md)
+- **Job 42:2** — [1.10 The Supreme Judge: Holy Scripture](confession-1689/1689-01-10-the-supreme-judge.md)
 
 ## Psalms
 
@@ -4095,7 +4095,7 @@ Every passage of Scripture cited in this book, in canonical order, with the page
 - **1 Corinthians 3:9** — [16.6 God Gives Abundantly: Righteousness](confession-1689/1689-16-6-abundance-righteousness.md)
 - **1 Corinthians 3:16** — [Genesis 12:7-20 The Gospel Preservation](genesis/genesis12-7-20.md)
 - **1 Corinthians 3:18–23** — [Genesis 1:20-25 Our Forever Creator](genesis/genesis01-20-25.md) · [Genesis 13 The Gospel Life](genesis/genesis13.md) · [Mark 1:29-34 Jesus Heals](mark/mark01-29-34.md)
-- **1 Corinthians 3:21–23** — [Second London Baptist Confession of Faith](confession-1689/index.md) · [1.10 The Supreme Judge: Holy Scripture](confession-1689/1689-01-10-the-infallability-of-holy-scripture.md) · [Chapter 27 Of the Communion of Saints](confession-1689/1689-27-0-index.md) · [27.1 Communion of the Saints: Co-Heirs](confession-1689/1689-27-1-communion-of-the-saints-co-heirs.md) · [Mark 12:41-44 What Does Christ Want? Our Everything](mark/mark12-41-44.md)
+- **1 Corinthians 3:21–23** — [Second London Baptist Confession of Faith](confession-1689/index.md) · [1.10 The Supreme Judge: Holy Scripture](confession-1689/1689-01-10-the-supreme-judge.md) · [Chapter 27 Of the Communion of Saints](confession-1689/1689-27-0-index.md) · [27.1 Communion of the Saints: Co-Heirs](confession-1689/1689-27-1-communion-of-the-saints-co-heirs.md) · [Mark 12:41-44 What Does Christ Want? Our Everything](mark/mark12-41-44.md)
 - **1 Corinthians 3:23** — [1680 An Orthodox Catechism: Being the Sum of Christian Religion, Contained in the Law and Gospel](catechism-1680/index.md)
 - **1 Corinthians 4:1** — [Second London Baptist Confession of Faith](confession-1689/index.md) · [Chapter 28 Of Baptism and the Lord's Supper](confession-1689/1689-28-0-index.md) · [28.2 The Sacraments: Commission by Christ](confession-1689/1689-28-2-the-sacraments-commission-by-christ.md)
 - **1 Corinthians 4:10** — [Second London Baptist Confession of Faith](confession-1689/index.md) · [Chapter 8 Of Christ the Mediator](confession-1689/1689-08-0-index.md) · [8.6 The Eternalness of the Messiah](confession-1689/1689-08-6-the-eternalness-of-the-messiah.md)
@@ -4325,7 +4325,7 @@ Every passage of Scripture cited in this book, in canonical order, with the page
 - **Galatians 1:3–5** — [XV. Spirit Gives Us Life Forever](doctrine-christ-saves/15-spirit-gives-us-life-forever.md)
 - **Galatians 1:4** — [Second London Baptist Confession of Faith](confession-1689/index.md) · [Chapter 21 Of Christian Liberty and Liberty of Conscience](confession-1689/1689-21-0-index.md) · [21.1 Free Indeed: Sons of God](confession-1689/1689-21-1-free-indeed-sons-of-god.md)
 - **Galatians 1:6–9** — [Romans 6:1-14 God Kills Our Sin](romans/romans06-01-14.md) · [Titus 1:10-16 Minister Like This: Fear God](pastorals/titus1-10-16.md)
-- **Galatians 1:6–10** — [1.3 The Apocrypha of Holy Scripture](confession-1689/1689-01-3-the-apocrypha-of-holy-scripture.md) · [1.10 The Supreme Judge: Holy Scripture](confession-1689/1689-01-10-the-infallability-of-holy-scripture.md)
+- **Galatians 1:6–10** — [1.3 The Apocrypha of Holy Scripture](confession-1689/1689-01-3-the-apocrypha-of-holy-scripture.md) · [1.10 The Supreme Judge: Holy Scripture](confession-1689/1689-01-10-the-supreme-judge.md)
 - **Galatians 1:8–9** — [Second London Baptist Confession of Faith](confession-1689/index.md) · [Chapter 1 Of the Holy Scriptures](confession-1689/1689-01-0-index.md) · [20.2 Of The Gospel: Revealed in the Word of God Alone](confession-1689/1689-20-2-of-the-gospel-revealed-in-the-word-of-God.md)
 - **Galatians 1:15–16** — [VI. The Power of God](doctrine-christ-saves/06-the-power-of-god.md)
 - **Galatians 2:2** — [26.15 Of The Bride: Peace of God](confession-1689/1689-26-15-of-the-bride-peace-of-god.md)

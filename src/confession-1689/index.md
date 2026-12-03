@@ -158,7 +158,7 @@ The infallible rule of interpretation of Scripture is the Scripture itself; and 
 
 >Acts 15:15–16 And the words of the prophets agree with this, as it is written: After these things I will return and rebuild David’s fallen tent. I will rebuild its ruins and set it up again,
 
-### [1.10 The Supreme Judge: Holy Scripture](1689-01-10-the-infallability-of-holy-scripture.md)
+### [1.10 The Supreme Judge: Holy Scripture](1689-01-10-the-supreme-judge.md)
 
 The supreme judge, by which all controversies of religion are to be determined, and all decrees of councils, opinions of ancient writers, doctrines of men, and private spirits, are to be examined, and in whose sentence we are to rest, can be no other but the Holy Scripture delivered by the Spirit, into which Scripture so delivered, our faith is finally resolved.
 
