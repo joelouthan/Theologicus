@@ -93,7 +93,7 @@ But it also says:
 
 We assume that we are mature and that can we demystified the mysteries of God. I am not saying don't study. Do study. But do so with your brothers and sisters. Dig deep into the salvation of God and his great grace and mercy and love for us.
 
-### yet those things which are necessary to be known, believed, and observed, for salvation are so clearly propounded and opened in some place of Scripture or other, that not only the learned, but the unlearned
+### yet those things which are necessary to be known, believed and observed for salvation, are so clearly propounded and opened in some place of Scripture or other, that not only the learned, but the unlearned
 
 Learned, unlearned. Some schooling, no schooling. Can read, can't read. 99% of the people in the Bible could not read nor write. But they could receive the word of God. They could sit under the preaching of the word by the priest or the preacher. They could have someone translate if they were deaf.
 
@@ -101,7 +101,7 @@ And what God has made crystal, undeniably, basic, rudimentary, elementary, abund
 
 How are we saved by God? The Scriptures are quite clear: we need Jesus.
 
-### in a due use of the ordinary means, may attain unto a sufficient understanding of them.
+### in a due use of ordinary means, may attain to a sufficient understanding of them
 
 Go back and read Luke 23 again:
 
