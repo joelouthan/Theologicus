@@ -287,7 +287,7 @@ In his holiness and loveliness, he saved me.
 
 Therefore, I will forever praise his holy name. Amen.
 
-[^chatgpt-opentheism]: "Could you explain to me Open Theism, please?" prompt, ChatGPT, OpenAI, January 9, 2023, <https://chat.openai.com/chat>.
+[^chatgpt-opentheism]: ChatGPT, response to "Could you explain to me Open Theism, please?," OpenAI, January 9, 2023, <https://chat.openai.com/chat>.
 
 [^matt5-9]: The quintessential difference between peacekeeping and peacemaking. See Matthew 5:9. But I digress. 
 

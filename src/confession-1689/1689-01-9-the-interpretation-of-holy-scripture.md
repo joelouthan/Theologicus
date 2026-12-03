@@ -104,4 +104,4 @@ Sola Scriptura, like the other four Doctrines of Grace, reveals that we are as u
 
 Praise be to God.
 
-[^mw-biblicism]: *Merriam-Webster.com Dictionary*, s.v. "biblicism," <https://www.merriam-webster.com/dictionary/biblicism>.
+[^mw-biblicism]: *Merriam-Webster.com Dictionary*, s.v. "biblicism," accessed December 3, 2026, <https://www.merriam-webster.com/dictionary/biblicism>.

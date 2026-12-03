@@ -132,4 +132,4 @@ What can we do? Pray and ask God to mature us and conform us to the image of His
 
 [^calvin-scriptures]: John Calvin, *Institutes of the Christian Religion, 1541 Edition*, trans. Robert White (Carlisle, PA: Banner of Truth Trust, 2014), 199.
 
-[^spurgeon-psalms46]: Charles H. Spurgeon, *The Treasury of David* (1871), on Psalm 46:5, <https://www.christianity.com/bible/commentary.php?com=spur&b=19&c=46>.
+[^spurgeon-psalms46]: Charles H. Spurgeon, *The Treasury of David* (1871), on Psalm 46:5, Christianity.com, accessed December 3, 2026, <https://www.christianity.com/bible/commentary.php?com=spur&b=19&c=46>.

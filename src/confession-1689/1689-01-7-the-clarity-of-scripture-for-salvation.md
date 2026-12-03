@@ -133,4 +133,4 @@ The criminal had nowhere else to go. No baptism. No conference. No church servic
 
 Saved by faith and faith alone in Christ who is the author and finisher of our faith.
 
-[^christianbook-levels]: "Bible Translation Reading Levels," Christianbook, <https://www.christianbook.com/page/bibles/about-bibles/bible-translation-reading-levels>.
+[^christianbook-levels]: "Bible Translation Reading Levels," Christianbook, accessed December 3, 2026, <https://www.christianbook.com/page/bibles/about-bibles/bible-translation-reading-levels>.

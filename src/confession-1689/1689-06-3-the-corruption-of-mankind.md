@@ -112,6 +112,6 @@ There are not multiple ways out this life. There is no two gospels. There is not
 
 There is just one good news and that is God saves sinners through Jesus Christ our Lord and Savior. Believe on him and trust in him and you will be saved.
 
-[^ligboice]: James M. Boice, *Romans: An Exposition of Chapter 5:12–21* (Wheaton, IL: Crossway Books, 1991), quoted in "Our First Federal Head," Ligonier Ministries, <https://www.ligonier.org/learn/devotionals/our-first-federal-head>.
+[^ligboice]: James M. Boice, *Romans: An Exposition of Chapter 5:12–21* (Wheaton, IL: Crossway Books, 1991), quoted in "Our First Federal Head," Ligonier Ministries, April 16, 2002, <https://www.ligonier.org/learn/devotionals/our-first-federal-head>.
 
-[^ligboice2]: Ibid.
+[^ligboice2]: Boice, *Romans*, quoted in "Our First Federal Head."
