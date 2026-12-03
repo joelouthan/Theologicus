@@ -100,7 +100,7 @@ To adhere to sola Scripture is grand and lofty idea. Because it requires us to k
 
 But let me encourage each one of us: for us to understand the Scriptures--a document that was supernatural composed from the very breath of God--will be an supernatural act of the Triune God. Not your IQ. Not your EQ. Not your Christian school nor your home school. Not your Bible college nor seminary degrees. Not all the books that you could possibly read would grant you understanding of what the Lord is saying unless the Holy Spirit reveals it to you first. 
 
-Sola Scriptura, like the other four Doctrines of Grace, reveals that we are as utterly dependent on God for God. Fortunately, if we ask for wisdom, God gives. We ask for salvation, God gives. We ask for Christ, God gives. We turn to God, run to God, ask God for God, we will get God. All the time with no delay.
+Sola Scriptura, like the other four Doctrines of Grace, reveals that we are as utterly dependent on God for God. Fortunately, if we ask for wisdom, God gives. We ask for salvation, God gives. We ask for Christ, God gives. We ask for the gift of repentance; he gives speedily. All the time with no delay.
 
 Praise be to God.
 
