@@ -75,7 +75,7 @@ Our blessed salvation, faith and life? According to Scripture alone.
 
 ### unto which nothing at any time is to be added, whether by new revelations of the Spirit, or traditions of men
 
-This is called reason and logic. Plain and simple. It might be a frightful thing because some Christians read this as reading the Bible with nothing but reason and logic. That is modern thought--where we can approach a supernatural text with modern reasoning and make sense out of it. That is not going to work out well for you at all. 
+This is called reason and logic. Plain and simple. It might be a frightful thing because some Christians read this as reading the Bible with nothing but reason and logic. That is modern thought that is built on hubris: we cannot simply approach something supernatural, like the Bible, with a logic and reason *alone*
 
 The Scriptures are clear: understanding God and things from God will require God to dwell in you and reveal these things to you.
 
