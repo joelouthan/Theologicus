@@ -51,6 +51,8 @@
 
 ### The whole counsel of God concerning all things necessary for His own glory, man's salvation, faith and life, is either expressly set down or necessarily contained in the Holy Scripture
 
+TODO Possible rewrite on 1.6
+
 There is, in fact, some mysteries and some hard to understand things in the Bible. For:
 
 >Proverbs 25:2 It is the glory of God to conceal a matter and the glory of kings to investigate a matter.
