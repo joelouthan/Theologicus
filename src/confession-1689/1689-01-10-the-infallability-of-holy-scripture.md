@@ -19,8 +19,6 @@
 I think Spurgeon said it best:
 
 >The Word of God is the anvil upon which the opinions of men are smashed. None are more unjust in their judgments of others than those who have a high opinion of themselves.
->
->Spurgeon.
 
 In the Reformed doctrine of *sola Scriptura*, one key teaching remains primary: that the Scripture remains infallible in all matters. Faith and practice to be sure. What about the areas of science, philosophy, and history and the like?
 
