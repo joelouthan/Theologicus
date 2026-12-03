@@ -71,7 +71,7 @@ God's glory is according to Scripture alone.
 
 Our blessed salvation, faith and life? According to Scripture alone.
 
-### or by good and necessary consequence may be deduced from Scripture
+
 
 This is call reason and logic. Plain and simple. It might be a frightful thing because some Christians read this as to read the Bible with nothing but reason and logic. That is modern thought--where we can approach a supernatural text with modern reasoning and make sense out of it. That is not going to work out well for you at all. 
 
@@ -106,8 +106,6 @@ And if God saves you, it is a done deal forever:
 >John 10:28–29  I give them eternal life, and they will never perish. No one will snatch them out of my hand. My Father, who has given them to me, is greater than all. No one is able to snatch them out of the Father’s hand.
 
 The whole counsel of God, expressed plainly in Scriptures or by good and necessary consequence may be deduced from Scripture is sufficient and basic and complete for our salvation, faith, and life.
-
-### unto which nothing at any time is to be added, whether by new revelations of the Spirit, or traditions of men
 
 I wanted to add some clarification to Sproul's example of using Charismatics. *Some* Charismatics believe that they can receive a new revelation by the Holy Spirit and it does not have to be tested or tried by the Bible. Most Charismatics could pass the orthodoxy pop quiz by asking them this question, "Do you believe you could receive revelation by the Holy Spirit that would add to the Scriptures?" and they would say, "Of course not." I would add on, "Because are not Mormons or Jehovah Witnesses."
 
