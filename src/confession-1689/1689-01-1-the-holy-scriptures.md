@@ -21,7 +21,10 @@
 
 Let's walk through the points:
 
-### The Holy Scripture is the only sufficient, certain, and infallible rule of all saving knowledge, faith, and obedience, although the light of nature, and the works of creation and providence do so far manifest the goodness, wisdom, and power of God, as to leave men inexcusable
+### The Holy Scripture is the only sufficient, certain, and infallible rule of all saving knowledge, faith, and obedience
+
+TODO write about this main point - MAKE THE MAIN THING THE MAIN THING
+### although the light of nature, and the works of creation and providence do so far manifest the goodness, wisdom, and power of God, as to leave men inexcusable
 
 >Romans 2:14–15 So, when Gentiles, who do not by nature have the law, do what the law demands, they are a law to themselves even though they do not have the law. They show that the work of the law is written on their hearts. Their consciences confirm this. Their competing thoughts either accuse or even excuse them
 
