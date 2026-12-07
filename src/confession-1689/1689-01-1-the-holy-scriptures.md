@@ -190,7 +190,9 @@ Here is the thing: I have accepted a lot of Charismatic doctrine as belief. Gran
 
 It was not until several years ago, I started to take my common beliefs about Charismatic doctrine and press that up against the Bible because we are instructed to do. Most known spiritual gifts I could teach from the Bible. All spiritual gifts are not of us but of the Spirit. Gifts of healing and miracles are not of us but of God alone. [^strawman] So that is easily taught from the Bible.
 
-There is one gift that irked me: prophecy. In most Charismatic circles is taught as either an word of encouragement all the way into soothsaying and fortune telling. But what does the word of God say about prophecy?
+TODO Rewrite this below
+
+There is one gift that irked me: prophecy. In most Charismatic circles, it is taught as either a word of encouragement or all the way into soothsaying and fortune-telling. But what does the word of God say about prophecy?
 
 >1 Corinthians 14:3 But the person who prophesies speaks to people for their strengthening, encouragement, and consolation.
 
