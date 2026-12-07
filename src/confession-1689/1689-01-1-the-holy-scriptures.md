@@ -48,7 +48,7 @@ But God did not hide himself. Not even close. I would even give Mr. Dawkins a fa
 
 Christ came in as a nobody, this is true. Yet, it pleased the Father by the power of the Spirit to reveal God in the flesh--his only begotten Son, Jesus Christ, Son of God who is God:
 
->John 1:14–18 The Word became flesh and dwelt among us. We observed his glory, the glory as the one and only Son from the Father, full of grace and truth. (John testified concerning him and exclaimed, “This was the one of whom I said, ‘The one coming after me ranks ahead of me, because he existed before me.’ ”)
+>John 1:14–15 The Word became flesh and dwelt among us. We observed his glory, the glory as the one and only Son from the Father, full of grace and truth. 
 
 Yet, the entire basis of the Jewish faith prophesied that this was to be start. Starting with Genesis and ending with Malachi. Over 200 prophecies about the upcoming Messiah:
 
