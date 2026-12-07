@@ -49,6 +49,8 @@ Christ came in as a nobody, this is true. Yet, it pleased the Father by the powe
 
 Yet, the entire basis of the Jewish faith prophesied that this was to be start. Starting with Genesis and ending with Malachi. Over 200 prophecies about the upcoming Messiah:
 
+TODO Cite "Over 200 prophecies about the upcoming Messiah"
+
 >Indeed, we have all received grace upon grace from his fullness, for the law was given through Moses; grace and truth came through Jesus Christ.
 
 Christ, born of a virgin, into a know-nothing family, in a know-nothing back-country town of Bethlehem.
