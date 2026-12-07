@@ -50,7 +50,7 @@ Christ came in as a nobody, this is true. Yet, it pleased the Father by the powe
 
 >John 1:14–15 The Word became flesh and dwelt among us. We observed his glory, the glory as the one and only Son from the Father, full of grace and truth. 
 
-Yet, the entire basis of the Jewish faith prophesied that this was to be start. Starting with Genesis and ending with Malachi. Over 200 prophecies about the upcoming Messiah:
+Starting with Genesis and ending with Malachi, over 200 prophecies about the upcoming Messiah:
 
 TODO Cite "Over 200 prophecies about the upcoming Messiah"
 
