@@ -44,9 +44,9 @@ Which is a bit peculiar, to say the least. But that bit of end-of-life banter wi
 
 >And why did you take such great pains to conceal yourself and to hide away from us?[^dawkins-red-chair]
 
-But God did not hide himself. Not even close. I would even give Mr. Dawkins a fair shake if Christ came in as a nobody and left as a nobody and then all of sudden myth after myths started coming up about some son of a carpenter in the Palestinian Middle East some 2000 years ago.
-
 TODO Rewrite from the perspective of general revelation not special revelation
+
+But God did not hide himself. Not even close. I would even give Mr. Dawkins a fair shake if Christ came in as a nobody and left as a nobody and then all of sudden myth after myths started coming up about some son of a carpenter in the Palestinian Middle East some 2000 years ago.
 
 Christ came in as a nobody, this is true. Yet, it pleased the Father by the power of the Spirit to reveal God in the flesh--his only begotten Son, Jesus Christ, Son of God who is God:
 
@@ -139,6 +139,8 @@ In between the times that God spoke to Jeremiah, what did Jeremiah do? He went a
 God in his own time, according to his own will, for his own glory reveal his will to his people through whomever and whatever he might be pleased.
 
 ### and afterward for the better preserving and propagating of the truth, and for the more sure establishment and comfort of the church against the corruption of the flesh, and the malice of Satan, and of the world, to commit the same wholly unto writing
+
+TODO must discuss "to commit the same wholly until"
 
 >Proverbs 22:19–21 I have instructed you today—even you— so that your confidence may be in the LORD. Haven’t I written for you thirty sayings about counsel and knowledge, in order to teach you true and reliable words, so that you may give a dependable report to those who sent you?
 
