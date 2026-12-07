@@ -229,7 +229,11 @@ Preaching of the word of God and the preaching of the gospel done right is this!
 
 Preaching of the word of God and the preaching of the gospel done right is this! Preach the word of God and proclaim the gospel rightly and your people can easily test your preaching against the word. In other words, you are not out here giving sport analogies, life coaching tips, business wisdom, some kind of TED talk or how to live your best life. No! We are to preach Christ crucified! (1 Corinthians 1:23)
 
-And surely, I am not the only one who discovered this. I stand on the shoulders of the giants before me. Because, this is how the Church defined prophecy since the Apostles. For them prophecy in the NT church was always preaching. It does not make sense otherwise.
+And surely, I am not the only one who discovered this. I stand on the shoulders of the giants before me. 
+
+TODO CITE "Because this is how the Church has defined prophecy since the Apostles."
+
+For them, prophecy in the NT church was always preaching. It does not make sense otherwise.
 
 And just how important is preaching? For we know that:
 
