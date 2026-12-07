@@ -19,8 +19,6 @@
 
 ## A Thought
 
-Let's walk through the points:
-
 ### The Holy Scripture is the only sufficient, certain, and infallible rule of all saving knowledge, faith, and obedience
 
 TODO write about this main point - MAKE THE MAIN THING THE MAIN THING
@@ -36,7 +34,7 @@ TODO write about this main point - MAKE THE MAIN THING THE MAIN THING
 
 >Romans 2:1 Therefore, every one of you who judges is without excuse. For when you judge another, you condemn yourself, since you, the judge, do the same things.
 
-In a CNN Red Chair Interview, Richard Dawkins was asked what he would say if he met God after his death:
+In an CNN Interview, Richard Dawkins was asked what he would say if he met God after his death:
 
 >What's going to happen when I die, if I met god in the unlikely event after I died, I think the first thing I would say is well, which one are you? Are you Zeus? Are you Thor? Are you Baal? Are you Mithras? Are you Yahweh? Which god are you?
 
@@ -140,7 +138,7 @@ God in his own time, according to his own will, for his own glory reveal his wil
 
 ### and afterward for the better preserving and propagating of the truth, and for the more sure establishment and comfort of the church against the corruption of the flesh, and the malice of Satan, and of the world, to commit the same wholly unto writing
 
-TODO must discuss "to commit the same wholly until"
+TODO must discuss "to commit the same wholly unto writing"
 
 >Proverbs 22:19–21 I have instructed you today—even you— so that your confidence may be in the LORD. Haven’t I written for you thirty sayings about counsel and knowledge, in order to teach you true and reliable words, so that you may give a dependable report to those who sent you?
 
