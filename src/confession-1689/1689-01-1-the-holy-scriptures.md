@@ -21,6 +21,13 @@
 
 ### The Holy Scripture is the only sufficient, certain, and infallible rule of all saving knowledge, faith, and obedience
 
+>2 Timothy 3:15–17 and you know that from infancy you have known the sacred Scriptures, which are able to give you wisdom for salvation through faith in Christ Jesus. All Scripture is inspired by God and is profitable for teaching, for rebuking, for correcting, for training in righteousness, so that the man of God may be complete, equipped for every good work.
+
+>Isaiah 8:20 Go to God’s instruction and testimony! If they do not speak according to this word, there will be no dawn for them.
+
+>Luke 16:29, 31 “But Abraham said, ‘They have Moses and the prophets; they should listen to them.’ … “But he told him, ‘If they don’t listen to Moses and the prophets, they will not be persuaded if someone rises from the dead.’”
+
+>Ephesians 2:20 built on the foundation of the apostles and prophets, with Christ Jesus himself as the cornerstone.
 
 
 TODO write about this main point - MAKE THE MAIN THING THE MAIN THING
