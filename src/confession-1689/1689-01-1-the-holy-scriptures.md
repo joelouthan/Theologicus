@@ -21,6 +21,8 @@
 
 ### The Holy Scripture is the only sufficient, certain, and infallible rule of all saving knowledge, faith, and obedience
 
+
+
 TODO write about this main point - MAKE THE MAIN THING THE MAIN THING
 ### although the light of nature, and the works of creation and providence do so far manifest the goodness, wisdom, and power of God, as to leave men inexcusable
 
