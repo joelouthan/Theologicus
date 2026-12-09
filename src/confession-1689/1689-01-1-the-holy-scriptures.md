@@ -29,7 +29,6 @@
 
 >Ephesians 2:20 built on the foundation of the apostles and prophets, with Christ Jesus himself as the cornerstone.
 
-
 TODO write about this main point - MAKE THE MAIN THING THE MAIN THING
 ### although the light of nature, and the works of creation and providence do so far manifest the goodness, wisdom, and power of God, as to leave men inexcusable
 
