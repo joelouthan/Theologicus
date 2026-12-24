@@ -1,6 +1,6 @@
 # Summary
 
-[Introduction](index.md)
+[Introduction](Theologicus/index.md)
 
 # Creeds
 
@@ -33,7 +33,7 @@
 
 - [Belgic Confession]()
 - [Thirty-Nine Articles]()
-- [Irish Articles of Faith]()
+- [Irish Articles of Faith](confession-1615/index.md)
 - [First London Baptist Confession of Faith]()
 - [Westminster Confession of Faith]()
 - [The Savoy Declaration]()
