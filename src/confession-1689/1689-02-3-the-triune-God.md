@@ -20,49 +20,43 @@
 
 >1 John 5:7–10 For there are three that testify: the Spirit, the water, and the blood—and these three are in agreement. If we accept human testimony, God’s testimony is greater, because it is God’s testimony that he has given about his Son. The one who believes in the Son of God has this testimony within himself. The one who does not believe God has made him a liar, because he has not believed in the testimony God has given about his Son.
 
-I am grateful for the theologians who crafted the *Westminster Confession of Faith* and the *Savoy Declaration*. The Baptists who wrote the 1689 changed what they needed to change, but for the most part, they blatantly plagiarized the WCF and Savoy. "If it ain't broke, don't fix it" is an apropos saying from my childhood.
+I am in full appreciation of theologians in the past, that have crafted and wrote the *Westminster Confession of Faith* and the *Savoy Declaration*. The Baptists, with the 1st and 2nd London Confessions, only added a few clarifying words here and there but in every sense, blatantly plagiarize the WCF/Savoy. "If it aint broke, don't fix it" is an apropos saying from my childhood.
 
-Another way to say it is that the church before us has already done the heavy lifting. She carefully chose the right words in order to protect believers from heresy.
+But another way to state this: the early church theologians have already done the heavy lifting in fine tuning and carefully crafting the right words in order to protect believers from heresy.
 
-Here is one of those words, and it isn't used often: *subsistences*. (It is so little known that my writing application is marking it as misspelled.) Why not just say *persons*? *Person* is a good word, and Christians have used it for centuries. But we have to be careful with it. If we hear "three persons" and picture three separate people, we have fallen into *tritheism*, which is three gods. If we hear it as three masks, or three roles played by one actor, we have fallen into *modalism*.
+Here, a word that is not used often, subsistences. (This word is so less know that my writing application, Microsoft Visual Studio Code, is marking it as misspelled.) But even using words like *persons* or *persona* might pull a believer into tritheism or even monotheism.
 
-A *subsistence* is a real, distinct, personal way in which the one God exists. The Father is not the Son. The Son is not the Spirit. The Spirit is not the Father. These are not three names that God switches out when the time is right. But neither are they three beings. There is *one* divine Being, and in that one Being there are three subsistences: Father, Son, and Holy Spirit.
-
-One God. Three persons. We need to say both, and we must never let go of either.
-
-A word about the verse above. The confession cites 1 John 5:7, and in the Bible that its authors used, that verse read, "the Father, the Word, and the Holy Ghost: and these three are one." Those words do not appear in the early Greek manuscripts, so modern translations leave them out. Don't let that trouble you. The doctrine of the Trinity never hung on one verse. It is all over the Scriptures, as we are about to see.
+The definition for *subsistence* is real being. God, not a figment of anyone's imagination, not a mode, not a mask, not a god with three different names who switches out these names, masks, personalities when the time is right. God is three real beings.
 
 ### the Father, the Word or Son, and Holy Spirit
 
 >Matthew 28:19 Go, therefore, and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit,
 
-When Jesus Christ came to us, he unveiled one of the greatest mysteries of the Old Testament, second only to how God would finally rescue his people. The answer to *that* mystery is the Lord Jesus Christ himself. And with his own mouth, he makes known the other: there is one name, and it belongs to the Father, the Son, and the Holy Spirit.
+And it was when Jesus Christ began his ministry on the earth that he massively unveils one of the greatest mysteries of the Old Testament, second only to how will God finally rescue his people. The answer to greatest mystery of the gospel of God in the OT is the Lord Jesus Christ. And with the revealing of the Lord Jesus Christ and the proclamation from his mouth, he reveals that God is three subsistences or three hypostases or three real beings: God the Father, God the Holy Spirit and himself, the Word, that is, God the Son.
 
-Think of the preaching ministry of Christ. God with us, in the flesh, fully God and fully man, declares to believers and unbelievers alike:
+Now think of the preaching ministry of Christ. God with us, taking on flesh, fully God and fully man makes the declaration to believers and non-believers alike:
 
 >John 10:29-30 My Father, who has given them to me, is greater than all. No one is able to snatch them out of the Father’s hand. I and the Father are one.”
 
-How do you think that the most religious people of the day responded? Did they take it all in? Ponder the point? Go back to the Scriptures that they had memorized?
+How do you think that the most religious of the day responded? Took it all in? Pondered the points? Consider the memorized Scriptures?
 
-No! They picked up stones.
+No! They responded in violence!
 
 >John 10:33 “We aren’t stoning you for a good work,” the Jews answered, “but for blasphemy, because you — being a man — make yourself God.”
 
-They understood exactly what he was claiming. They just didn't believe him.
+Christ himself God and equal with the Father because why? Christ is God. In the same way, I am Joseph Louthan. I could state all the things that are used to identify myself according the world and to history and to philosophy: male, tall, son of Joseph and Sue, Technical Project Manager, writer, wife of Sarah, father of three kids, heterosexual.
 
-They thought that he was a man making himself God. The truth was the other way around: he was God, and he had made himself man.
+But the only identity that actually matters is: am I in Christ or not in Christ. The fact is I am an adopted child of the living God. That is an absolute fact.
 
-The world uses all sorts of things to identify me. I am Joseph Louthan: male, tall, son of Joseph and Sue, husband of Sarah, father of three kids, Technical Project Manager, writer, heterosexual. All of those are true. But the only identity that finally matters is this one: am I in Christ or not? I am an adopted child of the living God. That is an absolute fact.
+Christ stating his actual existence, his subsistence, his real being--that is an absolute fact.
 
-And it is only a fact because of an even greater one. Christ is who he says he is. He is not *like* God, and he does not merely *represent* God. He is God the Son.
-
-So don't be ignorant of the facts. We are saved by the sovereign grace of the Father, by the power of the Almighty Spirit, through the life, death, and resurrection of Jesus Christ, the Son of God who is God.
+So many people don't want to know or can't stand knowing. Don't be ignorant of the facts: we are saved by sovereign grace of the Father by the power of the Almighty Spirit through the life, death, and resurrection of Jesus Christ, the Son of God who is God.
 
 ### of one substance, power, and eternity
 
 >2 Corinthians 13:13 The grace of the Lord Jesus Christ, and the love of God, and the fellowship of the Holy Spirit be with you all.
 
-However you teach the doctrine of the Trinity, do not forget the attributes of God.[^1689.2.1] Everything that we said about God in 2.1 is true of the Father, true of the Son, and true of the Holy Spirit.
+However and whatever means you use to preach and teach the doctrine of the Trinity, you must not forget the attributes of God [^1689.2.1]
 
 We know that God is eternal:
 
@@ -70,9 +64,7 @@ We know that God is eternal:
 
 >Revelation 22:12-13 “Look, I am coming soon, and my reward is with me to repay each person according to his work. I am the Alpha and the Omega, the first and the last, the beginning and the end.
 
-The first verse speaks of God before the mountains were born. In the second, it is Jesus who is speaking. The Father is eternal, and so is the Son.
-
-And we know that God is almighty:
+And we know he is almighty:
 
 >Genesis 17:1 When Abram was ninety-nine years old, the LORD appeared to him, saying, “I am God Almighty. Live in my presence and be blameless.
 
@@ -87,23 +79,19 @@ What about one substance?
 
 >John 10:29-30 My Father, who has given them to me, is greater than all. No one is able to snatch them out of the Father’s hand. I and the Father are one.”
 
-The Lord is one, and the Father and the Son are one. The Son is not made of something similar to God. He is not a lesser God or a junior partner. He is of the very same substance as the Father, and so is the Holy Spirit.
-
 ### each having the whole divine essence, yet the essence undivided
 
 >Exodus 3:14 God replied to Moses, “I AM WHO I AM. This is what you are to say to the Israelites: I AM has sent me to you.”
 
->John 8:57-58 The Jews replied, “You aren’t fifty years old yet, and you’ve seen Abraham?” Jesus said to them, “Truly I tell you, before Abraham was, I am.
+>John 8:57-58 The Jews replied, “You aren’t fifty years old yet, and you’ve seen Abraham? ”Jesus said to them, “Truly I tell you, before Abraham was, I am.
 
-God told Moses, "I AM," and Jesus told the Jews, "I am." He did not say that he was a *part* of the great I AM.
+I think the best way of describing this is loosely quoting Augustine:
 
-This is where most of our illustrations of the Trinity go wrong. God is not a pie cut into three slices, as if the Father were one third of God, the Son another third, and the Spirit the rest. The Father is wholly God. The Son is wholly God. The Holy Spirit is wholly God. And yet there is only one God.
+>With three people in a room, you have three minds, souls, hearts, spirits and wills. With the Triune God in the room, you still have three persons but you would only have one mind, one soul, one heart, one Spirit, and one will.
 
-The best way that I know to describe it borrows very loosely from Augustine. Put three people in a room, and you have three minds, three hearts, and three wills. They might agree with one another, but there are still three of everything. With the Triune God, there are three persons, but there is one mind, one heart, and one will, because there is one undivided essence.
+That description alone transcends God from us. God is so unlike us--that even when we are like God in that we love, give, serve, and create and we can do all of these things that reflects his image, what makes God apart from everything else in all of creation is the fact that God is three persons yet with one undivided essence.
 
-God is so unlike us. We reflect his image when we love, give, serve, and create. But no creature exists as three persons with one undivided essence. That is God alone.
-
-The Trinity is a mystery. God has told us that it is true. He has not told us how to draw a diagram of it. And the moment that we try to explain the mystery away, we usually end up in a very old heresy.[^heresy]
+The Doctrine of the Trinity is such a mystery. The moment we try to demystify it is the moment we are declaring outright *historical* heresy.  [^heresy]
 
 ### the Father is of none, neither begotten nor proceeding
 
@@ -111,66 +99,62 @@ The Trinity is a mystery. God has told us that it is true. He has not told us ho
 
 >1 Corinthians 8:6 yet for us there is one God, the Father. All things are from him, and we exist for him. And there is one Lord, Jesus Christ. All things are through him, and we exist through him.
 
-The Father comes from no one. He is not begotten, and he does not proceed. This is what makes the Father the *Father*. It doesn't make him more God than the Son or the Spirit.
-
 ### the Son is eternally begotten of the Father
 
 >John 1:14–18 The Word became flesh and dwelt among us. We observed his glory, the glory as the one and only Son from the Father, full of grace and truth. (John testified concerning him and exclaimed, “This was the one of whom I said, ‘The one coming after me ranks ahead of me, because he existed before me.’ ”) Indeed, we have all received grace upon grace from his fullness, for the law was given through Moses; grace and truth came through Jesus Christ. No one has ever seen God. The one and only Son, who is himself God and is at the Father’s side—he has revealed him.
 
 >John 3:16 For God loved the world in this way: He gave his one and only Son, so that everyone who believes in him will not perish but have eternal life.
 
-What makes the Son the *Son* is that he is eternally begotten of the Father.
+The Father, the Son, and the Spirit are three distinct subsistences yet are of one substance.
 
-We hear *begotten* and think of a birthday. When my children were born, there had been a time when they were not. That is not how it is with the Son of God. That is why the confession says "*eternally* begotten." There was never a time when the Father was without his Son. He has always been the Father, and so the Son has always been the Son.
+The Nicene Creed states it as this:
 
-What we beget is what we are. Humans beget humans. The Father begets the Son, and the Son is everything that the Father is. The Nicene Creed states it like this:
+>true God from true God
 
->true God from true God, begotten, not made
-
-And the Scriptures say it first:
+And look at Scripture to explain this:
 
 >John 1:1 In the beginning was the Word, and the Word was with God, and the Word was God.
 
 >Colossians 1:15 He is the image of the invisible God, the firstborn over all creation.
 
-"Firstborn over all creation" does not mean that Christ was the first thing God made. The very next verse says that everything was created by him. *Firstborn* is a title of honor. He is the heir, and he rules over it all.
+>John 1:14 The Word became flesh and dwelt among us. We observed his glory, the glory as the one and only Son from the Father, full of grace and truth.
+
+Christ is eternally begotten from the Father. That means there was never a time when he was not begotten. He has always been with the Father, living in distinct perfect community.
 
 ### the Holy Spirit proceeding from the Father and the Son
 
 >John 15:26 “When the Counselor comes, the one I will send to you from the Father—the Spirit of truth who proceeds from the Father—he will testify about me.
 
-It is so tempting to give an entire treatise on the Holy Spirit right here and right now, mostly for two reasons:
+It is so tempting to give an entire treatise on the Holy Spirit right here and right now. Mostly because of two reasons:
 
-1. **I grew up Charismatic.** There is some baggage for sure. But in the grace of God, my upbringing was the opposite of many of my Baptist brothers and sisters'. The Holy Spirit was not foreign to me. He is my Comforter, my Witness, my Wisdom, my Truth, and my Joy. More than that, he is my God!
-2. **I just finished *The Holy Spirit--The Helper* by John Owen.** It was a complete joy to read. It strengthened what I believe about the Spirit and my resolve to declare what he does.
+1. **I grew up Charismatic.** There is some baggage for sure but in the grace of God, I grew up the opposite of my Baptist brothers and sisters--namely, the Holy Spirit was not foreign to me but rather, he is my Comforter, my Witness, my Wisdom, my Truth and my Joy. More so than that, he is my God!
+2. **I just finished Holy Spirit--The Helper by John Owen** This was a real complete joy to read this and only solidify my pneumatology and be strengthen in declaring what he does.
 
-But what the Holy Spirit does will be laid out all through this exposition. Here the confession tells us who he is in relation to the Father and the Son. The Father is of none. The Son is begotten. The Spirit *proceeds* from the Father and the Son. As with the Son, there was never a time when this was not so.
+But what the Holy Spirit does will be laid out here in the entire exposition.
 
-Let me call your attention to one passage in John:
+But I want to call your attention to this one passage in John:
 
 >John 16:7-14 Nevertheless, I am telling you the truth. **It is for your benefit that I go away, because if I don’t go away the Counselor will not come to you. If I go, I will send him to you. When he comes, he will convict the world about sin, righteousness, and judgment**: About sin, because they do not believe in me; about righteousness, because I am going to the Father and you will no longer see me; and about judgment, because the ruler of this world has been judged.
 >
 >“I still have many things to tell you, but you can’t bear them now. When the Spirit of truth comes, he will guide you into all the truth. For he will not speak on his own, but he will speak whatever he hears. He will also declare to you what is to come. **He will glorify me, because he will take from what is mine and declare it to you.**
 
-We have been trying to wrap our heads around the perfect fellowship of the Triune God. Here is an example that I have always loved.
+We tried to wrap our heads around the perfect community of the Triune God. Here is a prime example that I have always loved.
 
-**Christ honors the Spirit.** Imagine telling the disciples, who had Jesus right there in front of them, that they would be better off if he left! But that is what he says: "It is for your benefit that I go away." Why? Because he will send the Spirit. The Son took on flesh, lived, and died to save his people from their sins. The Holy Spirit did not do that. The Spirit comes to convict the world about sin, righteousness, and judgment, and to guide us into all the truth.
+**Christ glorifies the Spirit** - I could speculate all the live long day on why Christ said this. But the fact is: Christ is not going to do what the Spirit will be sent to do. Christ has taken on flesh to be fully God and fully man, to live and die so that he will save his people from their sins. The Holy Spirit does not do that. However, what the Spirit does that Christ does not: convict the world about sin, righteousness, and judgment.
 
-**The Spirit glorifies Christ.** "He will glorify me, because he will take from what is mine and declare it to you." How does the Spirit glorify the Son? By pointing us, through the written word of God, to Christ, the living Word of God.
+Christ, by being man during his ministry, was indeed limited by time and space (and I could give some arguments for and against this). Christ glorifies the Spirit by what the Spirit will do when Christ ascends to the Father.
 
-There is no rivalry here. No one is grabbing for the spotlight. We have never seen glory like this among ourselves. But we get a glimpse of it in Christ Jesus because God has revealed him to us.[^revealedChrist]
+**The Spirit glorifies the Christ** - "He will glorify me, because he will take from what is mine and declare it to you." How does the Spirit glorifies the Son? By pointing everything, including the word of God, back to the Word of God.
+
+We have not seen glory like this in our lives. We do get a tiny glimpse of the glory of God in Christ Jesus because the Father has revealed the Son to us.[^revealedChrist]
 
 ### all infinite, without beginning, therefore but one God
 
-Put it all together. The Father is infinite and without beginning. So is the Son, and so is the Spirit. But there cannot be three infinite Gods. There is "but one God."
+You might suggest, "Oh since Christ took on flesh, he had made himself limited like us." He was limited like us in certain ways--especially when it comes to the limits of time and space. But this is where the Covenants of Works and Redemption meet. Christ perfectly born of woman and perfectly obeyed and fulfilled the law. Because Christ has done this and then died, he was perfectly glorified by the Father.
 
-You might say, "But when Christ took on flesh, didn't he become limited like us?"
+Christ was always fully God. He is the Alpha and Omega and the Beginning and End. He is eternally begotten of the Father and the Sender of the Spirit. When Christ was glorified by God, he was no longer limited by time and space and within brokenness of sin but rather he is above sin and death because he has conquered it.
 
-In his human nature, yes. He got tired. He got hungry. He could only be in one town at a time. He was born of a woman and born under the law, and he perfectly obeyed that law in our place. But he never stopped being God. He did not trade in his deity for a body. He *added* our humanity to who he had always been. While he slept in the boat, he was still upholding the universe.
-
-Then he died, he rose, and the Father glorified him. He is still a man today, but he is no longer a man under the weight of our weakness, our sorrow, and our death. He has conquered all of it.
-
-I don't know what our own glorification will be like, except for one thing: it is as good as done. Paul speaks of it in the past tense:
+I don't know what our glorification will completely look like except for one thing: it has already been done. Since the Father has glorified the Son, we are already glorified because all of what the Son has done.
 
 >Romans 8:30 And those he predestined, he also called; and those he called, he also justified; and those he justified, he also glorified.
 
@@ -178,62 +162,52 @@ So what can we say about these things? Indeed.
 
 ### who is not to be divided in nature and being, but distinguished by several peculiar relative properties and personal relations
 
-So how do we tell the Father, the Son, and the Holy Spirit apart? Not by their power, their glory, or their rank. They are equal in all of that. The confession says that they are distinguished by their "personal relations." The Father begets. The Son is begotten. The Spirit proceeds. That's it.
-
-There is a new-old error that flared up some years ago and then sort of fizzled like a fart in church. It is called the Eternal Subordination of the Son (ESS). It teaches that the Son has always been under the authority of the Father, not only when he became a man but from all eternity. Those who teach it usually fall so far into the hard **Complementarian** camp (those who believe that men and women are equal in worth but different in role) that they are nearly indistinguishable from **Patriarchy** (men are always right, and women need to shut up and stay quiet). They have built their house of cards on one verse in particular:
+There is a new-old heresy being circulated around that fired up about ten years ago then sort of fizzled like a fart in church, called the Eternal Submission of the Son (ESS). Those who are spouting out such nonsense are always those who fall so far into hard **Complementarianism** camp (those who believe genders of mankind are different but equal) that they are indistinguishable from Patriarchy (men are always right and women need to shut up and stay quiet.) There one verse that they have built their house of cards upon is:
 
 >1 Corinthians 11:3 But I want you to know that Christ is the head of every man, and the man is the head of the woman, and God is the head of Christ.
 
-I hope that you can tell from that last paragraph that I have little patience for people who keep teaching ESS as if it were biblical. That is false teaching, and I will not stand for it. Come into my church shooting that nonsense, and it will be handled promptly. (Not a threat but a fact.)
+Now, I hope you can tell from reading the last paragraph, that I have zero grace towards people who keep teaching *ESS* like it is a real and Biblical thing. Those are false teachers and I will not stand for it. Come into my church shooting that nonsense and you will be handled promptly and according. (Not a threat but a fact.)
 
 *Selah*
 
-Here is what is wrong with it. If the Son must *eternally* submit to the Father, then there must be two wills in God: one that commands and one that obeys. But we have just confessed that the divine essence is undivided. There is one God, with one will. And if authority belongs to the Father by nature and not to the Son, then the Son lacks something that the Father has. Then he is not equal to the Father, and we are halfway back to Arius.
+Call it Western thinking. Call it whatever you want: just because the Father is usually mentioned first does not give him more ranking than the Son nor Spirit. I know, I know mankind has been so futilely obsessed with power and influence and we have been so since the Fall of Mankind. [^Gen6-1-7]
 
-So what about 1 Corinthians 11:3? Notice that Paul says that God is the head of *Christ*. He is speaking of the Son as the Messiah, the one who took on flesh and came to do his Father's will. As man, the Son did obey the Father, gladly and perfectly, and he did it for us. Philippians 2 says that he *humbled himself* by becoming obedient to the point of death. If he had already been under orders from all eternity, where was the humbling?
+So, because of being born of Adam, indwelling of sin, and the fact we cannot help but be nurtured by the philosophies of our time, we read *into* passages like 1 Corinthians 11:3 and we put our own spin and interpretation on it. Go back to all of chapter in the context of 1 Corinthians and look me dead in the eye and tell me that is how you would interpret verse 3? Nah, I didn't think so.
 
-Just because the Father is usually mentioned first does not mean that he outranks the Son or the Spirit. Mankind has been obsessed with power ever since the fall.[^Gen6-1-7] We fight over who is in charge, and then we read that fight back *into* God.
+**Protip**: Don't take verses out of context. Now what does that mean? Don't take a standalone verse or passage out of the Bible and try to make it mean what you want it to mean and ignore the text before and after and all of Scripture. Cherry picking verses is how sects, cults, and false religions get started. See Mormons, Jehovah's Witnesses, Restoration Movement, and a whole lot of fruit from the Second Great Awakening.
 
-**Protip**: Don't take verses out of context. Don't take one verse, make it mean what you want it to mean, and ignore the text before it, the text after it, and all the rest of Scripture. Cherry-picking verses is how sects, cults, and false religions get started. See the Mormons, the Jehovah's Witnesses, the Restoration Movement, and a whole lot of the fruit of the Second Great Awakening.
+God the Father is God. The Son is eternally begotten with the Father. And the Holy Spirit proceeds from the Father and Son.
 
-One more thing, and I will step down from my soapbox.
+One interesting tidbit and I will step down from my soapbox.
 
-Someone will point to these words of Jesus:
+Jesus declares "I cannot do anything unless I see my Father doing likewise":
 
 >John 5:19-20 Jesus replied, “Truly I tell you, the Son is not able to do anything on his own, but only what he sees the Father doing. For whatever the Father does, the Son likewise does these things. For the Father loves the Son and shows him everything he is doing, and he will show him greater works than these so that you will be amazed.
 
-"See? The Son can't do anything on his own." But read the next sentence: "*Whatever* the Father does, the Son likewise does these things." No mere servant could say that. The Father and the Son are never at odds, and they never work apart.
-
-And look at how the Father glorifies the Son. Christ saved his people from their sins (Matthew 1:21), fulfilled the law (Matthew 5:17–20), and died the death that we should have died. And Daniel saw what would come of it:
+Yet, because Christ perfectly saved his people from their sins (Matthew 1:21), by perfectly fulfilling the law (Matthew 5:17-20), died the death we should have died for our sins (Romans 6:1-14), look how the Father glorifies the Son:
 
 >Daniel 7:13–14  
 ><sup>13</sup> I continued watching in the night visions, and suddenly one like a son of man was coming with the clouds of heaven. He approached the Ancient of Days and was escorted before him. 
 >
 ><sup>14</sup> **He was given dominion and glory and a kingdom, so that those of every people, nation, and language should serve him. His dominion is an everlasting dominion that will not pass away, and his kingdom is one that will not be destroyed.**
 
-Christ perfectly glorifies the Father. The Father perfectly and rightfully glorifies the Son. And the Holy Spirit makes that glory known to us.
+Christ perfectly glorifies the Father. The Father perfectly and rightfully glorifies the Son. And they do so in the power of the Holy Spirit.
 
-Glory be to his name. Amen!
+Glory be his name. Amen!
 
 ### which doctrine of the Trinity is the foundation of all our communion with God, and comfortable dependence on him
 
-After all of these careful words, the confession tells us why they matter. This is not a riddle for theologians to play with. It is "the foundation of all our communion with God, and comfortable dependence on him."
+Especially in today's culture, we struggle with a lust for power--mostly because we don't want to be hurt or forgotten or abused.  And I get that. But because of how we would run the world around us cannot be put on the perfection of the Triune God. God is the source of all good, all wisdom, and is holy and righteous. And God is love. And God is perfect in love and in all things good. That is the glory of God.
 
-**All our communion with God.** When you pray, you come to the Father, through the Son, by the Spirit. When you were saved, the Father chose you, the Son bought you, and the Spirit made you alive. You have never had a single moment with God that was not with the Triune God.
+And upon that glory, we can rest assure that our salvation permanently and eternally secure--not because we can hope to do anything worthwhile. No. It is all rested upon the Triune God, who steadfast love towards will never come to an end because it never started. And his mercies towards will never come to an end--they are new and fresh every single morning.
 
-**Our comfortable dependence on him.** We lust for power, mostly because we don't want to be hurt, forgotten, or abused. I get that. But we cannot take the way that we would run the world and pin it on God. He is the source of all good and all wisdom. He is holy and righteous. And before there was anyone to rule, there was the Father loving the Son in the fellowship of the Holy Spirit. That is what we mean when we say that God is love.
-
-That is a God you can rest on. Our salvation is eternally secure, and it is not because we can hope to do anything worthwhile. It rests on the Triune God. His steadfast love toward us will never come to an end because it never had a beginning. His mercies are new and fresh every single morning.
-
-Our promises are easily broken. His are yes and amen. When we are faithless, he remains faithful. Great is his faithfulness!
-
-And we see all three persons at work in making us God's children: the Spirit, who testifies with our spirit; the Father, to whom we cry; and Christ, with whom we are heirs:
+To the great and mighty God, his promises are yes and amen. Our promises are easily broken. We are faithless, he remains faithful. Great is his faithfulness!
 
 >Romans 8:14–17 For all those led by God’s Spirit are God’s sons. For you did not receive a spirit of slavery to fall back into fear. Instead, you received the Spirit of adoption, by whom we cry out, “Abba, Father!” The Spirit himself testifies together with our spirit that we are God’s children, and if children, also heirs—heirs of God and coheirs with Christ—if indeed we suffer with him so that we may also be glorified with him.
 
 [^1689.2.1]: see [1689 Baptist Confession of Faith, Chapter 2.1 The Attributes of God](1689-02-1-the-attributes-of-God.md)
 
-[^heresy]: I would almost say that there are no new heresies. The church before us has already done the heavy lifting. She heard the false teaching, examined the Scriptures by the power of the Spirit, and put that heresy to death. So when you hear someone teach a serious error today, it was very likely answered more than a millennium ago. As Ecclesiastes 1:9 says, "There is nothing new under the sun." Sometimes the modern mind rebels against this. We want to come up with new theologies and new doctrines. But what we usually come up with is one more way to lower God to man or to raise man to God. And, filed under "truth is stranger than fiction," the people who invent a new religion rarely give their followers more freedom. They give them more rules. Imagine that.
+[^heresy]: For the record, there are no new heresy. All heresies are historical. In other words, the church before us have already done the heavy lifting of hearing the false teaching, examining the Scriptures by the power of the Spirit, and put that heresy to death. There are no new errors and heresies. If you hear a false teacher or a Christian who says something in error, 100% of the time, it was already declared heresy--and more than millennium ago. Like the words says in Ecclesiastes 1:9, "What has been is what will be, and what has been done is what will be done; **there is nothing new under the sun.**" Sometimes, the modern mind will war against, not the idea we cannot come up with new heresies, but the fact that we cannot come up with new theologies and doctrines. But mankind will always try to come up with new ways to lower God to man or elevate man to God. And filed under "fact is sometimes stranger than fiction", when man comes up with a new theology and therefore a new religion, they never give their followers more license to sin but more laws and rules to follow. Imagine that.
 
 [^revealedChrist]: John 1:18; Titus 3:3-7
 

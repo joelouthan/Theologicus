@@ -41,68 +41,100 @@
 
 ### All things in Scripture are not alike plain in themselves, nor alike clear unto all
 
-Not everything in the Bible is equally easy to understand. The confession says so plainly, and we should be honest enough to say so, too.
+Different translations have differing reading grade levels. I pulled this list from Christianbook.[^christianbook-levels]
 
-Some of the difficulty is only a matter of language. One list puts the King James Version at a twelfth-grade reading level and the Christian Standard Bible at a seventh-grade level.[^christianbook-levels] You can brag about reading a more challenging translation, but there is no shame in picking up one that you can understand.
+- KJV — 12
+- RSV — 12
+- NRSV — 11
+- NASB — 11
+- ESV — 10
+- HCSB — 7-8
+- NIV — 7-8
+- CEB — 7
+- CSB — 7
+- NKJV — 7
+- NLT — 6
+- GW — 5
+- Message — 4-5
+- NCV — 3
+- NIrV — 3
 
-But a simpler translation can only take you so far, because some of the *truths themselves* are hard. Look at what Peter says about Paul's letters to the churches:
+You can brag about reading a more challenging translation to understand. You could argue about this list. But the facts are, differing translations take different comprehension.
+
+But even if we were to take the Jesus Storybook Bible (Grade K), there are some stuff that is hard to understand. Jesus walking on water? Really? Without a supernatural, alien, outside-of-ourselves, there is no way we can comprehend that.
+
+Look at what Peter says about Paul's letters to the churches:
 
 >2 Peter 3:16  He speaks about these things in all his letters. There are some things hard to understand in them. The untaught and unstable will twist them to their own destruction, as they also do with the rest of the Scriptures.
 
-That should comfort us. An apostle read another apostle and said, "Some of this is hard to understand."
+I can list a few things off the top of my mind. Paul's account of a man caught up in the "third heaven". What is this? What does Paul say about it?
 
-I can list a few of those things off the top of my head. Paul tells of a man who was caught up to "the third heaven" (2 Corinthians 12:2–4). Was he in the body or out of the body? Paul says that he does not know, but God does. And what did the man hear? Things that no one is allowed to speak. Yet people miss that and treat the third heaven as if it were a primary doctrine. Spoiler alert: it is not. If Paul can leave it with God, then so can we.
+>I don't know. God knows.
 
-Nor are the Scriptures "alike clear unto all." The same passage may be plain to one believer and puzzling to another. Some of us are new to the faith, and some of us have walked with Christ for fifty years.
+And I cannot tell you how many times throughout history people miss that and make the third heaven like a primary doctrine. Spoiler alert: it is not
 
-Sometimes a thing is hard because God has chosen to conceal it:
+It does say:
 
 >Proverbs 25:2 It is the glory of God to conceal a matter and the glory of kings to investigate a matter.
 
-But sometimes it is hard because we have been lazy:
+But it also says:
 
 >Hebrews 5:11–6:3 We have a great deal to say about this, and it is difficult to explain, since you have become too lazy to understand. Although by this time you ought to be teachers, you need someone to teach you the basic principles of God’s revelation again. You need milk, not solid food. Now everyone who lives on milk is inexperienced with the message about righteousness, because he is an infant. But solid food is for the mature—for those whose senses have been trained to distinguish between good and evil. Therefore, let us leave the elementary teaching about Christ and go on to maturity, not laying again a foundation of repentance from dead works, faith in God, teaching about ritual washings, laying on of hands, the resurrection of the dead, and eternal judgment. And we will do this if God permits.
 
-So we need two things: the humility to let God keep his mysteries and the diligence to grow up. Do study. But do so with your brothers and sisters. Dig deep into the salvation of God and into his great grace, mercy, and love for us.
+We assume that we are mature and that can we demystified the mysteries of God. I am not saying don't study. Do study. But do so with your brothers and sisters. Dig deep into the salvation of God and his great grace and mercy and love for us.
 
 ### yet those things which are necessary to be known, believed and observed for salvation, are so clearly propounded and opened in some place of Scripture or other, that not only the learned, but the unlearned
 
-Learned or unlearned. Some schooling or no schooling. Can read or can't read.
+Learned, unlearned. Some schooling, no schooling. Can read, can't read. 
 
-Most of the people we meet in the Bible probably could not read or write. But they could receive the word of God. They could hear it read aloud, and they could sit under the preaching of it.
+TODO CITE "99% of the people in the Bible could not read nor write."
 
-God has not hidden the way of salvation behind a seminary degree. If a verse in one place seems dark to you, he has said the same thing brightly in another: "in some place of Scripture *or other*." He says it in story, in song, in prophecy, in parable, and in plain statement. The old word for this is the *perspicuity*, or the clarity, of Scripture.
+But they could receive the word of God. They could sit under the preaching of the word by the priest or the preacher. They could have someone translate if they were deaf.
 
-And what has God made crystal clear, undeniably clear, abundantly clear? That he saves sinners through his Son, Jesus Christ, who is God, our Lord and King, who rules and reigns forever and ever.
+And what God has made crystal, undeniably, basic, rudimentary, elementary, abundantly clear -- the perspicuity of Scripture concerning the gospel of Christ: that God saves sinners through His Son, Jesus Christ, who is God, our Lord and King, who rules and reigns forever and ever.
 
 How are we saved by God? The Scriptures are quite clear: we need Jesus.
 
 ### in a due use of ordinary means, may attain to a sufficient understanding of them
 
-What are the "ordinary means"? They are the everyday ways that God brings his word to us: reading the Bible, hearing it preached, praying, and learning from other believers. You don't need a vision, and you don't need to know Greek. Open the book, sit under the preaching of the word, ask God for help, and you may come to a sufficient understanding of what you need in order to be saved. Not an exhaustive understanding. A *sufficient* one.
+Go back and read Luke 23 again:
 
-How much is sufficient? Go back and read Luke 23 again.
+><sup> 32 </sup> Two others—criminals—were also led away to be executed with him. 
+>
+><sup> 33 </sup> When they arrived at the place called The Skull, they crucified him there, along with the criminals, one on the right and one on the left. 
+>
+><sup> 34 </sup> Then Jesus said, “Father, forgive them, because they do not know what they are doing.” And they divided his clothes and cast lots. 
+>
+><sup> 35 </sup> The people stood watching, and even the leaders were scoffing: “He saved others; let him save himself if this is God’s Messiah, the Chosen One!” 
+>
+><sup> 36 </sup> The soldiers also mocked him. They came offering him sour wine 
+>
+><sup> 37 </sup> and said, “If you are the king of the Jews, save yourself!” 
+>
+><sup> 38 </sup> An inscription was above him: This Is the King of the Jews. 
+>
+><sup> 39 </sup> Then one of the criminals hanging there began to yell insults at him: “Aren’t you the Messiah? Save yourself and us!” 
 
-Jesus was scorned, beaten, and suffering in excruciating pain. In the midst of that anguish, he prayed:
+Jesus was scorned. Beaten. Suffering. Excruciating agonzing pain and torment. In the midst of that anguish, Jesus prays and preaches again:
 
->“Father, forgive them, because they do not know what they are doing.”
+>Then Jesus said, “Father, forgive them, because they do not know what they are doing.” 
 
-Two criminals hung beside him. They saw the same Christ and heard the same words, and they gave two different responses. Here is the first:
+There are two people will look upon the undeniably historical life, death, resurrection and ascension of the Jesus of Nazareth and it will provoke two responses:
 
 >Then one of the criminals hanging there began to yell insults at him: “Aren’t you the Messiah? Save yourself and us!” 
 
-People of the world are desperate to hang on to this life because they think that this is as good as it is going to get. I might be speculating here, but it seems that all this man cared about was not dying. He wanted to get down off that cross and go back to the world, the very world that mocks, spits on, and crucifies the innocent Son of Man. He wanted nothing from Jesus but more of this life.
+Those of the world are so desperate to hang onto this life because this is the best it's going to get. I might be speculating here but the criminal did not believe Christ could save him. All he cared about was not dying in this life. All he cared about was getting down off that cross so he could go back to the world. The world which torments and mocks and spits and crucifies the innocent Son of Man. They want nothing from God other than more in this life.
 
-The other criminal saw his own sin: "We are punished justly." He saw that Jesus had none: "This man has done nothing wrong." And he saw a King where everybody else saw a condemned man:
+The other response belongs only to those who believe on Christ for eternal life. They see the world and then they see their own sin that hung Jesus upon that tree. They made a decision. The criminal says, "Give me Jesus who was cursed for me!" and then they die to this life.
+
+Then they call out on His name so that they can be saved. 
 
 >“Jesus, remember me when you come into your kingdom.” 
 
-He called upon Christ, and Christ saved him.
+The criminal called upon Christ. And Christ saved him.
 
-Think of how little he knew. He could not have explained the Trinity or passed a Bible exam. He had no baptism, no conference, no ministry, no tithing, no offering, no seminary, and no Bible study. He had only a few words from the lips of Jesus. But those few words were clear enough for an uneducated, dying man to understand and be saved.
+The criminal had nowhere else to go. No baptism. No conference. No church service. No ministry. No tithing. No offering. No seminary. No bible study. 
 
-His case was not an ordinary one. Most of us are not saved in our last hours while hanging next to the Lord. So don't take him as an excuse to neglect the ordinary means that God has given you. Take him as proof of how clear the gospel is. If that man could understand it in that hour, then you can understand it with a Bible open in your lap.
-
-He was saved by grace alone through faith alone in Christ alone, who is the author and finisher of our faith.
+Saved by faith and faith alone in Christ who is the author and finisher of our faith.
 
 [^christianbook-levels]: "Bible Translation Reading Levels," Christianbook, accessed December 3, 2026, <https://www.christianbook.com/page/bibles/about-bibles/bible-translation-reading-levels>.

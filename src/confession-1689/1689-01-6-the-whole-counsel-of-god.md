@@ -51,51 +51,43 @@
 
 ### The whole counsel of God concerning all things necessary for His own glory, man's salvation, faith and life, is either expressly set down or necessarily contained in the Holy Scripture
 
-1.6 is about the *sufficiency* of Scripture. God has not left out anything that we need.
+TODO Possible rewrite on 1.6
 
-Look at how wide the confession casts the net: "all things necessary for His own glory, man's salvation, faith and life." How do we glorify God? How are we saved? What are we to believe? How are we to live? God has given us his whole counsel on every one of these.
+There are, in fact, some mysteries and some hard-to-understand things in the Bible. For:
 
-That does not mean that the Bible tells us everything there is to know. It won't teach you how to fix a transmission. It means that nothing *necessary* is missing.
+>Proverbs 25:2 It is the glory of God to conceal a matter, and the glory of kings to investigate a matter.
 
-And God gives us these things in two ways.
+And
 
-**Some things are expressly set down.** They are right there on the page in so many words. For example:
+>2 Peter 3:15-16 Also, regard the patience of our Lord as salvation, just as our dear brother Paul has written to you according to the wisdom given to him. He speaks about these things in all his letters. There are some things hard to understand in them. The untaught and unstable will twist them to their own destruction, as they also do with the rest of the Scriptures.
+
+But when it comes to the matters of **His own glory, man’s salvation, faith, and life**, it is **expressly set down in Scripture** according to the **whole counsel of God**.
 
 >John 6:44–46  No one can come to me unless the Father who sent me draws him, and I will raise him up on the last day. It is written in the Prophets: And they will all be taught by God. Everyone who has listened to and learned from the Father comes to me—46 not that anyone has seen the Father except the one who is from God. He has seen the Father.
 
-Debates about how God saves us are as old as Genesis, and we could argue until Christ returns. But where Christ is clear about whom he saves and how he saves, we should take him at his word. What he says is the good news.
+Debates on how God saves us is as old as Genesis itself and we can argue until Christ returns. But where Christ is clear on who and how he saves, we should take that as the gospel. Because He is clear and and what He says is the good news.
 
-**Some things are necessarily contained.** They may not be stated in a single verse, but they are truly there because of what Scripture does say. Take the Trinity. You won't find the word *Trinity* in the Bible. But you will find that there is one God, that the Father is God, that the Son is God, and that the Holy Spirit is God, and that the Father, the Son, and the Spirit are not one another. Put together everything that Scripture says, and you have the Triune God. We did not add that to the Bible. The Bible contained it all along.
+The Puritans called this clear and understanding of Scripture in as it pertains to matters of salvation: the perspicuity of Scripture. Let us reason and debate on matters of secondary importance. Let us unified as sons of God on matters of primary importance.
 
-The Westminster Confession says at this point that such truths "by good and necessary consequence may be deduced from Scripture." The Baptists chose "necessarily contained in the Holy Scripture." The two are close, but the Baptist wording puts the weight on what is already *in* the text.
+God's glory is according to Scripture alone.
 
-So we don't have to flush reason and logic down the toilet when we read the Scriptures. In *Truths We Confess*,[^sproul-truths-commandment] R. C. Sproul uses the fifth commandment as an example: "Honor your father and mother." If God commands us to honor our parents, then we know that he forbids us to dishonor them, even though that verse does not say so in as many words.
-
-Or consider this:
-
->John 10:28–29  I give them eternal life, and they will never perish. No one will snatch them out of my hand. My Father, who has given them to me, is greater than all. No one is able to snatch them out of the Father’s hand,
-
-What is expressly set down? Christ gives his sheep eternal life. They will never perish. No one can snatch them out of his hand or out of the Father's hand. Then what is necessarily contained in that? No true sheep of Christ will ever finally be lost. If even one of them could be, then "never" would not mean never.
-
-But reason is a servant and not the master. We cannot approach something supernatural, like the Bible, with logic and reason *alone*. It has to be both: God dwelling in us and the minds that he has given us at work on what he has said.
-
-God's glory? According to Scripture alone.
-
-Our blessed salvation, faith, and life? According to Scripture alone.
+Our blessed salvation, faith and life? According to Scripture alone.
 
 ### unto which nothing at any time is to be added, whether by new revelation of the Spirit, or traditions of men
 
-If Scripture is sufficient, then nothing needs to be added to it. The confession closes two doors.
+This is called reason and logic. Plain and simple. It might be a frightful thing because some Christians read this as reading the Bible with nothing but reason and logic. That is modern thought that is built on hubris: we cannot simply approach something supernatural, like the Bible, with logic and reason *alone*. The Scriptures are clear: understanding God and things from God will require God to dwell in you and reveal these things to you.
 
-**New revelation of the Spirit.** Some Christians are quick to say, "God told me." But if God has already given us everything necessary for his glory and for our salvation, faith, and life, then nobody has a missing piece to sell you. No prophet, no dream, and no voice inside your head can add a doctrine that you must believe or a command that you must obey. The Mormons say that God has given more Scripture. He has not.
+That said, we don't have to flush reason and logic down the toilet when we read the Scriptures. It can and must be and/both. The supernatural and the natural. God dwelling in us and logic and reasoning. In R. C. Sproul's *Truths We Confess*,[^sproul-truths-commandment] he uses the 5th commandment as an example: "Honor your father and mother." If that is a command from God, we can deduce that dishonoring our parents would have consequences. Going against God's commands is called a sin, and the wages of sin are death (Romans 6:23).
 
-**Traditions of men.** This is the other ditch. Tradition can be a wonderful teacher. But when a church says that you must believe or do something that God has neither expressly set down nor necessarily contained in his word, then that church has gone too far. Jesus rebuked the Pharisees for exactly this: they taught human commands as if they were the doctrines of God (Matthew 15:9).
+Consider this:
 
-The whole counsel of God is sufficient and complete for our salvation, faith, and life. We don't need to add a thing.
+>John 10:28–29  I give them eternal life, and they will never perish. No one will snatch them out of my hand. My Father, who has given them to me, is greater than all. No one is able to snatch them out of the Father’s hand,
+
+TODO 1.6 explain
+
+The whole counsel of God, either expressly set down or necessarily contained in Scripture, is sufficient, basic, and complete for our salvation, faith, and life.
 
 ### Nevertheless, we acknowledge the inward illumination of the Spirit of God to be necessary for the saving understanding of such things as are revealed in the Word
-
-Scripture is sufficient, but we are not. There is nothing wrong with the light. We need eyes. So the confession says that the Spirit must illuminate what is already revealed.
 
 >1 Corinthians 2:9–12  
 ><sup> 9 </sup> But as it is written, What no eye has seen, no ear has heard, and no human heart has conceived— God has prepared these things for those who love him. 
@@ -106,56 +98,50 @@ Scripture is sufficient, but we are not. There is nothing wrong with the light. 
 >
 ><sup> 12 </sup> Now we have not received the spirit of the world, but the Spirit who comes from God, so that we may understand what has been freely given to us by God.
 
-I will go back to 1 Corinthians 2 as often as I need to until we are thoroughly convinced that we cannot know the things of God unless God dwells in us. Full stop.
+I am going to post 1 Corinthians 2 as much as I need to so that we are thoroughly convinced that we cannot know anything from God unless God dwells in us. Full stop. 
 
-This is not *new* revelation. The Spirit does not add a sixty-seventh book in your heart. He opens your eyes to the sixty-six that he has already given. For:
+For:
 
 >John 1:1–5  In the beginning was the Word, and the Word was with God, and the Word was God. He was with God in the beginning. All things were created through him, and apart from him not one thing was created that has been created. In him was life, and that life was the light of men. That light shines in the darkness, and yet the darkness did not overcome it.
 
-Christ came into the world to save sinners. He is the light that shines on his gospel, his word, his life, his death, and his resurrection. All of it.
+Christ came into the world to save sinners. He is the light that illuminates his gospel and his word and his life and his death and his resurrection. All of it.
 
-So how do we get this illumination? We ask.
+Consider this:
 
 >Luke 11:5–13  He also said to them, “Suppose one of you has a friend and goes to him at midnight and says to him, ‘Friend, lend me three loaves of bread,because a friend of mine on a journey has come to me, and I don’t have anything to offer him.’Then he will answer from inside and say, ‘Don’t bother me! The door is already locked, and my children and I have gone to bed. I can’t get up to give you anything.’I tell you, even though he won’t get up and give him anything because he is his friend, yet because of his friend’s shameless boldness, he will get up and give him as much as he needs.“So I say to you, ask, and it will be given to you. Seek, and you will find. Knock, and the door will be opened to you. For everyone who asks receives, and the one who seeks finds, and to the one who knocks, the door will be opened. What father among you, if his son asks for a fish, will give him a snake instead of a fish?Or if he asks for an egg, will give him a scorpion?If you then, who are evil, know how to give good gifts to your children, how much more will the heavenly Father give the Holy Spirit to those who ask him?”
 
-Is this passage saying that God is our magical genie in heaven? No. That is so little and small. Why think so small?
+Does this passage says that God is our magical genie in heaven? No. That is so little and small. Why think so small?
 
-Look at the last line. The gift that the Father gives to those who ask is *the Holy Spirit*. Do you know what Christ is saying to us?
+Do you know what Christ is saying to us?
 
-If you turn from your sin, turn toward God, run to God, and ask God for God, you are going to get...
+If you turn from your sin, turn towards God, run to God, approach God, ask God for God, you are going to get...
 
 God.
 
-100% of the time.
+100% of the time. Perfectly. Instantaneously. Satisfactorily. 
 
-I don't know why this doesn't blow our minds more.
+I don't know why this doesn't blow our minds more. If I go to God, ask for God, and I always going to get God. 
 
-"But I need God to do this for me!" Sure. But do you know who it is that you are asking for? The Almighty Triune God, maker of heaven and earth, who rules and reigns for all time. The Alpha and the Omega. The Beginning and the End. The Worthy Lamb Who Was Slain. The Lion of Judah. The Wonderful Counselor and Prince of Peace. The God who is far above our worthless idols.
+"But I need God to do this for me!" Sure. But do you know you ask for the Almighty Triune God, maker of heaven, earth, and hell, who is Sovereign and rules and reigns for all of time? The Alpha and the Omega? The Beginning and the End? The Worthy Lamb who was Slain? The Lion of Judah? The Wonderful Counselor and Prince of Peace? The God who is far above our worthless idols?
 
-*That* God? I get to behold the face of the God who gives me complete satisfaction and endless joy?
+That God? I get to behold the face of God that gives me complete satisfaction and endless joy?
 
-If I go to God and ask for God, then I will always get God.
+If I go to God, ask for God, then I will always get God.
 
-I am not saying that circumstances and my own sin will never crush me. Regrets? I have a million. But I count it all as crap compared to the fact that I belong to my Beloved and he is mine forever and ever (Philippians 3:8; Song of Songs 2:16).
+I am not saying circumstances and my own sin will not impact nor crush me. Regrets, I have a million. But I count it all as crap compared to the absolute fact that I belong to my Beloved and he is mine forever and ever. (Songs 2:16)
 
-Oh, when I see the face of my Savior, I will kiss his face with a million kisses because he loved me and saved me for himself.
+Oh, when I see the face of my Savior, I will kiss his face with a million kisses because he loved me and saved me to himself.
 
 ### and that there are some circumstances concerning the worship of God, and government of the church, common to human actions and societies, which are to be ordered by the light of nature and Christian prudence, according to the general rules of the Word, which are always to be observed
 
-After saying that Scripture is sufficient, the confession adds an honest word about what Scripture does *not* spell out.
-
-*What* we do in worship is set by God. We read the word, preach the word, pray, sing, baptize, and come to the Lord's Table because God has told us to. We are not free to invent new ways to worship him. We know how that goes. When Moses was slow to come down from the mountain, the people pressed Aaron to make them a god that they could see, and he gave them a golden calf (Exodus 32). God knows the inclination of our hearts. Left to ourselves, we return to our own vomit like dogs (Proverbs 26:11).
-
-But there are also *circumstances*. What time does the service start? Do we meet in a building or in a living room? Do we sit in pews or in chairs? How long is the sermon? Who keeps the books? Any group of people that meets together has to settle questions like these. The Bible does not give us a verse for each one, and we should not pretend that it does. Here God has given us common sense, "the light of nature," and Christian wisdom.
-
-Even then, we are not on our own. The general rules of the word are always to be observed. Paul gives us some of them:
-
->1 Corinthians 14:26, 40 What then, brothers and sisters? Whenever you come together, each one has a hymn, a teaching, a revelation, a tongue, or an interpretation. Everything is to be done for building up. . . . But everything is to be done decently and in order.
+From the Scriptures, we know how to worship of God--not just in church but with all of our lives. For:
 
 >1 Corinthians 10:31  So, whether you eat or drink, or whatever you do, do everything for the glory of God.
 
-Does it build up the church? Is it done decently and in order? Does it glorify God? If so, then churches may do these things differently, and no one needs to bind another church's conscience over the start time or the chairs.
+And even overseeing the church. How do we even start there?
 
-God has shown us how to live and how to worship, and he has trusted us with the details. He is a good Father like that.
+How do we do these things? By what God has revealed in Scriptures, by His revealed order (think nature) and with Christian wisdom.
+
+He has not left us alone to figure out how we should worship to him. We are not like the prophet Aaron that was bullied and peer-pressured into making idols that we can form with our hands. God has shown us the way because he knows we are from dust and he knows the inclination of hearts. He knows that we will go play in our own vomit like dogs if left alone. God has shown us how to live and how to worship. He is a good Father like that.
 
 [^sproul-truths-commandment]: R. C. Sproul, *Truths We Confess: A Systematic Exposition of the Westminster Confession of Faith*, rev. ed. (Orlando: Reformation Trust, 2019).
