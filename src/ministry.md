@@ -39,7 +39,7 @@ Born on May 17, 1975, in Fort Worth, TX. My home is in Lexington, KY, where I li
 
 ## TESTIMONY
 
-I came to saving faith when the Almighty God came down, took my heart, and, in exchange, gave me His heart and His Spirit. It was then and only then that I was able to follow His statutes and be careful to observe the ordinances of the Lord.  (Ezekiel 36:25–27).
+I came to saving faith when the Almighty God came down, took my heart, and, in exchange, gave me His heart and His Spirit. It was then and only then that I was able to follow His statutes and be careful to observe the ordinances of the Lord.  (Ezekiel 36:25–27)
 
 I first heard the gospel of Christ when I was 8 years old in a small independent fundamentalist KJV-only church in Oklahoma City. I praise God for that church because they had an incredible fleet of buses that would bring kids like me to church. Those old school buses would take me out of my sin-filled and depraved home, sing songs, memorize books of the Bible, attend Sunday School, and sit under the preaching of the word.
 
