@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 1.4 The Authority of Holy Scripture 
+# 1.4 The Authority of Holy Scripture
 
 ## Table of Contents
 
@@ -37,17 +37,17 @@
 >
 ><sup> 14  </sup>May the words of my mouth and the meditation of my heart be acceptable to you, LORD, my rock and my Redeemer.
 
-## The Chapter
+## The Confession
 
 **The authority of the Holy Scripture, for which it ought to be believed, dependeth not upon the testimony of any man or church, but wholly upon God (who is truth itself), the author thereof; therefore it is to be received because it is the Word of God.**
 
-## The Confession
+## A Thought
 
 >2 Peter 1:19 We also have the prophetic word strongly confirmed, and you will do well to pay attention to it, as to a lamp shining in a dark place, until the day dawns and the morning star rises in your hearts.
 
 >John 1:4–5 In him was life, and that life was the light of men. That light shines in the darkness, and yet the darkness did not overcome it.
 
-In reading John Stott's *[Between Two Worlds](https://www.goodreads.com/book/show/34153596-between-two-worlds)*, I was moved by his compassion towards the theological liberal. Stott suggested that they were trying to make sense of the rational world in which they lived and what the Bible said. In other words, does an ancient text like the Bible, or for that matter, the religion of Christianity, have any place in today's modern world.
+In reading John Stott's *Between Two Worlds*,[^stott-between-two-worlds] I was moved by his compassion towards the theological liberal. Stott suggested that they were trying to make sense of the rational world in which they lived and what the Bible said. In other words, does an ancient text like the Bible, or for that matter, the religion of Christianity, have any place in today's modern world.
 
 But this is where we see and receive the authority given by God to us for us. God did not give supreme authority to kings and rulers of this age (although he did give governing authority as stated in Romans 13). God did not give supreme authority to the philosophical thought of this age. (It must be noted that Paul warns us to guard against philosophy and empty deceit based on human tradition, which is based on the elements of the world, rather than Christ. Colossians 2:8)
 
@@ -88,3 +88,5 @@ In the Old Testament, false teachers and false prophets were to be executed on s
 Where we live in, the New Testament church, we cannot execute false teachers and preachers. And I would suspect that everyone who reads these words has been hurt and abused by those who claimed they were right with God but proven themselves to be children of the Devil by twisting His word and preying on the weak. I get that. Whether we acknowledge the authority of the Bible or not, does not bestow or remove that authority. Even when it is wrongly twisted for the end of man. God is good and right and he alone will make all things right with him.
 
 God has spoken. He command each ones of us to trust in Him alone. Trust in him. Sit under the preaching of the word. Test the Scriptures. This is the calling of the people of God for all of their days.
+
+[^stott-between-two-worlds]: John R. W. Stott, *Between Two Worlds: The Art of Preaching in the Twentieth Century* (Grand Rapids: Eerdmans, 1982).

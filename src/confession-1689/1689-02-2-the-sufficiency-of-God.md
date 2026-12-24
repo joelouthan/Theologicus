@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 2.2 The Sufficiency of God
+# 2.2 The Sufficiency of God
 
 ## Table of Contents
 
@@ -17,11 +17,11 @@
 >
 ><sup>36</sup> For from him and through him and to him are all things. To him be the glory forever. Amen.
 
-## The Chapter
+## The Confession
 
 **God, having all life, glory, goodness, blessedness, in and of himself, is alone in and unto himself all-sufficient, not standing in need of any creature which he hath made, nor deriving any glory from them, but only manifesting his own glory in, by, unto, and upon them; he is the alone fountain of all being, of whom, through whom, and to whom are all things, and he hath most sovereign dominion over all creatures, to do by them, for them, or upon them, whatsoever himself pleaseth; in his sight all things are open and manifest, his knowledge is infinite, infallible, and independent upon the creature, so as nothing is to him contingent or uncertain; he is most holy in all his counsels, in all his works, and in all his commands; to him is due from angels and men, whatsoever worship, service, or obedience, as creatures they owe unto the Creator, and whatever he is further pleased to require of them.**
 
-## The Confession
+## A Thought
 
 ### God, having all life, glory, goodness, blessedness, in and of himself, is alone in and unto himself
 
@@ -41,11 +41,9 @@ We cannot not imagine unbroken marriage. Sinless relationships. Complete joy-fil
 
 And why is that. To speak about God is that we cannot simply stop at "he is good" which he is. And he is blessedness or glory or life which he is all these things. But what sets him apart from his creation is that he is the fullness of these things. And if he is truly filled to the max, perfectly with these things, then he does not need anything.
 
-And if is filled with these things--all life, glory, goodness, blessedness--then what else does he need. He certainly did not need us. R.C. Sproul says it this way:
+And if is filled with these things--all life, glory, goodness, blessedness--then what else does he need. He certainly did not need us. R. C. Sproul says it this way:
 
->“God is alone in and unto himself all-sufficient. God is all-sufficient not only in Himself, but also for Himself, in the absolute sense, needing nothing from any creature. Christians often use expressions that are well meaning but that, if analyzed carefully, approach blasphemy. For example, “I’m so glad that so-and-so allowed God to work through him,” or “Thank you for letting God work through you.” Does this mean that God cannot work through me unless I allow Him? God does not need our permission to do anything, any more than He needed Paul’s permission to appear to him on the Damascus road, or Judas’ to use him for His greater glory, or that of Balaam’s ass to speak prophetically. God is self-sufficient, both in Himself and for Himself.”
->
->R. C. Sproul. Truths We Confess. 55-57.
+>“God is alone in and unto himself all-sufficient. God is all-sufficient not only in Himself, but also for Himself, in the absolute sense, needing nothing from any creature. Christians often use expressions that are well meaning but that, if analyzed carefully, approach blasphemy. For example, “I’m so glad that so-and-so allowed God to work through him,” or “Thank you for letting God work through you.” Does this mean that God cannot work through me unless I allow Him? God does not need our permission to do anything, any more than He needed Paul’s permission to appear to him on the Damascus road, or Judas’ to use him for His greater glory, or that of Balaam’s ass to speak prophetically. God is self-sufficient, both in Himself and for Himself.”[^sproul-all-sufficient]
 
 ### all-sufficient, not standing in need of any creature which he hath made, nor deriving any glory from them
 
@@ -289,6 +287,10 @@ In his holiness and loveliness, he saved me.
 
 Therefore, I will forever praise his holy name. Amen.
 
-[^chatgpt-opentheism]: "*Could you explain to me Open Theism, please?*" ChatGPT (website). Access January 9, 2023. [https://chat.openai.com/chat](https://chat.openai.com/chat).
+[^chatgpt-opentheism]: ChatGPT, response to "Could you explain to me Open Theism, please?," OpenAI, January 9, 2023, <https://chat.openai.com/chat>.
+
 [^matt5-9]: The quintessential difference between peacekeeping and peacemaking. See Matthew 5:9. But I digress. 
-[^packer-deathofdeath]: J.I. Packer. Essay, Introduction to John Owen's The Death of Death in the Death of Christ.
+
+[^packer-deathofdeath]: J. I. Packer, "Introductory Essay," in John Owen, *The Death of Death in the Death of Christ*.
+
+[^sproul-all-sufficient]: R. C. Sproul, *Truths We Confess: A Systematic Exposition of the Westminster Confession of Faith*, rev. ed. (Orlando: Reformation Trust, 2019), 55–57.

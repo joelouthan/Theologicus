@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 5.4 The Goodness of God
+# 5.4 The Goodness of God
 
 ## Table of Contents
 
@@ -12,11 +12,11 @@
 >
 >Now to him who is able to do above and beyond all that we ask or think according to the power that works in us — to him be glory in the church and in Christ Jesus to all generations, forever and ever. Amen.
 
-## The Chapter
+## The Confession
 
 **The almighty power, unsearchable wisdom, and infinite goodness of God, so far manifest themselves in his providence, that his determinate counsel extendeth itself even to the first fall, and all other sinful actions both of angels and men; and that not by a bare permission, which also he most wisely and powerfully boundeth, and otherwise ordereth and governeth, in a manifold dispensation to his most holy ends; yet so, as the sinfulness of their acts proceedeth only from the creatures, and not from God, who, being most holy and righteous, neither is nor can be the author or approver of sin.**
 
-## The Confession
+## A Thought
 
 ### The almighty power, unsearchable wisdom, and infinite goodness of God
 

@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 3.4 The Certainty of God
+# 3.4 The Certainty of God
 
 ## Table of Contents
 
@@ -10,11 +10,11 @@
 
 >Luke 12:7 Indeed, the hairs of your head are all counted. Don’t be afraid; you are worth more than many sparrows.
 
-## The Chapter
+## The Confession
 
 **These angels and men thus predestinated and foreordained, are particularly and unchangeably designed, and their number so certain and definite, that it cannot be either increased or diminished.**
 
-## The Confession
+## A Thought
 
 ### These angels and men thus predestinated and foreordained, are particularly and unchangeably designed
 

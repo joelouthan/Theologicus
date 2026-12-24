@@ -18,11 +18,11 @@ And
 
 >Hebrews 10:4 For it is impossible for the blood of bulls and goats to take away sins.
 
-## The Chapter
+## The Confession
 
 **Besides this law, commonly called moral, God was pleased to give to the people of Israel ceremonial laws, containing several typical ordinances, partly of worship, prefiguring Christ, his graces, actions, sufferings, and benefits; and partly holding forth divers instructions of moral duties, all which ceremonial laws being appointed only to the time of reformation, are, by Jesus Christ the true Messiah and only law-giver, who was furnished with power from the Father for that end abrogated and taken away.**
 
-## The Confession
+## A Thought
 
 ### Besides this law, commonly called moral, God was pleased to give to the people of Israel ceremonial laws, containing several typical ordinances, partly of worship, prefiguring Christ, his graces, actions, sufferings, and benefits
 

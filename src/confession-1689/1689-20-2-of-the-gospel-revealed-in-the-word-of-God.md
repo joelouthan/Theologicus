@@ -10,15 +10,15 @@
 
 >Romans 10:14-17 How, then, can they call on him they have not believed in? And how can they believe without hearing about him? And how can they hear without a preacher? And how can they preach unless they are sent? As it is written: How beautiful are the feet of those who bring good news. But not all obeyed the gospel. For Isaiah says, Lord, who has believed our message? So faith comes from what is heard, and what is heard comes through the message about Christ.
 
-## The Chapter
+## The Confession
 
 **This promise of Christ, and salvation by him, is revealed only by the Word of God; neither do the works of creation or providence, with the light of nature, make discovery of Christ, or of grace by him, so much as in a general or obscure way; much less that men destitute of the revelation of Him by the promise or gospel, should be enabled thereby to attain saving faith or repentance.**
 
-## The Confession
+## A Thought
 
 Within the last ten years or so, there are have been murmurings of those in the Middle East being called to salvation by what appears to be the Christ in their dreams. I say "murmurings" because I have never heard any more than, "Did you hear about those in the Middle East seeing Jesus in their dreams and being saved?" And that's it. That is the end of that. Nothing more in detail from that point on.
 
-As Dr. Renihan so aptly noted that this particular chapter in the confession is not defining the gospel *per se* but rather how is the gospel reaches all the peoples to the four corners of the earth.[^1] I mention Christ appearing in dreams and visions to the people living the Middle East could be a possibility. But unless that dream and vision points to the gospel revealed in the Word of God *alone* then it is all for not.
+As Dr. Renihan so aptly noted that this particular chapter in the confession is not defining the gospel *per se* but rather how is the gospel reaches all the peoples to the four corners of the earth.[^1] I mention Christ appearing in dreams and visions to the people living the Middle East could be a possibility. But unless that dream and vision points to the gospel revealed in the word of God *alone* then it is all for not.
 
 >Acts 4:12 There is salvation in no one else, for there is no other name under heaven given to people by which we must be saved.
 
@@ -76,4 +76,4 @@ Nothing that we have ever done, even perhaps have a soft heart for the things of
 
 >Romans 1:16–17 For I am not ashamed of the gospel, because it is the power of God for salvation to everyone who believes, first to the Jew, and also to the Greek. For in it the righteousness of God is revealed from faith to faith, just as it is written: The righteous will live by faith.
 
-[^1]: James M. Renihan, To the Judicious and Impartial Reader: Baptist Symbolics Volume 2. (Founders Press. 2022), 396-397.
+[^1]: James M. Renihan, *To the Judicious and Impartial Reader: A Contextual-Historical Exposition of the Second London Baptist Confession of Faith*, Baptist Symbolics 2 (Cape Coral, FL: Founders Press, 2022), 396–97.

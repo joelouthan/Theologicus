@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 8.7 The Two Natures of Jesus
+# 8.7 The Two Natures of Jesus
 
 ## Table of Contents
 
@@ -10,13 +10,13 @@
 
 >John 3:14-18 “Just as Moses lifted up the snake in the wilderness, so the Son of Man must be lifted up, so that everyone who believes in him may have eternal life. For God loved the world in this way: He gave his one and only Son, so that everyone who believes in him will not perish but have eternal life. For God did not send his Son into the world to condemn the world, but to save the world through him. Anyone who believes in him is not condemned, but anyone who does not believe is already condemned, because he has not believed in the name of the one and only Son of God.
 
-## The Chapter
+## The Confession
 
 **Christ, in the work of mediation, acteth according to both natures, by each nature doing that which is proper to itself; yet by reason of the unity of the person, that which is proper to one nature is sometimes in Scripture, attributed to the person denominated by the other nature.**
 
-## The Confession
+## A Thought
 
-### Christ, in the work of mediation, acts according to both natures, by each nature doing that which is proper to itself; yet by reason of the unity of the person
+### Christ, in the work of mediation, acteth according to both natures, by each nature doing that which is proper to itself; yet by reason of the unity of the person
 
 >John 3:13 No one has ascended into heaven except the one who descended from heaven—the Son of Man.
 

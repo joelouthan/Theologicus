@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 1.6 The Whole Counsel of God Within Scripture
+# 1.6 The Whole Counsel of God Within Scripture
 
 ## Table of Contents
 
@@ -43,17 +43,19 @@
 >
 ><sup> 46 </sup> not that anyone has seen the Father except the one who is from God. He has seen the Father.
 
-## The Chapter
-
-**The whole counsel of God, concerning all things necessary for His own glory, man’s salvation, faith, and life, is either expressly set down in Scripture, or by good and necessary consequence may be deduced from Scripture: unto which nothing at any time is to be added, whether by new revelations of the Spirit, or traditions of men. Nevertheless we acknowledge the inward illumination of the Spirit of God to be necessary for the saving understanding of such things as are revealed in the Word; and that there are some circumstances concerning the worship of God, and the government of the church, common to human actions and societies, which are to be ordered by the light of nature and Christian prudence, according to the general rules of the Word, which are always to be observed.**
-
 ## The Confession
 
-### The whole counsel of God, concerning all things necessary for His own glory, man’s salvation, faith, and life, is either expressly set down in Scripture
+**The whole counsel of God concerning all things necessary for His own glory, man's salvation, faith and life, is either expressly set down or necessarily contained in the Holy Scripture: unto which nothing at any time is to be added, whether by new revelation of the Spirit, or traditions of men. Nevertheless, we acknowledge the inward illumination of the Spirit of God to be necessary for the saving understanding of such things as are revealed in the Word, and that there are some circumstances concerning the worship of God, and government of the church, common to human actions and societies, which are to be ordered by the light of nature and Christian prudence, according to the general rules of the Word, which are always to be observed.**
 
-There is, in fact, some mysteries and some hard to understand things in the Bible. For:
+## A Thought
 
->Proverbs 25:2 It is the glory of God to conceal a matter and the glory of kings to investigate a matter.
+### The whole counsel of God concerning all things necessary for His own glory, man's salvation, faith and life, is either expressly set down or necessarily contained in the Holy Scripture
+
+TODO Possible rewrite on 1.6
+
+There are, in fact, some mysteries and some hard-to-understand things in the Bible. For:
+
+>Proverbs 25:2 It is the glory of God to conceal a matter, and the glory of kings to investigate a matter.
 
 And
 
@@ -71,61 +73,21 @@ God's glory is according to Scripture alone.
 
 Our blessed salvation, faith and life? According to Scripture alone.
 
-### or by good and necessary consequence may be deduced from Scripture
+### unto which nothing at any time is to be added, whether by new revelation of the Spirit, or traditions of men
 
-This is call reason and logic. Plain and simple. It might be a frightful thing because some Christians read this as to read the Bible with nothing but reason and logic. That is modern thought--where we can approach a supernatural text with modern reasoning and make sense out of it. That is not going to work out well for you at all. 
+This is called reason and logic. Plain and simple. It might be a frightful thing because some Christians read this as reading the Bible with nothing but reason and logic. That is modern thought that is built on hubris: we cannot simply approach something supernatural, like the Bible, with logic and reason *alone*. The Scriptures are clear: understanding God and things from God will require God to dwell in you and reveal these things to you.
 
-The Scriptures are clear: to understand God and things from God is going to take God dwelling in you and revealing these things to you.
+That said, we don't have to flush reason and logic down the toilet when we read the Scriptures. It can and must be and/both. The supernatural and the natural. God dwelling in us and logic and reasoning. In R. C. Sproul's *Truths We Confess*,[^sproul-truths-commandment] he uses the 5th commandment as an example: "Honor your father and mother." If that is a command from God, we can deduce that dishonoring our parents would have consequences. Going against God's commands is called a sin, and the wages of sin are death (Romans 6:23).
 
-That said, we don't have flush reason and logic down the toilet when approaching scripture. In R.C. Sproul's [Truths We Confess](<https://www.goodreads.com/book/show/50024945-truths-we-confess?ac=1&from_search=true&qid=ssTkBgIFwE&rank=1>), he uses the example of the 5th commandment: "Honor your father and mother." If that is a command from God, we can deduct that if we were to dishonor our parents, there would be consequences to that action. Going opposite of God's commands is called a sin and the wages of sin is death (Romans 6:23).
+Consider this:
 
-I have even a better example that I heard from Sproul many years ago and involves the most famous verse in all of Scripture:
+>John 10:28–29  I give them eternal life, and they will never perish. No one will snatch them out of my hand. My Father, who has given them to me, is greater than all. No one is able to snatch them out of the Father’s hand,
 
->John 3:16  For God loved the world in this way: He gave his one and only Son, so that everyone who believes in him will not perish but have eternal life.
+TODO 1.6 explain
 
-Read that once more.
+The whole counsel of God, either expressly set down or necessarily contained in Scripture, is sufficient, basic, and complete for our salvation, faith, and life.
 
-Apply reason and logic to it. We can deduct that the John 3:16 certainly does not mean this:
-
-"For God loved the world in this way: He gave his one and only Son, so that everyone *who believes and does not believe* in him will not perish but have eternal life."
-
-You might think, "That is so silly--we know it doesn't say that." But then, if it is so silly and obvious, why do we say that Christ died for the whole world to be saved? Because of 1 John 2:2?
-
->1 John 2:2  He himself is the atoning sacrifice for our sins, and not only for ours, but also for those of the whole world.
-
-But 1 John 2:2 does not stand alone. Continue on to verse 3:
-
->1 John 2:3  This is how we know that we know him: if we keep his commands.
-
->John 3:36  The one who believes in the Son has eternal life, but the one who rejects the Son will not see life; instead, the wrath of God remains on him.
-
-God did not save the whole world. That might be a harsh truth. The good news is that the invitation to come be in Christ is open to all. And as we read in John 6, those whom the Father brings to the Christ is saved.
-
-And if God saves you, it is a done deal forever:
-
->John 10:28–29  I give them eternal life, and they will never perish. No one will snatch them out of my hand. My Father, who has given them to me, is greater than all. No one is able to snatch them out of the Father’s hand.
-
-The whole counsel of God, expressed plainly in Scriptures or by good and necessary consequence may be deduced from Scripture is sufficient and basic and complete for our salvation, faith, and life.
-
-### unto which nothing at any time is to be added, whether by new revelations of the Spirit, or traditions of men
-
-I wanted to add some clarification to Sproul's example of using Charismatics. *Some* Charismatics believe that they can receive a new revelation by the Holy Spirit and it does not have to be tested or tried by the Bible. Most Charismatics could pass the orthodoxy pop quiz by asking them this question, "Do you believe you could receive revelation by the Holy Spirit that would add to the Scriptures?" and they would say, "Of course not." I would add on, "Because are not Mormons or Jehovah Witnesses."
-
-Yet, we are called by God not to despise prophecies but to test them against Scripture. For:
-
->1 Thessalonians 5:19-21 Don’t stifle the Spirit. Don’t despise prophecies, but test all things. Hold on to what is good.
-
-And
-
->Acts 17:10-11 As soon as it was night, the brothers and sisters sent Paul and Silas away to Berea. Upon arrival, they went into the synagogue of the Jews. The people here were of more noble character than those in Thessalonica, since they received the word with eagerness and examined the Scriptures daily to see if these things were so.
-
-Now, herein lies the rub: we know we are to test everything that we hear from ministers against the word of God. But, and I say this as a Charismatic, we just don't want to. Mainly because that type of work is hard--and I am not just talking mentally but emotionally. What if you received good preaching that lit your heart and soul and you felt good but then the Holy Spirit led you into the reading of the word and it says the complete opposite. What do you do? Feel happy and go against Scripture? Or feel disappointed and abide in the word of God?
-
-Don't be afraid of disappointment of learning the truth. All truth is ours because truth comes from the Source of Truth which is Jesus Christ (1 Corinthians 3). Rejoice that Christ is yours, the Father is yours and the Spirit is yours. Rejoice that you have not been led astray and that the Father never loses his children. Rejoice that you are enough in Christ alone. Rejoice that you have not missed one blessing from God because you are in Christ alone. Rejoice that you cannot do it right or good or perfect because God sent his Son to live and and die for you so you can be his co-heir to his inheritance of all things (Hebrews 1:1-2 cf. Romans 8:14-17)
-
-Don't despise preaching but test all things with other Christians and rejoice that all truth belongs to us.
-
-### Nevertheless we acknowledge the inward illumination of the Spirit of God to be necessary for the saving understanding of such things as are revealed in the Word
+### Nevertheless, we acknowledge the inward illumination of the Spirit of God to be necessary for the saving understanding of such things as are revealed in the Word
 
 >1 Corinthians 2:9–12  
 ><sup> 9 </sup> But as it is written, What no eye has seen, no ear has heard, and no human heart has conceived— God has prepared these things for those who love him. 
@@ -170,7 +132,7 @@ I am not saying circumstances and my own sin will not impact nor crush me. Regre
 
 Oh, when I see the face of my Savior, I will kiss his face with a million kisses because he loved me and saved me to himself.
 
-### and that there are some circumstances concerning the worship of God, and the government of the church, common to human actions and societies, which are to be ordered by the light of nature and Christian prudence, according to the general rules of the Word, which are always to be observed
+### and that there are some circumstances concerning the worship of God, and government of the church, common to human actions and societies, which are to be ordered by the light of nature and Christian prudence, according to the general rules of the Word, which are always to be observed
 
 From the Scriptures, we know how to worship of God--not just in church but with all of our lives. For:
 
@@ -181,3 +143,5 @@ And even overseeing the church. How do we even start there?
 How do we do these things? By what God has revealed in Scriptures, by His revealed order (think nature) and with Christian wisdom.
 
 He has not left us alone to figure out how we should worship to him. We are not like the prophet Aaron that was bullied and peer-pressured into making idols that we can form with our hands. God has shown us the way because he knows we are from dust and he knows the inclination of hearts. He knows that we will go play in our own vomit like dogs if left alone. God has shown us how to live and how to worship. He is a good Father like that.
+
+[^sproul-truths-commandment]: R. C. Sproul, *Truths We Confess: A Systematic Exposition of the Westminster Confession of Faith*, rev. ed. (Orlando: Reformation Trust, 2019).

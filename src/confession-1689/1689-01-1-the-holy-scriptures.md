@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 1.1 The Holy Scriptures
+# 1.1 The Holy Scriptures
 
 ## Table of Contents
 
@@ -13,15 +13,24 @@
 >
 >But we have the mind of Christ.
 
-## The Chapter
+## The Confession
 
 **The Holy Scripture is the only sufficient, certain, and infallible rule of all saving knowledge, faith, and obedience, although the light of nature, and the works of creation and providence do so far manifest the goodness, wisdom, and power of God, as to leave men inexcusable; yet are they not sufficient to give that knowledge of God and his will which is necessary unto salvation. Therefore it pleased the Lord at sundry times and in divers manners to reveal himself, and to declare that his will unto his church; and afterward for the better preserving and propagating of the truth, and for the more sure establishment and comfort of the church against the corruption of the flesh, and the malice of Satan, and of the world, to commit the same wholly unto writing; which maketh the Holy Scriptures to be most necessary, those former ways of God's revealing his will unto his people being now ceased.**
 
-## The Confession
+## A Thought
 
-Lets walk through the points:
+### The Holy Scripture is the only sufficient, certain, and infallible rule of all saving knowledge, faith, and obedience
 
-### The Holy Scripture is the only sufficient, certain, and infallible rule of all saving knowledge, faith, and obedience, although the light of nature, and the works of creation and providence do so far manifest the goodness, wisdom, and power of God, as to leave men inexcusable
+>2 Timothy 3:15–17 and you know that from infancy you have known the sacred Scriptures, which are able to give you wisdom for salvation through faith in Christ Jesus. All Scripture is inspired by God and is profitable for teaching, for rebuking, for correcting, for training in righteousness, so that the man of God may be complete, equipped for every good work.
+
+>Isaiah 8:20 Go to God’s instruction and testimony! If they do not speak according to this word, there will be no dawn for them.
+
+>Luke 16:29, 31 “But Abraham said, ‘They have Moses and the prophets; they should listen to them.’ … “But he told him, ‘If they don’t listen to Moses and the prophets, they will not be persuaded if someone rises from the dead.’”
+
+>Ephesians 2:20 built on the foundation of the apostles and prophets, with Christ Jesus himself as the cornerstone.
+
+TODO write about this main point - MAKE THE MAIN THING THE MAIN THING
+### although the light of nature, and the works of creation and providence do so far manifest the goodness, wisdom, and power of God, as to leave men inexcusable
 
 >Romans 2:14–15 So, when Gentiles, who do not by nature have the law, do what the law demands, they are a law to themselves even though they do not have the law. They show that the work of the law is written on their hearts. Their consciences confirm this. Their competing thoughts either accuse or even excuse them
 
@@ -33,23 +42,25 @@ Lets walk through the points:
 
 >Romans 2:1 Therefore, every one of you who judges is without excuse. For when you judge another, you condemn yourself, since you, the judge, do the same things.
 
-In an CNN Red Chair Interview, Richard Dawkins was asked what would he say if he met God after his death:
+In an CNN Interview, Richard Dawkins was asked what he would say if he met God after his death:
 
 >What's going to happen when I die, if I met god in the unlikely event after I died, I think the first thing I would say is well, which one are you? Are you Zeus? Are you Thor? Are you Baal? Are you Mithras? Are you Yahweh? Which god are you?
 
-Which is a bit peculiar, to say the least. But that bit of end-of-ones-life banter with the Holy Almighty God is leading up to what Dawkins really wants to ask and I quote:
+Which is a bit peculiar, to say the least. But that bit of end-of-life banter with the Holy Almighty God is leading up to what Dawkins really wants to ask, and I quote:
 
->And why did you take such great pains to conceal yourself and to hide away from us? 
->
-> Richard Dawkins. CNN Red Chair Interview. September 5, 2012. [CNN](https://www.cnn.com/videos/living/2012/09/05/orig-red-chair-richard-dawkins.cnn)
+>And why did you take such great pains to conceal yourself and to hide away from us?[^dawkins-red-chair]
+
+TODO Rewrite from the perspective of general revelation not special revelation
 
 But God did not hide himself. Not even close. I would even give Mr. Dawkins a fair shake if Christ came in as a nobody and left as a nobody and then all of sudden myth after myths started coming up about some son of a carpenter in the Palestinian Middle East some 2000 years ago.
 
 Christ came in as a nobody, this is true. Yet, it pleased the Father by the power of the Spirit to reveal God in the flesh--his only begotten Son, Jesus Christ, Son of God who is God:
 
->John 1:14–18 The Word became flesh and dwelt among us. We observed his glory, the glory as the one and only Son from the Father, full of grace and truth. (John testified concerning him and exclaimed, “This was the one of whom I said, ‘The one coming after me ranks ahead of me, because he existed before me.’ ”)
+>John 1:14–15 The Word became flesh and dwelt among us. We observed his glory, the glory as the one and only Son from the Father, full of grace and truth. 
 
-Yet, the entire basis of the Jewish faith prophesied that this was to be start. Starting with Genesis and ending with Malachi. Over 200 prophecies about the upcoming Messiah:
+Starting with Genesis and ending with Malachi, over 200 prophecies about the upcoming Messiah:
+
+TODO Cite "Over 200 prophecies about the upcoming Messiah"
 
 >Indeed, we have all received grace upon grace from his fullness, for the law was given through Moses; grace and truth came through Jesus Christ.
 
@@ -91,7 +102,7 @@ But you and I know that the Bible is not a mere literary text--although it conta
 
 This Bible, all sixty-six books contain thereof, are completely, perfectly inspired by the Holy Spirit that work through some 40+ authors, through their mind, written abilities, and the like to give us the written word we have today.
 
-If this book, made up 66 books, is inspired by God, *breathed out* by God, do you think that mankind, in our born sin nature and we by nature continuously sin against God, can understand this book?
+If this book, made up sixty-six books, is inspired by God, *breathed out* by God, do you think that mankind, in our born sin nature and we by nature continuously sin against God, can understand this book?
 
 What if have the highest IQ? What if we have the greatest education? Scratch that, what about the greatest Christian education--from preschool, to the finest private Christian School, to the best Bible College, to the most conservative theological Seminary and spent a lifetime doing nothing but study the word of God? Maybe we can understand the word of God on our own--if we just tried hard enough?
 
@@ -115,7 +126,7 @@ For you to know and embrace the salvation of God, God must first give you a new 
 
 To know God is a supernatural work of God in his people. There are no exceptions to this.
 
-### Therefore it pleased the Lord at sundry times and in divers manners to reveal himself, and to declare that his will unto his church 
+### Therefore it pleased the Lord at sundry times and in divers manners to reveal himself, and to declare that his will unto his church
 
 >Hebrews 1:1 Long ago God spoke to our ancestors by the prophets at different times and in different ways.
 
@@ -135,6 +146,8 @@ God in his own time, according to his own will, for his own glory reveal his wil
 
 ### and afterward for the better preserving and propagating of the truth, and for the more sure establishment and comfort of the church against the corruption of the flesh, and the malice of Satan, and of the world, to commit the same wholly unto writing
 
+TODO must discuss "to commit the same wholly unto writing"
+
 >Proverbs 22:19–21 I have instructed you today—even you— so that your confidence may be in the LORD. Haven’t I written for you thirty sayings about counsel and knowledge, in order to teach you true and reliable words, so that you may give a dependable report to those who sent you?
 
 >Luke 1:3–4 So it also seemed good to me, since I have carefully investigated everything from the very first, to write to you in an orderly sequence, most honorable Theophilus, so that you may know the certainty of the things about which you have been instructed.
@@ -145,7 +158,7 @@ God in his own time, according to his own will, for his own glory reveal his wil
 
 >Isaiah 8:19–20 When they say to you, “Inquire of the mediums and the spiritists who chirp and mutter,” shouldn’t a people inquire of their God? Should they inquire of the dead on behalf of the living? Go to God’s instruction and testimony! If they do not speak according to this word, there will be no dawn for them.
 
-But now we have the Christ, Son of God, who is God. God the Father, decided, in one history changing moment, revealed his only begotten Son--the Hebrew-scriptures-concealed Messiah and Savior of the world alongside the New Testament-revealed Worthy Lamb Who was Slain.
+But now we have the Christ, Son of God, who is God. God the Father, decided, in one history changing moment, revealed his only begotten Son--the Hebrew-Scriptures-concealed Messiah and Savior of the world alongside the New Testament-revealed Worthy Lamb Who was Slain.
 
 Glory, glory to Him alone!
 
@@ -163,7 +176,7 @@ The gospel was given to one another by preaching it. The gospel was given to one
 
 And the word of God lives forever. Burn all the Bibles and destroy all of the Internet and it will live forever. But the Bible is not of this world. It is the breathed out words of the Almighty Creator God of the Universe.
 
-### which maketh the Holy Scriptures to be most necessary 
+### which maketh the Holy Scriptures to be most necessary
 
 >2 Timothy 3:15 and you know that from infancy you have known the sacred Scriptures, which are able to give you wisdom for salvation through faith in Christ Jesus.
 
@@ -187,7 +200,9 @@ Here is the thing: I have accepted a lot of Charismatic doctrine as belief. Gran
 
 It was not until several years ago, I started to take my common beliefs about Charismatic doctrine and press that up against the Bible because we are instructed to do. Most known spiritual gifts I could teach from the Bible. All spiritual gifts are not of us but of the Spirit. Gifts of healing and miracles are not of us but of God alone. [^strawman] So that is easily taught from the Bible.
 
-There is one gift that irked me: prophecy. In most Charismatic circles is taught as either an word of encouragement all the way into soothsaying and fortune telling. But what does the word of God say about prophecy?
+TODO Rewrite this below
+
+There is one gift that irked me: prophecy. In most Charismatic circles, it is taught as either a word of encouragement or all the way into soothsaying and fortune-telling. But what does the word of God say about prophecy?
 
 >1 Corinthians 14:3 But the person who prophesies speaks to people for their strengthening, encouragement, and consolation.
 
@@ -229,7 +244,11 @@ Preaching of the word of God and the preaching of the gospel done right is this!
 
 Preaching of the word of God and the preaching of the gospel done right is this! Preach the word of God and proclaim the gospel rightly and your people can easily test your preaching against the word. In other words, you are not out here giving sport analogies, life coaching tips, business wisdom, some kind of TED talk or how to live your best life. No! We are to preach Christ crucified! (1 Corinthians 1:23)
 
-And surely, I am not the only one who discovered this. I stand on the shoulders of the giants before me. Because, this is how the Church defined prophecy since the Apostles. For them prophecy in the NT church was always preaching. It does not make sense otherwise.
+And surely, I am not the only one who discovered this. I stand on the shoulders of the giants before me. 
+
+TODO CITE "Because this is how the Church has defined prophecy since the Apostles."
+
+For them, prophecy in the NT church was always preaching. It does not make sense otherwise.
 
 And just how important is preaching? For we know that:
 
@@ -244,3 +263,5 @@ Christ, in his preaching at Satan, said this:
 In other words, the word of God--the Bible--is the mouth of God. God has spoken and has done so in his word. Are we listening?
 
 [^strawman]: I do hate this seemingly strawman argument from Cessationists against the Charismatics because no Charismatic would claim that they are the ones who healed the sick or performed miracles. If they did make that claim, they would be false shepherds. But I digress.
+
+[^dawkins-red-chair]: Richard Dawkins, "Red Chair Interview," CNN, September 5, 2012, video, <https://www.cnn.com/videos/living/2012/09/05/orig-red-chair-richard-dawkins.cnn>.

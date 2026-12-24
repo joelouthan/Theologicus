@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 2.3 The Triune God
+# 2.3 The Triune God
 
 ## Table of Contents
 
@@ -10,11 +10,11 @@
 
 >Matthew 28:16–20 The eleven disciples traveled to Galilee, to the mountain where Jesus had directed them. When they saw him, they worshiped, but some doubted. Jesus came near and said to them, **“All authority has been given to me in heaven and on earth. Go, therefore, and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, teaching them to observe everything I have commanded you. And remember, I am with you always, to the end of the age.”**
 
-## The Chapter
+## The Confession
 
 **In this divine and infinite Being there are three subsistences, the Father, the Word or Son, and Holy Spirit, of one substance, power, and eternity, each having the whole divine essence, yet the essence undivided: the Father is of none, neither begotten nor proceeding; the Son is eternally begotten of the Father; the Holy Spirit proceeding from the Father and the Son; all infinite, without beginning, therefore but one God, who is not to be divided in nature and being, but distinguished by several peculiar relative properties and personal relations; which doctrine of the Trinity is the foundation of all our communion with God, and comfortable dependence on him.**
 
-## The Confession
+## A Thought
 
 ### In this divine and infinite Being there are three subsistences
 
@@ -99,12 +99,6 @@ The Doctrine of the Trinity is such a mystery. The moment we try to demystify it
 
 >1 Corinthians 8:6 yet for us there is one God, the Father. All things are from him, and we exist for him. And there is one Lord, Jesus Christ. All things are through him, and we exist through him.
 
-Every Lord's Day, in my church, [Reforming Truth Church (Lexington, KY)](https://reformingtruth.church) will conclude our Communion with this utterly Triune declaration:
-
->Glory to the Father, and to the Son, and to the Holy Spirit, As it was in the beginning, is now, and ever shall be world without end. Amen.
-
-After singing praises, the hearing of God's law, the Confession of our Sins, the Assurance of Pardon, the Catechism, the Prayers, with the preaching of the Gospel and to take the wine and the bread--our little church boldly and loudly declares this fact: that God is Triune and He is Glorious and He is Eternal! Amen!
-
 ### the Son is eternally begotten of the Father
 
 >John 1:14–18 The Word became flesh and dwelt among us. We observed his glory, the glory as the one and only Son from the Father, full of grace and truth. (John testified concerning him and exclaimed, “This was the one of whom I said, ‘The one coming after me ranks ahead of me, because he existed before me.’ ”) Indeed, we have all received grace upon grace from his fullness, for the law was given through Moses; grace and truth came through Jesus Christ. No one has ever seen God. The one and only Son, who is himself God and is at the Father’s side—he has revealed him.
@@ -166,7 +160,7 @@ I don't know what our glorification will completely look like except for one thi
 
 So what can we say about these things? Indeed.
 
-### who is not to be divided in nature and being but distinguished by several peculiar relative properties and personal relations
+### who is not to be divided in nature and being, but distinguished by several peculiar relative properties and personal relations
 
 There is a new-old heresy being circulated around that fired up about ten years ago then sort of fizzled like a fart in church, called the Eternal Submission of the Son (ESS). Those who are spouting out such nonsense are always those who fall so far into hard **Complementarianism** camp (those who believe genders of mankind are different but equal) that they are indistinguishable from Patriarchy (men are always right and women need to shut up and stay quiet.) There one verse that they have built their house of cards upon is:
 
@@ -201,7 +195,7 @@ Christ perfectly glorifies the Father. The Father perfectly and rightfully glori
 
 Glory be his name. Amen!
 
-### which doctrine of the Trinity is the foundation of all our communion with God and comfortable dependence on him
+### which doctrine of the Trinity is the foundation of all our communion with God, and comfortable dependence on him
 
 Especially in today's culture, we struggle with a lust for power--mostly because we don't want to be hurt or forgotten or abused.  And I get that. But because of how we would run the world around us cannot be put on the perfection of the Triune God. God is the source of all good, all wisdom, and is holy and righteous. And God is love. And God is perfect in love and in all things good. That is the glory of God.
 

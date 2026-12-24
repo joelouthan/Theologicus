@@ -10,13 +10,13 @@
 
 >Mark 9:24 Immediately the father of the boy cried out, “I do believe; help my unbelief!”
 
-## The Chapter
+## The Confession
 
 **This faith, although it be different in degrees, and may be weak or strong, yet it is in the least degree of it different in the kind or nature of it, as is all other saving grace, from the faith and common grace of temporary believers; and therefore, though it may be many times assailed and weakened, yet it gets the victory, growing up in many to the attainment of a full assurance through Christ, who is both the author and finisher of our faith.**
 
-## The Confession
+## A Thought
 
-### This faith, although it be in different stages, and may be weak or strong
+### This faith, although it be different in degrees, and may be weak or strong
 
 >Hebrews 5:13–14 For everyone who lives on milk is inexperienced with the message about righteousness, because he is an infant. But solid food is for the mature—for those whose senses have been trained to distinguish between good and evil.
 

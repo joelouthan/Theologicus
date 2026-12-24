@@ -10,11 +10,11 @@
 
 >1 Corinthians 15:51–52 Listen, I am telling you a mystery: We will not all fall asleep, but we will all be changed, in a moment, in the twinkling of an eye, at the last trumpet. For the trumpet will sound, and the dead will be raised incorruptible, and we will be changed.
 
-## The Chapter
+## The Confession
 
 **At the last day, such of the saints as are found alive, shall not sleep, but be changed; and all the dead shall be raised up with the selfsame bodies, and none other; although with different qualities, which shall be united again to their souls forever.**
 
-## The Confession
+## A Thought
 
 ### At the last day, such of the saints as are found alive, shall not sleep, but be changed
 

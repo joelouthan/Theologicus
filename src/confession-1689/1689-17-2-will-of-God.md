@@ -17,13 +17,13 @@
 >
 ><sup>14</sup> The four living creatures said, “Amen,” and the elders fell down and worshiped.
 
-## The Chapter
+## The Confession
 
 **This perseverance of the saints depends not upon their own free will, but upon the immutability of the decree of election, flowing from the free and unchangeable love of God the Father, upon the efficacy of the merit and intercession of Jesus Christ and union with him, the oath of God, the abiding of his Spirit, and the seed of God within them, and the nature of the covenant of grace; from all which ariseth also the certainty and infallibility thereof.**
 
-## The Confession
+## A Thought
 
-### God Saves By His Will Alone:  This perseverance of the saints depends not upon their own free will, but upon the immutability of the decree of election
+### God Saves By His Will Alone: This perseverance of the saints depends not upon their own free will, but upon the immutability of the decree of election
 
 >Romans 8:30 And those he predestined, he also called; and those he called, he also justified; and those he justified, he also glorified.
 

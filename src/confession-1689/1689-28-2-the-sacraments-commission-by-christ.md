@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 28.2 The Sacraments: Commission by Christ
+# 28.2 The Ordinances: Commission by Christ
 
 ## Table of Contents
 
@@ -12,11 +12,11 @@
 
 >1 Corinthians 4:1 A person should think of us in this way: as servants of Christ and managers of the mysteries of God.
 
-## The Chapter
+## The Confession
 
 **These holy appointments are to be administered by those only who are qualified and thereunto called, according to the commission of Christ.**
 
-## The Confession
+## A Thought
 
 A couple of years ago, my two youngest kids, professed their faith in the Lord Jesus Christ. **LOOK AT GOD!** And we had ample time to discuss what that looks like and what baptism in water looks like.[^1]
 

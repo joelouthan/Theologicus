@@ -124,15 +124,15 @@
   - God never violates it
 - Is he the author of sin? Never
 - The best example of God decreeing / God ordaining: my ordination
-  - This church voted and the elders ordained me
-  - Is RTC church or RTC elders the author of everything that I do? **NO**
+  - This church voted, and the elders ordained me
+  - Is this church or these elders the author of everything that I do? **NO**
   - Then is God the author of whatever sin I do? **NO**
 - I have been on this earth and been born again long enough
 - that every sin I have committed
 - every sin against me
 - every bit of pain
 - every death and loss I have grieved
-- was all ordained my God to draw me closer to his Son
+- was all ordained by my God to draw me closer to his Son
 - every bit of it
 - my dad abusing me as a child
 - my mom abandoning me when I was five

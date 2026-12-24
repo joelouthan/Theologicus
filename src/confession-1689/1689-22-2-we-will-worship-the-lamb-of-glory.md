@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 22.2 Worship: We Will Worship the Lamb of Glory
+# 22.2 Worship God Alone: We Will Worship the Lamb of Glory
 
 ## Table of Contents
 
@@ -36,15 +36,15 @@
 >  
 >The four living creatures said, “Amen,” and the elders fell down and worshiped.  
 
-## The Chapter
+## The Confession
 
 **Religious worship is to be given to God the Father, Son, and Holy Spirit, and to him alone; not to angels, saints, or any other creatures; and since the fall, not without a mediator, nor in the mediation of any other but Christ alone.**
 
-## The Confession
+## A Thought
 
 >Matthew 4:9–10 And he said to him, “I will give you all these things if you will fall down and worship me.” Then Jesus told him, “Go away, Satan! For it is written: Worship the Lord your God, and serve only him.”
 
->John 6:23 Some boats from Tiberias came near the place where they had eaten the bread after the Lord had given thanks.
+>John 5:23 so that all people may honor the Son just as they honor the Father. Anyone who does not honor the Son does not honor the Father who sent him.
 
 >Matthew 28:19 Go, therefore, and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit,
 

@@ -10,11 +10,11 @@
 
 >Acts 4:12 There is salvation in no one else, for there is no other name under heaven given to people by which we must be saved.”
 
-## The Chapter
+## The Confession
 
 **We cannot by our best works merit pardon of sin or eternal life at the hand of God, by reason of the great disproportion that is between them and the glory to come, and the infinite distance that is between us and God, whom by them we can neither profit nor satisfy for the debt of our former sins; but when we have done all we can, we have done but our duty, and are unprofitable servants; and because they are good they proceed from his Spirit, and as they are wrought by us they are defiled and mixed with so much weakness and imperfection, that they cannot endure the severity of God’s punishment.**
 
-## The Confession
+## A Thought
 
 ### We cannot by our best works merit pardon of sin or eternal life at the hand of God, by reason of the great disproportion that is between them and the glory to come, and the infinite distance that is between us and God, whom by them we can neither profit nor satisfy for the debt of our former sins
 
@@ -116,6 +116,6 @@ And this Great God, the Great I Am, the Maker of Heaven and Earth, gives the fin
 
 >Oh close and blessed union! Justified by God, accepted in Christ, condemnation there cannot be. I stand in the Divine presence as Joshua stood before the Lord, or as the woman stood before the Savior, charged, accused, guilty; but I am in the presence of him who, though now he sits upon the throne as my Judge, once hung upon the cross as my Savior. And, investing me with his own spotless robe, he proceeds to pronounce the sentence- "NO CONDEMNATION!"
 >
->"These things write I unto you that your joy may be full."
->
->Octavius Winslow. No Condemnation in Christ Jesus. 191.
+>"These things write I unto you that your joy may be full."[^winslow-joy]
+
+[^winslow-joy]: Octavius Winslow, *No Condemnation in Christ Jesus: As Unfolded in the Eighth Chapter of the Epistle to the Romans* (Edinburgh: Banner of Truth Trust, 1991), 191.

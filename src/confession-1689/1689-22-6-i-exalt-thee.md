@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 22.6 Worship: I Exalt Thee
+# 22.6 Worship God Alone: I Exalt Thee
 
 ## Table of Contents
 
@@ -14,11 +14,11 @@
 >
 >Jesus told her, “I, the one speaking to you, am he.”
 
-## The Chapter
+## The Confession
 
 **Neither prayer nor any other part of religious worship, is now under the gospel, tied unto, or made more acceptable by any place in which it is performed, or towards which it is directed; but God is to be worshipped everywhere in spirit and in truth; as in private families daily, and in secret each one by himself; so more solemnly in the public assemblies, which are not carelessly nor wilfully to be neglected or forsaken, when God by his word or providence calleth thereunto.**
 
-## The Confession
+## A Thought
 
 By no means are we trying to make man-made rules out of Scriptures and then super-impose them on the congregation. Yet, the order of worship locations should be noted.
 
@@ -49,7 +49,7 @@ Remember the previous paragraph:
 From that, what is ours to do?
 
 - read the Scriptures out loud
-- hear the Word of God
+- hear the word of God
 - teach and admonish one another in singing
 - pray together
 
@@ -85,7 +85,7 @@ Personal time. Quiet time. Devotional time. Whatever you want to call it, you li
 
 Don't be dogmatic. You are going to not be consistent. Again, if we consistently obeyed the Father, we would not need the Christ.
 
-### so more solemnly in the public assemblies, which are not carelessly nor wilfully to be neglected or forsaken, when God by his word or providence calls thereunto
+### so more solemnly in the public assemblies, which are not carelessly nor wilfully to be neglected or forsaken, when God by his word or providence calleth thereunto
 
 >Hebrews 10:25 not neglecting to gather together, as some are in the habit of doing, but encouraging each other, and all the more as you see the day approaching.
 

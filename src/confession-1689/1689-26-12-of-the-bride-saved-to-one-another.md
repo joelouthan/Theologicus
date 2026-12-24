@@ -10,7 +10,7 @@
 
 >Romans 8:16-17 The Spirit himself testifies together with our spirit that we are God’s children, and if children, also heirs — heirs of God and coheirs with Christ — if indeed we suffer with him so that we may also be glorified with him.
 
-## The Chapter
+## The Confession
 
 **As all believers are bound to join themselves to particular churches, when and where they have opportunity so to do; so all that are admitted unto the privileges of a church, are also under the censures and government thereof, according to the rule of Christ.**
 
@@ -25,7 +25,7 @@
 >He satisfies you with good things;  
 >your youth is renewed like the eagle.
 
-## The Confession
+## A Thought
 
 >1 Thessalonians 5:14 And we exhort you, brothers and sisters: warn those who are idle, comfort the discouraged, help the weak, be patient with everyone.
 

@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 10.2 The Calling of God Outside of Us
+# 10.2 The Calling of God Outside of Us
 
 ## Table of Contents
 
@@ -10,13 +10,13 @@
 
 >John 11:11 He said this, and then he told them, “Our friend Lazarus has fallen asleep, but I’m on my way to wake him up.”
 
-## The Chapter
+## The Confession
 
 **This effectual call is of God's free and special grace alone, not from anything at all foreseen in man, nor from any power or agency in the creature, being wholly passive therein, being dead in sins and trespasses, until being quickened and renewed by the Holy Spirit; he is thereby enabled to answer this call, and to embrace the grace offered and conveyed in it, and that by no less power than that which raised up Christ from the dead.**
 
-## The Confession
+## A Thought
 
-### This effectual call is of God's free and special grace alone, not from anything at all foreseen in man, nor from any power or agency in the creature,
+### This effectual call is of God's free and special grace alone, not from anything at all foreseen in man, nor from any power or agency in the creature
 
 >2 Timothy 1:9 He has saved us and called us with a holy calling, not according to our works, but according to his own purpose and grace, which was given to us in Christ Jesus before time began.
 
@@ -43,7 +43,7 @@ What does God know about all who were born of Adam?
 
 What God knows about each of us born of Adam--that is the entire human race--that we were running from him, we denied him, we hated him and wanted nothing from him.
 
-### being wholly passive therein, being dead in sins and trespasses, until being quickened and renewed by the Holy Spirit;
+### being wholly passive therein, being dead in sins and trespasses, until being quickened and renewed by the Holy Spirit
 
 >1 Corinthians 2:14 But the person without the Spirit does not receive what comes from God’s Spirit, because it is foolishness to him; he is not able to understand it since it is evaluated spiritually.
 

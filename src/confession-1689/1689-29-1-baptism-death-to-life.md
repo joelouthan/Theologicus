@@ -10,11 +10,11 @@
 
 >Galatians 3:27 For those of you who were baptized into Christ have been clothed with Christ.
 
-## The Chapter
+## The Confession
 
 **Baptism is an ordinance of the New Testament, ordained by Jesus Christ, to be unto the party baptized, a sign of his fellowship with him, in his death and resurrection; of his being engrafted into him; of remission of sins; and of giving up into God, through Jesus Christ, to live and walk in newness of life.**
 
-## The Confession
+## A Thought
 
 ### Baptism is an ordinance of the New Testament, ordained by Jesus Christ, to be unto the party baptized, a sign of his fellowship with him, in his death and resurrection; of his being engrafted into him
 

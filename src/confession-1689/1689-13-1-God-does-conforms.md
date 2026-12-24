@@ -10,13 +10,13 @@
 
 >John 3:14–15 “Just as Moses lifted up the snake in the wilderness, so the Son of Man must be lifted up, so that everyone who believes in him may have eternal life.
 
-## The Chapter
+## The Confession
 
 **They who are united to Christ, effectually called, and regenerated, having a new heart and a new spirit created in them through the virtue of Christ's death and resurrection, are also farther sanctified, really and personally, through the same virtue, by his Word and Spirit dwelling in them; the dominion of the whole body of sin is destroyed, and the several lusts of it are more and more weakened and mortified, and they more and more quickened and strengthened in all saving graces, to the practice of all true holiness, without which no man shall see the Lord.**
 
-## The Confession
+## A Thought
 
-### They who are united to Christ, effectually called, and regenerated, having a new heart and a new spirit created in them through the virtue of Christ's death and resurrection, are also farther sanctified, really and personally,
+### They who are united to Christ, effectually called, and regenerated, having a new heart and a new spirit created in them through the virtue of Christ's death and resurrection, are also farther sanctified, really and personally
 
 >Acts 20:32 “And now I commit you to God and to the word of his grace, which is able to build you up and to give you an inheritance among all who are sanctified.
 
@@ -32,7 +32,7 @@ Many have stated, "No wait... why didn't Paul include the process of sanctificat
 
 It is God who will not only elect his people, call his people, and justify his people but he will sanctify his people. How does he do this?
 
-### through the same virtue, by his Word and Spirit dwelling in them;
+### through the same virtue, by his Word and Spirit dwelling in them
 
 >John 17:17 Sanctify them by the truth; your word is truth.
 
@@ -42,7 +42,7 @@ It is God who will not only elect his people, call his people, and justify his p
 
 By the almighty power of the Holy Spirit, he will conform us to the image of his only begotten Son. The same Son, who shed his blood, have perfectly ransomed his people from their sins, once and for all time through his cross.
 
-### the dominion of the whole body of sin is destroyed,
+### the dominion of the whole body of sin is destroyed
 
 >Romans 6:14 For sin will not rule over you, because you are not under the law but under grace.
 
@@ -111,9 +111,7 @@ Because we have the Christ! We possess him because he holds fast to us!
 
 >Oh close and blessed union! Justified by God, accepted in Christ, condemnation there cannot be. I stand in the Divine presence as Joshua stood before the Lord, or as the woman stood before the Savior, charged, accused, guilty; but I am in the presence of him who, though now he sits upon the throne as my Judge, once hung upon the cross as my Savior. And, investing me with his own spotless robe, he proceeds to pronounce the sentence- "NO CONDEMNATION!"
 >
->"These things write I unto you that your joy may be full."
->
->Octavius Winslow. No Condemnation in Christ Jesus. 191.
+>"These things write I unto you that your joy may be full."[^winslow-joy]
 
 Our God is most glorious. Only God would come up with a redemption so simple and so perfect. We want to tack on more laws and more stipulations and more back breaking works just to prove we are salvation.
 
@@ -132,3 +130,5 @@ You doubt God has saved you? God doesn't keep the kids who are have lots of fait
 Because that faith doesn't come from within us but it was God who gave us that to faith to believe and trust his only begotten Son.
 
 Praise be to his name!
+
+[^winslow-joy]: Octavius Winslow, *No Condemnation in Christ Jesus: As Unfolded in the Eighth Chapter of the Epistle to the Romans* (Edinburgh: Banner of Truth Trust, 1991), 191.

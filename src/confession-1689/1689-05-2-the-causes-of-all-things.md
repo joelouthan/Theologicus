@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 5.2 The Causes of All Things
+# 5.2 The Causes of All Things
 
 ## Table of Contents
 
@@ -10,11 +10,11 @@
 
 >John 1:1-3 In the beginning was the Word, and the Word was with God, and the Word was God. He was with God in the beginning. All things were created through him, and apart from him not one thing was created that has been created.
 
-## The Chapter
+## The Confession
 
 **Although in relation to the foreknowledge and decree of God, the first cause, all things come to pass immutably and infallibly; so that there is not anything befalls any by chance, or without his providence; yet by the same providence he ordereth them to fall out according to the nature of second causes, either necessarily, freely, or contingently.**
 
-## The Confession
+## A Thought
 
 ### Although in relation to the foreknowledge and decree of God, the first cause, all things come to pass immutably and infallibly
 
@@ -24,7 +24,7 @@ God is the first cause of all things. What does that mean? From his most wise an
 
 We have seen this His bringing about all of Creation. But what happens when sin breaks the world? Is the God still the first cause? Yes. Does everything he wants to happen, happen? Yes. Does everything he wants to happen, happen without fail? Yes. Does it happen without being altered or changed in anyway or failing in anyway? Yes.
 
-### so that there is not anything befalls any by chance or without his providence
+### so that there is not anything befalls any by chance, or without his providence
 
 >Proverbs 16:33 The lot is cast into the lap, but its every decision is from the LORD.
 
@@ -48,6 +48,6 @@ What if something he does and all down the line, sin happens? Answer the direct 
 
 What is really going to blow your mind is that it is the God of the Universe who created not just the material but the situation and the circumstance that crucified our beloved Messiah:
 
->So completely was Jesus bent upon saving sinners by the sacrifice of himself, he created the tree upon which he was to die, and nurtured from infancy the men who were to nail him to the accursed wood.
->
->Octavius Winslow. The Life of Christ. 1855.
+>So completely was Jesus bent upon saving sinners by the sacrifice of himself, he created the tree upon which he was to die, and nurtured from infancy the men who were to nail him to the accursed wood.[^winslow-life-of-christ]
+
+[^winslow-life-of-christ]: Octavius Winslow, *The Life of Christ* (1855).

@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 8.1 The Pleasure of God
+# 8.1 The Pleasure of God
 
 ## Table of Contents
 
@@ -33,13 +33,13 @@
 >
 ><sup>11</sup> You reveal the path of life to me; in your presence is abundant joy; at your right hand are eternal pleasures.
 
-## The Chapter
+## The Confession
 
 **It pleased God, in His eternal purpose, to choose and ordain the Lord Jesus, his only begotten Son, according to the covenant made between them both, to be the mediator between God and man; the prophet, priest, and king; head and saviour of the church, the heir of all things, and judge of the world; unto whom he did from all eternity give a people to be his seed and to be by him in time redeemed, called, justified, sanctified, and glorified.**
 
-## The Confession
+## A Thought
 
-### It pleased God, in His eternal purpose, to choose and ordain the Lord Jesus, His only begotten Son, according to the covenant made between them both, to be the mediator between God and man
+### It pleased God, in His eternal purpose, to choose and ordain the Lord Jesus, his only begotten Son, according to the covenant made between them both, to be the mediator between God and man
 
 >Isaiah 42:1 “This is my servant; I strengthen him, this is my chosen one; I delight in him. I have put my Spirit on him; he will bring justice to the nations.
 
@@ -133,7 +133,7 @@ And.
 
 >Daniel 7:13–14 I continued watching in the night visions, and suddenly one like a son of man was coming with the clouds of heaven. He approached the Ancient of Days and was escorted before him. He was given dominion and glory and a kingdom, so that those of every people, nation, and language should serve him. His dominion is an everlasting dominion that will not pass away, and his kingdom is one that will not be destroyed.
 
-### head and savior of the church
+### head and saviour of the church
 
 >Ephesians 1:22–23 And he subjected everything under his feet and appointed him as head over everything for the church, which is his body, the fullness of the one who fills all things in every way.
 
@@ -175,7 +175,7 @@ For the guilty, he judges them into his wrath:
 
 >Revelation 20:11-15 Then I saw a great white throne and one seated on it. Earth and heaven fled from his presence, and no place was found for them. I also saw the dead, the great and the small, standing before the throne, and books were opened. Another book was opened, which is the book of life, and the dead were judged according to their works by what was written in the books. Then the sea gave up the dead that were in it, and death and Hades gave up the dead that were in them; each one was judged according to their works. Death and Hades were thrown into the lake of fire. This is the second death, the lake of fire. And anyone whose name was not found written in the book of life was thrown into the lake of fire.
 
-### unto whom He did from all eternity give a people to be His seed and to be by Him in time redeemed, called, justified, sanctified, and glorified
+### unto whom he did from all eternity give a people to be his seed and to be by him in time redeemed, called, justified, sanctified, and glorified
 
 >Isaiah 53:10 Yet the LORD was pleased to crush him severely. When you make him a guilt offering, he will see his seed, he will prolong his days, and by his hand, the LORD’s pleasure will be accomplished.
 
@@ -191,6 +191,6 @@ For those who belongs to Christ, he judges them into his glory:
 
 >Oh close and blessed union! Justified by God, accepted in Christ, condemnation there cannot be. I stand in the Divine presence as Joshua stood before the Lord, or as the woman stood before the Savior, charged, accused, guilty; but I am in the presence of him who, though now he sits upon the throne as my Judge, once hung upon the cross as my Savior. And, investing me with his own spotless robe, he proceeds to pronounce the sentence- "NO CONDEMNATION!"
 >
->"These things write I unto you that your joy may be full."
->
->Octavius Winslow. No Condemnation in Christ Jesus. 191.
+>"These things write I unto you that your joy may be full."[^winslow-joy]
+
+[^winslow-joy]: Octavius Winslow, *No Condemnation in Christ Jesus: As Unfolded in the Eighth Chapter of the Epistle to the Romans* (Edinburgh: Banner of Truth Trust, 1991), 191.

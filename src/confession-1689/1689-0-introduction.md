@@ -2,22 +2,36 @@
 
 # 1689 Baptist Confession of Faith
 
-## An Introduction
+## A Personal Introduction
 
-Although my roots are deeply planted in church life, I approach the historical confessions of faith as a newcomer. So why dive into an exposition on the 1689? That has been quite a journey.
+I was truly blessed to be saved by God at an Evangelical megachurch in the Dallas/Fort Worth area, whose peak weekend attendance reached around 100,000. They were non-denominational, evangelical, and charismatic. This was back in 2007, when I was 32. I grew up in those kinds of churches all my life, yet my heart was not captured by God unto salvation until my riper years. I say it was a blessing because, looking back, I can see God's hand in that church for my good. They were not Confessional, barely Creedal, and certainly not Calvinist, as I have sat under more than a few anti-Doctrine of Grace sermons.
 
-My upbringing was charismatic, attending a mega-Assemblies of God church in Fort Worth, TX, with my grandma, and listening to Word of Faith preachers on TV. However, I did not get saved until I was 32, when God opened my eyes to my sin and gave me the gift of repentance.
+So, nearly twenty years later, how did I end up here? How did a 30s-something fresh convert get from "fire tunnels" and "prosperity gospel-lite" preaching to me, sitting here, writing a devotional commentary on the quite old, Second London Baptist Confession, finished in 1677 and made public in 1689?
 
-Within months of being saved, I encountered Calvinism through a Google search that led to [Wikipedia](https://en.wikipedia.org/wiki/Reformed_Christianity). I read the article, reflecting on the points, and didn't think much about it. However, that is not what the Spirit had for me. Through that generic article, God revealed his doctrines of grace to me. Total depravity was clear—“All have sinned and come short of the glory of God.” Yet, once I saw effectual grace, limited atonement, unmerited favor, and preservation of the saints began to leap off the page, as obvious and plain as the nose on my face, there was no way I could "unsee" these wonderful doctrines.
+The easy answer, the "crimson thread" of all of this, is the Lord our God.
 
-I was attending an Acts 29 church in Oklahoma when I began this writing project in 2021. With no affiliation nor intention of becoming Presbyterian, I wanted to write this for the sheer joy of learning deeply. (This was in line with my tendency to initiate writing projects, only to discover that R.C. Sproul had already written it. Ergo, his commentary on the Westminster Confession of Faith, *[Truths We Confess](https://heritagebooks.org/products/truths-we-confess-a-systematic-exposition-of-the-westminster-confession-of-faith-sproul.html)*.)
+The longer answer is my own church testimony. 
 
-In the summer of 2021, my wife and I decided to move to Kentucky for family reasons. Once upon a time, not that long ago, there were four A29 churches in the area we were considering. By 2021, there were none. I took this as an indication by God that he was leading from one denomination/association to another. From that, given our deep theological and doctrinal convictions, we were led by God's Spirit to a small Calvary Chapel church in Lexington, KY. This was no ordinary Calvary Chapel church. They said they were a part of Calvary Chapel. But a quick summary of their website led me to conclude, "They are Reformed--they just don't know it yet." I was half-right. When we joined the church, they were on their way to voting in and adopting the 1689 Second London Baptist Confession.
+Within months of being saved, I encountered Calvinism through a Google search that led to [Wikipedia](https://en.wikipedia.org/wiki/Reformed_Christianity). No fib. One Wednesday night, I was hanging out with some friends, and I had mentioned that I often visit another church in the area on Sunday nights. One young lady remarked, "Oh, are you a Calvinist?" to which I responded, "What's a Calvinist?" Her answer: "They don't believe in free will." That was a pretty odd belief because I was almost sure we had free will. 
 
-At the start of this project, I was attending a Calvinistic-Evangelical church. By the time I completed it, I had been ordained as a pastor and elder in a 1689-confessing church in central Kentucky.
+I didn't think much about it until the next evening when curiosity got the best of me. I googled "Calvinist," which led me to Wikipedia. I read the article, reflected on the points, and thought that was it. No more of this silly doctrine.
 
-There is no way I could have chosen a tougher yet sweeter journey of faith. That has to be the grace of Christ for me. Praise be to his name.
+But that wasn't what the Spirit had for me. Through that generic article, God started to reveal His Scriptures through this lens of what some call Calvinism and yet others affectionately call the Doctrines of Grace. 
 
-This expository commentary is still one small part of my worship of the Christ who loved me and gave himself up for me (Galatians 2:20).
+The first doctrine, Total Depravity, was clear—“All have sinned and come short of the glory of God.” Yet once I understood the Wikipedia basics of the other doctrines—Effectual Grace, Limited Atonement, Unmerited Favor, and Preservation of the Saints— by reading the Bible for the first time with the indwelling of the Holy Spirit, those doctrines leaped out at me. These wonderful doctrines were as plain as the nose on my face. "Wow, that effectual grace!" "Wow, that is clearly Unmerited Favor!" "John 3:16? The cornerstone of Limited Atonement". The effect of merely knowing these doctrines was unstoppable. While I would never mark up my Bible, it was as though these doctrines were highlighting passages in Scripture over and over again. I can only guess that this was the work of the Holy Spirit (1 Cor. 1:21).
 
-And I wrote this so that your joy and my joy may be completed in Christ (1 John 1:4).
+With that megachurch blessing me on my way out, God led me to a church that aligned more closely with my newfound, yet old, beliefs. And God's Spirit led me through a few churches that have blessed me deeply, and I praise God for them all.
+
+I started this commentary while attending a Calvinistic-Evangelical church in 2021. They were not overtly creedal. They were certainly not confessional. To be honest, I wanted to the challenge of writing commentary on something I had no experience with. My Reformed friends constantly mention their Confessions of Faith. A cursory glance at the Westminster Confession of Faith let me know this was deep work. A challenge of expounding each paragraph would be its own reward. With the Bible at hand  and R. C. Sproul's *[Truths We Confess](https://store.ligonier.org/products/truths-we-confess)* as a guideline, I began writing this commentary you are reading now to know my theology and doctrine deeply, which in turn would deepen my love for the Lord.
+
+Yet, through God's sovereign goodness, I ended up at a once-Calvary Chapel, now a Confessing 1689 little church in Kentucky. I had not just finished writing the first chapter on the WCF when I arrived in Kentucky, only then to find out that the WCF (along with the [Thirty-Nine Articles of Religion](https://www.anglicancommunion.org/resource/thirty-nine-articles-of-religion/) of the Anglican Church and [Savoy Declaration of Faith](https://reformedstandards.com/british/savoy) of the Congregationalist church) shared much in common with my local church's newly adopted 1689 Confession. (And by "much in common," what I mean is that each of these confessions is 90% copy-paste copies of one another. [^1] ) 
+
+With a minor edits to what I have already writing, I pivoted to write on explaining my local church confession, the 1689. 
+
+I am not that bright nor that wise. There is no way I could have picked a better spiritual journey than what God had in store for me. That has to be the grace of Christ for me. Praise be to his name.
+
+This devotional commentary is still one small part of my worship of the Christ who loved me and gave himself up for me (Galatians 2:20).
+
+To answer the question, why write this? I wrote this for you and me so that your joy and my joy may be completed in Christ (1 John 1:4).
+
+[^1]: From the Foreword: "**and finding no defect in this regard in that fixed on by the Assembly, and, after them by those of the congregational way, we did readily conclude it best to retain the same order in our present Confession**". In conclusion, as my Mimmaw loved to say, "if it ain't broke, don't fix it."

@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 11.4 How Does God Justify Sinners? God Gives His Spirit
+# 11.4 How Does God Justify Sinners? God Gives His Spirit
 
 ## Table of Contents
 
@@ -10,11 +10,11 @@
 
 >Ephesians 1:4-6 For he chose us in him, before the foundation of the world, to be holy and blameless in love before him. He predestined us to be adopted as sons through Jesus Christ for himself, according to the good pleasure of his will, to the praise of his glorious grace that he lavished on us in the Beloved One.
 
-## The Chapter
+## The Confession
 
 **God did from all eternity decree to justify all the elect, and Christ did in the fullness of time die for their sins, and rise again for their justification; nevertheless, they are not justified personally, until the Holy Spirit doth in time due actually apply Christ unto them.**
 
-## The Confession
+## A Thought
 
 ### God did from all eternity decree to justify all the elect
 
@@ -28,13 +28,13 @@ God's election of his people unto salvation is the glorification of his people e
 
 His predestined is called is justified is glorified.
 
-### and Christ did in the fullness of time die for their sins, and rise again for their justification;
+### and Christ did in the fullness of time die for their sins, and rise again for their justification
 
 >Romans 4:25 He was delivered up for our trespasses and raised for our justification.
 
 And that salvation of his people was on Good Friday--the day in history when Jesus of Nazareth was hung upon that tree.
 
-### nevertheless, they are not justified personally, until the Holy Spirit in time does actually apply Christ to them.
+### nevertheless, they are not justified personally, until the Holy Spirit doth in time due actually apply Christ unto them.
 
 >Colossians 1:21 Once you were alienated and hostile in your minds as expressed in your evil actions.
 

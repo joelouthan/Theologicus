@@ -10,11 +10,11 @@
 
 >1 John 1:1-4 What was from the beginning, what we have heard, what we have seen with our eyes, what we have observed and have touched with our hands, concerning the word of life — that life was revealed, and we have seen it and we testify and declare to you the eternal life that was with the Father and was revealed to us — what we have seen and heard we also declare to you, so that you may also have fellowship with us; and indeed our fellowship is with the Father and with his Son, Jesus Christ. We are writing these things so that our joy may be complete.
 
-## The Chapter
+## The Confession
 
 **The purest churches under heaven are subject to mixture and error; and some have so degenerated as to become no churches of Christ, but synagogues of Satan; nevertheless Christ always hath had, and ever shall have a kingdom in this world, to the end thereof, of such as believe in him, and make profession of his name.**
 
-## The Confession
+## A Thought
 
 ### The purest churches under heaven are subject to mixture and error
 
@@ -78,7 +78,7 @@ What would it look like if you did preach a message that was not dependent on yo
 
 Because to understand and believe the gospel is not a natural act on the part of the speaker nor the hearer but upon the supernatural act of the Holy Spirit.
 
-### nevertheless Christ always has had, and ever shall have a kingdom in this world, to the end thereof, of such as believe in him, and make profession of his name
+### nevertheless Christ always hath had, and ever shall have a kingdom in this world, to the end thereof, of such as believe in him, and make profession of his name
 
 >Matthew 16:18 And I also say to you that you are Peter, and on this rock I will build my church, and the gates of Hades will not overpower it.
 

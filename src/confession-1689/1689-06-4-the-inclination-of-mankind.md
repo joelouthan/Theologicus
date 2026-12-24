@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 6.4 The Inclination of Mankind
+# 6.4 The Inclination of Mankind
 
 ## Table of Contents
 
@@ -10,11 +10,11 @@
 
 >Genesis 6:5-6 When the LORD saw that human wickedness was widespread on the earth and that every inclination of the human mind was nothing but evil all the time, the LORD regretted that he had made man on the earth, and he was deeply grieved.
 
-## The Chapter
+## The Confession
 
 **From this original corruption, whereby we are utterly indisposed, disabled, and made opposite to all good, and wholly inclined to all evil, do proceed all actual transgressions.**
 
-## The Confession
+## A Thought
 
 ### From this original corruption, whereby we are utterly indisposed, disabled, and made opposite to all good, and wholly inclined to all evil
 
@@ -24,9 +24,7 @@
 
 We, as humans, as the only sons of Adam, cannot hope on our best day, be able to approach the holy throne of God. We are infected, tinctured, shaped, molded, and developed in sin by sin.
 
->So sin cannot approach God, and God cannot tolerate sin.
->
->John Stott, The Cross of Christ. 107-111
+>So sin cannot approach God, and God cannot tolerate sin.[^stott-sin-cannot-approach]
 
 John Stott further expounds five ways in which God and sin cannot coexist together:
 
@@ -51,3 +49,5 @@ From this corruption, all we do is sin. Now, you might push back and say, "Unbel
 >Isaiah 64:6 All of us have become like something unclean, and all our righteous acts are like a polluted garment; all of us wither like a leaf, and our iniquities carry us away like the wind.
 
 All of our good and righteous acts are filthy rags before a holy God. Why is that? Because whatever good we attempt to do is born out of corruption. It is never done from a pure source of good. Remember, God alone is the pure source of goodness. He alone does good.
+
+[^stott-sin-cannot-approach]: John R. W. Stott, *The Cross of Christ*, 20th anniversary ed. (Downers Grove, IL: IVP Books, 2006), 107–11.

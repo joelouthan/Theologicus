@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 3.1 The Sovereignty of God
+# 3.1 The Sovereignty of God
 
 ## Table of Contents
 
@@ -10,13 +10,13 @@
 
 >Ephesians 1:3–6 Blessed is the God and Father of our Lord Jesus Christ, who has blessed us with every spiritual blessing in the heavens in Christ. For he chose us in him, before the foundation of the world, to be holy and blameless in love before him. He predestined us to be adopted as sons through Jesus Christ for himself, according to the good pleasure of his will, to the praise of his glorious grace that he lavished on us in the Beloved One.
 
-## The Chapter
+## The Confession
 
 **God hath decreed in himself, from all eternity, by the most wise and holy counsel of his own will, freely and unchangeably, all things, whatsoever comes to pass; yet so as thereby is God neither the author of sin nor hath fellowship with any therein; nor is violence offered to the will of the creature, nor yet is the liberty or contingency of second causes taken away, but rather established; in which appears his wisdom in disposing all things, and power and faithfulness in accomplishing his decree.**
 
-## The Confession
+## A Thought
 
-### God hath decreed in himself from all eternity
+### God hath decreed in himself, from all eternity
 
 >Isaiah 46:10 I declare the end from the beginning, and from long ago what is not yet done, saying: my plan will take place, and I will do all my will.
 
@@ -88,7 +88,7 @@ God, in his compassion and mercy, willfully saved us from our sins. The book of 
 
 What did these particular set of people of do?
 
-### yet so as thereby is God neither the author of sin nor hath fellowship with any therein nor is violence offered to the will of the creature
+### yet so as thereby is God neither the author of sin nor hath fellowship with any therein; nor is violence offered to the will of the creature
 
 >James 1:13 No one undergoing a trial should say, “I am being tempted by God,” since God is not tempted by evil, and he himself doesn’t tempt anyone.
 
@@ -160,10 +160,10 @@ Consider that God is the only being ever in existence that will state what he in
 
 Paul's use of the past tense, "glorified", was not a grammatical mistake. Because Christ has died, we ere saved unto him. Our salvation happened on Golgotha over 2,000 years ago.
 
->Let us muse upon the fact that Jesus was conducted without the gates of the city. It was the common place of death. That little rising ground, which perhaps was called Golgotha, the place of a skull, from its somewhat resembling the crown of a man's skull, was the common place of execution. It was one of Death's castles; here he stored his gloomiest trophies; he was the grim lord of that stronghold. Our great hero, the destroyer of Death, bearded the lion in his den, slew the monster in his own castle, and dragged the dragon captive from his own den. Methinks Death thought it a splendid triumph when he saw the Master impaled and bleeding in the dominions of destruction; little did he know that the grave was to be rifled, and himself destroyed, by that crucified Son of man.
->
->Charles Spurgeon. The Procession of Sorrow. [Sermon 497](https://archive.spurgeon.org/sermons/0497.php). March 1, 1863.
+>Let us muse upon the fact that Jesus was conducted without the gates of the city. It was the common place of death. That little rising ground, which perhaps was called Golgotha, the place of a skull, from its somewhat resembling the crown of a man's skull, was the common place of execution. It was one of Death's castles; here he stored his gloomiest trophies; he was the grim lord of that stronghold. Our great hero, the destroyer of Death, bearded the lion in his den, slew the monster in his own castle, and dragged the dragon captive from his own den. Methinks Death thought it a splendid triumph when he saw the Master impaled and bleeding in the dominions of destruction; little did he know that the grave was to be rifled, and himself destroyed, by that crucified Son of man.[^spurgeon-procession]
 
 My beloved, we were saved on Good Friday.
 
 Therefore, we will be glorified because of all that Christ has done.
+
+[^spurgeon-procession]: Charles H. Spurgeon, "The Procession of Sorrow" (sermon 497, March 1, 1863), in *The Metropolitan Tabernacle Pulpit Sermons*, vol. 9 (London: Passmore & Alabaster, 1863), <https://archive.spurgeon.org/sermons/0497.php>.

@@ -550,7 +550,7 @@
   - God is my refuge
   - We must preach the good news of what God has done for us
 
-### RTC: rest in the perfection of Christ alone
+### Beloved, rest in the perfection of Christ alone
 
 - Because you are continuously in his presence
 - Because you belong to him
@@ -559,10 +559,10 @@
 - What do you do when you are in refuge?
 - You rest!
 
-### RTC, we are never going to stop telling you, "rest in Christ"
+### Beloved, we are never going to stop telling you, "rest in Christ"
 
 - That is the gospel of Christ
-- If you think are going to change our minds about preaching this gospel, think again
+- If you think you are going to change our minds about preaching this gospel, think again
 - If we do change our minds, you should run for the hills.
 - Because I know we are terrible at resting in Christ
 - Because I know we sin all the time

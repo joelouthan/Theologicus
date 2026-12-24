@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 6.3 The Corruption of Mankind
+# 6.3 The Corruption of Mankind
 
 ## Table of Contents
 
@@ -10,11 +10,11 @@
 
 >Titus 3:3 For we too were once foolish, disobedient, deceived, enslaved by various passions and pleasures, living in malice and envy, hateful, detesting one another.
 
-## The Chapter
+## The Confession
 
 **They being the root, and by God's appointment, standing in the room and stead of all mankind, the guilt of the sin was imputed, and corrupted nature conveyed, to all their posterity descending from them by ordinary generation, being now conceived in sin, and by nature children of wrath, the servants of sin, the subjects of death, and all other miseries, spiritual, temporal, and eternal, unless the Lord Jesus set them free.**
 
-## The Confession
+## A Thought
 
 ### They being the root, and by God's appointment, standing in the room and stead of all mankind, the guilt of the sin was imputed, and corrupted nature conveyed, to all their posterity descending from them by ordinary generation
 
@@ -112,5 +112,6 @@ There are not multiple ways out this life. There is no two gospels. There is not
 
 There is just one good news and that is God saves sinners through Jesus Christ our Lord and Savior. Believe on him and trust in him and you will be saved.
 
-[^ligboice]: James M. Boice, Romans: An Exposition of Chapter 5:12–21 (Wheaton, IL: Crossway Books, 1991). As taken from [Our First Federal Head](https://www.ligonier.org/learn/devotionals/our-first-federal-head)
-[^ligboice2]: Ibid.
+[^ligboice]: James M. Boice, *Romans: An Exposition of Chapter 5:12–21* (Wheaton, IL: Crossway Books, 1991), quoted in "Our First Federal Head," Ligonier Ministries, April 16, 2002, <https://www.ligonier.org/learn/devotionals/our-first-federal-head>.
+
+[^ligboice2]: Boice, *Romans*, quoted in "Our First Federal Head."

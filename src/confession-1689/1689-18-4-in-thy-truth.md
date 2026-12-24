@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 18.4 In Your Truth You Do Direct me: We Can Never Be Separate From The Love of God in Christ
+# 18.4 In Thy Truth Thou Dost Direct Me: We Can Never Be Separate From The Love of God
 
 ## The Song of Praise
 
@@ -21,11 +21,11 @@
 
 >Romans 8:38–39 For I am persuaded that neither death nor life, nor angels nor rulers, nor things present nor things to come, nor powers, nor height nor depth, nor any other created thing will be able to separate us from the love of God that is in Christ Jesus our Lord.
 
-## The Chapter
+## The Confession
 
 **True believers may have the assurance of their salvation divers ways shaken, diminished, and intermitted; as by negligence in preserving of it, by falling into some special sin which woundeth the conscience and grieveth the Spirit; by some sudden or vehement temptation, by God's withdrawing the light of his countenance, and suffering even such as fear him to walk in darkness and to have no light, yet are they never destitute of the seed of God and life of faith, that love of Christ and the brethren, that sincerity of heart and conscience of duty out of which, by the operation of the Spirit, this assurance may in due time be revived, and by the which, in the meantime, they are preserved from utter despair.**
 
-## The Confession
+## A Thought
 
 ### True believers may have the assurance of their salvation divers ways shaken, diminished, and intermitted; as by negligence in preserving of it
 
@@ -45,7 +45,7 @@ All the money, the time, and resources will not keep you insulated from the worl
 
 So now what. Since you know bad things are going to happen, are you going to keep believing the Christ? Are you going to be strong enough?
 
-### by falling into some special sin which wounds the conscience and grieves the Spirit, by some sudden or vehement temptation
+### by falling into some special sin which woundeth the conscience and grieveth the Spirit; by some sudden or vehement temptation
 
 >Psalm 51:8–14 Let me hear joy and gladness; let the bones you have crushed rejoice. Turn your face away from my sins and blot out all my guilt. God, create a clean heart for me and renew a steadfast spirit within me. Do not banish me from your presence or take your Holy Spirit from me. Restore the joy of your salvation to me, and sustain me by giving me a willing spirit. Then I will teach the rebellious your ways, and sinners will return to you. Save me from the guilt of bloodshed, God— God of my salvation— and my tongue will sing of your righteousness.
 

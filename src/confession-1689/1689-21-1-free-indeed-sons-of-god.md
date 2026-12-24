@@ -10,15 +10,15 @@
 
 >Romans 8:18–21 For I consider that the sufferings of this present time are not worth comparing with the glory that is going to be revealed to us. For the creation eagerly waits with anticipation for God’s sons to be revealed. For the creation was subjected to futility—not willingly, but because of him who subjected it—in the hope that the creation itself will also be set free from the bondage to decay into the glorious freedom of God’s children.
 
-## The Chapter
+## The Confession
 
-**The liberty which Christ hath purchased for believers under the gospel, consists in their freedom from the guilt of sin, the condemning wrath of God, the rigour and curse of the law, and in their being delivered from this present evil world, bondage to Satan, and dominion of sin, from the evil of afflictions, the fear and sting of death, the victory of the grave, and ever- lasting damnation: as also in their free access to God, and their yielding obedience unto Him, not out of slavish fear, but a child-like love and willing mind.**
+**The liberty which Christ hath purchased for believers under the gospel, consists in their freedom from the guilt of sin, the condemning wrath of God, the rigour and curse of the law, and in their being delivered from this present evil world, bondage to Satan, and dominion of sin, from the evil of afflictions, the fear and sting of death, the victory of the grave, and everlasting damnation: as also in their free access to God, and their yielding obedience unto Him, not out of slavish fear, but a child-like love and willing mind.**
 
 **All which were common also to believers under the law for the substance of them; but under the New Testament the liberty of Christians is further enlarged, in their freedom from the yoke of a ceremonial law, to which the Jewish church was subjected, and in greater boldness of access to the throne of grace, and in fuller communications of the free Spirit of God, than believers under the law did ordinarily partake of.**
 
-## The Confession
+## A Thought
 
-### The liberty which Christ has purchased for believers under the gospel, consists in their freedom from the guilt of sin, the condemning wrath of God, the severity and curse of the law
+### The liberty which Christ hath purchased for believers under the gospel, consists in their freedom from the guilt of sin, the condemning wrath of God, the rigour and curse of the law
 
 >Galatians 3:13 Christ redeemed us from the curse of the law by becoming a curse for us, because it is written, Cursed is everyone who is hung on a tree.
 
@@ -106,9 +106,7 @@ Let me let Octavius Winslow expound on this blessed truth:
 
 Winslow continues:
 
->We are more than conquerors through his grace who loved us in the very circumstances that threaten to overwhelm. Fear not, then, the darkest cloud, nor the proudest waves, nor the deepest needs- in these very things you shall, through Christ, prove triumphant. Nor shrink from the battle with the “last enemy.” Death received a death-wound when Christ died. You face a conquered foe. He stands at your side a crownless king, and waving a broken scepter. Your death shall be another victory over the believer’s last foe. Planting your foot of faith upon his prostrate neck, you shall spring into glory, more than a conqueror, through him that loved you. Thus passing to glory in triumph, you shall go to swell the ranks of the “noble army of martyrs”- those Christian heroes of whom it is recorded, “THEY OVERCAME HIM BY THE BLOOD Of THE LAMB.”
->
->Octavius Winslow. No Condemnation in Christ Jesus. 229.
+>We are more than conquerors through his grace who loved us in the very circumstances that threaten to overwhelm. Fear not, then, the darkest cloud, nor the proudest waves, nor the deepest needs- in these very things you shall, through Christ, prove triumphant. Nor shrink from the battle with the “last enemy.” Death received a death-wound when Christ died. You face a conquered foe. He stands at your side a crownless king, and waving a broken scepter. Your death shall be another victory over the believer’s last foe. Planting your foot of faith upon his prostrate neck, you shall spring into glory, more than a conqueror, through him that loved you. Thus passing to glory in triumph, you shall go to swell the ranks of the “noble army of martyrs”- those Christian heroes of whom it is recorded, “THEY OVERCAME HIM BY THE BLOOD Of THE LAMB.”[^winslow-conquerors]
 
 ### as also in their free access to God, and their yielding obedience unto Him, not out of slavish fear
 
@@ -126,7 +124,7 @@ Just like man and God are nothing alike, so too are the fear of man and fear of 
 
 ### All which were common also to believers under the law for the substance of them
 
->Galatians 3:9–14 Consequently, those who have faith are blessed with Abraham, who had faith. For all who rely on the works of the law are under a curse, because it is written, Everyone who does not do everything written in the book of the law is cursed. Now it is clear that no one is justified before God by the law, because the righteous will live by faith. But the law is not based on faith; instead, the one who does these things will live by them. Christ redeemed us from the curse of the law by becoming a curse for us, because it is written, Cursed is everyone who is hung on a tree. The purpose was that the blessing of Abraham would come to the Gentiles by Christ Jesus, so that we could receive the promised Spirit through faith.
+>Galatians 3:9, 14 Consequently, those who have faith are blessed with Abraham, who had faith. . . . The purpose was that the blessing of Abraham would come to the Gentiles by Christ Jesus, so that we could receive the promised Spirit through faith.
 
 If you are not in Christ, you are still under the curse of the law. The law only brings judgment upon your head. Once more, it does not save you. You cannot be saved by obeying the law because it is impossible for you and me, the sons of Adam, born in sin and continuously sin and have sin and therefore broken all of the law, to obey the law and to live righteous.
 
@@ -153,3 +151,5 @@ You and I are in the Christ. No matter what is going on in your life and when yo
 You and I are sons of God. We shall suffer like the Son but we will be glorified like the Son.
 
 >Romans 8:18-21 For I consider that the sufferings of this present time are not worth comparing with the glory that is going to be revealed to us. For the creation eagerly waits with anticipation for God’s sons to be revealed. For the creation was subjected to futility — not willingly, but because of him who subjected it — in the hope that the creation itself will also be set free from the bondage to decay into the glorious freedom of God’s children.
+
+[^winslow-conquerors]: Octavius Winslow, *No Condemnation in Christ Jesus: As Unfolded in the Eighth Chapter of the Epistle to the Romans* (Edinburgh: Banner of Truth Trust, 1991), 229.

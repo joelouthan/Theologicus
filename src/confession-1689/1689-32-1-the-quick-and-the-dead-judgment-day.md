@@ -10,22 +10,20 @@
 
 >Oh close and blessed union! Justified by God, accepted in Christ, condemnation there cannot be. I stand in the Divine presence as Joshua stood before the Lord, or as the woman stood before the Savior, charged, accused, guilty; but I am in the presence of him who, though now he sits upon the throne as my Judge, once hung upon the cross as my Savior. And, investing me with his own spotless robe, he proceeds to pronounce the sentence- "NO CONDEMNATION!"
 >
->"These things write I unto you that your joy may be full."
->
->Octavius Winslow. No Condemnation in Christ Jesus. 191.
+>"These things write I unto you that your joy may be full."[^winslow-joy]
 
 >He ascended into heaven and sits at the right hand of God the Father Almighty,  
 >whence He shall come to judge the living and the dead.  
 >
 >—The Apostles' Creed
 
-## The Chapter
+## The Confession
 
 **God hath appointed a day wherein he will judge the world in righteousness, by Jesus Christ; to whom all power and judgment is given of the Father; in which day, not only the apostate angels shall be judged, but likewise all persons that have lived upon the earth shall appear before the tribunal of Christ, to give an account of their thoughts, words, and deeds, and to receive according to what they have done in the body, whether good or evil.**
 
-## The Confession
+## A Thought
 
-### God has appointed a day wherein he will judge the world in righteousness, by Jesus Christ
+### God hath appointed a day wherein he will judge the world in righteousness, by Jesus Christ
 
 >Acts 17:31 because he has set a day when he is going to judge the world in righteousness by the man he has appointed. He has provided proof of this to everyone by raising him from the dead.”
 
@@ -92,3 +90,5 @@ The Father, the All Confirming, boom with a voice that shakes the core of every 
 And even before the Father could even finished, the Son of Man already stands, almost in sync with the Father, descends from his thrones, pulls off off his robes and comes straight to you. He picks you up, and holds you close to his chest. And as he holds you, He turns to the heavens, and adamantly declares, "NO CONDEMNATION! Enter into the joy of your master."
 
 I tell you these things so that your joy may be full.
+
+[^winslow-joy]: Octavius Winslow, *No Condemnation in Christ Jesus: As Unfolded in the Eighth Chapter of the Epistle to the Romans* (Edinburgh: Banner of Truth Trust, 1991), 191.

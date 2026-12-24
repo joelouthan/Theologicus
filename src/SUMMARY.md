@@ -31,6 +31,12 @@
 
 -----------
 
+- [Belgic Confession]()
+- [Thirty-Nine Articles](confession-39/index.md)
+- [Irish Articles of Faith](confession-1615/index.md)
+- [First London Baptist Confession of Faith]()
+- [Westminster Confession of Faith]()
+- [The Savoy Declaration]()
 - [Second London Baptist Confession of Faith](confession-1689/index.md)
   - [Introduction](confession-1689/1689-0-introduction.md)
   - [Foreword](confession-1689/1689-0-foreword.md)
@@ -42,9 +48,9 @@
     - [1.5 The Inward Work of the Holy Spirit Concerning the Scriptures](confession-1689/1689-01-5-the-inward-work-of-Holy-Spirit-concerning-scripture.md)
     - [1.6 The Whole Counsel of God Within Scripture](confession-1689/1689-01-6-the-whole-counsel-of-god.md)
     - [1.7 The Clarity of Holy Scripture for Salvation](confession-1689/1689-01-7-the-clarity-of-scripture-for-salvation.md)
-    - [1.8 The Inspiration of God on Holy Scripture](confession-1689/1689-01-8-the-inspiration-of-God-on-scripture.md)
+    - [1.8 The Preservation and Translation of Holy Scripture](confession-1689/1689-01-8-the-inspiration-of-God-on-scripture.md)
     - [1.9 The Interpretation of Holy Scripture](confession-1689/1689-01-9-the-interpretation-of-holy-scripture.md)
-    - [1.10 The Infallibility of Holy Scripture](confession-1689/1689-01-10-the-infallability-of-holy-scripture.md)
+    - [1.10 The Supreme Judge: Holy Scripture](confession-1689/1689-01-10-the-supreme-judge.md)
   - [2 Of God and the Holy Trinity](confession-1689/1689-02-0-index.md)
     - [2.1 The Attributes of God](confession-1689/1689-02-1-the-attributes-of-God.md)
     - [2.2 The Sufficiency of God](confession-1689/1689-02-2-the-sufficiency-of-God.md)
@@ -189,8 +195,8 @@
     - [27.1 Communion of the Saints: Co-Heirs](confession-1689/1689-27-1-communion-of-the-saints-co-heirs.md)
     - [27.2 Communion of the Saints: Cattle On A Thousand Hills](confession-1689/1689-27-2-communion-of-the-saints-cattle-on-a-thousand-hills.md)
   - [28 Of Baptism and the Lord's Supper](confession-1689/1689-28-0-index.md)
-    - [28.1 The Sacraments: Appointed by Christ](confession-1689/1689-28-1-the-sacraments-appointed-by-christ.md)
-    - [28.2 The Sacraments: Commission by Christ](confession-1689/1689-28-2-the-sacraments-commission-by-christ.md)
+    - [28.1 The Ordinances: Appointed by Christ](confession-1689/1689-28-1-the-sacraments-appointed-by-christ.md)
+    - [28.2 The Ordinances: Commission by Christ](confession-1689/1689-28-2-the-sacraments-commission-by-christ.md)
   - [29 Of Baptism](confession-1689/1689-29-0-index.md)
     - [29.1 Baptism: Death to Life](confession-1689/1689-29-1-baptism-death-to-life.md)
     - [29.2 Baptism: Freed from Sin](confession-1689/1689-29-2-baptism-freed-from-sin.md)
@@ -215,24 +221,19 @@
     - [32.3 The Quick & The Dead: Come Lord Jesus--Amen](confession-1689/1689-32-3-the-quick-and-the-dead-come-lord-jesus-amen.md)
   - [Closing](confession-1689/1689-closing.md)
   - [Bibliography](confession-1689/bibliography.md)
-- [Belgic Confession]()
-- [Thirty-Nine Articles]()
-- [First London Baptist Confession of Faith]()
-- [Westminster Confession of Faith]()
-- [The Savoy Declaration]()
 
 # Catechisms
 
 -----------
 
-- [The Baptist Catechism 1693](catechism-1693/index.md)
-- [An Orthodox Catechism 1680](catechism-1680/index.md)
-- [Milk for Little Ones]()
 - [The Heidelberg Catechism]()
 - [The Westminster Shorter Catechism]()
 - [The Westminster Larger Catechism]()
-- [To Be A Christian]()
+- [An Orthodox Catechism 1680](catechism-1680/index.md)
+- [The Baptist Catechism 1693](catechism-1693/index.md)
 - [The New City Catechism]()
+- [To Be A Christian]()
+- [Milk for Little Ones]()
 
 # Doctrine
 
@@ -1280,8 +1281,6 @@
 -----------
 
 [Author](author.md)
-
-[Ministry](ministry.md)
 
 -----------
 

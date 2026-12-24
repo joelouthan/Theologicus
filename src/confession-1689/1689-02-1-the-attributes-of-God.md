@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 2.1 The Attributes of God
+# 2.1 The Attributes of God
 
 ## Table of Contents
 
@@ -10,11 +10,11 @@
 
 >Psalm 97:9 For you, LORD, are the Most High over the whole earth; you are exalted above all the gods.
 
-## The Chapter
+## The Confession
 
 **The Lord our God is but one only living and true God; whose subsistence is in and of himself, infinite in being and perfection; whose essence cannot be comprehended by any but himself; a most pure spirit, invisible, without body, parts, or passions, who only hath immortality, dwelling in the light which no man can approach unto; who is immutable, immense, eternal, incomprehensible, almighty, every way infinite, most holy, most wise, most free, most absolute; working all things according to the counsel of his own immutable and most righteous will for his own glory; most loving, gracious, merciful, long-suffering, abundant in goodness and truth, forgiving iniquity, transgression, and sin; the rewarder of them that diligently seek him, and withal most just and terrible in his judgments, hating all sin, and who will by no means clear the guilty.**
 
-## The Confession
+## A Thought
 
 This is loaded chapter. Because right out out the gate, after solidifying the confessions on the Scriptures, we go right into answering the question:
 
@@ -24,9 +24,7 @@ And the Historical Confessions (Westminster, Savoy Declaration, and London Bapti
 
 Another way of seeing these attributes organized is Richard Muller defined it. In *To the Judicious and Impartial Reader: Baptist Symbolics Volume 2*, Dr. Renihan attributes the following terms from Richard Muller's *Dictionary of Latin and Greek Theological Terms (2nd edition)*:
 
->“*Archetypal theology* is “the infinite knowledge of God known only to God himself” while *ectypal theology* is “all true finite theology, defined as a reflection of the divine archetype.”
->
->Renihan. Baptist Symbolics Volume 2. 162.
+>“*Archetypal theology* is “the infinite knowledge of God known only to God himself” while *ectypal theology* is “all true finite theology, defined as a reflection of the divine archetype.”[^renihan-archetypal]
 
 To learn these attributes, we must examine them bit by bit and connect them with the appropriate declaration from Scripture.
 
@@ -52,7 +50,7 @@ And
 
 There is only one response to this absolute and blessed truth: praise be to God! We get to worship the Lord *our* God all because of what his Son has done for us. Today is the day we give thanks to him for he alone is good and his steadfast love endures forever.
 
-### is but one 
+### is but one
 
 >1 Corinthians 8:4–6 About eating food sacrificed to idols, then, we know that “an idol is nothing in the world,” and that “there is no God but one.” For even if there are so-called gods, whether in heaven or on earth—as there are many “gods” and many “lords”—yet for us there is one God, the Father. All things are from him, and we exist for him. And there is one Lord, Jesus Christ. All things are through him, and we exist through him.
 
@@ -66,7 +64,7 @@ Certainly, Satan rules the air. Demons, or principalities, rule regions. From th
 
 In terms of power, holiness, righteousness, sinlessness, perfection, merciful, kind, gracious, patience, deliver, savior, and of course, love, there is only one and he is the Triune God--Father, Son, and Spirit--who reigns forever and ever. Amen
 
-### only living true God
+### only living and true God
 
 >Jeremiah 10:10 But the LORD is the true God; he is the living God and eternal King. The earth quakes at his wrath, and the nations cannot endure his fury.
 
@@ -300,7 +298,7 @@ Take these attributes of God--*immensity, eternal, incomprehensible, almighty*--
 
 >his glory fills the whole earth.
 
-R.C. Sproul is famous for correctly stating:
+R. C. Sproul is famous for correctly stating:
 
 >The Bible doesn't say God is "love, love, love," or "grace, grace, grace." The Bible says He is "holy, holy, holy."
 
@@ -540,7 +538,7 @@ And God knew. God knew. The Father and the Son knew this before they spent one o
 
 This is the rest that Christ has given to his people. We never have to earn his love. We have it in full. We have it in full because we have Christ forever.
 
-### forgiving iniquity, transgression and sin
+### forgiving iniquity, transgression, and sin
 
 >Psalm 103
 
@@ -608,7 +606,7 @@ There are no other guarantees in life. Just God. You seek him you will find him.
 
 We know this to be a fact because it is a historical fact. Jesus Christ came into this world a little over 2,000 years ago to save sinners.
 
-### and withal, most just and terrible in his judgments
+### and withal most just and terrible in his judgments
 
 >John 3:36 The one who believes in the Son has eternal life, but the one who rejects the Son will not see life; instead, the wrath of God remains on him.
 
@@ -683,12 +681,22 @@ But for his people--just his people--he will take them under his protective almi
 
 Choose on this day whom you will serve.
 
-[^renihan-ours]: Renihan. Baptist Symbolics Volume 2. 167
+[^renihan-ours]: Renihan, *Judicious and Impartial Reader*, 167.
+
 [^songs216]: Song of Songs 2:16
-[^stott-brightest]: John Stott. The Cross of Christ. 109. 
+
+[^stott-brightest]: John R. W. Stott, *The Cross of Christ*, 20th anniversary ed. (Downers Grove, IL: IVP Books, 2006), 109.
+
 [^luke240]: Luke 2:40
+
 [^mark114]: Mark 1:14
-[^sproul-truths-holy-goodness]: R.C. Sproul. Truths We Confess. 46.
+
+[^sproul-truths-holy-goodness]: R. C. Sproul, *Truths We Confess: A Systematic Exposition of the Westminster Confession of Faith*, rev. ed. (Orlando: Reformation Trust, 2019), 46.
+
 [^romans1215]: Romans 12:15
-[^stott-light]: Stott. 109.
-[^stott-five]: Stott. 104-111.
+
+[^stott-light]: Stott, *Cross of Christ*, 109.
+
+[^stott-five]: Stott, *Cross of Christ*, 104–11.
+
+[^renihan-archetypal]: James M. Renihan, *To the Judicious and Impartial Reader: A Contextual-Historical Exposition of the Second London Baptist Confession of Faith*, Baptist Symbolics 2 (Cape Coral, FL: Founders Press, 2022), 162.

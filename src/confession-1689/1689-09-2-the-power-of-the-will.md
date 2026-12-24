@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 9.2 The Power of the Will
+# 9.2 The Power of the Will
 
 ## Table of Contents
 
@@ -10,11 +10,11 @@
 
 >Joshua 24:15 But if it doesn’t please you to worship the LORD, **choose for yourselves today: Which will you worship** — the gods your ancestors worshiped beyond the Euphrates River or the gods of the Amorites in whose land you are living? As for me and my family, we will worship the LORD.
 
-## The Chapter
-
-**Man, in his state of innocency, had freedom and power to will and to do that which was good and well- pleasing to God, but yet was unstable, so that he might fall from it.**
-
 ## The Confession
+
+**Man, in his state of innocency, had freedom and power to will and to do that which was good and well-pleasing to God, but yet was unstable, so that he might fall from it.**
+
+## A Thought
 
 ### Man, in his state of innocency, had freedom and power to will and to do that which was good and well-pleasing to God
 

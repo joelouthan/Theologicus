@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 11.2 How Does God Justify Sinners? God Gives Faith
+# 11.2 How Does God Justify Sinners? God Gives Faith
 
 ## Table of Contents
 
@@ -12,15 +12,15 @@
 
 >Ephesians 2:8–10 For you are saved by grace through faith, and this is not from yourselves; it is God’s gift—not from works, so that no one can boast. For we are his workmanship, created in Christ Jesus for good works, which God prepared ahead of time for us to do.
 
-## The Chapter
+## The Confession
 
 **Faith thus receiving and resting on Christ and his righteousness, is the alone instrument of justification; yet it is not alone in the person justified, but is ever accompanied with all other saving graces, and is no dead faith, but worketh by love.**
 
-## The Confession
+## A Thought
 
 When we speak of justification, right from the get go, we have to deal with the supposed contradiction between Paul and James.
 
-### Faith thus receiving and resting on Christ and his righteousness, is the alone instrument of justification;
+### Faith thus receiving and resting on Christ and his righteousness, is the alone instrument of justification
 
 Paul says:
 
@@ -50,7 +50,7 @@ Two, when we try to do any good works to please God, it is rightfully judged as 
 
 >Isaiah 64:6 All of us have become like something unclean, and all our righteous acts are like a polluted garment; all of us wither like a leaf, and our iniquities carry us away like the wind. [^rags]
 
-### yet is not alone in the person justified, but is ever accompanied with all other saving graces, and is no dead faith, but works by love.
+### yet it is not alone in the person justified, but is ever accompanied with all other saving graces, and is no dead faith, but worketh by love.
 
 >Galatians 5:6 For in Christ Jesus neither circumcision nor uncircumcision accomplishes anything; what matters is faith working through love.
 

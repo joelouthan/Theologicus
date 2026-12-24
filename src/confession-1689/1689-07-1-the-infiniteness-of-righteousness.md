@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 7.1 The Infiniteness of Righteousness
+# 7.1 The Infiniteness of Righteousness
 
 ## Table of Contents
 
@@ -16,11 +16,11 @@
 >before you gave birth to the earth and the world,  
 >from eternity to eternity, you are God.
 
-## The Chapter
+## The Confession
 
 **The distance between God and the creature is so great, that although reasonable creatures do owe obedience to him as their creator, yet they could never have attained the reward of life but by some voluntary condescension on God's part, which he hath been pleased to express by way of covenant.**
 
-## The Confession
+## A Thought
 
 ### The distance between God and the creature is so great, that although reasonable creatures do owe obedience to him as their creator
 

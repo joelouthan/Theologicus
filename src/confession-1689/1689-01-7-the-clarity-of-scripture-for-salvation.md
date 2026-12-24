@@ -1,6 +1,6 @@
 <img class="intro-right" src="../images/art-1689.png">
 
-# 1689 Baptist Confession of Faith, Chapter 1.7 The Clarity of Holy Scripture for Salvation
+# 1.7 The Clarity of Holy Scripture for Salvation
 
 ## Table of Contents
 
@@ -33,15 +33,15 @@
 >
 ><sup> 43 </sup> And he said to him, “Truly I tell you, today you will be with me in paradise.”
 
-## The Chapter
-
-**All things in Scripture are not alike plain in themselves, nor alike clear unto all; yet those things which are necessary to be known, believed, and observed, for salvation, are so clearly propounded and opened in some place of Scripture or other, that not only the learned, but the unlearned, in a due use of the ordinary means, may attain unto a sufficient understanding of them.**
-
 ## The Confession
+
+**All things in Scripture are not alike plain in themselves, nor alike clear unto all; yet those things which are necessary to be known, believed and observed for salvation, are so clearly propounded and opened in some place of Scripture or other, that not only the learned, but the unlearned, in a due use of ordinary means, may attain to a sufficient understanding of them.**
+
+## A Thought
 
 ### All things in Scripture are not alike plain in themselves, nor alike clear unto all
 
-Different translations have differing reading grade levels. I pulled this list from [ChristianBook.com](https://www.christianbook.com/page/bibles/about-bibles/bible-translation-reading-levels)
+Different translations have differing reading grade levels. I pulled this list from Christianbook.[^christianbook-levels]
 
 - KJV — 12
 - RSV — 12
@@ -71,17 +71,7 @@ I can list a few things off the top of my mind. Paul's account of a man caught u
 
 >I don't know. God knows.
 
-And I cannot tell you how many times throughout history people miss that and make the third heaven like a primary doctrine. Spoiler alert: it ain't.
-
-Or how about this:
-
->1 Corinthians 15:29 Otherwise what will they do who are being baptized for the dead? If the dead are not raised at all, then why are people baptized for them?
-
-Out of context, it sounds like the Bible teaches that we are to be baptized for the dead. In context of the Bible, we can clearly see that this is a rhetorical question because the Bible teaches no such thing.
-
-Trying to make doctrine out of rhetorical questions in the Bible and you can make your own religion like the Mormans. (Baptizing for the dead is doctrine for the Mormons.)
-
-The whole point of this is that difficult to understand things must be difficult to understand. Let the mystery of God stay the mystery of God.
+And I cannot tell you how many times throughout history people miss that and make the third heaven like a primary doctrine. Spoiler alert: it is not
 
 It does say:
 
@@ -93,15 +83,19 @@ But it also says:
 
 We assume that we are mature and that can we demystified the mysteries of God. I am not saying don't study. Do study. But do so with your brothers and sisters. Dig deep into the salvation of God and his great grace and mercy and love for us.
 
-### yet those things which are necessary to be known, believed, and observed, for salvation are so clearly propounded and opened in some place of Scripture or other, that not only the learned, but the unlearned
+### yet those things which are necessary to be known, believed and observed for salvation, are so clearly propounded and opened in some place of Scripture or other, that not only the learned, but the unlearned
 
-Learned, unlearned. Some schooling, no schooling. Can read, can't read. 99% of the people in the Bible could not read nor write. But they could receive the word of God. They could sit under the preaching of the word by the priest or the preacher. They could have someone translate if they were deaf.
+Learned, unlearned. Some schooling, no schooling. Can read, can't read. 
+
+TODO CITE "99% of the people in the Bible could not read nor write."
+
+But they could receive the word of God. They could sit under the preaching of the word by the priest or the preacher. They could have someone translate if they were deaf.
 
 And what God has made crystal, undeniably, basic, rudimentary, elementary, abundantly clear -- the perspicuity of Scripture concerning the gospel of Christ: that God saves sinners through His Son, Jesus Christ, who is God, our Lord and King, who rules and reigns forever and ever.
 
 How are we saved by God? The Scriptures are quite clear: we need Jesus.
 
-### in a due use of the ordinary means, may attain unto a sufficient understanding of them.
+### in a due use of ordinary means, may attain to a sufficient understanding of them
 
 Go back and read Luke 23 again:
 
@@ -142,3 +136,5 @@ The criminal called upon Christ. And Christ saved him.
 The criminal had nowhere else to go. No baptism. No conference. No church service. No ministry. No tithing. No offering. No seminary. No bible study. 
 
 Saved by faith and faith alone in Christ who is the author and finisher of our faith.
+
+[^christianbook-levels]: "Bible Translation Reading Levels," Christianbook, accessed December 3, 2026, <https://www.christianbook.com/page/bibles/about-bibles/bible-translation-reading-levels>.
