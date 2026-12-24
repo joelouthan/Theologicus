@@ -226,7 +226,7 @@
 
 ## Despite ourselves, God is good to us
 
-- ****Psalm 73:2–3** But as for me, my feet almost slipped; my steps nearly went astray. For I envied the arrogant; I saw the prosperity of the wicked.**
+- **Psalm 73:2–3** But as for me, my feet almost slipped; my steps nearly went astray. For I envied the arrogant; I saw the prosperity of the wicked.
 - Did Asaph want what evil has?
   - "He didn't envy their sin"
   - But he did covet what they had in their possession: fame, power & wealth
@@ -315,7 +315,7 @@
 - We have more than the grace of God in our sin and in our repentance
 - We have grace upon grace
 
-## This is the gospel of Christ: God has not struck you dead in your sins; God has struck you and pierced you in the heart **Acts 2:36**
+## This is the gospel of Christ: God has not struck you dead in your sins; God has struck you and pierced you in the heart **Acts 2:37**
 
 ### People of God, God has given you his only begotten Son!
 
@@ -445,8 +445,8 @@
 
 ### What did Jesus call his people? His sheep, his little lambs (John 6, 21)
 
-- Romans 8 in the ESV: "We are being afflicted all day long"
-  - Paul quotes Zechariah that we are "sheep to be slaughtered"
+- Romans 8:36 in the ESV: "we are being killed all the day long"
+  - Paul quotes Psalm 44:22 that we are "sheep to be slaughtered"
 - Do you know anything about sheep?
 - I have a beloved pastor who went to college and seminary on that big farmer 4H money
 - He loves to share in his sermons, "You can get sheep to run into the side of the barn"

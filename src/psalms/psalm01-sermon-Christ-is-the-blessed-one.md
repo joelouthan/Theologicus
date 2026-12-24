@@ -240,7 +240,7 @@ Amen.
 - And by doing so, we have his benefits!
 - We have his obedience!
 - And his righteousness!
-- If you put Romans 8 and Hebrews 1 together, the Scriptures declare that we are co-heirs with the Son who has inherited everything! (Romans 8:16 cf. Hebrews 1:1-2)
+- If you put Romans 8 and Hebrews 1 together, the Scriptures declare that we are co-heirs with the Son who has inherited everything! (Romans 8:17 cf. Hebrews 1:1-2)
 - Believers get the Infinite Triune God making his home in us for all time
 
 ## The Closing
