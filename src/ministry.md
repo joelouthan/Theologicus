@@ -110,7 +110,7 @@ It is like I ask my kids, "Does God have T-Rex arms?" Of course, He doesn't. He 
 
 ## DOCTRINAL STATEMENT
 
-Creedal: [Apostles' Creed](./creed-apostles/index.md), Nicene, Chalcedonian, and Athanasian Creed.
+Creedal: [Apostles](./creed-apostles/index.md), [Nicene](./creed-nicene/index.md), [Chalcedonian](./creed-chalcedonian/index.md), and Athanasian Creed.
 
 I am Confessional and confess the 1689 Second London Baptist Confession. My exposition of the 1689 Confession is [here](./confession-1689/index.md).
 
