@@ -225,14 +225,14 @@
 
 -----------
 
-- [The Baptist Catechism 1693](catechism-1693/index.md)
-- [An Orthodox Catechism 1680](catechism-1680/index.md)
-- [Milk for Little Ones]()
 - [The Heidelberg Catechism]()
 - [The Westminster Shorter Catechism]()
 - [The Westminster Larger Catechism]()
-- [To Be A Christian]()
+- [An Orthodox Catechism 1680](catechism-1680/index.md)
+- [The Baptist Catechism 1693](catechism-1693/index.md)
 - [The New City Catechism]()
+- [To Be A Christian]()
+- [Milk for Little Ones]()
 
 # Doctrine
 
