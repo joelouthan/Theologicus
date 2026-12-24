@@ -40,7 +40,7 @@ I so appreciate and thankful to God and to the grace of the elders for letting m
 
 In other words, I am not coming into this church and into this study with a brand new way of studying and explaining the Bible. This way of reading and interpreting the Bible--the hermeneutic--is not only ancient but actually Biblical.
 
-We saw it when declares in Roman 5:14: Adam was a foreshadow of Christ. To that end, Christ is the Second Adam.
+We saw it when declares in Romans 5:14: Adam was a foreshadow of Christ. To that end, Christ is the Second Adam.
 
 Today, this hermeneutic is called **Historical Redemptive** - we see the redemption of God in Christ throughout the whole Scriptures.
 
@@ -156,7 +156,7 @@ This is land of Moab. This is the demonic religion of Orpah and Ruth. The interm
 
 Ruth 1
 
-In God's provision and predestination and leading and directing saves the people of God but then people of God end up in gross sins and wickedness (Judges), sins of slavery (Exodus), sins of incest (Genesis 41), or our deaths (Ruth 1), is God the author of evil?
+In God's provision and predestination and leading and directing saves the people of God but then people of God end up in gross sins and wickedness (Judges), sins of slavery (Exodus), sins of incest (Genesis 19), or our deaths (Ruth 1), is God the author of evil?
 
 > **1689.3.1 Sovereignty of God**: God hath decreed in himself, from all eternity, by the most wise and holy counsel of his own will, freely and unchangeably, all things, whatsoever comes to pass; yet so as thereby is God neither the author of sin nor hath fellowship with any therein (Isaiah 46:10; Ephesians 1:11; James 1:13; 1 John 1:5);
 
