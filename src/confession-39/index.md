@@ -1,6 +1,36 @@
 # Thirty-Nine Articles of Religion
 
+_Articles agreed upon by the Archbishops and Bishops of both Provinces, and the whole Clergy, in the Convocation holden at London in the Year 1562, for the avoiding of Diversities of Opinions, and for the establishing of Consent touching true Religion: Reprinted by His Majesty's Commandment, with his Royal Declaration prefixed thereunto._
+
 <!-- toc -->
+
+## Introduction
+
+The Thirty-Nine Articles are the historic confession of the Church of England. They began as the Forty-Two Articles of 1553, drafted chiefly by Archbishop Thomas Cranmer under King Edward VI. That confession was set aside within months, when Queen Mary returned England to Rome, and Cranmer was burned at the stake in 1556.
+
+Under Queen Elizabeth I, Archbishop Matthew Parker and the bishops revised Cranmer's work. Convocation agreed upon the Articles in 1563 (1562 by the old calendar, when the English year began in March), and they took their final form in 1571.
+
+The Articles confess the Triune God, the sufficiency of Holy Scripture, and the justification of sinners by faith only, "a most wholesome Doctrine, and very full of comfort" (Article 11). Much of their language passed into the [Irish Articles of 1615](../confession-1615/index.md). The Irish Articles in turn helped shape the Westminster Confession, which was revised in the Savoy Declaration and then in the [Second London Baptist Confession](../confession-1689/index.md).
+
+Baptists will not agree with every article. The Second London Baptist Confession parts ways most plainly on the baptism of infants (Article 27), the Church's power to decree rites and ceremonies (Article 20), and the king's government of the Church (Article 37). Yet on God, on Christ, and on salvation by grace alone, these are the words of our fathers in the faith.
+
+## His Majesty's Declaration
+
+_Issued by King Charles I in 1628 and printed before the Articles ever since._
+
+Being by God's Ordinance, according to Our just Title, Defender of the Faith, and Supreme Governour of the Church, within these Our Dominions, We hold it most agreeable to this Our Kingly Office, and Our own religious Zeal, to conserve and maintain the Church committed to Our Charge, in the Unity of true Religion, and in the Bond of Peace; and not to suffer unnecessary Disputations, Altercations, or Questions to be raised, which may nourish Faction both in the Church and Commonwealth. We have, therefore, upon mature Deliberation, and with the Advice of so many of Our Bishops as might conveniently be called together, thought fit to make this Declaration following:
+
+That the Articles of the Church of England (which have been allowed and authorized heretofore, and which Our Clergy generally have subscribed unto) do contain the true Doctrine of the Church of England agreeable to God's Word: which We do therefore ratify and confirm, requiring all Our loving Subjects to continue in the uniform Profession thereof, and prohibiting the least difference from the said Articles, which to that End We command to be new printed, and this Our Declaration to be published therewith.
+
+That We are Supreme Governour of the Church of England: And, that if any Difference arise about the external Policy, concerning the Injunctions, Canons, and other Constitutions whatsoever thereto belonging, the Clergy in their Convocation is to order and settle them, having first obtained leave under Our Broad Seal so to do: and We approving their said Ordinances and Constitutions; providing that none be made contrary to the Laws and Customs of the Land.
+
+That out of Our Princely Care that the Churchmen may do the Work which is proper unto them, the Bishops and Clergy, from time to time in Convocation, upon their humble Desire, shall have Licence under Our Broad Seal to deliberate of, and to do all such Things, as, being made plain by them, and assented unto by Us, shall concern the settled Continuance of the Doctrine and Discipline of the Church of England, now established; from which We will not endure any varying or departing in the least Degree.
+
+That for the present, though some differences have been ill raised, yet We take comfort in this, that all Clergymen within Our Realm have always most willingly subscribed to the Articles established, which is an argument to Us, that they all agree in the true, usual, literal meaning of the said Articles; and that even in those curious points, in which the present differences lie, men of all sorts take the Articles of the Church of England to be for them; which is an argument again, that none of them intend any desertion from the Articles established.
+
+That therefore in these both curious and unhappy differences, which have for so many hundred years, in different times and places, exercised the Church of Christ, We will, that all further curious search be laid aside, and these disputes shut up in God's promises, as they be generally set forth to us in the Holy Scriptures, and the general meaning of the Articles of the Church of England according to them. And that no man hereafter shall either print, or preach, to draw the Article aside any way, but shall submit to it in the plain and full meaning thereof: and shall not put his own sense or comment to be the meaning of the Article, but shall take it in the literal and grammatical sense.
+
+That if any publick Reader in either of Our Universities, or any Head or Master of a College, or any other person respectively in either of them, shall affix any new sense to any Article, or shall publickly read, determine, or hold any publick Disputation, or suffer any such to be held either way, in either the Universities or Colleges respectively; or if any Divine in the Universities shall preach or print any thing either way, other than is already established in Convocation with Our Royal Assent; he, or they the Offenders, shall be liable to Our displeasure, and the Church's censure in Our Commission Ecclesiastical, as well as any other; And We will see there shall be due Execution upon them.
 
 ## 1. Of Faith in the Holy Trinity
 
@@ -259,3 +289,7 @@ The Riches and Goods of Christians are not common, as touching the right, title,
 ## 39. Of a Christian Man's Oath
 
 As we confess that vain and rash swearing is forbidden Christian men by our Lord Jesus Christ, and James his Apostle, so we judge, that Christian Religion doth not prohibit, but that a man may swear when the Magistrate requireth, in a cause of faith and charity, so it be done according to the Prophet's teaching in justice, judgement, and truth.
+
+## The Ratification
+
+This Book of Articles before rehearsed, is again approved, and allowed to be holden and executed within the Realm, by the assent and consent of our Sovereign Lady Elizabeth, by the grace of God, of England, France, and Ireland, Queen, Defender of the Faith, &c. Which Articles were deliberately read, and confirmed again by the subscription of the hands of the Archbishop and Bishops of the Upper-house, and by the subscription of the whole Clergy of the Nether-house in their Convocation, in the Year of our Lord 1571.
