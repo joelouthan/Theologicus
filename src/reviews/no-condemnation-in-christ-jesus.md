@@ -56,6 +56,4 @@ To those who are weak in the faith, it serves as the sweet, joyous rest for your
 
 Among my other favorite books, I cannot recommend any one of them to every single person. Yet, “No Condemnation in Christ Jesus" by Octavius Winslow, is the first Christian book I have read outside of the Bible that I can fully recommend to anyone who can read English.
 
-Likewise, most of the modern Christian self-help books have fallen short in displaying the marvelous and weighty beauty and majesty of our sweet Savior, King and Lord. Those self-help books are just that: about self, in vain and encourages no one. This book is godly encouragement that is rooted in the very breath of God himself.
-
->2 Timothy 3:16–17 All Scripture is inspired by God and is profitable for teaching, for rebuking, for correcting, for training in righteousness, so that the man of God may be complete, equipped for every good work.
+Likewise, most of the modern Christian self-help books have fallen short in displaying the marvelous and weighty beauty and majesty of our sweet Savior, King and Lord. Those self-help books are just that: about self, in vain and encourages no one. This book is godly encouragement that is rooted in the very breath of God himself (2 Timothy 3:16-17).
