@@ -35,15 +35,9 @@
 
 ### Refined by God: because you are saved by God, you will go counter to the world
 
-If you are going against the grain, the wind, and the stream of the world, you will enter into hard times. That's not because of the world but because God dwells in you.
+If you are going against the grain, the wind, and the stream of the world, you will enter into hard times. That's not because of the world but because God dwells in you (Romans 5:1-5; 8:16-18).
 
->Romans 5:1-5 Therefore, since we have been justified by faith, we have peace with God through our Lord Jesus Christ. 2 We have also obtained access through him by faith into this grace in which we stand, and we boast in the hope of the glory of God. 3 And not only that, but we also boast in our afflictions, because we know that affliction produces endurance, 4 endurance produces proven character, and proven character produces hope. 5 This hope will not disappoint us, because God’s love has been poured out in our hearts through the Holy Spirit who was given to us.
-
->Romans 8:16-18 The Spirit himself testifies together with our spirit that we are God’s children, 17 and if children, also heirs—heirs of God and coheirs with Christ—if indeed we suffer with him so that we may also be glorified with him. 18 For I consider that the sufferings of this present time are not worth comparing with the glory that is going to be revealed to us.
-
->Luke 24:26-27 Wasn’t it necessary for the Messiah to suffer these things and enter into his glory?” 27 Then beginning with Moses and all the Prophets, he interpreted for them the things concerning himself in all the Scriptures.
-
-If our Messiah "suffered many things", how can we do any less?
+If our Messiah "suffered many things" (Luke 24:26-27), how can we do any less?
 
 Listen to me: we don't have to go looking for it. You don't have to conjure up fights and die on unnecessary hills. When you are doing what the Lord has commissioned you to do, the push back will come in droves.
 
@@ -61,9 +55,7 @@ Christians are already walked away from God that was way before the pandemic.
 
 Our affections are not for this world. The old will pass away. The new heavens and the new earth are coming. Our affections are for nothing on this world but rather on God.
 
->Romans 8:19-21 For the creation eagerly waits with anticipation for God’s sons to be revealed. 20 For the creation was subjected to futility—not willingly, but because of him who subjected it—in the hope 21 that the creation itself will also be set free from the bondage to decay into the glorious freedom of God’s children.
-
-We are not tied to this world. We are not of this world. We are here to preach the good news of the only God that sets the captives free. We were once in bondage in slavery--but because of Christ you can be set free from sin and into the freedom that belongs to the children of God.
+We are not tied to this world. We are not of this world. We are here to preach the good news of the only God that sets the captives free. We were once in bondage in slavery--but because of Christ you can be set free from sin and into the freedom that belongs to the children of God (Romans 8:19-21).
 
 ><sup> 6 </sup> For among them are those who worm their way into households and deceive gullible women overwhelmed by sins and led astray by a variety of passions, <sup> 7 </sup> always learning and never able to come to a knowledge of the truth. 
 

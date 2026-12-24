@@ -31,9 +31,7 @@
 
 >19 The elders who are good leaders are to be considered worthy of double honor, especially those who work hard at preaching and teaching. 18 For the Scripture says: Do not muzzle an ox while it is treading out the grain, and, “The worker is worthy of his wages.”
 
-Let me remind that the Son of Man himself had no home to call his own and was completely reliant on his friends for shelter:
-
->Matthew 8:20 Jesus told him, “Foxes have dens, and birds of the sky have nests, but the Son of Man has no place to lay his head.”
+Let me remind that the Son of Man himself had no home to call his own and was completely reliant on his friends for shelter (Matthew 8:20).
 
 Christ is our firstborn example on what it is like to minister to others. But by no means is this the only way.
 
@@ -99,7 +97,7 @@ Show partiality to one person over another where God himself shows no partiality
 
 >22 Don’t be too quick to appoint anyone as an elder
 
-They should not be young in the faith, as we just got through reading in chapter 3, "or he might become conceited and incur the same condemnation as the devil." (1 Timothy 3:6 CSB)
+They should not be young in the faith, as we just got through reading in chapter 3, "or he might become conceited and incur the same condemnation as the devil" (1 Timothy 3:6).
 
 ### Christ, Our Eldest Brother: holy and set apart
 
@@ -127,9 +125,7 @@ This is why we preach the full counsel of the gospel. We might not know everybod
 
 >25 Likewise, good works are obvious, and those that are not obvious cannot remain hidden
 
-Remember Paul's greeting to the church in Rome:
-
->Romans 1:8-12 First, I thank my God through Jesus Christ for all of you because the news of your faith is being reported in all the world. God is my witness, whom I serve with my spirit in telling the good news about his Son—that I constantly mention you, always asking in my prayers that if it is somehow in God’s will, I may now at last succeed in coming to you. For I want very much to see you, so that I may impart to you some spiritual gift to strengthen you, that is, to be mutually encouraged by each other’s faith, both yours and mine.
+Remember Paul's greeting to the church in Rome (Romans 1:8-12).
 
 Hearing about the faith of others and the good works of others is an encouragement to the entire body. Be quick to give a word of encouragement. Be quick to give a prophetic word. The Spirit is at work. Join him in that work like Christ has commissioned us to do.
 

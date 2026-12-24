@@ -61,29 +61,15 @@ And
 
 >For the love of money is a root of all kinds of evil, and by craving it, some have wandered away from the faith and pierced themselves with many griefs.
 
-Jesus said it best:
-
->Matthew 6:24 “No one can serve two masters, since either he will hate one and love the other, or he will be devoted to one and despise the other. You cannot serve both God and money.
+Jesus said it best: "'No one can serve two masters, since either he will hate one and love the other, or he will be devoted to one and despise the other. You cannot serve both God and money" (Matthew 6:24).
 
 ### Fight the good fight of the faith
 
-Paul is going to say it again to Timothy:
+Paul is going to say it again to Timothy (2 Timothy 1:13-2:7).
 
->2 Timothy 1:13 - 2:7 Hold on to the pattern of sound teaching that you have heard from me, in the faith and love that are in Christ Jesus. Guard the good deposit through the Holy Spirit who lives in us. You know that all those in the province of Asia have deserted me, including Phygelus and Hermogenes. May the Lord grant mercy to the household of Onesiphorus, because he often refreshed me and was not ashamed of my chains. On the contrary, when he was in Rome, he diligently searched for me and found me. May the Lord grant that he obtain mercy from him on that day. You know very well how much he ministered at Ephesus.
->
->You, therefore, my son, be strong in the grace that is in Christ Jesus. What you have heard from me in the presence of many witnesses, commit to faithful men who will be able to teach others also.
->
->Share in suffering as a good soldier of Christ Jesus. No one serving as a soldier gets entangled in the concerns of civilian life; he seeks to please the commanding officer. Also, if anyone competes as an athlete, he is not crowned unless he competes according to the rules. The hardworking farmer ought to be the first to get a share of the crops. Consider what I say, for the Lord will give you understanding in everything.
+Christ puts it this way (Luke 14:25-30).
 
-Christ puts it this way:
-
->Luke 14:25-30 ow great crowds were traveling with him. So he turned and said to them, “If anyone comes to me and does not hate his own father and mother, wife and children, brothers and sisters—yes, and even his own life—he cannot be my disciple. Whoever does not bear his own cross and come after me cannot be my disciple.
->
->“For which of you, wanting to build a tower, doesn’t first sit down and calculate the cost to see if he has enough to complete it? Otherwise, after he has laid the foundation and cannot finish it, all the onlookers will begin to ridicule him, saying, ‘This man started to build and wasn’t able to finish.’
-
-Here's the point: while God the Father does not lose his kids (John 10:28-29), there is a cost to following Jesus:
-
->Matthew 16:24-25 Then Jesus said to his disciples, “If anyone wants to follow after me, let him deny himself, take up his cross, and follow me. For whoever wants to save his life will lose it, but whoever loses his life because of me will find it.
+Here's the point: while God the Father does not lose his kids (John 10:28-29), there is a cost to following Jesus (Matthew 16:24-25).
 
 You are going to have to lay down your life, everyday, for the rest of your life here. There are no exceptions. Have you counted the cost of what it takes to follow Jesus?
 
@@ -131,9 +117,7 @@ Christians believe and take hold of God. They have put their hope in this God (R
 
 ### God will bring this about in his own time
 
-We don't know but we trust God that he will send Christ once more (Acts 1:7):
-
->Acts 1:7 He said to them, “It is not for you to know times or periods that the Father has set by his own authority.
+We don't know but we trust God that he will send Christ once more (Acts 1:7).
 
 What is ours to do? You know the answer:
 

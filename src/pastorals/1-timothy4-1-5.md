@@ -19,9 +19,7 @@
 
 The heart of man is a idol factory says John Calvin. Why so? We have a hard time worshipping God in our own nature. This is because we cannot control God. What do we do? We put our happiness, wholeness, healing, the stake of our lives into things that we can lord over and we get to control. In ancient times, they would make idols out of metal and wood and then turn right around and worship it hoping that this thing they have created will give them what they want?
 
-When you say it like that, it sounds almost insane because it is insane. God said so:
-
->Isaiah 37:19 They have thrown their gods into the fire, for they were not gods but made from wood and stone by human hands. So they have destroyed them.
+When you say it like that, it sounds almost insane because it is insane. God said so (Isaiah 37:19).
 
 We laugh at ancient people and think they were so dumb. Yet, we have the tendency to turn right around and with our mouths and our actions declare:
 
