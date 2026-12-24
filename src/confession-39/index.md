@@ -4,16 +4,6 @@ _Articles agreed upon by the Archbishops and Bishops of both Provinces, and the 
 
 <!-- toc -->
 
-## Introduction
-
-The Thirty-Nine Articles are the historic confession of the Church of England. They began as the Forty-Two Articles of 1553, drafted chiefly by Archbishop Thomas Cranmer under King Edward VI. That confession was set aside within months, when Queen Mary returned England to Rome, and Cranmer was burned at the stake in 1556.
-
-Under Queen Elizabeth I, Archbishop Matthew Parker and the bishops revised Cranmer's work. Convocation agreed upon the Articles in 1563 (1562 by the old calendar, when the English year began in March), and they took their final form in 1571.
-
-The Articles confess the Triune God, the sufficiency of Holy Scripture, and the justification of sinners by faith only, "a most wholesome Doctrine, and very full of comfort" (Article 11). Much of their language passed into the [Irish Articles of 1615](../confession-1615/index.md). The Irish Articles in turn helped shape the Westminster Confession, which was revised in the Savoy Declaration and then in the [Second London Baptist Confession](../confession-1689/index.md).
-
-Baptists will not agree with every article. The Second London Baptist Confession parts ways most plainly on the baptism of infants (Article 27), the Church's power to decree rites and ceremonies (Article 20), and the king's government of the Church (Article 37). Yet on God, on Christ, and on salvation by grace alone, these are the words of our fathers in the faith.
-
 ## His Majesty's Declaration
 
 _Issued by King Charles I in 1628 and printed before the Articles ever since._
