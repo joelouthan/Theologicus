@@ -41,7 +41,7 @@
 - because we don't care
 - or we are too busy chasing down what we want to hear
 - reminded of sermons about you--about what you can do and what you need to do better
-- vs. sermons that are about God, what he has done and what he is commanded us to do
+- vs. sermons that are about God, what he has done, and what he is commanded us to do
 
 ><sup> 14 </sup> Guard the good deposit through the Holy Spirit who lives in us. 
 

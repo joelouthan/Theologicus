@@ -12,7 +12,7 @@ All of the questions, pushbacks, and opposition that Paul was facing with teachi
 
 Now you would think that people, especially devout Christians, would welcome this bold and declarative statement of our own Lord and Savior Jesus Christ with great affection upon our hearts and great peace for our souls. Sad to say, there are many Christians today who would vehemently contend that, yes, it is certainly possible for one person to lose their salvation.
 
-Why would one teach such a thing when the whole word of God teaches the opposite of that. When I read the Bible, I don’t see that at all. In fact, in the face of great tribulation, distress or persecution, I see Christians who hold fast to Christ. I read about the martyrs of our faith, who have murdered for refusing to proclaim anyone else but Christ is Lord and that all started with the Apostles themselves who all (but John) died horrific deaths at the cost of the gospel.
+Why would one teach such a thing when the whole word of God teaches the opposite of that. When I read the Bible, I don’t see that at all. In fact, in the face of great tribulation, distress, or persecution, I see Christians who hold fast to Christ. I read about the martyrs of our faith, who have murdered for refusing to proclaim anyone else but Christ is Lord and that all started with the Apostles themselves who all (but John) died horrific deaths at the cost of the gospel.
 
 The world calls that insanity or delusional.
 
@@ -62,7 +62,7 @@ Jesus makes his intentions well-known:
 
 >Matthew 10:34 “Do not think that I have come to bring peace to the earth. I have not come to bring peace, but a sword.
 
-Jesus Christ, the Commander of the Most High, the King of kings, and Lord of lords, begins his perfect, unbeatable, unstoppable, conquering juggernaut not towards overthrowing some pitiful Greco-Roman empire but rather to His cross where he died for each of those whom he predestined, called, justified and glorified.
+Jesus Christ, the Commander of the Most High, the King of kings, and Lord of lords, begins his perfect, unbeatable, unstoppable, conquering juggernaut not towards overthrowing some pitiful Greco-Roman empire but rather to His cross where he died for each of those whom he predestined, called, justified, and glorified.
 
 His path to the cross was paved with the mounds of defeated demons to his left and his right. It was at the foot of the cross where Satan was removed from power once and for all. More than that, it was at the borrowed tomb of Joseph of Arimathea where our sins were buried and Death itself received the fatal death-wound.
 

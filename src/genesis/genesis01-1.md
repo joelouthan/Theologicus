@@ -26,13 +26,13 @@ What was God doing before he created the heavens and the earth? In other words, 
 
 >John 17:1-5 Jesus spoke these things, looked up to heaven, and said, “Father, the hour has come. Glorify your Son so that the Son may glorify you, since you gave him authority over all people, so that he may give eternal life to everyone you have given him. This is eternal life: that they may know you, the only true God, and the one you have sent —Jesus Christ. I have glorified you on the earth by completing the work you gave me to do. Now, Father, glorify me in your presence with that glory I had with you before the world existed.
 
-To say "relationship" and "community" to describe the Triune God does not do it justice. It feels incomplete--I think mostly so because here on earth, we have never experienced perfect relationships and community with one another. Those concepts and words are marred, tainted and infected with sin and wickedness.
+To say "relationship" and "community" to describe the Triune God does not do it justice. It feels incomplete--I think mostly so because here on earth, we have never experienced perfect relationships and community with one another. Those concepts and words are marred, tainted, and infected with sin and wickedness.
 
 But not so with God.
 
 The best way I have ever heard this explained was my old professor, Dr. Sinclair Ferguson, who loosely quoting Augustine, explained it this way:
 
-"You, me and one other person can be in the same room but we have three minds, wills, and spirits, along with three physical bodies. While the Father, the Son, and the Holy Spirit can be in the same room, three distinct and different people but share one mind, one heart, one will, and one spirit."
+"You, me, and one other person can be in the same room but we have three minds, wills, and spirits, along with three physical bodies. While the Father, the Son, and the Holy Spirit can be in the same room, three distinct and different people but share one mind, one heart, one will, and one spirit."
 
 Look how Christ explained it:
 

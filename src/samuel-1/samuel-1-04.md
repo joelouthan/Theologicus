@@ -166,7 +166,7 @@ We have it all. We have his glory. But we also have his sufferings.
 
 And yet, we have his blessed assurance that the Father and the Son will never let us go and we are in the family of God the Father forever and ever.
 
-Sin has broken this world and our hearts, souls and mind. But Christ was given to us to make all things new.
+Sin has broken this world and our hearts, souls, and mind. But Christ was given to us to make all things new.
 
 Who can stand against us? We have the Christ.
 

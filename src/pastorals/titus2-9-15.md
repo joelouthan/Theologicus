@@ -114,4 +114,4 @@ That is where our hope lies--in the returning of His Son, that His kingdom would
 
 Because God's word is true and declares and defines our identity in Christ, go and tell the world.
 
-No weightless talk. No empty speeches. No social media posts that makes us sound godly and smart. But real love (1 John 3:18). Loving God and loving our neighbor as ourselves. How does that look like? It starts by proclaiming these words to your kids, your family, your parents, your neighbors and figuring out how to love them well by giving over your time, effort, energy, money and resources. Do this until Christ comes back. We do this because we have Christ and we have everything.
+No weightless talk. No empty speeches. No social media posts that makes us sound godly and smart. But real love (1 John 3:18). Loving God and loving our neighbor as ourselves. How does that look like? It starts by proclaiming these words to your kids, your family, your parents, your neighbors and figuring out how to love them well by giving over your time, effort, energy, money, and resources. Do this until Christ comes back. We do this because we have Christ and we have everything.

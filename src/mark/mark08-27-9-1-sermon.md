@@ -142,7 +142,7 @@ And they believe until death.
 - Paul: Beheaded in Rome during Nero's persecution
 - John: The only apostle traditionally believed to have survived an assassination attempt (tradition holds he was boiled in oil in Rome, then exiled to Patmos) and died of natural causes.
 
-And then Peter, quick to speak, slow to listen, who rebuked God, racist towards Gentiles and denied Christ three times, once to a little girl. And in the end, not only did Christ forgave him but charged him to be the apostle of his church--three times over: "Do you love me? Then feed my lambs, shepherd my sheep, feed my sheep," says the Lord (Jn. 21:17).
+And then Peter, quick to speak, slow to listen, who rebuked God, racist towards Gentiles, and denied Christ three times, once to a little girl. And in the end, not only did Christ forgave him but charged him to be the apostle of his church--three times over: "Do you love me? Then feed my lambs, shepherd my sheep, feed my sheep," says the Lord (Jn. 21:17).
 
 Christ was not done yet with Peter. "Peter, you are going to be led away to a place you don't want to go, and you are going to die a death you do not want to die" (Jn. 21:18-19)
 

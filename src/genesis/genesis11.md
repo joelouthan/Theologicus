@@ -181,7 +181,7 @@ Yet, the good news of God is not a way to protect us from being hurt. The gospel
 
 Try as we might, we cannot separate God from this world. Because of the life, death, resurrection, and ascension of Christ on high, He is now King of kings and Lord of lords--that means he rules and reigns over people and all nations.
 
-Wanna go Communist in a country like China and completely try to rip out God in your goverment. Then watch as the mystery, might, sovereignty and the love of God as he begins to move and plant seeds in such a way where in the year of our Lord 2022, there are more Christians in China then there are people living in America.  Noticed I didn't say more Christians than the number of Christians in America. But there are more Christians in China than the population of America.
+Wanna go Communist in a country like China and completely try to rip out God in your goverment. Then watch as the mystery, might, sovereignty, and the love of God as he begins to move and plant seeds in such a way where in the year of our Lord 2022, there are more Christians in China then there are people living in America.  Noticed I didn't say more Christians than the number of Christians in America. But there are more Christians in China than the population of America.
 
 And I thought America was a Christian nation. Yet, the Christian population in America is shrinking. Chinese spent decades trying to persecute and murder Christians only Christians shrewdly figure ways out to spread the gospel.
 

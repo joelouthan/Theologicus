@@ -10,7 +10,7 @@
 
 When we carefully walked through verse 29 of Romans 8, we saw that there was more than a few questions that rose to the top, namely:
 
-What did God saw in us? We now know that he didn’t see anything good, righteousness or lovely. What he saw was my traitorous sin and depraved wickedness. But in His power, goodness, and love, He saved me. Not by my own will, mind, or righteousness, but in his grace alone.
+What did God saw in us? We now know that he didn’t see anything good, righteousness, or lovely. What he saw was my traitorous sin and depraved wickedness. But in His power, goodness, and love, He saved me. Not by my own will, mind, or righteousness, but in his grace alone.
 
 How did God save us? We now see that it was by the perfect life, sacrificial death, Spirit-powered resurrection, and glorious ascension of our Lord and Savior Jesus Christ to the right hand of the Father where He alone rules and reigns over heaven and earth is actually how we are saved.
 
@@ -28,7 +28,7 @@ Not to Sunday School this and end it quickly, but the immediate and correct gues
 
 And just so we are clear: the term firstborn might be a weird adjective to describe the Word of God who has always been from eternally past. But remember that Christ is the Alpha and the Omega, the Beginning and the End —the creator, founder, begetter, and perfecter of our faith.
 
-And since he proceeds everything, in a strange, “outside-of-time” way, it is the firstborn, founder and perfecter of all the faith of the saints, both in the New and in the Old Testament.
+And since he proceeds everything, in a strange, “outside-of-time” way, it is the firstborn, founder, and perfecter of all the faith of the saints, both in the New and in the Old Testament.
 
 So, we see He is first and preeminent. But God did not just merely save us in order to be first. Let’s take a look at the promises of God:
 

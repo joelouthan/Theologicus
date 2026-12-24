@@ -244,6 +244,6 @@ You are not going to think right and love right on your own. If you sit and thin
 
 Call upon his name and he will give himself over to you.
 
-He is going to ask for your life--all of your thoughts, your heart, your sin, your wrongdoings, everything. But in exchange he gives you eternal life, complete satisfaction, fullness of joy and pleasures evermore.
+He is going to ask for your life--all of your thoughts, your heart, your sin, your wrongdoings, everything. But in exchange he gives you eternal life, complete satisfaction, fullness of joy, and pleasures evermore.
 
 Paul says it like this (Galatians 2:20).

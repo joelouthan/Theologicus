@@ -40,7 +40,7 @@ Give me your word and your promises.
 
 Oh, how you give to me. You give me your love and you see to it that I make it back  to you.
 
-By only You will I be able to grow, mature and stand with you in your presence.
+By only You will I be able to grow, mature, and stand with you in your presence.
 
 I distinctly remember my life before Your life.
 

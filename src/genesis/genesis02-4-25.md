@@ -205,7 +205,7 @@ Jesus' righteousness comes from a place so completely alien to us. Jesus is righ
 
 ## Our Response
 
-We have got to stop thinking that we, within ourselves, with the work of our hands, the thoughts in our heads, the voices we are listening to and the world at large is the standard for life.
+We have got to stop thinking that we, within ourselves, with the work of our hands, the thoughts in our heads, the voices we are listening to, and the world at large is the standard for life.
 
 Nothing outside of God is the standard for nothing. We are not progressing away from God. We are not even trying to get back to the way it once was. We came from God, created by God, loved by God, called by God, saved by God, adopted by God, justified by God, sanctified (I said what I said) by God and glorified by God. Therefore, we have to get to God.
 

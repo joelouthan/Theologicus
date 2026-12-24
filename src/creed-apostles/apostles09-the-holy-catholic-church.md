@@ -41,7 +41,7 @@
 
 >Colossians 1:18 He is also the head of the body, the church; he is the beginning, the firstborn from the dead, so that he might come to have first place in everything.
 
-### The Holy Catholic Church is the sermon preached to the angels, Satan and demons
+### The Holy Catholic Church is the sermon preached to the angels, Satan, and demons
 
 >Ephesians 3:8-10 This grace was given to me — the least of all the saints — to proclaim to the Gentiles the incalculable riches of Christ, and to shed light for all about the administration of the mystery hidden for ages in God who created all things. This is so that God’s multi-faceted wisdom may now be made known through the church to the rulers and authorities in the heavens.
 

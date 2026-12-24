@@ -6,7 +6,7 @@
 
 We are in Genesis 12. Let me set the stage: every word of this Bible is inspired--literally breathed out by God--so every word here holds weight.
 
-When we talk about the Christian faith, teachers will point to certain important passages to speak about the foundations of our faith and religion. We will then talk about covenants or the promises of God. And just to be crystal clear, when God promises anything, it is an unbreakable promise--meaning, God has or will fulfill it because He is unable to break a promise or tell a lie. Because he is holy, right, good and perfect. I would like to say my word is bond. But my word and promises do not dare to compare to the Holy One of God.
+When we talk about the Christian faith, teachers will point to certain important passages to speak about the foundations of our faith and religion. We will then talk about covenants or the promises of God. And just to be crystal clear, when God promises anything, it is an unbreakable promise--meaning, God has or will fulfill it because He is unable to break a promise or tell a lie. Because he is holy, right, good, and perfect. I would like to say my word is bond. But my word and promises do not dare to compare to the Holy One of God.
 
 When teachers of the word talk about covenant, they will label it by whom the covenant was spoken to. Already, we have read of one covenant (Genesis 3:15).
 
@@ -217,7 +217,7 @@ If Christ did only what the Father did by the power and indwelling of the Holy S
 
 ### Preserved by God: Here is where God is with us
 
-It stands to reason: if God determines where we live, when we live, and what we will do, gives us his Son and his Spirit to so that we can love him, love others and minister to others to glorify and worship his name, then that means that God is with us (Matthew 1:21-23)!
+It stands to reason: if God determines where we live, when we live, and what we will do, gives us his Son and his Spirit to so that we can love him, love others, and minister to others to glorify and worship his name, then that means that God is with us (Matthew 1:21-23)!
 
 ### Preserved by God: Here is where God was tempted in every way
 

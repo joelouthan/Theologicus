@@ -177,7 +177,7 @@ Who does the land belong to?
 
 That is God's land - "the whole earth is filled with his glory" (Ps. 72:19) because it belongs to him!
 
-God is vomiting out the poison in his land on his earth because he is the most Holy, Sovereign and Almighty Triune God
+God is vomiting out the poison in his land on his earth because he is the most Holy, Sovereign, and Almighty Triune God
 
 ### &#91;. . .&#93; compared to us
 
@@ -248,7 +248,7 @@ We know Jerusalem sinned the exact same way (Zephaniah 1:4)
 
 Vengeance is mine, says the Lord
 
-Don't you know, that God will do whatever it takes, in order to conquer the our enemies of our sin, Satan, demons, hell and death -- in order to save us from our sins?
+Don't you know, that God will do whatever it takes, in order to conquer the our enemies of our sin, Satan, demons, hell, and death -- in order to save us from our sins?
 
 Contrast v9 with Romans 3:13-18
 

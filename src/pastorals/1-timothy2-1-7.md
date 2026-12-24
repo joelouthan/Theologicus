@@ -53,7 +53,7 @@ Now Paul takes that and says:
 
 >I urge that petitions, prayers, intercessions, and thanksgivings be made for everyone, for kings and all those who are in authority
 
-Go to God--audaciously, boldly--and petition, prayer, intercede and give thanks for everyone--in the Greek, that means 'everyone'--and for kings and the even the presidents, judges, and senators that you hate. You are go to God and ask God to save them so that, in heaven, they will be side by side with you, worshipping our great God together. Wouldn't that be a splendid and wonderful thing?
+Go to God--audaciously, boldly--and petition, prayer, intercede, and give thanks for everyone--in the Greek, that means 'everyone'--and for kings and the even the presidents, judges, and senators that you hate. You are go to God and ask God to save them so that, in heaven, they will be side by side with you, worshipping our great God together. Wouldn't that be a splendid and wonderful thing?
 
 ### so that we may lead a tranquil and quiet life in all godliness and dignity
 
@@ -89,7 +89,7 @@ Christ gave his life for his people over 2,000 years ago. The deal is done. The 
 
 ### For this I was appointed a herald, an apostle (I am telling the truth; I am not lying), and a teacher of the Gentiles in faith and truth
 
-Here are big facts: this not my truth. This is not the truth that is true to me because I believe it and others may not. It is definitely not the truth of the world--which was different a 100 years ago, when I was born, 20 years ago and today.
+Here are big facts: this not my truth. This is not the truth that is true to me because I believe it and others may not. It is definitely not the truth of the world--which was different a 100 years ago, when I was born, 20 years ago, and today.
 
 This is absolute truth for all mankind for all of history because the One God who created heaven and hell and earth and you and me proclaimed it to be so and it is done.
 

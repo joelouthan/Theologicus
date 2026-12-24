@@ -72,8 +72,8 @@ I was evil
 I was dead  
 and I was not looking and could not look for you whatsoever.  
 
-But Your beautiful, sweet and tender  
-love, mercy and grace  
+But Your beautiful, sweet, and tender  
+love, mercy, and grace  
 overflowed for me  
 overwhelmingly  
 undeservedly  
@@ -211,7 +211,7 @@ my Joy
 my Song  
 my Love  
 
-my Jesus Christ, King, Lord, Savior and Messiah  
+my Jesus Christ, King, Lord, Savior, and Messiah  
 my Father, my Father, my Abba, my heart  
 my Holy Spirit, my comfort, my peace, my gift, my breath.  
 

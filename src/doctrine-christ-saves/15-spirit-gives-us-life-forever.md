@@ -10,7 +10,7 @@
 
 ## The Devotion
 
-And how can we even fathom this glory of God? How can we fully look upon God in his sheer radiance, beauty, and majesty without our minds, eyes and hearts shutting down?
+And how can we even fathom this glory of God? How can we fully look upon God in his sheer radiance, beauty, and majesty without our minds, eyes, and hearts shutting down?
 
 It is sheer madness.
 
@@ -24,7 +24,7 @@ He takes away sin. All sin. For the whole world. For all of his people. And when
 
 >Revelation 21:4 He will wipe away every tear from their eyes. Death will be no more; grief, crying, and pain will be no more, because the previous things have passed away.
 
-But then, it is more than removing sin, evil, Satan, demons and death.
+But then, it is more than removing sin, evil, Satan, demons, and death.
 
 He puts in the fullness of holiness, righteousness, love, joy, peace, grace, mercy, and justice. Namely, He puts himself in with us.
 
