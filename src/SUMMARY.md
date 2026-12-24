@@ -32,7 +32,7 @@
 -----------
 
 - [Belgic Confession]()
-- [Thirty-Nine Articles]()
+- [Thirty-Nine Articles](confession-39/index.md)
 - [Irish Articles of Faith](confession-1615/index.md)
 - [First London Baptist Confession of Faith]()
 - [Westminster Confession of Faith]()
