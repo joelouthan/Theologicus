@@ -87,27 +87,7 @@ Abstained from and run far from such teaching. Run to the word and sit in him.
 
 ### <sup>6-8</sup> But godliness with contentment is great gain--For we brought nothing into the world, and we can take nothing out and if we have food and clothing, we will be content with these
 
-Whatever God gives us, we give. For:
-
->Psalm 16:5-9  
->LORD, you are my portion  
->and my cup of blessing;  
->you hold my future.  
->The boundary lines have fallen for me  
->in pleasant places;  
->indeed, I have a beautiful inheritance.  
->I will bless the LORD who counsels me—  
->even at night when my thoughts trouble me.  
->I always let the LORD guide me.  
->Because he is at my right hand,  
->I will not be shaken.  
->Therefore my heart is glad  
->and my whole being rejoices;  
->my body also rests securely.
-
-And
-
->Psalm 50:10 ... for every animal of the forest is mine, the cattle on a thousand hills.
+Whatever God gives us, we give (Psalm 16:5-9; 50:10).
 
 And because he is our great Father in heaven, who has given the world and the galaxy to His Son, Christ Jesus our Lord, and because of his Son, we are made co-heirs with the heir of the entire world.
 
@@ -115,9 +95,7 @@ Everything belongs to the Lord. And he gives grace for us to do his will. What i
 
 ### <sup>9-10</sup> But those who want to be rich fall into temptation, a trap, and many foolish and harmful desires, which plunge people into ruin and destruction--For the love of money is a root of all kinds of evil, and by craving it, some have wandered away from the faith and pierced themselves with many griefs
 
-Here's straight facts: world has nothing to give you that is worthwhile. I spent all of my life running hard after those things. The moment I held it in my hands, I realized I had nothing. The world gives crap and does nothing that fills the hole inside of your heart. That hole that you are so desperate to fill is actually infinite.
-
->Ecclesiastes 3:11 He has made everything appropriate in its time. He has also put eternity in their hearts, but no one can discover the work God has done from beginning to end.
+Here's straight facts: world has nothing to give you that is worthwhile. I spent all of my life running hard after those things. The moment I held it in my hands, I realized I had nothing. The world gives crap and does nothing that fills the hole inside of your heart. That hole that you are so desperate to fill is actually infinite (Ecclesiastes 3:11).
 
 What do you think that sex, money, power, family, marriage, work, fame, skill, talent is going to fill the infinite? To fill the infinite, it has to be infinite. Only the Infinite God can fill that space inside your heart and soul.
 
@@ -125,9 +103,7 @@ Be content in him.
 
 ## The Gospel
 
-Here's the truth: God provides for all of your needs because the Father knows what you need.
-
->Matthew 6:7-8 When you pray, don’t babble like the Gentiles, since they imagine they’ll be heard for their many words. 8 Don’t be like them, because your Father knows the things you need before you ask him.
+Here's the truth: God provides for all of your needs because the Father knows what you need (Matthew 6:7-8).
 
 The ultimate truth is that you and I need Christ. All of my bills paid, a roof over my head, and a running car and good credit and my kids in college will not mean jack unless we have and treasure Christ Jesus as our Lord, Savior, and our literal All in all.
 

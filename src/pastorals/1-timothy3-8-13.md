@@ -76,9 +76,7 @@ Some questions to ask:
 * Do you think there is a reasonable explanation for everything in Scripture?
 * What do you do with the supernatural?
 
-You would be shocked on how many Christians just casually explain away the mysteries of God. Paul warns us in Colossians:
-
->Colossians 2:8 Be careful that no one takes you captive through philosophy and empty deceit based on human tradition, based on the elements of the world, rather than Christ.
+You would be shocked on how many Christians just casually explain away the mysteries of God. Paul warns us in Colossians: "Be careful that no one takes you captive through philosophy and empty deceit based on human tradition, based on the elements of the world, rather than Christ" (Colossians 2:8).
 
 Sadly, being born in a particular time period, you cannot help but assume what you assume. Sometimes we don't know. But just because the everybody around you is trying to explain everything and fit everything in a nice little box, doesn't mean you should. We don't know because we are mere mortals and created imagebearers. We have finite minds. Don't be afraid of not knowing everything. That is the mark of any Christian.
 
@@ -112,18 +110,10 @@ Reputation, yes. But boldness of faith? Who can you think with boldness of faith
 
 ## The Gospel
 
-This is the gospel: we are saved by God to God for God. Likewise, we are now saved to each other. We are to serve one another as we are to love one another.
-
->John 13:34-35 “I give you a new command: Love one another. Just as I have loved you, you are also to love one another. By this everyone will know that you are my disciples, if you love one another.”
-
->1 John 4:7-8 Dear friends, let us love one another, because love is from God, and everyone who loves has been born of God and knows God. The one who does not love does not know God, because God is love.
+This is the gospel: we are saved by God to God for God. Likewise, we are now saved to each other. We are to serve one another as we are to love one another (John 13:34-35; 1 John 4:7-8).
 
 This is where Paul says in Romans 15 that he fulfills his ministry "by word and deed for the obedience of the Gentiles". By preaching of the word and the serving of one another. That is the Church of God through Christ Jesus by the power of the Holy Spirit.
 
-We cannot just be about talk. We must walk the talk:
+We cannot just be about talk. We must walk the talk (James 2:14).
 
->James 2:14 What good is it, my brothers and sisters, if someone claims to have faith but does not have works? Can such faith save him?
-
-We are saved to obedience. In other words, by God's specific, saving grace of His Son, Jesus Christ by the power of the Holy Spirit, we get to be obedient to God. Out of our salvation, comes good works. For it says in Ephesians:
-
->Ephesians 2:8-10 For you are saved by grace through faith, and this is not from yourselves; it is God’s gift— not from works, so that no one can boast. For we are his workmanship, created in Christ Jesus for good works, which God prepared ahead of time for us to do.
+We are saved to obedience. In other words, by God's specific, saving grace of His Son, Jesus Christ by the power of the Holy Spirit, we get to be obedient to God. Out of our salvation, comes good works (Ephesians 2:8-10).

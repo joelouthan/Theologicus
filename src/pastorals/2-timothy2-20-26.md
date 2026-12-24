@@ -21,20 +21,9 @@
 
 ## The Meditation
 
-Here are big facts: we did not choose God but rather God chose us:
+Here are big facts: we did not choose God but rather God chose us (1 John 4:10; John 15:12-17).
 
->1 John 4:10 Love consists in this: not that we loved God, but that he loved us and sent his Son to be the atoning sacrifice for our sins.
-
->John 15:12-17 “This is my command: Love one another as I have loved you. 13 No one has greater love than this: to lay down his life for his friends. 14 You are my friends if you do what I command you. 15 I do not call you servants anymore, because a servant doesn’t know what his master is doing. I have called you friends, because I have made known to you everything I have heard from my Father. 16 You did not choose me, but I chose you. I appointed you to go and produce fruit and that your fruit should remain, so that whatever you ask the Father in my name, he will give you. 17 “This is what I command you: Love one another.
-
-Just as you did not choose God initially, so also you don't get to go your own way. Think about that. If it was left up to us, we wouldn't choose God on our own power. But if we did, then we would be fooled into thinking that I can have God and something not-God. Jesus said you cannot do that.
-
->Matthew 6:24 No one can serve two masters, since either he will hate one and love the other, or he will be devoted to one and despise the other. You cannot serve both God and money.
-
->Exodus 20:1-6 Then God spoke all these words:
-2 I am the LORD your God, who brought you out of the land of Egypt, out of the place of slavery.
-3 Do not have other gods besides me.
-4 Do not make an idol for yourself, whether in the shape of anything in the heavens above or on the earth below or in the waters under the earth. 5 Do not bow in worship to them, and do not serve them; for I, the LORD your God, am a jealous God, bringing the consequences of the fathers’ iniquity on the children to the third and fourth generations of those who hate me, 6 but showing faithful love to a thousand generations of those who love me and keep my commands.
+Just as you did not choose God initially, so also you don't get to go your own way. Think about that. If it was left up to us, we wouldn't choose God on our own power. But if we did, then we would be fooled into thinking that I can have God and something not-God. Jesus said you cannot do that (Matthew 6:24; Exodus 20:1-6).
 
 ## The Gospel
 
@@ -124,9 +113,7 @@ You know what you should be doing?
 
 >gentle to everyone, able to teach, and patient, instructing his opponents with gentleness
 
-This is just not for pastors. This is for all ministers. This is for all the saints--you and me:
-
->Ephesians 4:11-13 And he himself gave some to be apostles, some prophets, some evangelists, some pastors and teachers, 12 to equip the saints for the work of ministry, to build up the body of Christ, 13 until we all reach unity in the faith and in the knowledge of God’s Son, growing into maturity with a stature measured by Christ’s fullness.
+This is just not for pastors. This is for all ministers. This is for all the saints--you and me (Ephesians 4:11-13).
 
 Who does the work of the ministry? You and me.
 

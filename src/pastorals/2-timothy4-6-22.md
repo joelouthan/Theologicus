@@ -149,13 +149,7 @@ For your life and your soul and your spirit to live eternally, you will need God
 
 ## The Gospel
 
-Nor can they ever separate you from his love:
-
->Romans 8:36-39 s it is written:  
->Because of you  
->we are being put to death all day long;  
->we are counted as sheep to be slaughtered.  
->No, in all these things we are more than conquerors through him who loved us. For I am persuaded that neither death nor life, nor angels nor rulers, nor things present nor things to come, nor powers, nor height nor depth, nor any other created thing will be able to separate us from the love of God that is in Christ Jesus our Lord.
+Nor can they ever separate you from his love (Romans 8:36-39).
 
 ><sup> 17 </sup> But the Lord stood with me and strengthened me, so that I might fully preach the word and all the Gentiles might hear it. So I was rescued from the lion’s mouth. 
 

@@ -29,9 +29,7 @@ Too many people claim to know God because they were brought up in church as a ki
 
 Where have you heard that before? In the New Testament, you have heard it quoted twice by Paul and once by the author to the Hebrews--and the footnote would point you to Habakkuk 2:4.  
 
->Romans 1:17 For in it the righteousness of God is revealed from faith to faith, just as it is written: The righteous will live by faith.
-
-It is in the gospel of God that the righteousness of God is revealed from faith given to us by God. We are the righteousness of God. Only in that precise fraction of a second do we live to God and for God and obey God and not a moment before.
+It is in the gospel of God that the righteousness of God is revealed from faith given to us by God (Romans 1:17). We are the righteousness of God. Only in that precise fraction of a second do we live to God and for God and obey God and not a moment before.
 
 It is only receiving the faith of God, righteousness of God that we get to be like Paul--be a servant of God and in a sense, an apostle, one who is sent by God.
 
@@ -95,9 +93,7 @@ Some of us have not been brought to the end of ourselves. We have not been given
 
 But you will get your way, and you will still not be happy, and the path behind you lies in destruction and ruin.
 
-Don't wait for the end. Trust in God right now. Trust in Him. Look to His Son, Jesus Christ. All of us who are holding on to sin and things not God, Christ command us to do:
-
->Matthew 11:28-30 “Come to me, all of you who are weary and burdened, and I will give you rest. Take up my yoke and learn from me, because I am lowly and humble in heart, and you will find rest for your souls. For my yoke is easy and my burden is light.”
+Don't wait for the end. Trust in God right now. Trust in Him. Look to His Son, Jesus Christ. All of us who are holding on to sin and things not God, Christ command us to do (Matthew 11:28-30).
 
 Christ says, "Come, give me your soul crushing sin, your back-breaking self-righteousness, your demonic idols--and I will give you rest. I will give you peace. I will give you the faith you need to be saved. I will give you grace. I will give you peace."
 

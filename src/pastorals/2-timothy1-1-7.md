@@ -52,9 +52,7 @@ I don't want to be captain obvious here but why are we doing this for?
 
 >for the sake of the promise of life in Christ Jesus
 
-It is all about the gospel. The preaching of the word and the sharing of our lives because we love each other and we love our neighbors so much:
-
->1 Thessalonians 2:8 We cared so much for you that we were pleased to share with you not only the gospel of God but also our own lives, because you had become dear to us.
+It is all about the gospel. The preaching of the word and the sharing of our lives because we love each other and we love our neighbors so much (1 Thessalonians 2:8).
 
 ### The blessings of God will never depart us
 
@@ -84,37 +82,12 @@ It is all about the gospel. The preaching of the word and the sharing of our liv
 
 ### God will never depart from us
 
-The double grip of the Father and the Son:
+The double grip of the Father and the Son (John 10:27-30).
 
->John 10:27-30 My sheep hear my voice, I know them, and they follow me. 28 I give them eternal life, and they will never perish. No one will snatch them out of my hand. 29 My Father, who has given them to me, is greater than all. No one is able to snatch them out of the Father’s hand. 30 I and the Father are one.”
+Sealed by the Spirit (Ephesians 1:13).
 
-Sealed by the Spirit:
+Your family may disown you, the Lord cannot (Psalm 27:10).
 
->Ephesians 1:13 In him you also were sealed with the promised Holy Spirit when you heard the word of truth, the gospel of your salvation, and when you believed.
+Call upon him, and he will answer you (Psalm 9:9-10).
 
-Your family may disown you, the Lord cannot:
-
->Psalm 27:10 Even if my father and mother abandon me,
-the LORD cares for me.
-
-Call upon him, and he will answer you:
-
->Psalm 9:9-10 The LORD is a refuge for the persecuted,
-a refuge in times of trouble.
-10 Those who know your name trust in you
-because you have not abandoned
-those who seek you, LORD.
-
-Even in your deepest darkest pain when God feels so far, watch when God draws closer to those who cry out to him:
-
->Psalm 22:1-5 My God, my God, why have you abandoned me?
-Why are you so far from my deliverance
-and from my words of groaning?
-2 My God, I cry by day, but you do not answer,
-by night, yet I have no rest.
-3 But you are holy,
-enthroned on the praises of Israel.
-4 Our ancestors trusted in you;
-they trusted, and you rescued them.
-5 They cried to you and were set free;
-they trusted in you and were not disgraced.
+Even in your deepest darkest pain when God feels so far, watch when God draws closer to those who cry out to him (Psalm 22:1-5).

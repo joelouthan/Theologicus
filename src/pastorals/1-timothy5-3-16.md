@@ -75,9 +75,7 @@ We are to love each other. And within the body of believers, we are saved to one
 
 Setup hard boundaries and sometimes love them from a far. But when ministry opportunities arises, pray to God and ask what is yours to do and then go and do if confirmed by the word of God.
 
->Deuteronomy 10:17-21 For the LORD your God is the God of gods and Lord of lords, the great, mighty, and awe-inspiring God, showing no partiality and taking no bribe. 18 He executes justice for the fatherless and the widow, and loves the resident alien, giving him food and clothing. 19 You are also to love the resident alien, since you were resident aliens in the land of Egypt. 20 You are to fear the LORD your God and worship him. Remain faithful to him and take oaths in his name. 21 He is your praise and he is your God, who has done for you these great and awe-inspiring works your eyes have seen.
-
-And if you are curious what is the judgement and the response of God when you oppose his tender heart for those most vulnerable: not only the widow but orphan and the immigrant, go and read Psalm 94.
+And if you are curious what is the judgement and the response of God when you oppose his tender heart for those most vulnerable (Deuteronomy 10:17-21): not only the widow but orphan and the immigrant, go and read Psalm 94.
 
 And if we are to believe Luke 18, we know he will help the most vulnerable and do so speedily and swiftly (Luke 18:7-8)
 
@@ -101,13 +99,7 @@ But what was the response of Christ? In his tender mercies, Christ not only spar
 
 The first Adam, that is, the first husband, fell and sinned against God. Through Adam came sin and death for all. Adam became as helpless to save himself as we are all. 
 
-Yet, Christ, the Second Adam and the Perfect Husband, is the only one who succeeded when all others have failed. God sent his Son so that He could call to his Bride, to woo her, to wash her in the water of the word, baptize her with His Spirit and fire, and then glorify her in righteousness.
-
->Revelation 19:7-8 Let us be glad, rejoice, and give him glory,  
->because the marriage of the Lamb has come,  
->and his bride has prepared herself.  
->8 She was given fine linen to wear, bright and pure.  
->For the fine linen represents the righteous acts of the saints.
+Yet, Christ, the Second Adam and the Perfect Husband, is the only one who succeeded when all others have failed. God sent his Son so that He could call to his Bride, to woo her, to wash her in the water of the word, baptize her with His Spirit and fire, and then glorify her in righteousness (Revelation 19:7-8).
 
 Often it is said that "we will be his people and He will be God."
 

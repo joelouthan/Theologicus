@@ -34,15 +34,9 @@ In this exposition, I want to pull from 1 John as well.
 
 This does not give young believers (age of faith) a free pass to continue on sinning (Romans 6:1-2). God gives us grace not only in giving his heart and his Spirit, but the righteousness to do his will. That comes from the moment He saves you. But as we grow in maturity in Christ, we get to act the part.
 
-**Self-control** is an important but oft glossed over fruit and characterization of the Spirit:
+**Self-control** is an important but oft glossed over fruit and characterization of the Spirit (Galatians 5:22-23; 2 Timothy 1:7).
 
->Galatians 5:22-23 But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, and self-control. The law is not against such things.
-
->2 Timothy 1:7 For God has not given us a spirit of fear, but one of power, love, and sound judgment.
-
-Again, can we be perfect? Absolutely not. (I do not care what those in Holiness movements claim.) But do we have self-control? Absolutely. And as time and grace goes by, you will grow because the promise of God that his children--the brothers and sisters of Christ--are going to be conformed to the image of Christ:
-
->Romans 8:29 For those he foreknew he also predestined to be conformed to the image of his Son, so that he would be the firstborn among many brothers and sisters.
+Again, can we be perfect? Absolutely not. (I do not care what those in Holiness movements claim.) But do we have self-control? Absolutely. And as time and grace goes by, you will grow because the promise of God that his children--the brothers and sisters of Christ--are going to be conformed to the image of Christ (Romans 8:29).
 
 And we know that all the promises of God are yes and amen.
 
@@ -50,9 +44,7 @@ And we know that all the promises of God are yes and amen.
 
 **sensible** - I speak only for the day and age that we live in. Face to face, we can seem sensible all day long. What about our online presence? Listen, I am not here to judge your content. I can't tell you how many times I have deleted my social media accounts because of the content I put out. And that deletion doesn't delete it from the mind of Christ or any of the people who read it. I regret many things I have said over the years. I pray that what I write now is sensible and not illogical or trollish.
 
-**sound in faith, love, and endurance** - That is it. That is the endgame. Paul echoes this at the end of 1 Corinthians 13:
-
->1 Corinthians 13:13 Now these three remain: faith, hope, and love — but the greatest of these is love.
+**sound in faith, love, and endurance** - That is it. That is the endgame. Paul echoes this at the end of 1 Corinthians 13: "Now these three remain: faith, hope, and love — but the greatest of these is love" (1 Corinthians 13:13).
 
 Let me put it this way: *coram Deo*.  In other words, we are to live as though we are living before the face of God because in fact, we do. But then we will stand before the King of kings to be judged by God in the face of God for the glory of God. For those who disbelieve and never repentant, they subject themselves to the wrath of the King forever. To those who believe and trust, they stand in the face of the God who love them and gave Himself up for them forever.
 
@@ -64,9 +56,7 @@ I am not here in the Bible to swap out male for female. Like I said previously, 
 
 But the call to Christians--espcially to women--is to teach what is good. What is good? For **young women to love their husbands and to love their children** if God so chooses to bless us with spouses and children.
 
-Like men, Christian women are marked by **self-controlled** -- which I will say is an oft forgotten fruit of the Spirit for some inane reason. As God called us holy because he is holy (1 Peter 1:15-16), we are to be **pure** in the sight of God. That purity is not what we do but what Christ did for us:
-
->2 Corinthians 5:21 He made the one who did not know sin to be sin for us, so that in him we might become the righteousness of God.
+Like men, Christian women are marked by **self-controlled** -- which I will say is an oft forgotten fruit of the Spirit for some inane reason. As God called us holy because he is holy (1 Peter 1:15-16), we are to be **pure** in the sight of God. That purity is not what we do but what Christ did for us (2 Corinthians 5:21).
 
 But now that we are righteous before God, we get to be pure and holy.
 
