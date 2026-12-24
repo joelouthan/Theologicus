@@ -5,12 +5,11 @@
 <img class="profile-pic" style="width:179px" src="jlouthan-ai-starry-back-500-01.png">
 Proclaimer of the Gospel ⏵  By the Triune God alone, I will kiss the face of my Savior a million times—for my beloved is mine, and I am his forevermore.
 
-Also, powerfully mediocre at StarCraft 2.
-
 >No pen, no words, no image can express to you the loveliness of my only, only Lord Jesus.
 >
 >Samuel Rutherford.
 
+Also, powerfully mediocre at StarCraft 2.
 <p style="clear:both;">
 
 ## Contact
@@ -111,7 +110,7 @@ It is like I ask my kids, "Does God have T-Rex arms?" Of course, He doesn't. He 
 
 ## DOCTRINAL STATEMENT
 
-I am Creedal and abide in the [Apostles' Creed](./creed-apostles/index.md), Nicene, Chalcedonian, and Athanasian Creed.
+Creedal: [Apostles' Creed](./creed-apostles/index.md), Nicene, Chalcedonian, and Athanasian Creed.
 
 I am Confessional and confess the 1689 Second London Baptist Confession. My exposition of the 1689 Confession is [here](./confession-1689/index.md).
 
