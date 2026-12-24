@@ -2819,7 +2819,7 @@ Every passage of Scripture cited in this book, in canonical order, with the page
 - **Luke 10:21–24** — [Luke 10-11:13 What is Christ Inviting Us To Do?](luke/luke10-to-11-13.md)
 - **Luke 10:25–37** — [27.1 Communion of the Saints: Co-Heirs](confession-1689/1689-27-1-communion-of-the-saints-co-heirs.md) · [Ruth 2:7-13 God's Prepared Good Works for His People](ruth/ruth2-7-13.md) · [Luke 10-11:13 What is Christ Inviting Us To Do?](luke/luke10-to-11-13.md)
 - **Luke 10:36–37** — [Romans 12:3-8 Ours to Do: Love One Another](romans/romans12-03-08.md)
-- **Luke 10:38–42** — [Luke 10-11:13 What is Christ Inviting Us To Do?](luke/luke10-to-11-13.md)
+- **Luke 10:38–42** — [Luke 10-11:13 What is Christ Inviting Us To Do?](luke/luke10-to-11-13.md) · [Joseph Louthan](author.md)
 - **Luke 11** — [22.4 Worship God Alone: Pray](confession-1689/1689-22-4-pray.md) · [Romans 10:1–13 God Saves](romans/romans10-01-13.md)
 - **Luke 11:1** — [Matthew 6:9a Pray Like This--Do What He Does](matthew/matthew06-09a-the-lords-prayer-do-what-he-does.md) · [Mark 1:35-39 Jesus Prays](mark/mark01-35-39.md)
 - **Luke 11:1–4** — [Luke 10-11:13 What is Christ Inviting Us To Do?](luke/luke10-to-11-13.md)
