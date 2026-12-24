@@ -27,9 +27,7 @@ In this foreign land, the men died.
 
 Wages of sin is death--that is the effects of Genesis 3.
 
-Yet, also, God determines the number of days of our lives:
-
->Job 14:5 Since a person’s days are determined and the number of his months depends on you, and since you have set limits he cannot pass,
+Yet, also, God determines the number of days of our lives (Job 14:5).
 
 #### God has placed us where he wants us. No promises of a Christian nation.
 
@@ -48,17 +46,11 @@ Yet, also, God determines the number of days of our lives:
 
 #### Since we are here in this world, what are we to do?
 
-Since Christ is not of this world:
+Since Christ is not of this world (John 8:21-24),
 
->John 8:21-24 Then he said to them again, “I’m going away; you will look for me, and you will die in your sin. Where I’m going, you cannot come.” So the Jews said again, “He won’t kill himself, will he, since he says, ‘Where I’m going, you cannot come’? ” “You are from below,” he told them, “I am from above. You are of this world; I am not of this world. Therefore I told you that you will die in your sins. For if you do not believe that I am he, you will die in your sins.”
+and his kingdom is not of this world (John 18:36),
 
-And his kingdom is not of this world:
-
->John 18:36 “My kingdom is not of this world,” said Jesus. “If my kingdom were of this world, my servants would fight, so that I wouldn’t be handed over to the Jews. But as it is, my kingdom is not from here.”
-
-Neither are we of this world:
-
->John 15:18-20 “If the world hates you, understand that it hated me before it hated you. If you were of the world, the world would love you as its own. However, because you are not of the world, but I have chosen you out of it, the world hates you. Remember the word I spoke to you: ‘A servant is not greater than his master.’ If they persecuted me, they will also persecute you. If they kept my word, they will also keep yours.
+neither are we of this world (John 15:18-20).
 
 What is ours to do?
 
@@ -82,9 +74,7 @@ How people meet is by God alone, that is to be sure. But don't just hyper-focus 
 
 >Philippians 3:10 My goal is to know him and the power of his resurrection and the fellowship of his sufferings, being conformed to his death,
 
-Heck, even in studying the Bible, we are not by ourselves:
-
->Acts 17:11 The people here were of more noble character than those in Thessalonica, since they received the word with eagerness and examined the Scriptures daily to see if these things were so.
+Heck, even in studying the Bible, we are not by ourselves (Acts 17:11).
 
 ### Only In His Sovereignty: Provides for his people
 
@@ -98,17 +88,13 @@ Pay attention to the little details here.
 
 All for what? To carry his exact purpose for his glory alone. And everything that happened prior to the birth of Christ was to bring about the birth of Christ.
 
-Because Christ alone is our portion and our lot:
-
->John 6:32-35 Jesus said to them, “Truly I tell you, Moses didn’t give you the bread from heaven, but my Father gives you the true bread from heaven. For the bread of God is the one who comes down from heaven and gives life to the world.” Then they said, “Sir, give us this bread always.” <bgy>“I am the bread of life,” Jesus told them. “No one who comes to me will ever be hungry, and no one who believes in me will ever be thirsty again.</bgy>
+Because Christ alone is our portion and our lot (John 6:32-35).
 
 ### Only In His Sovereignty: is a child born
 
 >Ruth 4:13 Boaz took Ruth and she became his wife. He slept with her, and the LORD granted conception to her, and she gave birth to a son.
 
-God alone puts us together while we were in our mother's womb:
-
->Psalm 139:13-14 For it was you who created my inward parts; you knit me together in my mother’s womb. I will praise you because I have been remarkably and wondrously made. Your works are wondrous, and I know this very well.
+God alone puts us together while we were in our mother's womb (Psalm 139:13-14).
 
 And only in his sovereignty can a king be raised up:
 
@@ -123,13 +109,9 @@ And only in his sovereignty can a king be raised up:
 >
 ><sup>22</sup> Obed fathered Jesse, and Jesse fathered David.
 
-And only in his sovereignty can a Redeemer be raised up:
+And only in his sovereignty can a Redeemer be raised up (Matthew 1:1).
 
->Matthew 1:1 An account of the genealogy of Jesus Christ, the Son of David, the Son of Abraham:
-
-Only in his sovereignty can a Savior be given to save his people from their sins:
-
->Matthew 1:21 She will give birth to a son, and you are to name him Jesus, because he will save his people from their sins.”
+Only in his sovereignty can a Savior be given to save his people from their sins (Matthew 1:21).
 
 ## The Psalm
 

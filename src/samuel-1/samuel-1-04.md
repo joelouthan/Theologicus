@@ -108,25 +108,19 @@ In a way, this is the gospel. God Almighty demands sheer perfection--that our go
 
 Here's the thing. He looked upon us, saw that the intentions of our minds and hearts were continuously evil. What does God the Father ends up doing for us wicked and perverted people?
 
-He gave us everything!
+He gave us everything (Ephesians 1:7-10)!
 
-How do I know this? Because he gave his only begotten Son, Jesus Christ! And to seal the deal once and for all, he gave his Holy Spirit!
-
->John 3:16 For God loved the world in this way: He gave his one and only Son, so that everyone who believes in him will not perish but have eternal life.
-
->Ephesians 1:7-10 In him we have redemption through his blood, the forgiveness of our trespasses, according to the riches of his grace that he richly poured out on us with all wisdom and understanding. He made known to us the mystery of his will, according to his good pleasure that he purposed in Christ as a plan for the right time — to bring everything together in Christ, both things in heaven and things on earth in him.
+How do I know this? Because he gave his only begotten Son, Jesus Christ (John 3:16)! And to seal the deal once and for all, he gave his Holy Spirit!
 
 Who is like our God and who dares to compare to him?
 
-Whatever you and I have in this life--a little or a lot-- we have it all because we have the Christ!
+Whatever you and I have in this life--a little or a lot-- we have it all because we have the Christ (Philippians 4:19)!
 
 Who can stand against us? We have the Christ!
 
 Who can condemn us? We have the Christ!
 
 Who can separate us from the love of God? We have the Christ!
-
->Philippians 4:19 And my God will supply all your needs according to his riches in glory in Christ Jesus.
 
 >In Christ, you have given me so much that heaven can give me no more.
 >
@@ -166,9 +160,7 @@ The books of Samuel are to declare one thing. Judges may come and go. Prophets m
 
 >John 17:14-16 I have given them your word. The world hated them because they are not of the world, just as I am not of the world. I am not praying that you take them out of the world but that you protect them from the evil one. They are not of the world, just as I am not of the world.
 
->Romans 8:17 and if children, also heirs — heirs of God and coheirs with Christ — if indeed we suffer with him so that we may also be glorified with him.
-
-We are co-heirs with the Son who is heir of all things.
+We are co-heirs with the Son who is heir of all things (Romans 8:17).
 
 We have it all. We have his glory. But we also have his sufferings. 
 

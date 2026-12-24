@@ -52,9 +52,7 @@ What did Christ say about the heart?
 
 Just because the people did right when they thought God was near doesn't make it right. It has always been about the heart.
 
-God knew that. That is why he sent his Son.
-
->Matthew 5:17-20 “Don’t think that I came to abolish the Law or the Prophets. I did not come to abolish but to fulfill. For truly I tell you, until heaven and earth pass away, not the smallest letter or one stroke of a letter will pass away from the law until all things are accomplished. Therefore, whoever breaks one of the least of these commands and teaches others to do the same will be called least in the kingdom of heaven. But whoever does and teaches these commands will be called great in the kingdom of heaven. For I tell you, unless your righteousness surpasses that of the scribes and Pharisees, you will never get into the kingdom of heaven.
+God knew that. That is why he sent his Son (Matthew 5:17-20).
 
 ### Yet the Triune God dwells in us
 
