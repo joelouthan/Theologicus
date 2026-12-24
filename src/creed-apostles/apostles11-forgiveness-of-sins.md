@@ -37,25 +37,19 @@
 >“No one, Lord,” she answered.  
 >“Neither do I condemn you,” said Jesus. “Go, and from now on do not sin anymore.”
 
-He declares it to be true and so it is. Because he made this promise before the foundation of the world.
+He declares it to be true and so it is. Because he made this promise before the foundation of the world (Ephesians 1:4-6).
 
->Ephesians 1:4-6 For he chose us in him, before the foundation of the world, to be holy and blameless in love before him. He predestined us to be adopted as sons through Jesus Christ for himself, according to the good pleasure of his will, to the praise of his glorious grace that he lavished on us in the Beloved One.
-
-But God is not a being like you or me that will say one thing and never do it. God is the opposite of us in that when he says he will do something, it is done.
+But God is not a being like you or me that will say one thing and never do it. God is the opposite of us in that when he says he will do something, it is done (Romans 4:20-22).
 
 When it comes to saving his people from their sins, he has already done it. He sent his Son to us to live and die for us so that we would die and live with him forever.
 
 God is not a God who just speaks. God is the God of Action. He says he will do something by making a covenant of redemption between the Father and the Son and sealed by the Holy Spirit to redeem his people.
 
->Romans 4:20-22 He did not waver in unbelief at God’s promise but was strengthened in his faith and gave glory to God, because he was fully convinced that what God had promised, he was also able to do. Therefore, it was credited to him for righteousness.
-
 ### We Are Forgiven: Christ Has Died for Us
 
 Make no mistake
 
->Hebrews 9:22-28 **According to the law almost everything is purified with blood, and without the shedding of blood there is no forgiveness**. Therefore, it was necessary for the copies of the things in the heavens to be purified with these sacrifices, but the heavenly things themselves to be purified with better sacrifices than these. For Christ did not enter a sanctuary made with hands (only a model of the true one) but into heaven itself, so that he might now appear in the presence of God for us. He did not do this to offer himself many times, as the high priest enters the sanctuary yearly with the blood of another. Otherwise, he would have had to suffer many times since the foundation of the world. **But now he has appeared one time, at the end of the ages, for the removal of sin by the sacrifice of himself**. And just as it is appointed for people to die once — and after this, judgment — so also Christ, having been offered once to bear the sins of many, will appear a second time, not to bear sin, but to bring salvation to those who are waiting for him.
-
-Christ has died for our sin because in order to cleanse the sin away, their must be a sacrifice.
+Christ has died for our sin because in order to cleanse the sin away, their must be a sacrifice (Hebrews 9:22-28).
 
 That is where even some Christians will balk at the law of God. "Why does someone have to die for one little mistake." But we forget that all have sinned and fallen way, way short of the glory of God. God is holy and pure and untouched by sin and we are infected by sin. He cannot permit sin in his presence. 
 

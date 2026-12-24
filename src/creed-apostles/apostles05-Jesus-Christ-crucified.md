@@ -56,31 +56,19 @@ Here is the summation of what it means for the crucified, death, and burial of t
 >
 ><sup>11</sup> So, you too consider yourselves dead to sin and alive to God in Christ Jesus.
 
-Or to put it in one line:
-
->Matthew 1:21 She will give birth to a son, and you are to name him Jesus, because he will save his people from their sins.”
+Or to put it in one line: "She will give birth to a son, and you are to name him Jesus, because he will save his people from their sins" (Matthew 1:21).
 
 Not when Christ lived on the earth. Not when he was resurrected. But Christ, Son of God, who is God, died on that cross in Golgotha, that was the precise moment that the sins for his people--past, present, and future--were all taken away forever. And therefore his people, that's you and me, were made righteous in the sight of God.
 
->Hebrews 9:22 According to the law almost everything is purified with blood, and without the shedding of blood there is no forgiveness.
-
 Make no mistake. God doesn't forgive sin because he says, "Your sins are forgiven--go and sin no more" like some kind of magic spell hocus pocus.
 
-For the forgiveness of sins, there must be the shedding of blood. Without the shedding of blood--without a death for the punishment of sins--there is no forgiveness of sin.
+For the forgiveness of sins, there must be the shedding of blood. Without the shedding of blood--without a death for the punishment of sins--there is no forgiveness of sin (Hebrews 9:22).
 
-But here's the thing. If I died then I am still not forgiven. My death means nothing towards my holiness and righteousness before God because my life is marked with sin, wickedness and iniquity. I know this because I have broken at least one of God's commands. God's law is holy. We don't get to pick and choose which commands to follow because his law is wholly holy or not holy at all.
+But here's the thing. If I died then I am still not forgiven. My death means nothing towards my holiness and righteousness before God because my life is marked with sin, wickedness and iniquity. I know this because I have broken at least one of God's commands. God's law is holy. We don't get to pick and choose which commands to follow because his law is wholly holy or not holy at all (James 2:10; Galatians 3:10).
 
->James 2:10 For whoever keeps the entire law, and yet stumbles at one point, is guilty of breaking it all.
+But because I am in him and he is in me, my sins were placed on the cross more than 2,000 years ago (Romans 5:8).
 
->Galatians 3:10 For all who rely on the works of the law are under a curse, because it is written, Everyone who does not do everything written in the book of the law is cursed.
-
-But because I am in him and he is in me, my sins were placed on the cross more than 2,000 years ago.
-
->Romans 5:8 But God proves his own love for us in that while we were still sinners, Christ died for us.
-
-I am saved by Christ. I was saved 2,000 years ago. And if Ephesians 1, Romans 8, and the Gospel of John stands correct, then I was saved before Genesis 1:1:
-
->Ephesians 1:4-6 For he chose us in him, before the foundation of the world, to be holy and blameless in love before him. He predestined us to be adopted as sons through Jesus Christ for himself, according to the good pleasure of his will, to the praise of his glorious grace that he lavished on us in the Beloved One.
+I am saved by Christ. I was saved 2,000 years ago. And if Ephesians 1, Romans 8, and the Gospel of John stands correct, then I was saved before Genesis 1:1 (Ephesians 1:4-6).
 
 Upon the cross, where Jesus died, I am made alive, forgiven of all my sins, my the debt and my obligations stripped away, and every single opposition that kept me from God died on that day and brought me into the family of God forever.
 
@@ -92,9 +80,7 @@ Let Charles Spurgeon exposit this text:
 >
 >Charles Spurgeon. The Procession of Sorrow. [Sermon 497](https://archive.spurgeon.org/sermons/0497.php). March 1, 1863.
 
-For my sake, I belong to Christ because he died for me:
-
->Galatians 2:20 I have been crucified with Christ, and I no longer live, but Christ lives in me. The life I now live in the body, I live by faith in the Son of God, who loved me and gave himself for me.
+For my sake, I belong to Christ because he died for me (Galatians 2:20).
 
 ### He descended into hell.
 
