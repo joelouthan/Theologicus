@@ -47,21 +47,13 @@
 
 Just from the life of Saul, who then became Paul, what do we know about God?
 
-God will save whom he will save.
-
->Romans 9:15–16 For he tells Moses, I will show mercy to whom I will show mercy, and I will have compassion on whom I will have compassion.  So then, it does not depend on human will or effort but on God who shows mercy.
-
->John 1:12–13 But to all who did receive him, he gave them the right to be children of God, to those who believe in his name,  who were born, not of natural descent, or of the will of the flesh, or of the will of man, but of God.
-
->Ephesians 1:5 He predestined us to be adopted as sons through Jesus Christ for himself, according to the good pleasure of his will,
+God will save whom he will save (Romans 9:15-16; John 1:12-13; Ephesians 1:5).
 
 ## The Gospel
 
 The good news is this: that there is nothing that you could have ever done or will ever do that will keep you from be saved by God for God from God unto God.
 
-Make no mistake: without a faith in Christ Jesus as your Lord and Savior, you will not be saved. At the exact same time, salvation is not dependent on you but Him. This is grace.
-
->Ephesians 2:8–9 For you are saved by grace through faith, and this is not from yourselves; it is God’s gift— not from works, so that no one can boast.
+Make no mistake: without a faith in Christ Jesus as your Lord and Savior, you will not be saved. At the exact same time, salvation is not dependent on you but Him. This is grace (Ephesians 2:8-9).
 
 ## Our Response
 
@@ -71,9 +63,7 @@ Don't wait another second.
 
 "But, I have to clean myself before I can go to God." - That's crap. For "All of have sinned and fallen short of the glory of God."[^1]
 
-"But, can't I just wait until I am on my deathbed to believe in God?" Simply stating a fact and living that fact out are two different things. For God numbers our days:
-
->Psalm 139:16 Your eyes saw me when I was formless; all my days were written in your book and planned before a single one of them began.
+"But, can't I just wait until I am on my deathbed to believe in God?" Simply stating a fact and living that fact out are two different things. For God numbers our days (Psalm 139:16).
 
 And we do not know how are lives will be and even less on how we will die.
 

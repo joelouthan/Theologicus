@@ -24,11 +24,7 @@ So by the term “firstborn among many brothers”, we can then ask this questio
 
 To whom are we saved?
 
-Not to Sunday School this and end it quickly, but the immediate and correct guess would be Jesus Christ. If God is our Father, Christ is His Son, and we are adopted by him into his family, that would no doubt make Christ, what older, dead white guys would rightfully call, our Elder brother.
-
-For
-
->Romans 8:14–17  For all those led by God’s Spirit are God’s sons. 15 For you did not receive a spirit of slavery to fall back into fear. Instead, you received the Spirit of adoption, by whom we cry out, “Abba, Father!” 16 The Spirit himself testifies together with our spirit that we are God’s children, 17 and if children, also heirs—heirs of God and coheirs with Christ—if indeed we suffer with him so that we may also be glorified with him.
+Not to Sunday School this and end it quickly, but the immediate and correct guess would be Jesus Christ. If God is our Father, Christ is His Son, and we are adopted by him into his family, that would no doubt make Christ, what older, dead white guys would rightfully call, our Elder brother (Romans 8:14-17).
 
 And just so we are clear: the term firstborn might be a weird adjective to describe the Word of God who has always been from eternally past. But remember that Christ is the Alpha and the Omega, the Beginning and the End —the creator, founder, begetter, and perfecter of our faith.
 
@@ -36,22 +32,11 @@ And since he proceeds everything, in a strange, “outside-of-time” way, it is
 
 So, we see He is first and preeminent. But God did not just merely save us in order to be first. Let’s take a look at the promises of God:
 
-More than just merely saved from Hell and sin but to the presence of God himself: 
+More than just merely saved from Hell and sin but to the presence of God himself (Psalm 16:9-11).
 
->Psalm 16:9–11  
-><sup> 9 </sup> Therefore my heart is glad and my whole being rejoices; my body also rests securely. 
->
-><sup> 10 </sup> For you will not abandon me to Sheol; you will not allow your faithful one to see decay. 
->
-><sup> 11 </sup> You reveal the path of life to me; in your presence is abundant joy; at your right hand are eternal pleasures.
+That we won’t simply die in sin, or stay the same but we will look like Him (Psalm 17:15).
 
-That we won’t simply die in sin, or stay the same but we will look like Him: 
-
->Psalm 17:15 But I will see your face in righteousness; when I awake, I will be satisfied with your presence.
-
-That once belong to Him, no one can take us away from him: 
-
->John 10:28-30 I give them eternal life, and they will never perish. No one will snatch them out of my hand. My Father, who has given them to me, is greater than all. No one is able to snatch them out of the Father’s hand. I and the Father are one.”
+That once belong to Him, no one can take us away from him (John 10:28-30).
 
 ## The Gospel
 
@@ -85,9 +70,7 @@ Maybe leaders are not safe either. God acknowledges this. In John 10, Jesus call
 
 Paul will elaborate on the church as a mystery that is similar to marriage with Christ and His Bride later on in chapter 5 starting at verse 20.
 
-This all falls back on what Christ proclaimed to be the greatest and second greatest commandment:
-
->Matthew 22:36–40 “Teacher, which is the great commandment in the Law?” And he said to him, “You shall love the Lord your God with all your heart and with all your soul and with all your mind. This is the great and first commandment. And a second is like it: You shall love your neighbor as yourself. On these two commandments depend all the Law and the Prophets.”
+This all falls back on what Christ proclaimed to be the greatest and second greatest commandment (Matthew 22:36-40).
 
 Jesus Christ will one day return. Until then, He sits on the throne at the right hand of God. He didn’t leave us as orphans but sent His Spirit, who is God, to come dwell in our hearts forever in an unbreakable love.
 
