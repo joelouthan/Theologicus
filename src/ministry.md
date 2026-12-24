@@ -71,7 +71,7 @@ It is like I ask my kids, "Does God have T-Rex arms?" Of course, He doesn't (Num
 
 **Creedal**: [Apostles](./creed-apostles/index.md), [Nicene](./creed-nicene/index.md), [Chalcedonian](./creed-chalcedonian/index.md), and [Athanasian](./creed-athanasian/index.md).
 
-**Confessional**: First, the [1689 Second London Baptist Confession](./confession-1689/index.md) before converting to 
+**Confessional**: Originally, the [1689 Second London Baptist Confession](./confession-1689/index.md).
 
 ## MINISTRY EXPERIENCE
 
