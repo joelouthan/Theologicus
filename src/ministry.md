@@ -3,7 +3,7 @@
 ## About
 
 <img class="profile-pic" style="width:179px" src="jlouthan-ai-starry-back-500-01.png">
-Proclaimer of the Gospel ⏵  By grace of the the Triune God alone, I will kiss the face of my Savior a million times—for my beloved is mine, and I am his forevermore.
+Proclaimer of the Gospel ⏵  By grace of the the Triune God alone, I will kiss the face of my Savior a million times—for my beloved is mine, and I am his forevermore (Song of Solomon 2:16).
 
 >No pen, no words, no image can express to you the loveliness of my only, only Lord Jesus.
 >
@@ -27,51 +27,51 @@ Also, powerfully mediocre at StarCraft 2.
 
 ### THE GOSPEL of CHRIST
 
-The gospel is the good news that God looked upon me as a wicked, depraved, weak sinner and sent his only begotten Son to live, die, and rise so that I might be truly alive and free by the power of his Spirit (Romans 5:9; 1 John 5:1; Romans 8:14–17).
+The gospel is the good news that God looked upon me as a wicked, depraved, weak sinner (Romans 5:6–9) and sent his only begotten Son to live, die, and rise (1 John 4:9–10; 1 Corinthians 15:3–4) so that I might be truly alive and free by the power of his Spirit (1 John 5:1; Romans 8:1–2, 14–17).
 
-For the gospel is the power of God in salvation for those who believe—to the Jew first and also the Greek. In this gospel, the righteousness of God is revealed from faith to faith, as it is written, "the righteous shall live by faith" (Romans 1:16–17).
+For the gospel is the power of God in salvation for those who believe—to the Jew first and also the Greek. In this gospel, the righteousness of God is revealed from faith to faith, as it is written, "the righteous shall live by faith" (Romans 1:16–17; Habakkuk 2:4).
 
-This is the gospel of Christ that I must preach so that all may know the love of Christ for their souls, for "faith comes by hearing and hearing through the word of Christ" (Romans 10:17). Simply put, we are saved by no name other than Jesus Christ (Acts 4:12).
+This is the gospel of Christ that I must preach (1 Corinthians 9:16) so that all may know the love of Christ for their souls (Ephesians 3:19), for "faith comes by hearing and hearing through the word of Christ" (Romans 10:17). Simply put, we are saved by no name other than Jesus Christ (Acts 4:12).
 
 ## PERSONAL
 
-Born on May 17, 1975, in Fort Worth, TX. My home is in Lexington, KY, where I live with my wife, Sarah, and our two children, Elijah and Ivy. My oldest son, Yusef, lives in Norman, OK.
+Born on May 17, 1975, in Fort Worth, TX. I live in Lexington, KY, with my wife, Sarah, and our two children, Elijah and Ivy. My oldest son, Yusef, lives in Norman, OK.
 
 ## TESTIMONY
 
-I came to saving faith when the Almighty God came down, took my heart, and, in exchange, gave me His heart and His Spirit. It was then and only then that I was able to follow His statutes and be careful to observe the ordinances of the Lord.  (Ezekiel 36:25–27)
+I came to saving faith when the Almighty God came down, took my heart, and, in exchange, gave me His heart and His Spirit. Only then was I able to follow His statutes and be careful to observe the ordinances of the Lord. (Ezekiel 36:25–27)
 
 I first heard the gospel of Christ when I was 8 years old in a small independent fundamentalist KJV-only church in Oklahoma City. I praise God for that church because they had an incredible fleet of buses that would bring kids like me to church. Those old school buses would take me out of my sin-filled and depraved home, sing songs, memorize books of the Bible, attend Sunday School, and sit under the preaching of the word.
 
-I remember clear as day, "Do you want to go to hell or heaven?" I had no desire to go to hell, so I raised my hand and came forward. I wish I knew the Lord then. I want to my heart was turned then. But it was not. I have no doubt that little Suzy to my left or little Bobby to my right was saved by God at that moment. But I was not. I know this because I spent the next 24 years sinning all the more and never repenting of my sin, not once to the God of the Universe.
+I remember clear as day, "Do you want to go to hell or heaven?" I had no desire to go to hell, so I raised my hand and came forward. I wish I knew the Lord then. I want to my heart was turned then. But it was not. I have no doubt that little Suzy to my left or little Bobby to my right was saved by God at that moment. But I was not. I know this because I spent the next 24 years sinning all the more and never repenting of my sin, not once to the God of the Universe (Luke 13:3).
 
-I did not believe in Christ Jesus because I kept on sinning. I did not believe it because I thought that my repeating of words would keep me in God's good graces as I spent my adult life working in the pornography industry. I have had people would suggest that I was indeed saved at a young age. I push back, "Tell me this: is there such thing as an unrepentant Christian? Could I unrepentantly work in an industry that supplied my depraved and killing addiction?" (You think the answer would be a quick and easy "No," but I will spare you the number of times I have seen hesitation in answering this question.)
+I did not believe in Christ Jesus because I kept on sinning (1 John 3:6–9). I did not believe it because I thought that my repeating of words would keep me in God's good graces as I spent my adult life working in the pornography industry (Matthew 7:21–23). I have had people would suggest that I was indeed saved at a young age. I push back, "Tell me this: is there such thing as an unrepentant Christian? Could I unrepently work in an industry that supplied my depraved and killing addiction?" (You think the answer would be a quick and easy "No," but I will spare you the number of times I have seen hesitation in answering this question.)
 
-The fact is I did not have eternal life. The truth is I had the wrath of God remaining upon me because I had rejected and disobeyed the Son of God (John 3:36). If I had died before that rainy Monday in April 2007 in Dallas, I know that I know I would burn for all eternity in the lake of fire.
+The fact is I did not have eternal life. The truth is I had the wrath of God remaining upon me because I had rejected and disobeyed the Son of God (John 3:36). If I had died before that rainy Monday in April 2007 in Dallas, I know that I know I would burn for all eternity in the lake of fire (Revelation 20:15).
 
 That was me. That was me all my life. Foolish Worthless. Disobedient. Deceived. Enslaved to my own lustful addiction. Living in malice and envy. Hateful and hating everybody (Titus 3:3).
 
 In other words, I was dead in my trespasses and sins against the Almighty God (Ephesians 2:1–3).
 
-But God, being absolutely incomparable in grace and mercy, saved me. Not because I have done anything good in my life. I have done everything wicked in my life. But God looked down on me, dead in my sins, took pity, and called me forth as Christ would call forth Lazarus out of the grave of the dead (Romans 5:8).
+But God, being absolutely incomparable in grace and mercy, saved me (Ephesians 2:4–5). Not because I have done anything good in my life (Titus 3:4–5). I have done everything wicked in my life (Romans 5:8). But God looked down on me, dead in my sins, took pity, and called me forth as Christ would call forth Lazarus out of the grave of the dead (John 11:43–44).
 
-Do you see this? My heart turned towards him, and it had nothing to do with my own activation of God's love. No! God made his mind up before the foundation of the world that the Father would send his only begotten Son to live and die to come to save my soul (Ephesians 1:4–6; John 3:16).
+Do you see this? My heart turned towards him, and it had nothing to do with my own activation of God's love (John 6:44). No! God made his mind up before the foundation of the world that the Father would send his only begotten Son to live and die to come to save my soul (Ephesians 1:4–6; 1 Peter 1:18–20; John 3:16).
 
-The crucifixion of my only, only Lord Jesus Christ happened nearly 2,000 years before I was even born, let alone born again to love God. I did not activate the love of God, but rather, God loved me first (1 John 4:19; John 15:16).
+The crucifixion of my only, only Lord Jesus Christ happened nearly 2,000 years before I was even born, let alone born again to love God. I did not activate the love of God, but rather, God loved me first (1 John 4:10, 19; John 15:16).
 
-God gave me His Son. God gave me His Spirit. God the Father has made his home with me (John 14:23).
+God gave me His Son (Romans 8:32). God gave me His Spirit (Galatians 4:6). God the Father has made his home with me (John 14:23).
 
-What kind of love is this? It can only be the Triune God who is the only one and true God that saves (Zephaniah 3:17).
+What kind of love is this (1 John 3:1)? It can only be the Triune God who is the only one and true God that saves (Isaiah 45:21–22; Zephaniah 3:17).
 
-It stands to reason: if God could save a wretch like me, then no one is outside the reach of his mighty saving arm (Isaiah 50:2).
+It stands to reason: if God could save a wretch like me (1 Timothy 1:15–16), then no one is outside the reach of his mighty saving arm (Isaiah 50:2; 59:1).
 
-It is like I ask my kids, "Does God have T-Rex arms?" Of course, He doesn't. He is the mighty one who saves.
+It is like I ask my kids, "Does God have T-Rex arms?" Of course, He doesn't (Numbers 11:23). He is the mighty one who saves.
 
 ## DOCTRINAL STATEMENT
 
 **Creedal**: [Apostles](./creed-apostles/index.md), [Nicene](./creed-nicene/index.md), [Chalcedonian](./creed-chalcedonian/index.md), and [Athanasian](./creed-athanasian/index.md).
 
-**Confessional**: First, the [1689 Second London Baptist Confession].
+**Confessional**: First, the [1689 Second London Baptist Confession](./confession-1689/index.md).
 
 ## MINISTRY EXPERIENCE
 
