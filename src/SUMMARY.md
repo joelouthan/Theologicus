@@ -33,6 +33,7 @@
 
 - [Belgic Confession]()
 - [Thirty-Nine Articles]()
+- [Irish Articles of Faith]()
 - [First London Baptist Confession of Faith]()
 - [Westminster Confession of Faith]()
 - [The Savoy Declaration]()
