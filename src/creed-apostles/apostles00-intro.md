@@ -12,19 +12,13 @@ Now I know, in today's modern evangelicalism world, this is all old and passé. 
 
 In Acts 17, when Paul preaches the good news of Christ to the Greeks upon the Areopagus (also known as Mars Hill), he quotes their own poets and philosophers. He meets them where they are at and reveals who is behind what they think is the Unknown God. That is the true and only God who created the heavens and hell. And this God sent his only begotten Son, Jesus Christ, Son of God who is God, to take on flesh, live a perfect life, die a sinner's death, and rise again on the third day. And this Jesus is the only way to the Father.
 
->Acts 17:21 Now all the Athenians and the foreigners residing there spent their time on nothing else but telling or hearing something new.
+Some were interested but that could have been because they have never heard such a thing before (Acts 17:21). Some believed and followed.
 
-Some were interested but that could have been because they have never heard such a thing before. Some believed and followed.
-
-But some mocked and scoffed--because to them it was old news. They have heard it all before. They dismissed it because it didn't give them what they wanted: more of themselves and more of the world. They rejected it because it didn't answer their questions because they were asking the wrong questions.
-
->Acts 17:32 When they heard about the resurrection of the dead, some began to ridicule him, but others said, “We’d like to hear from you again about this.”
+But some mocked and scoffed (Acts 17:32)--because to them it was old news. They have heard it all before. They dismissed it because it didn't give them what they wanted: more of themselves and more of the world. They rejected it because it didn't answer their questions because they were asking the wrong questions.
 
 There is no new revelation. There is no new thing. There is no new prophecy. There is no new gospel. New good news is old heresy--every single time. And to declare that there is no new theology and no gospel fights against our modern mind. We have grown up thinking that we always have to be on the cutting edge of everything. We have to be the first to know. We have to be the first to see. We have to be the first to experience. We have to always be discovering everything. And in areas of science, medicine and technology, praise God for his revealed common grace.
 
-But what God has revealed about himself is as old as Genesis 1:1. And his great gospel is this:
-
->Matthew 1:21 She will give birth to a son, and you are to name him Jesus, because he will save his people from their sins.”
+But what God has revealed about himself is as old as Genesis 1:1. And his great gospel is this: "She will give birth to a son, and you are to name him Jesus, because he will save his people from their sins" (Matthew 1:21).
 
 Of all the religions, myths, fables, philosophies, and idealisms, there is only one that is true. And that is the gospel of Jesus Christ--that he live, died, rose again, and ascended to the right hand of the Father. And apart from all the other cults, sects, and religions, we know this to be true because it is an historical fact that happened over 2,000 years ago.
 
