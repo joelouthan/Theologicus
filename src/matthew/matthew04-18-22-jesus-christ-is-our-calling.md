@@ -23,9 +23,7 @@
 
 When I speak of the calling of God, what do I mean? Many times in the modern era, we take the calling of God on our lives as what has God called us to do--minister, missionary, business owner, IT worker, stay at home mom, executive director--in other words, the vocation by God for us. What is the work that God has for us to do. But that is a discussion for another time.
 
-I want us to think about the effectual calling of God on the people of God. When God calls us from death to life (Ephesians 2:1-10), it is raising us from death in sin to life in him. We can debate the tenets of free will of man versus sovereignty of God all the live long day. But no person in the world will argue against the fact that dead people do not make choices. They are dead.
-
->Ephesians 2:1 And you were dead in your trespasses and sins
+I want us to think about the effectual calling of God on the people of God. When God calls us from death to life (Ephesians 2:1-10), it is raising us from death in sin to life in him. We can debate the tenets of free will of man versus sovereignty of God all the live long day. But no person in the world will argue against the fact that dead people do not make choices. They are dead (Ephesians 2:1).
 
 In the beautiful lovely grace of God sought us out, called us from death to life, he saved us.
 

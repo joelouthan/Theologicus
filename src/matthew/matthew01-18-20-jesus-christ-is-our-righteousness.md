@@ -20,17 +20,13 @@
 
 >Galatians 3:10 For all who rely on the works of the law are under a curse, because it is written, Everyone who does not do everything written in the book of the law is cursed.
 
-But the law was never intended to save us
-
->Romans 8:1-4 Therefore, there is now no condemnation for those in Christ Jesus, because the law of the Spirit of life in Christ Jesus has set you free from the law of sin and death. For what the law could not do since it was weakened by the flesh, God did. He condemned sin in the flesh by sending his own Son in the likeness of sinful flesh as a sin offering, in order that the law’s requirement would be fulfilled in us who do not walk according to the flesh but according to the Spirit.
+But the law was never intended to save us (Romans 8:1-4)
 
 ### Christ is our Righteousness: God Came to Fulfill the Law
 
-The law was holy and just. It always examines us and shows just how far we really we are from God
+The law was holy and just. It always examines us and shows just how far we really we are from God (Romans 3:23)
 
 >Matthew 5:17-20 “Don’t think that I came to abolish the Law or the Prophets. I did not come to abolish but to fulfill. For truly I tell you, until heaven and earth pass away, not the smallest letter or one stroke of a letter will pass away from the law until all things are accomplished. Therefore, whoever breaks one of the least of these commands and teaches others to do the same will be called least in the kingdom of heaven. But whoever does and teaches these commands will be called great in the kingdom of heaven. For I tell you, unless your righteousness surpasses that of the scribes and Pharisees, you will never get into the kingdom of heaven.
-
->Romans 3:23 or all have sinned and fall short of the glory of God;
 
 ### Christ is our Righteousness: Christ was born to be our righteousness
 

@@ -29,13 +29,7 @@ But how can you defend yourself? How can you make account for yourself? You see,
 
 You are going to need someone who is worthy and holy and righteous to be your declaration and defense.
 
->Romans 8:16 The Spirit himself testifies together with our spirit that we are God’s children,
-
->1 John 5:6–8 Jesus Christ—He is the One who came by water and blood, not by water only, but by water and by blood. And the Spirit is the One who testifies, because the Spirit is the truth. For there are three that testify: the Spirit, the water, and the blood—and these three are in agreement.
-
->1 John 2:1 My little children, I am writing you these things so that you may not sin. But if anyone does sin, we have an advocate with the Father—Jesus Christ the Righteous One.
-
-The blessed Triune God will be your declaration. The Spirit is your adoption and bond with God. Your Father will declare for all of creation to know, "THIS IS MY CHILD IN WHOM I AM WELL PLEASED!"
+The blessed Triune God will be your declaration (Romans 8:16; 1 John 2:1; 5:6-8). The Spirit is your adoption and bond with God. Your Father will declare for all of creation to know, "THIS IS MY CHILD IN WHOM I AM WELL PLEASED!"
 
 This is when Christ descends from his judgment thorn, runs over to you, gather you up in his robe and in arms, and proceeds to pass the final judgment:
 
