@@ -32,27 +32,27 @@ It was in around the same time I started to seriously read the Bible for the fir
 
 *“That’s unconditional election for sure.”*
 
-*“Crap, that’s obviously limited atonement!”*
+*“OH MY, that’s obviously limited atonement!”*
 
 Over and over again, what started as a basic whisper of an introduction to Calvinism made the passages jump off the page.
 
-From what I believe by the Spirit alone, by the will of the Father alone, by the Word of God alone, my mind was able to grab a hold of the Calvinism and make them my own.
+From what I believe by the Spirit alone, by the will of the Father alone, by the Word of God alone, my mind was able to grab a hold of Calvinism and make it my own.
 
-Yes, Limited (or to use a more modern vernacular, perfect, definite, precise, complete) Atonement was the one that I most struggled with the longest. It wasn’t because I struggled with that Christ died on the cross for the possibility of us being saved because that is completely illogical and in a way, antithesis to the attributes of God himself but rather, there were still many passages, most of them Johannine, that suggest that Christ did die for the world.
+Yes, Limited (or, to use a more modern vernacular, perfect, definite, precise, complete) Atonement was the one that I struggled with the most for the longest time. It wasn’t because I struggled with the idea that Christ died on the cross for the possibility of us being saved because that is completely illogical and, in a way, antithetical to the attributes of God himself, but rather because there were still many passages, most of them Johannine, that suggest that Christ did die for the world.
 
-Still, I was convinced of the truth of Scripture and if I take Proverbs 25:2 to heart and push through any mystery of God using the truth of God, I shall be rewarded with God. I was going to push into this truth once and for all.
+Still, I was convinced of the truth of Scripture, and if I take Proverbs 25:2 to heart and push through any mystery of God using the truth of God, I shall be rewarded with God. I was going to push into this truth once and for all.
 
-That is where this book and John Owen comes in.
+That is where this book and John Owen come in.
 
-This is not an easy book. Don’t turn your nose at the 300 page count. I did the same thing and thought, “Psssh, I can burn through this.” Then you get to Owen’s text itself and the publisher decided to use 7 point font.
+This is not an easy book. Don’t turn your nose at the 300-page count. I did the same thing and thought, “Psssh, I can burn through this.” Then you get to Owen’s text itself and the publisher decided to use 7-point font.
 
-It took me six months to read through this book. Often, I would read the left side of the open book, read the right side of the open book, close the book and then dwell on it for a while.
+It took me six months to read through this book. Often, I would read the left side of the open book, read the right side of the open book, close the book, and then dwell on it for a while.
 
-Those words were thick, heady and weighty. In the weight of those words, Owen takes all the offenses of opponents of Christ’s Perfect Atonement and turns them on their head.
+Those words were thick, heady, and weighty. In the weight of those words, Owen takes all the offenses of opponents of Christ’s Perfect Atonement and turns them on their head.
 
 For example, John 3:16.
 
-There is a book out now called Whosoever Will. The one of the main premises of this book is that John 3:16 is in the defense of the possibility of salvation by God.
+There is a book out now called Whosoever Will. One of the main premises of this book is that John 3:16 is in defense of the possibility of salvation by God.
 
 But let us actually look at the all-time famous verse:
 
@@ -76,23 +76,23 @@ You and I never kept the law and do not possess the ability to keep all of the l
 
 You have two ways to look at these passages: One, despair and rebellion. Why even bother?
 
-Or the other, in the words of the Apostles Paul: "Who is going to save me from this body of death?"
+Or the other, in the words of the Apostle Paul: "Who is going to save me from this body of death?" (Romans 7:24)
 
-The answer is the only man who perfectly obey the law of God and died in our place for our sins: Jesus Christ our Lord. Believe in him and you will be saved (John 3:36)!
+The answer is the only man who perfectly obeyed the law of God and died in our place for our sins: Jesus Christ our Lord. Believe in him, and you will be saved (John 3:36)!
 
 By cherry-picking John’s verses, we can easily make the case that salvation is possible and that possibility rests on us. But when we take in the words of John (inspired by God, 2 Timothy 3:16), as a whole, we can easily see that John is not even contending for the possibility of salvation for all of mankind but laying out actual marks of the Christian.
 
-Hear me out: what I am not contending is the apparent opposite, that is, “Joe, are you say that there are some people (many people if you believe Jesus 1) who have no possibility of being saved?”
+Hear me out: what I am not contending is the apparent opposite; that is, “Are you saying that, for some people, there is no possibility of being saved by God?"
 
 No, what I am adamantly, vehemently, boldly, loudly, and passionately contending for is this:
 
-The only way somebody is saved is by God alone for salvation is of the Lord alone and He alone is mighty to save.
+The only way somebody is saved is by God alone, for salvation is of the Lord alone, and He alone is mighty to save (Isaiah 63:1).
 
 One and done.
 
-We are not going to sit here and try to determine who is elect and who is not. If Salvation is of God alone then Election completely is on God alone. The Doctrine of Predestination and Election is this absolute truth, “God predestines those destined to death into life.” and “God elects.”. That’s it. No, not because’s or maybe’s or hopefully’s. He choosing of His people happened before the foundation of the earth was in place. He didn’t choose out of some jacked-up game of “Duck Duck Damn”. Instead, He chose His people out of the overflow of His unmatched love because He is Love. This is a love that is not defined by our broken minds in a fallen world within the context a darken culture. This is the absolute truth and the standard bearing of what love actual is—defined by God alone.
+We are not going to sit here and try to determine who is elect and who is not. If Salvation is of God alone then Election completely is on God alone. The Doctrine of Predestination and Election is this absolute truth, “God predestines those destined to death into life.” and “God elects.”. That’s it. No, not because’s or maybe’s or hopefully’s. He choosing of His people happened before the foundation of the earth was in place (Ephesians 1:4). He didn’t choose out of some jacked-up game of “Duck Duck Damn”. Instead, He chose His people out of the overflow of His unmatched love because He is Love (1 John 4:8). This is a love that is not defined by our broken minds in a fallen world within the context a darken culture. This is the absolute truth and the standard bearing of what love actual is—defined by God alone.
 
-Those who would rail against God, say blasphemous and traitorous things against God until their last and final breath, they will then be judged once and be hated in that judgment just like Esau. 3 and not a moment before their dying breath.
+Those who would rail against God, say blasphemous and traitorous things against God until their last and final breath, will then be judged once and be hated in that judgment just like Esau (Romans 9:13). They will not be *finally* judged before their last breath.
 
 But, for as long as they draw breath on this earth, I know that God saves. How can I say? Because God is the only one who saves. Because the weight of any person’s salvation rests on not that person but rather rests on the person of Jesus Christ and his perfect, definite, complete, and satisfactory work, I will continue preaching, teaching and discussing the precious gospel of the Lord Jesus Christ with all of the world—both believers and non-believers alike—until He comes and gets me or I drop dead in the ground.
 
