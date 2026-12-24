@@ -14,7 +14,7 @@ That's what makes this book so special. You start with the chapter that is the r
 
 I ask you, dear reader, have you read this book yet? No? Then why are you not doing so now.
 
-To the Christian, it is a full-blown out description of Christ as the path of life, the fullness of joy and pleasures forevermore (Psalm 16:11). This is a book that cries out, “See what God has done! Come to Him, one who gives great love and sweet rest for your tiresome soul!”
+To the Christian, it is a full-blown out description of Christ as the path of life, the fullness of joy and pleasures forevermore (Psalm 16:11). This is a book that cries out, “See what God has done! Come to Him, one who gives great love and sweet rest for your tiresome soul!” (Matthew 11:28-29)
 
 For here is love:
 
@@ -48,7 +48,7 @@ And here is love:
 
 >Romans 8:38–39 For I am persuaded that neither death nor life, nor angels nor rulers, nor things present nor things to come, nor powers, nor height nor depth, nor any other created thing will be able to separate us from the love of God that is in Christ Jesus our Lord.
 
-To the non-believer who denies the Triune God, this book displays the empirical evidence that you have been seeking that, yes, God does exists and He is not far. May the Holy Spirit show you the power of God by which you can be saved if you would only trust in Him!
+To the non-believer who denies the Triune God, this book displays the empirical evidence that you have been seeking that, yes, God does exists and He is not far (Acts 17:27). May the Holy Spirit show you the power of God by which you can be saved if you would only trust in Him!
 
 To those who are strong in the faith, it book will only serve to prepare your heart to anchor in Christ alone against any stormy gale and fill your heart with such sweet truths.
 
@@ -56,6 +56,4 @@ To those who are weak in the faith, it serves as the sweet, joyous rest for your
 
 Among my other favorite books, I cannot recommend any one of them to every single person. Yet, “No Condemnation in Christ Jesus" by Octavius Winslow, is the first Christian book I have read outside of the Bible that I can fully recommend to anyone who can read English.
 
-Likewise, most of the modern Christian self-help books have fallen short in displaying the marvelous and weighty beauty and majesty of our sweet Savior, King and Lord. Those self-help books are just that: about self, in vain and encourages no one. This book is godly encouragement that is rooted in the very breath of God himself.
-
->2 Timothy 3:16–17 All Scripture is inspired by God and is profitable for teaching, for rebuking, for correcting, for training in righteousness, so that the man of God may be complete, equipped for every good work.
+Likewise, most of the modern Christian self-help books have fallen short in displaying the marvelous and weighty beauty and majesty of our sweet Savior, King and Lord. Those self-help books are just that: about self, in vain and encourages no one. This book is godly encouragement that is rooted in the very breath of God himself (2 Timothy 3:16-17).

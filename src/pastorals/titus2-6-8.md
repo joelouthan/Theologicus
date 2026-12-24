@@ -43,9 +43,7 @@ I recall a fantastic story of a missionary sent to an African tribe. God saw it 
 
 This is a case of a people's group with their own worldly culture that was inherited and in their own control, sought what to do in the eyes of God--which was not easy. The point is that this tribe simply did not know the Bible. They were in sin that contradicted the Bible but they did not know that. The missionary was there to bring forth the word of God.
 
-But see what happens: it is the Spirit that bring conviction.
-
->John 16:7-11 Nevertheless, I am telling you the truth. It is for your benefit that I go away, because if I don’t go away the Counselor will not come to you. If I go, I will send him to you. When he comes, he will convict the world about sin, righteousness, and judgment: About sin, because they do not believe in me; about righteousness, because I am going to the Father and you will no longer see me; and about judgment, because the ruler of this world has been judged.
+But see what happens: it is the Spirit that bring conviction (John 16:7-11).
 
 If you do have a relationship and can walk side-by-side with one another in love, it might be that they just don't know. That is why we have the word of God.
 
@@ -57,11 +55,9 @@ Control thy self. Worry about you. Study the Scriptures. Petition for others.
 
 ### The Spirit of Christ: be above reproach
 
->Mark 1:22 They were astonished at his teaching because he was teaching them as one who had authority, and not like the scribes.
+Christ taught with authority (Mark 1:22) because He was fully God and fully man who obeyed the law of God perfectly. In other words, he was above reproach.
 
-Christ taught with authority because He was fully God and fully man who obeyed the law of God perfectly. In other words, he was above reproach.
-
-"Do we need to be perfect in order to teach and preach?" Again, I nor no one else in all of creation cannot lay the burden of perfection on you. Christ did not do it. Christ is the God of the Old and New Testament. He is the one who made mankind and He knows that we "come from dust and return to dust." (Psalm 103) Christ is merciful to us--not in the way of the world that would let us perish in our sins but in true mercy that Christ has freed us from our sin.
+"Do we need to be perfect in order to teach and preach?" Again, I nor no one else in all of creation cannot lay the burden of perfection on you. Christ did not do it. Christ is the God of the Old and New Testament. He is the one who made mankind and He knows that we "come from dust and return to dust" (Psalm 103). Christ is merciful to us--not in the way of the world that would let us perish in our sins but in true mercy that Christ has freed us from our sin.
 
 ## The Gospel
 
@@ -75,7 +71,7 @@ And
 
 >Romans 8:14-16 For all those led by God’s Spirit are God’s sons. For you did not receive a spirit of slavery to fall back into fear. Instead, you received the Spirit of adoption, by whom we cry out, “Abba, Father! ” The Spirit himself testifies together with our spirit that we are God’s children...
 
-We are justified before Christ not because we do good works but because Christ did the good works that we should have done. In God's great grace and mercy, we now get to do the good works that God has prepared ahead of time for us to do. (Ephesians 2:8-10)
+We are justified before Christ not because we do good works but because Christ did the good works that we should have done. In God's great grace and mercy, we now get to do the good works that God has prepared ahead of time for us to do (Ephesians 2:8-10).
 
 Do the works that God has set out for you to do. You have no opponent that can accuse you. Be above reproach and love them like Christ would.
 

@@ -22,33 +22,19 @@ So when we say “God saved us out of love”, that is true but is far much more
 
 Take any book of the Bible, look for the mention of the glory of God and see what I am saying. For instance, in Luke we see that:
 
-God’s glory in the mere ability of God becoming man, Jesus:
+God’s glory in the mere ability of God becoming man, Jesus (Luke 2:8-21).
 
->Luke 2:8-21 And in the same region there were shepherds out in the field, keeping watch over their flock by night. And an angel of the Lord appeared to them, and the glory of the Lord shone around them, and they were filled with fear. And the angel said to them, “Fear not, for behold, I bring you good news of great joy that will be for all the people. For unto you is born this day in the city of David a Savior, who is Christ the Lord. And this will be a sign for you: you will find a baby wrapped in swaddling cloths and lying in a manger.” And suddenly there was with the angel a multitude of the heavenly host praising God and saying, “Glory to God in the highest, and on earth peace among those with whom he is pleased!”
+God’s glory in His all-knowledge and all-wisdom (Luke 4:15).
 
-God’s glory in His all-knowledge and all-wisdom:
+God’s glory again in His all-power over brokenness (Luke 5:25-26).
 
->Luke 4:15 And he taught in their synagogues, being glorified by all.
+God’s glory in his all-power over death (Luke 7:16).
 
-God’s glory again in His all-power over brokenness:
+God’s glory in all-justice (Luke 9:26-27; Revelation 19:11-21).
 
->Luke 5:25-26 And immediately he rose up before them and picked up what he had been lying on and went home, glorifying God. And amazement seized them all, and they glorified God and were filled with awe, saying, “We have seen extraordinary things today.”
+God’s glory in His command of time (Luke 9:32).
 
-God’s glory in his all-power over death:
-
->Luke 7:16 Fear seized them all, and they glorified God, saying, “A great prophet has arisen among us!” and “God has visited his people!”
-
-God’s glory in all-justice:
-
->Luke 9:26-27 For whoever is ashamed of me and of my words, of him will the Son of Man be ashamed when he comes in his glory and the glory of the Father and of the holy angels. But I tell you truly, there are some standing here who will not taste death until they see the kingdom of God.” (See Revelation 19:11–21]
-
-God’s glory in His command of time:
-
->Luke 9:32 Now Peter and those who were with him were heavy with sleep, but when they became fully awake they saw his glory and the two men who stood with him.
-
-God’s even in the death of Jesus Christ upon the cross:
-
->Luke 24:26 Was it not necessary that the Christ should suffer these things and enter into his glory?”
+God’s even in the death of Jesus Christ upon the cross (Luke 24:26).
 
 ## The Gospel
 
@@ -58,17 +44,7 @@ Consider this: if God was not for his glory, then he would cease to be God. Reme
 
 To put this in another way, God does not have to lessen something that he is his in order to do what he wants. He doesn’t suppress his righteousness and holiness in order to love us. He doesn’t have to suppress his love in order to be fully holy. No, not at all! But sometimes we want him to let off his righteousness and holiness? Don’t we? Like “Lord, thank you for eradicating all of my sins but how about don’t work on this little sin deep in the recesses of my heart. How about leave that alone? I need my pride, my lust, my fear, my vanity because that is who I am!” How crazy is the notion that we would want God to grade on a curve or overlook this one little sin in our hearts? Don’t you want to be with the God who has ZERO SIN in and around him which automatically equates to perfect peace, fullness of joy and blissful pleasures forevermore? If God allowed sin in his presence—yes, even our “itty bitty little” sin— then we would still have sickness, disease, despair, death, broken hearts, some joy, some love, and mediocre pleasures in a short amount of time. Doesn’t that already sound a bit familiar? (Hint: look around you.)
 
-But because God is glorious—in other words, because God is fully, perfectly, one-hundred percent-ly all the things that the Bible says he is, then it is because His glory that we are saved.
-
->Isaiah 48:9-11 (ESV)  
->For my name's sake I defer my anger;  
->for the sake of my praise I restrain it for you,  
->that I may not cut you off.  
->Behold, I have refined you, but not as silver;  
->I have tried you in the furnace of affliction.  
->For my own sake, for my own sake, I do it,  
->for how should my name be profaned?  
->My glory I will not give to another.
+But because God is glorious—in other words, because God is fully, perfectly, one-hundred percent-ly all the things that the Bible says he is, then it is because His glory that we are saved (Isaiah 48:9-11).
 
 And yet from this one prophet, consider how he was saved:
 
@@ -83,9 +59,7 @@ the whole earth is full of his glory!”
 
 ## Our Response
 
-How do we know this to be the glory of God? Jesus said so:
-
->John 12:41 Isaiah said these things because he saw his glory and spoke of him.
+How do we know this to be the glory of God? Jesus said so (John 12:41).
 
 Praise God for his perfection and glory.
 

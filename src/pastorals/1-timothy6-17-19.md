@@ -21,9 +21,7 @@ How about a people who don't think they are rich and then act entitled to a easy
 
 We are not to put our hope in anything else but Christ our Lord. And I don't care how you are built or your personality is like, we all struggle with redirecting our hope in other things not God.
 
-"Today, I will hope in God. Whatever circumstances and the world might do, I will put my hope in God." And then we wake up the next morning and look at Twitter or the news or read this article and go down this rabbit trail of "investigation". We all struggle with it. And it is nuts.
-
->Romans 8:18-25 For I consider that the sufferings of this present time are not worth comparing with the glory that is going to be revealed to us. 19 For the creation eagerly waits with anticipation for God’s sons to be revealed. 20 For the creation was subjected to futility—not willingly, but because of him who subjected it—in the hope 21 that the creation itself will also be set free from the bondage to decay into the glorious freedom of God’s children. 22 For we know that the whole creation has been groaning together with labor pains until now. 23 Not only that, but we ourselves who have the Spirit as the firstfruits—we also groan within ourselves, eagerly waiting for adoption, the redemption of our bodies. 24 Now in this hope we were saved, but hope that is seen is not hope, because who hopes for what he sees? 25 Now if we hope for what we do not see, we eagerly wait for it with patience.
+"Today, I will hope in God. Whatever circumstances and the world might do, I will put my hope in God" (Romans 8:18-25). And then we wake up the next morning and look at Twitter or the news or read this article and go down this rabbit trail of "investigation". We all struggle with it. And it is nuts.
 
 ><sup> 18 </sup>Instruct them to do what is good to be rich in good works to be generous and willing to share
 

@@ -66,25 +66,15 @@
 Consider these Christians in Acts 16:
 
 - Ex-Pharisee hunter of Christians, Apostle Paul
-- Greek Jewish Christian, Timothy
+- Greek Jewish Christian, Timothy (Acts 16:1)
 
->Acts 16:1 Paul went on to Derbe and Lystra, where there was a disciple named Timothy, the son of a believing Jewish woman, but his father was a Greek.
+- Business owner, Lydia (Acts 16:14-15)
 
-- Business owner, Lydia
+- Demonic-possessed slave girl (Acts 16:16-18)
 
->Acts 16:14-15 A God-fearing woman named Lydia, a dealer in purple cloth from the city of Thyatira, was listening. The Lord opened her heart to respond to what Paul was saying. After she and her household were baptized, she urged us, “If you consider me a believer in the Lord, come and stay at my house.” And she persuaded us.
+- Blue-collar dude, the jailer (Acts 16:27-34)
 
-- Demonic-possessed slave girl
-
->Acts 16:16-18 Once, as we were on our way to prayer, a slave girl met us who had a spirit by which she predicted the future. She made a large profit for her owners by fortune-telling. As she followed Paul and us she cried out, “These men, who are proclaiming to you a way of salvation, are the servants of the Most High God.” She did this for many days. Paul was greatly annoyed. Turning to the spirit, he said, “I command you in the name of Jesus Christ to come out of her! ” And it came out right away.
-
-- Blue-collar dude, the jailer
-
->Acts 16:27-34 When the jailer woke up and saw the doors of the prison standing open, he drew his sword and was going to kill himself, since he thought the prisoners had escaped. But Paul called out in a loud voice, “Don’t harm yourself, because we’re all here! ” The jailer called for lights, rushed in, and fell down trembling before Paul and Silas. He escorted them out and said, “Sirs, what must I do to be saved?” They said, “Believe in the Lord Jesus, and you will be saved — you and your household.” And they spoke the word of the Lord to him along with everyone in his house. He took them the same hour of the night and washed their wounds. Right away he and all his family were baptized. He brought them into his house, set a meal before them, and rejoiced because he had come to believe in God with his entire household.
-
-Congratulations, you now have a home church:
-
->Acts 16:40 After leaving the jail, they came to Lydia’s house, where they saw and encouraged the brothers and sisters, and departed.
+Congratulations, you now have a home church (Acts 16:40).
 
 Paul listed Timothy, Prisca and Aquila, Epaenetus, Mary, Andronicus and Junia, Ampliatus, Urbanus, Stachys, Apelles, Aristobulus, Herodion, Narcissus, Tryphaena and Tryphosa, Persis, Rufus, Asyncritus, Phlegon, Hermes, Patrobas, Hermas, Philologus, Julia, Nereus, Olympas, and the saints in Rome.
 
@@ -114,11 +104,7 @@ Praise be to God!
 
 ### God Has Overcome: Christ shepherds us
 
->John 21:15–19 When they had eaten breakfast, Jesus asked Simon Peter, “Simon, son of John, do you love me more than these?” “Yes, Lord,” he said to him, “you know that I love you.” “Feed my lambs,” he told him. A second time he asked him, “Simon, son of John, do you love me?” “Yes, Lord,” he said to him, “you know that I love you.” “Shepherd my sheep,” he told him. He asked him the third time, “Simon, son of John, do you love me?” Peter was grieved that he asked him the third time, “Do you love me?” He said, “Lord, you know everything; you know that I love you.” “Feed my sheep,” Jesus said. “Truly I tell you, when you were younger, you would tie your belt and walk wherever you wanted. But when you grow old, you will stretch out your hands and someone else will tie you and carry you where you don’t want to go.” He said this to indicate by what kind of death Peter would glorify God. After saying this, he told him, “Follow me.”
-
->Ephesians 4:11–16 And he himself gave some to be apostles, some prophets, some evangelists, some pastors and teachers, to equip the saints for the work of ministry, to build up the body of Christ, until we all reach unity in the faith and in the knowledge of God’s Son, growing into maturity with a stature measured by Christ’s fullness. Then we will no longer be little children, tossed by the waves and blown around by every wind of teaching, by human cunning with cleverness in the techniques of deceit. But speaking the truth in love, let us grow in every way into him who is the head—Christ. From him the whole body, fitted and knit together by every supporting ligament, promotes the growth of the body for building itself up in love by the proper working of each individual part.
-
-The pastors--the elders, the under-shepherds--are there to minister to the flock and care for Christ's little lambs. The administer the sacraments and preach the word of God over our souls and hearts and ears. Praise be to God.
+The pastors--the elders, the under-shepherds--are there to minister to the flock and care for Christ's little lambs (John 21:15-19; Ephesians 4:11-16). The administer the sacraments and preach the word of God over our souls and hearts and ears. Praise be to God.
 
 And in that, we function as one body--helping and encouraging one another. And we help protect one another from bad and heretical teaching. And that training is by preaching the word.
 
@@ -128,13 +114,7 @@ Run some other yahoo spouting nonsense and the church is going to shut it down. 
 
 Pastor, is that what you want? Or do you want a bunch of yes-people? Do you want a bunch of elders who are yes-men with wet noodles for backbones? If you are trying to build your little kingdom of sand, this is exactly what you want.
 
->Matthew 18:6 “But whoever causes one of these little ones who believe in me to fall away—it would be better for him if a heavy millstone were hung around his neck and he were drowned in the depths of the sea.
-
-And:
-
->Jeremiah 23:1-4 “Woe to the shepherds who destroy and scatter the sheep of my pasture! ” This is the LORD’s declaration. “Therefore, this is what the LORD, the God of Israel, says about the shepherds who tend my people: You have scattered my flock, banished them, and have not attended to them. I am about to attend to you because of your evil acts” — this is the LORD’s declaration. “I will gather the remnant of my flock from all the lands where I have banished them, and I will return them to their grazing land. They will become fruitful and numerous. I will raise up shepherds over them who will tend them. They will no longer be afraid or discouraged, nor will any be missing.” This is the LORD’s declaration.
-
-God protects his sheep. He is not above stomping out your sand kingdom and removing you to protect his people.
+God protects his sheep (Matthew 18:6; Jeremiah 23:1-4). He is not above stomping out your sand kingdom and removing you to protect his people.
 
 But go ahead and build that little kingdom. That is on your neck when you stand before the Lord of lords. Good luck with all of that.
 

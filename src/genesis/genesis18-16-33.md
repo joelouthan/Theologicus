@@ -85,13 +85,7 @@ We preach and proclaim this good news because of the love of God for us and from
 
 I am not here to teach if this is a pre-incarnate appearance of the Christ -- that's for another teaching for another day. 
 
-That is to say, that the Christ and the Spirit proceeds from the Father. I don't care what ESS/ERASers try to tell you -- there is no eternal subordination of the Son to the Father. We do get to use eisegesis--that is, read into--the God ordained structure within marriage and place that doctrine upon Triune God. That's not how that works. The word is abundantly clear that Jesus and Holy Spirit was sent out by the Spirit. For:
-
->**John 3:16-17** For God loved the world in this way: He gave his one and only Son, so that everyone who believes in him will not perish but have eternal life. For God did not send his Son into the world to condemn the world, but to save the world through him.
-
-And
-
->**John 14:26** But the Counselor, the Holy Spirit, whom the Father will send in my name, will teach you all things and remind you of everything I have told you.
+That is to say, that the Christ and the Spirit proceeds from the Father. I don't care what ESS/ERASers try to tell you -- there is no eternal subordination of the Son to the Father. We do get to use eisegesis--that is, read into--the God ordained structure within marriage and place that doctrine upon Triune God. That's not how that works. The word is abundantly clear that Jesus and Holy Spirit was sent out by the Spirit (John 3:16-17; 14:26).
 
 That sending of the Son and Spirit from the Father? That started in eternity past, Ephesians 1, where the Father and the Son make a covenant to save his people from their sins. That covenant, unbreakable promise of the infallable, immutable, impassable, infinite Almighty God was then sealed from the infallable, immutable, impassable, infinite Almighty Holy Spirit.
 
@@ -113,11 +107,6 @@ In other words:
 
 For those called to preach, preach this word. For those who teach, teach this doctrine. For who are born again, live this life and speak about it and teach it your neighbors and children.
 
-Speak the gospel with the sense of urgency, for:
-
->**2 Corinthians 6:1-2** Working together with him, we also appeal to you, “Don’t receive the grace of God in vain.” For he says:
->At an acceptable time I listened to you,
->and in the day of salvation I helped you.
->See, now is the acceptable time; now is the day of salvation!
+Speak the gospel with the sense of urgency (2 Corinthians 6:1-2).
 
 Now is the acceptable time and today is the day of salvation! No need to delay. Do it now. Put your trust in Christ--you will be born again and live forever with God and never to perish, free from sin.

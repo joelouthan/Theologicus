@@ -149,13 +149,7 @@ A Mormon and a Christian can say the same words:
 
 To the unknowing ear, that seems like five things.
 
-But between two different religions, one being a false religion ruled by a demon:
-
->Deuteronomy 32:16–17 They provoked his jealousy with different gods; they enraged him with detestable practices. They sacrificed to demons, not God, to gods they had not known, new gods that had just arrived, which your ancestors did not fear.
-
->1 Corinthians 10:20 No, but I do say that what they sacrifice, they sacrifice to demons and not to God. I do not want you to be participants with demons!
-
->1 Timothy 4:1 Now the Spirit explicitly says that in later times some will depart from the faith, paying attention to deceitful spirits and the teachings of demons,
+But between two different religions, one being a false religion ruled by a demon (Deuteronomy 32:16-17; 1 Corinthians 10:20; 1 Timothy 4:1),
 
 And the other being the only true religion because we worship the one true God, we must be aware that those five persons are in fact ten different persons when properly defined by each faith. (I digress. That is a sermon for another time.)
 

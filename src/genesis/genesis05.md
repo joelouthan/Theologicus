@@ -58,7 +58,7 @@ to:
 
 >Matthew 1:21 She will give birth to a son, and you are to name him Jesus, because he will save his people from their sins.”
 
-God was going to be sin for man so that we might be the righteousness of God. (2 Corinthians 5:21)
+God was going to be sin for man so that we might be the righteousness of God (2 Corinthians 5:21).
 
 When I got saved back in 2007, a older gent gave me this USB thumb-drive with tons of Christian resources. On that little drive was Chuck Missler's "Learn the Bible in 24 Hours."
 
@@ -109,15 +109,11 @@ Christ is the only one who can saved us by his life.
 
 >Genesis 5:21-24 Enoch was 65 years old when he fathered Methuselah. And after he fathered Methuselah, Enoch walked with God 300 years and fathered other sons and daughters. So Enoch’s life lasted 365 years. Enoch walked with God; then he was not there because God took him.
 
-People might think it is amazing that God took up Enoch in an instant. Even the author of Hebrews would agreed.
-
->Hebrews 11:5-6 By faith Enoch was taken away, and so he did not experience death. He was not to be found because God took him away. For before he was taken away, he was approved as one who pleased God. Now without faith it is impossible to please God, since the one who draws near to him must believe that he exists and that he rewards those who seek him.
+People might think it is amazing that God took up Enoch in an instant. Even the author of Hebrews would agreed (Hebrews 11:5-6).
 
 But what was more amazing that the Bible says this about Enoch, "that he walked with God".
 
->Jude 1:14-16 It was about these that Enoch, in the seventh generation from Adam, prophesied: “Look! The Lord comes with tens of thousands of his holy onesto execute judgment on all and to convict all the ungodly concerning all the ungodly acts that they have done in an ungodly way, and concerning all the harsh things ungodly sinners have said against him.”These people are discontented grumblers, living according to their desires; their mouths utter arrogant words, flattering people for their own advantage.
-
-Enoch preached the gospel of God to "people are discontented grumblers, living according to their desires; their mouths utter arrogant words, flattering people for their own advantage."
+Enoch preached the gospel of God to "people are discontented grumblers, living according to their desires; their mouths utter arrogant words, flattering people for their own advantage" (Jude 1:14-16).
 
 Don't let the good news of God fall on your deaf ears. Listen and believe and repent and obey the Lord!
 

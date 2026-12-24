@@ -58,9 +58,7 @@ I know I am mixing Greek here but bear with me.
 
 >John 1:14 The Word became flesh and dwelt among us. We observed his glory, the glory as the one and only Son from the Father, full of grace and truth.
 
->Romans 10:14-17 How, then, can they call on him they have not believed in? And how can they believe without hearing about him? And how can they hear without a preacher? And how can they preach unless they are sent? As it is written: How beautiful are the feet of those who bring good news. But not all obeyed the gospel. For Isaiah says, Lord, who has believed our message? So faith comes from what is heard, and what is heard comes through the message about Christ.
-
-Let me stress this: stop straining to hear the audible voice of God. Christ himself called the Scriptures 'the mouth of God'. This is why we extol the ordinary means of grace--the preaching of the word with the administration of the sacraments. We sit under the preached word of God because Christ himself called the word of God the mouth of God. Let the weight of that sink in.
+Let me stress this: stop straining to hear the audible voice of God. Christ himself called the Scriptures 'the mouth of God'. This is why we extol the ordinary means of grace--the preaching of the word with the administration of the sacraments (Romans 10:14-17). We sit under the preached word of God because Christ himself called the word of God the mouth of God. Let the weight of that sink in.
 
 ---
 
@@ -104,9 +102,7 @@ In other words, if Christ is the heir of everything and we are co-heirs with Chr
 
 The Son of God was ransomed for us and we were bought with a price--the only begotten Son of God.
 
->Romans 1:20-23 For his invisible attributes, that is, his eternal power and divine nature, have been clearly seen since the creation of the world, being understood through what he has made. As a result, people are without excuse. For though they knew God, they did not glorify him as God or show gratitude. Instead, their thinking became worthless, and their senseless hearts were darkened. Claiming to be wise, they became fools and exchanged the glory of the immortal God for images resembling mortal man, birds, four-footed animals, and reptiles.
-
-We have all exchanged the glory of God for something not God. This is the great exchange for sin.
+We have all exchanged the glory of God for something not God (Romans 1:20-23). This is the great exchange for sin.
 
 How did God respond?
 
@@ -118,9 +114,7 @@ How did God respond?
 
 Christ came down took our sin and exchanged back for his righteousness, holiness, and glory.
 
-We wanted more sin not God. But God will receive the reward for his suffering. That is us! We are his reward. Christ great exchanged our sin for himself.
-
->2 Corinthians 5:21 He made the one who did not know sin to be sin for us, so that in him we might become the righteousness of God.
+We wanted more sin not God. But God will receive the reward for his suffering. That is us! We are his reward. Christ great exchanged our sin for himself (2 Corinthians 5:21).
 
 We shall not worship any other gods because we belong to God. Can you and I ever do this perfectly? No. We were born sons of Adam and we will always struggled mightily with idolatry until we see his face.
 

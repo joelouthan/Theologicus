@@ -42,9 +42,7 @@ Think of all the Old Testament saints--by definition, these are all the saints p
 
 This first instance of the gospel was given to our first parents: Adam and Eve. From that moment, God does not change it but he reveals more of  promise--the good news that He will make it everything right with himself who along is good and right and true and holy.
 
-The fullness of the gospel was not completed until Jesus died on the cross. But the details of the gospel did not have to be realized by any of the Old Testament saints.
-
->Romans 3:25-26 God presented him as the mercy seat by his blood, through faith, to demonstrate his righteousness, because in his restraint God passed over the sins previously committed. God presented him to demonstrate his righteousness at the present time, so that he would be just and justify the one who has faith in Jesus.
+The fullness of the gospel was not completed until Jesus died on the cross. But the details of the gospel did not have to be realized by any of the Old Testament saints (Romans 3:25-26).
 
 Jesus Christ, Son of God who is God, is the Eternal Word. When God speaks, it is true, will always be true, and was forever true from before the beginning.
 

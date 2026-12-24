@@ -16,13 +16,7 @@ John so boldly stated that God is love but we have no right nor authority to red
 
 ## Our God
 
-How do we do that? How can we go to God and define what love actually is. We can certainly go by what he said. But when it comes to God’s love for us, we see time and time again in the Bible that God does not use just mere words but concretely and certainly backs up those words with real action. Namely:
-
->Galatians 2:20 I have been crucified with Christ. It is no longer I who live, but Christ who lives in me. And the life I now live in the flesh I live by faith in the Son of God, who loved me and gave himself for me.
-
->Romans 5:8 but God shows his love for us in that while we were still sinners, Christ died for us.
-
->John 3:16 For God so loved the world, that he gave his only Son, that whoever believes in him should not perish but have eternal life.
+How do we do that? How can we go to God and define what love actually is. We can certainly go by what he said. But when it comes to God’s love for us, we see time and time again in the Bible that God does not use just mere words but concretely and certainly backs up those words with real action (Galatians 2:20; Romans 5:8; John 3:16).
 
 Christ’s death is not only the ultimate display of love for any living creature on this earth, it is the fullest display of all the attributes of God.  It the absolute proof that God will stop at nothing to save His people and bring them back to himself—even if it meant the death of His Son.
 
@@ -82,11 +76,7 @@ So what shall we say to all of these things?
 
 If God is for us, who can be against us?
 
-But who can actually go against us? We know for sure that it is not the people on this earth. They are not our real enemies. They are prisoners of war and by only God’s sovereign grace and mercy, they shall be set free! 
-
->Isaiah 61:1–3 The Spirit of the Lord GOD is on me, because the LORD has anointed me to bring good news to the poor. He has sent me to heal the brokenhearted, to proclaim liberty to the captives and freedom to the prisoners; to proclaim the year of the LORD’s favor, and the day of our God’s vengeance; to comfort all who mourn, to provide for those who mourn in Zion; to give them a crown of beauty instead of ashes, festive oil instead of mourning, and splendid clothes instead of despair. And they will be called righteous trees, planted by the LORD to glorify him.
-
->Luke 4:16–21 He came to Nazareth, where he had been brought up. As usual, he entered the synagogue on the Sabbath day and stood up to read. The scroll of the prophet Isaiah was given to him, and unrolling the scroll, he found the place where it was written: The Spirit of the Lord is on me, because he has anointed me to preach good news to the poor. He has sent me to proclaim release to the captives and recovery of sight to the blind, to set free the oppressed, to proclaim the year of the Lord’s favor. He then rolled up the scroll, gave it back to the attendant, and sat down. And the eyes of everyone in the synagogue were fixed on him. He began by saying to them, “Today as you listen, this Scripture has been fulfilled.”
+But who can actually go against us? We know for sure that it is not the people on this earth. They are not our real enemies. They are prisoners of war and by only God’s sovereign grace and mercy, they shall be set free (Isaiah 61:1-3; Luke 4:16-21)!
 
 What are our actually enemy? Paul perfectly defines it:
 
@@ -138,19 +128,13 @@ Who is left standing against the children of God?
 
 **God has perfectly and completely conquered the wicked foe!**: Christ is the heel of that crushes the head of the serpent!
 
-**God has perfectly and completely conquered the wicked foe!** Christ is the dead bronze serpent mounted on a pole so that everyone who looked upon him will live!
-
->John 3:14–15 “Just as Moses lifted up the snake in the wilderness, so the Son of Man must be lifted up, so that everyone who believes in him may have eternal life.
+**God has perfectly and completely conquered the wicked foe!** Christ is the dead bronze serpent mounted on a pole so that everyone who looked upon him will live (John 3:14-15)!
 
 **God has perfectly and completely conquered the wicked foe!** 
 
-Christ is the worthy lamb that was slained! Christ is crucified for us!
+Christ is the worthy lamb that was slained! Christ is crucified for us (John 19:28-30)!
 
-> John 19:28-30 After this, when Jesus knew that everything was now finished that the Scripture might be fulfilled, he said, “I’m thirsty.” A jar full of sour wine was sitting there; so they fixed a sponge full of sour wine on a hyssop branch and held it up to his mouth. When Jesus had received the sour wine, he said, “It is finished.” Then bowing his head, he gave up his spirit.
-
-**God has perfectly and completely conquered the wicked foe!** Because Christ was crucified and has conquered, we are saved to Him forever.
-
->Matthew 1:21 She will give birth to a son, and you are to name him Jesus, because he will save his people from their sins.”
+**God has perfectly and completely conquered the wicked foe!** Because Christ was crucified and has conquered, we are saved to Him forever (Matthew 1:21).
 
 So, again, I ask you:
 

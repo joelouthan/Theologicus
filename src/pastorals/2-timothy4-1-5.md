@@ -23,9 +23,7 @@ This is our commission.
 
 ### We are charged by God: because He is God
 
-Christ is the King of kings, Lord of lords. You and I and every human who has ever set foot on this earth will stand before the Glorious Ruler to give an account for our lives.
-
->Revelation 20:11-15 Then I saw a great white throne and one seated on it. Earth and heaven fled from his presence, and no place was found for them. I also saw the dead, the great and the small, standing before the throne, and books were opened. Another book was opened, which is the book of life, and the dead were judged according to their works by what was written in the books. Then the sea gave up the dead that were in it, and death and Hades gave up the dead that were in them; each one was judged according to their works. Death and Hades were thrown into the lake of fire. This is the second death, the lake of fire. And anyone whose name was not found written in the book of life was thrown into the lake of fire.
+Christ is the King of kings, Lord of lords. You and I and every human who has ever set foot on this earth will stand before the Glorious Ruler to give an account for our lives (Revelation 20:11-15).
 
 How is that judgment will go?
 
@@ -35,9 +33,7 @@ But there is no one righteous. No, not one.
 
 But Christ appeared not as this glorious king that sits on his throne before you today, but he appeared to us a tiny, vulnerable baby boy to a unwed teenage girl, and stepdad who both were doing everything for the first time under real government persecution unto death.
 
-An angel of the Lord told the future stepdad:
-
->Matthew 1:21 She will give birth to a son, and you are to name him Jesus, because he will save his people from their sins.”
+An angel of the Lord told the future stepdad: "She will give birth to a son, and you are to name him Jesus, because he will save his people from their sins" (Matthew 1:21).
 
 And with the appearance of Christ, and his ministry, and his life, and his death on the cross, and his resurrection, he did just that: save his people from their sins completely and perfectly. Thus, the kingdom of God was born. And his people were being brought into his kingdom.
 

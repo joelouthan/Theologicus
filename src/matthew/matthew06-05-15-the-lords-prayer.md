@@ -46,11 +46,7 @@ Go and examine the Gospels. Notice how many times does Jesus have to get away, e
 
 Look at what Jesus is saying. He is not referring to Gentiles in the sense of non-Jews but rather, unbelievers. In other words, Jesus says the prayers of the unbeliever are empty. They are void. They are without meaning.
 
-In complete contrast to the empty prayers of the unrighteous, what we are going to read later on in the series, is that both Jesus Christ and the Holy Spirit intercede with our prayers and intercede for us, according to the will of the Father.
-
->Romans 8:26-27 In the same way the Spirit also helps us in our weakness, because we do not know what to pray for as we should, but the Spirit himself intercedes for us with inexpressible groanings. And he who searches our hearts knows the mind of the Spirit, because he intercedes for the saints according to the will of God.
-
->Romans 8:34 Who is the one who condemns? Christ Jesus is the one who died, but even more, has been raised; he also is at the right hand of God and intercedes for us.
+In complete contrast to the empty prayers of the unrighteous, what we are going to read later on in the series, is that both Jesus Christ and the Holy Spirit intercede with our prayers and intercede for us, according to the will of the Father (Romans 8:26-27, 34).
 
 ### Do not be like them, for your Father knows what you need before you ask him
 

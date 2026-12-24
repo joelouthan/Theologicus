@@ -174,26 +174,13 @@ James; cast our cares upon him
 
 >Luke 13:1-5 At that time, some people came and reported to him about the Galileans whose blood Pilate had mixed with their sacrifices. And he responded to them, “Do you think that these Galileans were more sinful than all the other Galileans because they suffered these things? No, I tell you; but unless you repent, you will all perish as well. Or those eighteen that the tower in Siloam fell on and killed—do you think they were more sinful than all the other people who live in Jerusalem? No, I tell you; but unless you repent, you will all perish as well.”
 
-Not defined by our circumstances:
+Not defined by our circumstances (Romans 8:28-30)
 
->Romans 8:28-30 We know that all things work together for the good of those who love God, who are called according to his purpose. For those he foreknew he also predestined to be conformed to the image of his Son, so that he would be the firstborn among many brothers and sisters. And those he predestined, he also called; and those he called, he also justified; and those he justified, he also glorified.
+Not defined by our works (Matthew 7:21-23; Isaiah 64:6)
 
-Not defined by our works:
+Not defined by our own righteousness (2 Corinthians 5:21)
 
->Matthew 7:21-23 “Not everyone who says to me, ‘Lord, Lord,’ will enter the kingdom of heaven, but only the one who does the will of my Father in heaven. On that day many will say to me, ‘Lord, Lord, didn’t we prophesy in your name, drive out demons in your name, and do many miracles in your name?’ Then I will announce to them, ‘I never knew you. Depart from me, you lawbreakers!’
-
->Isaiah 64:6 All of us have become like something unclean,  
->and all our righteous acts are like a polluted garment;  
->all of us wither like a leaf,  
->and our iniquities carry us away like the wind.
-
-Not defined by our own righteousness:
-
->2 Corinthians 5:21 He made the one who did not know sin to be sin for us, so that in him we might become the righteousness of God.
-
-Not defined by our sin: 
-
->Romans 5:8 But God proves his own love for us in that while we were still sinners, Christ died for us.
+Not defined by our sin (Romans 5:8)
 
 1. What did you do to get God to love you?
 

@@ -14,9 +14,7 @@
 
 ## Our God
 
-But because God is so glorious, the overabundance of that glory is my joy:
-
->Psalm 16:11 You reveal the path of life to me; in your presence is abundant joy; at your right hand are eternal pleasures.
+But because God is so glorious, the overabundance of that glory is my joy (Psalm 16:11).
 
 But how did God save us?
 
@@ -70,9 +68,7 @@ Without God, we are blind and cannot see. We are deaf and cannot hear. We have m
 
 In other words, we are completely dead in our trespasses.
 
-But open your eyes and see this good news: Just as Moses lifted the serpent up in the wilderness that the Israelites might look upon it and be saved[^4], God appeared:
-
->Titus 3:4-7 But when the goodness and loving kindness of God our Savior appeared, he saved us, not because of works done by us in righteousness, but according to his own mercy, by the washing of regeneration and renewal of the Holy Spirit, whom he poured out on us richly through Jesus Christ our Savior, so that being justified by his grace we might become heirs according to the hope of eternal life.
+But open your eyes and see this good news: Just as Moses lifted the serpent up in the wilderness that the Israelites might look upon it and be saved[^4], God appeared (Titus 3:4-7).
 
 God saves us
 
@@ -124,9 +120,7 @@ Yours is to do nothing but sit still, know that He is God, that He is good, that
 
 The moment we listen to the lies of Satan, this world, and our old hearts that we have to earn God's sweet, precious love is is anti-Christ--because Christ did it all.
 
->Zephaniah 3:17 The LORD your God is among you, a warrior who saves. He will rejoice over you with gladness. He will be quiet in his love. He will delight in you with singing.”
-
-Do you know because of Christ, the Triune God looks upon you and delights you in singing and rejoices over you in gladness--continuously forever without ceasing. 
+Do you know because of Christ, the Triune God looks upon you and delights you in singing and rejoices over you in gladness--continuously forever without ceasing (Zephaniah 3:17).
 
 As a dad, I delight in my children but I cannot do so perfectly nor continuously because I am broken man who is being healed and sanctified by God. As your brother-in-Christ, I am delight in you because I love you so much but not 100% all the time--because I am limited.
 

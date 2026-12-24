@@ -29,11 +29,7 @@ Yet, Paul is giving instruction "in keeping with the prophecies previously made 
 
 Let us demystify prophecy. Prophecy, in short, points to all of what Christ has done. In the OT, it is what Christ was going to do based on the promises of God. Now we have Christ revealed, crucified, resurrected and ascended, we get to admonish, encourage and point all believers back to the finish work of Christ. We have all received godly encouragement in one form or another. Prophecy is a bit more specific. It hits closer to the heart. But it is no less tested by the word of the Lord.
 
-Side note: Anybody who says you cannot test all prophecy against Scripture isn't trying hard enough. There is no need to rush the testing. Just pray to the Spirit and he will bring to remembrance all that God has said and taught.
-
->Deuteronomy 18:18-22 I will raise up for them a prophet like you from among their brothers. I will put my words in his mouth, and he will tell them everything I command him. I will hold accountable whoever does not listen to my words that he speaks in my name. But the prophet who presumes to speak a message in my name that I have not commanded him to speak, or who speaks in the name of other gods—that prophet must die.’ You may say to yourself, ‘How can we recognize a message the LORD has not spoken?’ When a prophet speaks in the LORD’s name, and the message does not come true or is not fulfilled, that is a message the LORD has not spoken. The prophet has spoken it presumptuously. Do not be afraid of him.
-
->1 Thessalonians 5:20-22 Don’t despise prophecies, but test all things. Hold on to what is good. Stay away from every kind of evil.
+Side note: Anybody who says you cannot test all prophecy against Scripture isn't trying hard enough. There is no need to rush the testing (Deuteronomy 18:18-22; 1 Thessalonians 5:20-22). Just pray to the Spirit and he will bring to remembrance all that God has said and taught.
 
 ### so that by recalling them you may fight the good fight, having faith and a good conscience
 

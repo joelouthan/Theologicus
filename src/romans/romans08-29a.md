@@ -45,9 +45,7 @@ In order to understand God and his love for his people, we can take this little 
 
 **What did God see in us in that we would be saved to Him?** Many have speculated and theorized that foreknowledge of God simply means that God saw into the future and determined God saw those who would believe in him and not believe in him and pick accordingly.
 
-We teach our kids the story on how God saved Noah:
-
->Genesis 6:5-9 When the LORD saw that human wickedness was widespread on the earth and that every inclination of the human mind was nothing but evil all the time, the LORD regretted that he had made man on the earth, and he was deeply grieved. Then the LORD said, “I will wipe mankind, whom I created, off the face of the earth, together with the animals, creatures that crawl, and birds of the sky—for I regret that I made them.” Noah, however, found favor with the LORD. These are the family records of Noah. Noah was a righteous man, blameless among his contemporaries; Noah walked with God.
+We teach our kids the story on how God saved Noah (Genesis 6:5-9).
 
 And because of our philosophies born out of the world in which we live today, we surmised that it was Noah, first, that lived a righteous life and it was only then God saved Noah.
 

@@ -18,13 +18,7 @@ No matter the danger he was in, Christ remain invincible. The Evangelist George 
 
 >We are immortal until our work on earth is done.
 
->Job 14:5 Since a person’s days are determined  
->and the number of his months depends on you,  
->and since you have set limits he cannot pass,
-
->Hebrews 9:27 And just as it is appointed for people to die once — and after this, judgment —
-
-If the days of Christ are numbered, how can we be anything less? If we are in Christ, we remain invincible until God's work is done and he brings us home.
+If the days of Christ are numbered, how can we be anything less (Job 14:5; Hebrews 9:27)? If we are in Christ, we remain invincible until God's work is done and he brings us home.
 
 Jesus Christ, fully God and fully man, did not live a life without fear or alarm. From while he was in his mother's womb, he lived a dangerous life. But His days were numbered until the moment He perfectly saved His people from their sins.
 
