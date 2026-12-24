@@ -52,7 +52,7 @@ They understood exactly what he was claiming. They just didn't believe him.
 
 They thought that he was a man making himself God. The truth was the other way around: he was God, and he had made himself man.
 
-The world uses all sorts of things to identify me. I am Joseph Louthan: male, tall, son of Joseph and Sue, husband of Sarah, father of three kids, Technical Project Manager, writer. All of those are true. But the only identity that finally matters is this one: am I in Christ or not? I am an adopted child of the living God. That is an absolute fact.
+The world uses all sorts of things to identify me. I am Joseph Louthan: male, tall, son of Joseph and Sue, husband of Sarah, father of three kids, Technical Project Manager, writer, heterosexual. All of those are true. But the only identity that finally matters is this one: am I in Christ or not? I am an adopted child of the living God. That is an absolute fact.
 
 And it is only a fact because of an even greater one. Christ is who he says he is. He is not *like* God, and he does not merely *represent* God. He is God the Son.
 
@@ -184,7 +184,7 @@ There is a new-old error that flared up some years ago and then sort of fizzled 
 
 >1 Corinthians 11:3 But I want you to know that Christ is the head of every man, and the man is the head of the woman, and God is the head of Christ.
 
-I hope that you can tell from that last paragraph that I have little patience for people who keep teaching ESS as if it were biblical. That is false teaching, and I will not stand for it.
+I hope that you can tell from that last paragraph that I have little patience for people who keep teaching ESS as if it were biblical. That is false teaching, and I will not stand for it. Come into my church shooting that nonsense, and it will be handled promptly. (Not a threat but a fact.)
 
 *Selah*
 

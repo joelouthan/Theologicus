@@ -55,7 +55,7 @@ God has given us his word. It is enough.
 
 >Romans 1:32 Although they know God’s just sentence—that those who practice such things deserve to die—they not only do them, but even applaud others who practice them.
 
->Romans 2:14–15 So, when Gentiles, who do not by nature have the law, do what the law demands, they are a law to themselves even though they do not have the law. They show that the work of the law is written on their hearts. Their consciences confirm this. Their competing thoughts either accuse or even excuse them
+>Romans 2:1 Therefore, every one of you who judges is without excuse. For when you judge another, you condemn yourself, since you, the judge, do the same things.
 
 In a CNN interview, Richard Dawkins was asked what he would say if he met God after his death:
 

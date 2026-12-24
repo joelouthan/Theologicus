@@ -539,7 +539,7 @@ This is the rest that Christ gives to his people. We never have to earn his love
 
 ### forgiving iniquity, transgression, and sin
 
->Psalm 103:15–18 As for man, his days are like grass— he blooms like a flower of the field; when the wind passes over it, it vanishes, and its place is no longer known. **But from eternity to eternity the LORD’s faithful love is toward those who fear him, and his righteousness toward the grandchildren of those who keep his covenant, who remember to observe his precepts.**
+>Psalm 103
 >
 ><sup>1</sup> My soul, bless the LORD, and all that is within me, bless his holy name. 
 >
