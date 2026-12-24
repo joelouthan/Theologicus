@@ -166,9 +166,9 @@ Amen.
 
 - We already know we are not righteous based on anything we do
 - God calls our self-righteousness "filthy rags" - Isaiah 64:6
-- Do you know why I love RTC?
+- Do you know why I love this church?
 - We make the historical, orthodox, Reformed claim that "the best commentary on the Scripture is Scripture."
-- I say that to say this: I am surely convinced that Paul was expositing Psalm 1 when he wrote Romans chapter. 7-8
+- I say this: I am surely convinced that Paul was expositing Psalm 1 when he wrote Romans chapter. 7-8
 
 #### For the Lord watches over the way of the righteous
 
