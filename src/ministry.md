@@ -3,7 +3,7 @@
 ## About
 
 <img class="profile-pic" style="width:179px" src="jlouthan-ai-starry-back-500-01.png">
-Proclaimer of the Gospel ⏵  By grace of the the Triune God alone, I will kiss the face of my Savior a million times—for my beloved is mine, and I am his forevermore (Song of Solomon 2:16).
+Proclaimer of the Gospel ⏵  By grace of the Triune God alone, I will kiss the face of my Savior a million times—for my beloved is mine, and I am his forevermore (Song of Solomon 2:16).
 
 >No pen, no words, no image can express to you the loveliness of my only, only Lord Jesus.
 >
@@ -29,9 +29,9 @@ Also, powerfully mediocre at StarCraft 2.
 
 The gospel is the good news that God looked upon me as a wicked, depraved, weak sinner (Romans 5:6–9) and sent his only begotten Son to live, die, and rise (1 John 4:9–10; 1 Corinthians 15:3–4) so that I might be truly alive and free by the power of his Spirit (1 John 5:1; Romans 8:1–2, 14–17).
 
-For the gospel is the power of God in salvation for those who believe—to the Jew first and also the Greek. In this gospel, the righteousness of God is revealed from faith to faith, as it is written, "the righteous shall live by faith" (Romans 1:16–17; Habakkuk 2:4).
+For the gospel is the power of God in salvation for those who believe—to the Jew first and also the Greek. In this gospel, the righteousness of God is revealed from faith to faith, as it is written, "The righteous will live by faith" (Romans 1:16–17; Habakkuk 2:4).
 
-This is the gospel of Christ that I must preach (1 Corinthians 9:16) so that all may know the love of Christ for their souls (Ephesians 3:19), for "faith comes by hearing and hearing through the word of Christ" (Romans 10:17). Simply put, we are saved by no name other than Jesus Christ (Acts 4:12).
+This is the gospel of Christ that I must preach (1 Corinthians 9:16) so that all may know the love of Christ for their souls (Ephesians 3:19), for "faith comes from what is heard, and what is heard comes through the message about Christ" (Romans 10:17). Simply put, we are saved by no name other than Jesus Christ (Acts 4:12).
 
 ## PERSONAL
 
@@ -43,13 +43,13 @@ I came to saving faith when the Almighty God came down, took my heart, and, in e
 
 I first heard the gospel of Christ when I was 8 years old in a small independent fundamentalist KJV-only church in Oklahoma City. I praise God for that church because they had an incredible fleet of buses that would bring kids like me to church. Those old school buses would take me out of my sin-filled and depraved home, sing songs, memorize books of the Bible, attend Sunday School, and sit under the preaching of the word.
 
-I remember clear as day, "Do you want to go to hell or heaven?" I had no desire to go to hell, so I raised my hand and came forward. I wish I knew the Lord then. I want to my heart was turned then. But it was not. I have no doubt that little Suzy to my left or little Bobby to my right was saved by God at that moment. But I was not. I know this because I spent the next 24 years sinning all the more and never repenting of my sin, not once to the God of the Universe (Luke 13:3).
+I remember clear as day, "Do you want to go to hell or heaven?" I had no desire to go to hell, so I raised my hand and came forward. I wish I knew the Lord then. I want to say my heart was turned then. But it was not. I have no doubt that little Suzy to my left or little Bobby to my right was saved by God at that moment. But I was not. I know this because I spent the next 24 years sinning all the more and never repenting of my sin, not once to the God of the Universe (Luke 13:3).
 
-I did not believe in Christ Jesus because I kept on sinning (1 John 3:6–9). I did not believe it because I thought that my repeating of words would keep me in God's good graces as I spent my adult life working in the pornography industry (Matthew 7:21–23). I have had people would suggest that I was indeed saved at a young age. I push back, "Tell me this: is there such thing as an unrepentant Christian? Could I unrepently work in an industry that supplied my depraved and killing addiction?" (You think the answer would be a quick and easy "No," but I will spare you the number of times I have seen hesitation in answering this question.)
+I did not believe in Christ Jesus because I kept on sinning (1 John 3:6–9). I did not believe it because I thought that my repeating of words would keep me in God's good graces as I spent my adult life working in the pornography industry (Matthew 7:21–23). I have had people suggest that I was indeed saved at a young age. I push back, "Tell me this: is there such thing as an unrepentant Christian? Could I unrepentantly work in an industry that supplied my depraved and killing addiction?" (You think the answer would be a quick and easy "No," but I will spare you the number of times I have seen hesitation in answering this question.)
 
 The fact is I did not have eternal life. The truth is I had the wrath of God remaining upon me because I had rejected and disobeyed the Son of God (John 3:36). If I had died before that rainy Monday in April 2007 in Dallas, I know that I know I would burn for all eternity in the lake of fire (Revelation 20:15).
 
-That was me. That was me all my life. Foolish Worthless. Disobedient. Deceived. Enslaved to my own lustful addiction. Living in malice and envy. Hateful and hating everybody (Titus 3:3).
+That was me. That was me all my life. Foolish. Worthless. Disobedient. Deceived. Enslaved to my own lustful addiction. Living in malice and envy. Hateful and hating everybody (Titus 3:3).
 
 In other words, I was dead in my trespasses and sins against the Almighty God (Ephesians 2:1–3).
 
