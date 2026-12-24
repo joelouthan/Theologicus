@@ -1282,8 +1282,6 @@
 
 [Author](author.md)
 
-[Ministry](ministry.md)
-
 -----------
 
 [Changelog](CHANGELOG.md)
