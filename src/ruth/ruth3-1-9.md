@@ -68,19 +68,13 @@ This is not unlike:
 
 But how does this work when the bride's righteous deeds are like filthy rags in the sight of God? (Isaiah 64:6)
 
-Christ is the one who gives grace for our preparation. Consider the parable of the Prodigal Son:
-
->Luke 15:22 “But the father told his servants, ‘Quick! Bring out the best robe and put it on him; put a ring on his finger and sandals on his feet.
+Christ is the one who gives grace for our preparation. Consider the parable of the Prodigal Son (Luke 15:22):
 
 - He does the work
 - He dresses you in his righteousness
 - He anoints you with oil
 
-But where we are commanded by God to do this and yet cannot, he sent his Son to come do this for us so that we might live!
-
->Matthew 5:17-18 “**Don’t think that I came to abolish the Law or the Prophets. I did not come to abolish but to fulfill.** For truly I tell you, until heaven and earth pass away, not the smallest letter or one stroke of a letter will pass away from the law until all things are accomplished.
-
->Titus 3:4-7 But when the kindness of God our Savior and his love for mankind appeared, he saved us —not by works of righteousness that we had done, but according to his mercy — **through the washing of regeneration and renewal by the Holy Spirit. He poured out his Spirit on us abundantly through Jesus Christ our Savior** so that, having been justified by his grace, we may become heirs with the hope of eternal life.
+But where we are commanded by God to do this and yet cannot, he sent his Son to come do this for us so that we might live (Matthew 5:17-18; Titus 3:4-7)!
 
 - **Hyper/Fake Calvinism (Determinism)** - whatever happens happens while I sit and do nothing
 - **Real Calvinism (Sovereignty)** - I do all that I have been given grace to do and he is the beginning, means, and ends of his will.
@@ -134,18 +128,14 @@ For Christ not to cover us: desolation because of our sins.
 
 ### God's Redeeming Work: Christ Gave Us Faith
 
-I am going to super stretch this into the gift of faith of God. So hang with me:
-
->Romans 1:17 For in it the righteousness of God is revealed from faith to faith, just as it is written: The righteous will live by faith.
+I am going to super stretch this into the gift of faith of God (Romans 1:17). So hang with me.
 
 So, consider:
 
 #### The shrewdness of the two widows
 
 - Christ preaches the persistent widow (Luke 18--God will answer speedily)
-- Christ preaches the shrewdness of the dishonest manager
-
->Luke 16:8-11 “The master praised the unrighteous manager because he had acted shrewdly. **For the children of this age are more shrewd than the children of light in dealing with their own people.** And I tell you, make friends for yourselves by means of worldly wealth so that when it fails, they may welcome you into eternal dwellings. Whoever is faithful in very little is also faithful in much, and whoever is unrighteous in very little is also unrighteous in much. So if you have not been faithful with worldly wealth, who will trust you with what is genuine?
+- Christ preaches the shrewdness of the dishonest manager (Luke 16:8-11)
 
 Therein lies the tension between Romans 4 & James 2
 
@@ -161,11 +151,7 @@ Seemingly, James wants to counter it?
 
 >James 2:21–24 Wasn’t Abraham our father justified by works in offering Isaac his son on the altar? You see that faith was active together with his works, and by works, faith was made complete, and the Scripture was fulfilled that says, Abraham believed God, and it was credited to him as righteousness, and he was called God’s friend. **You see that a person is justified by works and not by faith alone.**
 
-Our works are not for our right-standing before the Father but for the love of our neighbor.
-
-For:
-
->Matthew 5:16 In the same way, let your light shine before others, so that they may see your good works and give glory to your Father in heaven.
+Our works are not for our right-standing before the Father but for the love of our neighbor (Matthew 5:16).
 
 So where am I going with this?
 
@@ -185,11 +171,7 @@ This is the shrewdness of God: he alone knows the ends from the beginning. Chris
 
 - not surprised by our works of sin
 - expected you not to come
-- he has sent his Son to save us, to cover us, and bring us into the family
-
->Ephesians 1:4-6 For he chose us in him, before the foundation of the world, to be holy and blameless in love before him. He predestined us to be adopted as sons through Jesus Christ for himself, according to the good pleasure of his will, to the praise of his glorious grace that he lavished on us in the Beloved One.
-
->Romans 5:8 But God proves his own love for us in that while we were still sinners, Christ died for us.
+- he has sent his Son to save us, to cover us, and bring us into the family (Ephesians 1:4-6; Romans 5:8)
 
 The sin still occurs. Christ makes us right-standing with the Father. That is redemption. And that is a hard concept to grasp. For the pain and misery we have endure and the sin we have done, we wish we could all go back in time and undo it. Go back and stop ourselves from sinning. Go back and protects us from being hurt.
 
