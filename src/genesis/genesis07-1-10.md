@@ -10,9 +10,7 @@ While extremely helpful, don't assume the section headings are inerrant and infa
 
 Don't gloss over thinking you know the passage you are about to read. Call on the Holy Spirit and he will help you see what God wants to say to you.
 
-I say that to say that when you read Genesis 4 through 6, you might be tempting in thinking that there is something holy, good, set apart in the lineage of Adam to Noah--as though something was inherently good within the that particular bloodline.
-
->John 1:11-13 He came to his own, and his own people did not receive him. But to all who did receive him, he gave them the right to be children of God, to those who believe in his name,who were born, not of natural descent, or of the will of the flesh, or of the will of man, but of God.
+I say that to say that when you read Genesis 4 through 6, you might be tempting in thinking that there is something holy, good, set apart in the lineage of Adam to Noah--as though something was inherently good within the that particular bloodline (John 1:11-13).
 
 What Bible teaches clearly is that every human being born of man was born far from the holiness of God. By birth, we are destined to died. "No one is righteous; no, not one" as the Apostle Paul quotes King David in the Psalm. 
 
@@ -111,9 +109,7 @@ Here is the good news:
 
 Read the Old Testament and stop and think about every passage that mentions a sacrifice. And then go and read the meaning of it all in Hebrews 9 & 10.
 
-Sum it up like this:
-
->Hebrews 10:1-4 Since the law has only a shadow of the good things to come, and not the reality itself of those things, it can never perfect the worshipers by the same sacrifices they continually offer year after year. Otherwise, wouldn’t they have stopped being offered, since the worshipers, purified once and for all, would no longer have any consciousness of sins?But in the sacrifices there is a reminder of sins year after year. For it is impossible for the blood of bulls and goats to take away sins.
+Sum it up like this (Hebrews 10:1-4).
 
 Think of the rivers of animals' blood that was poured out upon the altar, year after year--all of it was in obedience to God and none of it saved you from you sins.
 
@@ -208,9 +204,7 @@ If it is clear that God's judgment upon mankind is certain, what is ours to do?
 
 ><sup> 10 </sup> Seven days later the floodwaters came on the earth.
 
-Not your fame, not your power, not your might, not your riches, not in the things you did--only by trusting Christ, repenting of sin, and obeying God will you see protection from his wrath.
-
->Matthew 11:28-30 “Come to me, all of you who are weary and burdened, and I will give you rest. Take up my yoke and learn from me, because I am lowly and humble in heart, and you will find rest for your souls. For my yoke is easy and my burden is light.”
+Not your fame, not your power, not your might, not your riches, not in the things you did--only by trusting Christ, repenting of sin, and obeying God will you see protection from his wrath (Matthew 11:28-30).
 
 Come through the narrow gate.
 

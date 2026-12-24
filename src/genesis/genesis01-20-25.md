@@ -30,26 +30,15 @@ And the Nicene Creed from the beginning also declares:
 >maker of heaven and earth,
 >of all that is, seen and unseen.
 
-What I did not say that we are somehow forbidden to discover, research, and examine all of God's creation--we should because all knowledge, science, and truth comes from God. (1 Corinthians 3:18-23) We can debate how we got here, the number of years that mankind has existed, the number of years that creation itself has existed--there is contention and debate there and I know that those debates will always continue on this side of heaven.
+What I did not say that we are somehow forbidden to discover, research, and examine all of God's creation--we should because all knowledge, science, and truth comes from God (1 Corinthians 3:18-23). We can debate how we got here, the number of years that mankind has existed, the number of years that creation itself has existed--there is contention and debate there and I know that those debates will always continue on this side of heaven.
 
 However, I will say this again: to be a Christian is to believe that Christ is your Savior and Lord and from within that belief, we believe that God is Creator of everything. The whole of Scripture declares this rightly. From that belief, here are two doctrinal implications. In other words, according to Scripture, since you must believe that God created everything, here are two results of that belief.
 
 ### God is Sovereign Lord Over All Creation
 
-This is not from a mere observation viewpoint as God sees everything as he told Job:
+This is not from a mere observation viewpoint as God sees everything as he told Job (Job 39:1-4).
 
->Job 39:1-4 Do you know when mountain goats give birth?  
->Have you watched the deer in labor?  
->Can you count the months they are pregnant  
->so you can know the time they give birth?  
->They crouch down to give birth to their young;  
->they deliver their newborn.  
->Their offspring are healthy and grow up in the open field.  
->They leave and do not return.
-
-However, remember of the story of Noah. Noah was declared righteous and then he obeyed God in building the ark. Noah did not have to command creation--that responsibility fell directly on God who is Lord:
-
->Genesis 7:8-9 From the animals that are clean, and from the animals that are not clean, and from the birds and every creature that crawls on the ground, two of each, male and female, came to Noah and entered the ark, just as God had commanded him.
+However, remember of the story of Noah. Noah was declared righteous and then he obeyed God in building the ark. Noah did not have to command creation--that responsibility fell directly on God who is Lord (Genesis 7:8-9).
 
 ### God is Provider for All of Creation
 
@@ -146,9 +135,7 @@ Our paychecks, our livelihood, the knowledge in our brains, the strength in our 
 
 ### Believe in God as Provision
 
-But to say we believe in God, trust in Christ and take him at his word, means that we know that He will provide for all of our needs.
-
->Matthew 6:31-32 So don’t worry, saying, ‘What will we eat?’ or ‘What will we drink?’ or ‘What will we wear?’ For the Gentiles eagerly seek all these things, and your heavenly Father knows that you need them.
+But to say we believe in God, trust in Christ and take him at his word, means that we know that He will provide for all of our needs (Matthew 6:31-32).
 
 God spoke all of creation out of nothing into existence. Do you think he struggles with providing for our needs? Absolutely not.
 

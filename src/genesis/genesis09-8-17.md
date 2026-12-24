@@ -89,17 +89,9 @@ But there is not an ounce of God's anger left over from the cross for you. You s
 
 God poured his wrath out on all living things but kept Noah, his wife, his family, and the animals safely within his mighty grasp. They were never not once in danger for their lives and they will never had perish. But when the ark landed, and they were able to walk on dry ground (not the first nor last time we will see this in the Bible), before they could work a day, begun building a home, going to make a meal, before they could even start to live, God spoke to them and gave them a promise: I have chosen you and I have saved you.
 
-Because of this new life, we get to go and live!
+Because of this new life, we get to go and live (2 Corinthians 5:16-19)!
 
->2 Corinthians 5:16-19 From now on, then, we do not know anyone from a worldly perspective. Even if we have known Christ from a worldly perspective, yet now we no longer know him in this way. Therefore, if anyone is in Christ, he is a new creation; the old has passed away, and see, the new has come!Everything is from God, who has reconciled us to himself through Christ and has given us the ministry of reconciliation. That is, in Christ, God was reconciling the world to himself, not counting their trespasses against them, and he has committed the message of reconciliation to us.
-
-Once God has wiped away the world, and he promised Noah that it would never happen like that ever again so Noah can go live in the grace of God. But what God does for his people: He washes us clean from the inside out so we can live in the righteousness of God and live to God forever.
-
->2 Corinthians 5:20-21 Therefore, we are ambassadors for Christ, since God is making his appeal through us. We plead on Christ’s behalf, “Be reconciled to God.”He made the one who did not know sin to be sin for us, so that in him we might become the righteousness of God.
-
-And
-
->Titus 3:4-7 But when the kindness of God our Savior and his love for mankind appeared,he saved us—not by works of righteousness that we had done, but according to his mercy—through the washing of regeneration and renewal by the Holy Spirit. He poured out his Spirit on us abundantly through Jesus Christ our Saviorso that, having been justified by his grace, we may become heirs with the hope of eternal life.
+Once God has wiped away the world, and he promised Noah that it would never happen like that ever again so Noah can go live in the grace of God. But what God does for his people: He washes us clean from the inside out so we can live in the righteousness of God and live to God forever (2 Corinthians 5:20-21; Titus 3:4-7).
 
 ## Our Response
 
@@ -117,14 +109,10 @@ It would be too wonderful of news. But it is no lie. We have Jesus Christ.
 
 I don't care how atheistic or agnostic you might be, you cannot deny that Christ is real. Christ is real and he has commanded you and me to repent of our sins right now because the kingdom of God is here right now and not even the gates of hell can contain it.
 
-In all of that, when God saves you, it is a gift.
-
->Ephesians 2:8-9 For you are saved by grace through faith, and this is not from yourselves; it is God’s gift—9 not from works, so that no one can boast.
+In all of that, when God saves you, it is a gift (Ephesians 2:8-9).
 
 Gifts are free. They are not earned.
 
-Here's the point of emphasizing God's free gift. Sometimes Christians upon being saved by God and with great rejoicing, they want to do all the things. But my brother and sister, just remember one sweet thing: you don't have to pay back God for your new life. You just need to go and live this new life.
-
->John 8:10-11 When Jesus stood up, he said to her, “Woman, where are they? Has no one condemned you?”“No one, Lord,” she answered. “Neither do I condemn you,” said Jesus. “Go, and from now on do not sin anymore.”
+Here's the point of emphasizing God's free gift. Sometimes Christians upon being saved by God and with great rejoicing, they want to do all the things. But my brother and sister, just remember one sweet thing: you don't have to pay back God for your new life. You just need to go and live this new life (John 8:10-11).
 
 You have been redeemed. You have been brought with a price of the only begotten Son of God. Now, go and live freely.

@@ -31,9 +31,7 @@ No one in their right mind would justify this sort of depravity using the Bible.
 
 Just because God records a sin does not mean he allows the sin. Take, for instance, polygamy. God commands marriage to be one man and one woman. Some heroes of the faith, Abraham, David, or Solomon, to name a few, had multiple wives, but that does not justify their actions. Read those passages with spiritual eyes. What I see and read is that we have men of God who were born of Adam and at the same time, born again of God, but still sinned against God. Shocking news is shocking. Each godly man you read about was doing godly things when they had their first wife: Abraham & Sarah, David & Michal, or Solomon & Pharaoh's daughter (*theoretically*, see 1 Kings 3:1).
 
-I want to make this explicitly clear so that no one can misquote me or take me out of context. Make no mistake: Polygamy is sin against God. Sex outside the covenant marriage between one man and one woman is sin against God. Homosexuality is sin against God. Sexual immorality is sin against God. God was crystal clear:
-
->Exodus 20:14 Do not commit adultery.
+I want to make this explicitly clear so that no one can misquote me or take me out of context. Make no mistake: Polygamy is sin against God. Sex outside the covenant marriage between one man and one woman is sin against God. Homosexuality is sin against God. Sexual immorality is sin against God. God was crystal clear: "Do not commit adultery" (Exodus 20:14).
 
 So when you read in the Bible about our heroes of the faith (Hebrews 11), and you see where they had more than one living wife at a time, just know that these men were sinning against the Lord their God. Yes, even David, who had multiple wives, was "a man after God's own heart" (1 Samuel 13:14), committed the sin of adultery from the moment he treated someone other than Michal as his own wife.
 
@@ -73,13 +71,7 @@ You are expending your thoughts, words, and deeds that can only result in death.
 
 I told my kids, "If you chose to do certain things like drink or smoke, the effects are usually its own consequence." This is ultimately true with sin. 
 
-We are already born in sin. From that birth, we choose to sin every day of our lives. Remember that even in the good we do, we are still marred and tainted by sin. Good deeds and good words with sinful thoughts -- then all the supposed good things are sin.
-
->Galatians 5:9 A little leaven leavens the whole batch of dough.
-
-And
-
->James 2:10 For whoever keeps the entire law, and yet stumbles at one point, is guilty of breaking it all.
+We are already born in sin. From that birth, we choose to sin every day of our lives. Remember that even in the good we do, we are still marred and tainted by sin. Good deeds and good words with sinful thoughts -- then all the supposed good things are sin (Galatians 5:9; James 2:10).
 
 We read the passage of Lot and his daughters. One of the most vile and most wicked depictions of sin in the Bible. Their lewd and heinous acts brought forth two separate nations of people that continued into sinful idolatry, hating and detesting the Lord their God
 

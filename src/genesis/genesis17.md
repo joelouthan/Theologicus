@@ -273,13 +273,7 @@ Jesus Christ our Lord
 
 It's not Abraham
 
-The actions of Abraham is because he believed God!
-
->**Romans 4:9-12** Is this blessing only for the circumcised, then? Or is it also for the uncircumcised? For we say, Faith was credited to Abraham for righteousness. In what way, then, was it credited — while he was circumcised, or uncircumcised? It was not while he was circumcised, but uncircumcised. And he received the sign of circumcision as a seal of the righteousness that he had by faith while still uncircumcised. This was to make him the father of all who believe but are not circumcised, so that righteousness may be credited to them also. And he became the father of the circumcised, who are not only circumcised but who also follow in the footsteps of the faith our father Abraham had while he was still uncircumcised.
-
->**Genesis 15:6** Abram believed the LORD, and he credited it to him as righteousness.
-
->**Ephesians 2:8–10** For you are saved by grace through faith, and this is not from yourselves; it is God’s gift—not from works, so that no one can boast. For we are his workmanship, created in Christ Jesus for good works, which God prepared ahead of time for us to do.
+The actions of Abraham is because he believed God (Romans 4:9-12; Genesis 15:6; Ephesians 2:8-10)!
 
 **What did Abraham do?** He did nothing but believe and trust that  God had the words of eternal life, and he came to know that he would see the blessed day of the Holy One of God, and rejoiced because God sent his only begotten Son to live and die to fulfill and finish the promise he made from the beginning.
 

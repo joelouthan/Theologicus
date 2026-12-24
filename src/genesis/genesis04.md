@@ -110,9 +110,7 @@
 
 ### Stop counting your sins
 
-If you are in Christ, there is no limit to his forgiveness for your sins
-
->Matthew 18:21-22 Then Peter approached him and asked, “Lord, how many times must I forgive my brother or sister who sins against me? As many as seven times?”22 “I tell you, not as many as seven,” Jesus replied, “but seventy times seven.
+If you are in Christ, there is no limit to his forgiveness for your sins (Matthew 18:21-22)
 
 Stop counting your sins. God has infinitely placed all of your sins upon his Son if you believe and trust in him.
 

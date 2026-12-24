@@ -73,11 +73,7 @@
 ### Furthermore, since we are to read Genesis 16 as figurative, the free offer of the gospel is extended to both the descendants of Ishmael and of Isaac
 
 - We have all fallen short of the glory of God -- both Jews and Gentiles alike
-- While the Jews have the law and the Gentiles have the law written upon our hearts. we have all failed to obey the law of God
-
->Romans 8:8 Those who are in the flesh cannot please God.
-
->Romans 8:9-11 You, however, are not in the flesh, but in the Spirit, if indeed the Spirit of God lives in you. If anyone does not have the Spirit of Christ, he does not belong to him. Now if Christ is in you, the body is dead because of sin, but the Spirit gives life because of righteousness. And if the Spirit of him who raised Jesus from the dead lives in you, then he who raised Christ from the dead will also bring your mortal bodies to life through his Spirit who lives in you.
+- While the Jews have the law and the Gentiles have the law written upon our hearts. we have all failed to obey the law of God (Romans 8:8-11)
 
 ## Our Response
 
