@@ -99,12 +99,6 @@ The Doctrine of the Trinity is such a mystery. The moment we try to demystify it
 
 >1 Corinthians 8:6 yet for us there is one God, the Father. All things are from him, and we exist for him. And there is one Lord, Jesus Christ. All things are through him, and we exist through him.
 
-Every Lord's Day, in my church, [Reforming Truth Church (Lexington, KY)](https://reformingtruth.church) will conclude our Communion with this utterly Triune declaration:
-
->Glory to the Father, and to the Son, and to the Holy Spirit, As it was in the beginning, is now, and ever shall be world without end. Amen.
-
-After singing praises, the hearing of God's law, the Confession of our Sins, the Assurance of Pardon, the Catechism, the Prayers, with the preaching of the Gospel and to take the wine and the bread--our little church boldly and loudly declares this fact: that God is Triune and He is Glorious and He is Eternal! Amen!
-
 ### the Son is eternally begotten of the Father
 
 >John 1:14–18 The Word became flesh and dwelt among us. We observed his glory, the glory as the one and only Son from the Father, full of grace and truth. (John testified concerning him and exclaimed, “This was the one of whom I said, ‘The one coming after me ranks ahead of me, because he existed before me.’ ”) Indeed, we have all received grace upon grace from his fullness, for the law was given through Moses; grace and truth came through Jesus Christ. No one has ever seen God. The one and only Son, who is himself God and is at the Father’s side—he has revealed him.
