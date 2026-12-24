@@ -6,7 +6,7 @@
 
 Am I giving this extra stars because it was written in the 4th century and thus, getting some sort of extra credit for a very readable translation? Perhaps.
 
-But it is what it is and what it is, is this: a simple, wonderful, foundational, Biblically-doctrinal book of great importance.
+But it is what it is, and what it is is this: a simple, wonderful, foundational, Biblically doctrinal book of great importance.
 
 Easy to read.
 
