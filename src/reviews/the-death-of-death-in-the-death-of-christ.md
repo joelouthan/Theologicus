@@ -62,35 +62,23 @@ It is not ‘whosever will’ but ‘whosever believes’.
 
 In other words, It is not ‘the gospel is the power of God in salvation for those who believe and do not believe’ but rather ‘for those who believe’. (Romans 1:16)
 
->Romans 1:16 For I am not ashamed of the gospel, because it is the power of God for salvation to everyone who believes, first to the Jew, and also to the Greek.
-
 It is not ‘for our sake and the sake of the unbelievers, that God made Christ to be sin who knew no sin so that in him we might be the righteousness of God’ but rather ‘for our sake—the sake of those believe’. (2 Corinthians 5:21)
 
 But what about 1 John 2:2?
 
 >1 John 2:2 He himself is the atoning sacrifice for our sins, and not only for ours, but also for those of the whole world.
 
-If that was the only passage in that epistle, then you would have a strong case. But it is not. Look at verse 3:
-
->1 John 2:3 This is how we know that we know him: if we keep his commands.
+If that was the only passage in that epistle, then you would have a strong case. But it is not. Look at verse 3: "This is how we know that we know him: if we keep his commands" (1 John 2:3).
 
 I would be absolute remiss if I did not proclaim the gospel at this moment.
 
->James 2:10 For whoever keeps the entire law, and yet stumbles at one point, is guilty of breaking it all.
-
->Galatians 3:10 For all who rely on the works of the law are under a curse, because it is written, Everyone who does not do everything written in the book of the law is cursed.
-
-And.
-
->John 3:36 The one who believes in the Son has eternal life, but the one who rejects the Son will not see life; instead, the wrath of God remains on him.
-
-You and I never kept the law and do not possess the ability to keep all of the law. You and I are born of Adam and therefore, born into sin.
+You and I never kept the law and do not possess the ability to keep all of the law (James 2:10; Galatians 3:10). You and I are born of Adam and therefore, born into sin.
 
 You have two ways to look at these passages: One, despair and rebellion. Why even bother?
 
 Or the other, in the words of the Apostles Paul: "Who is going to save me from this body of death?"
 
-The answer is the only man who perfectly obey the law of God and died in our place for our sins: Jesus Christ our Lord. Believe in him and you will be saved!
+The answer is the only man who perfectly obey the law of God and died in our place for our sins: Jesus Christ our Lord. Believe in him and you will be saved (John 3:36)!
 
 By cherry-picking John’s verses, we can easily make the case that salvation is possible and that possibility rests on us. But when we take in the words of John (inspired by God, 2 Timothy 3:16), as a whole, we can easily see that John is not even contending for the possibility of salvation for all of mankind but laying out actual marks of the Christian.
 
