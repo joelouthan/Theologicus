@@ -82,7 +82,7 @@ The answer is the only man who perfectly obey the law of God and died in our pla
 
 By cherry-picking John’s verses, we can easily make the case that salvation is possible and that possibility rests on us. But when we take in the words of John (inspired by God, 2 Timothy 3:16), as a whole, we can easily see that John is not even contending for the possibility of salvation for all of mankind but laying out actual marks of the Christian.
 
-Hear me out: what I am not contending is the apparent opposite; that is, “Are you saying that, for some people, there is no possib
+Hear me out: what I am not contending is the apparent opposite; that is, “Are you saying that, for some people, there is no possibility of being saved by God?"
 
 No, what I am adamantly, vehemently, boldly, loudly, and passionately contending for is this:
 
@@ -92,7 +92,7 @@ One and done.
 
 We are not going to sit here and try to determine who is elect and who is not. If Salvation is of God alone then Election completely is on God alone. The Doctrine of Predestination and Election is this absolute truth, “God predestines those destined to death into life.” and “God elects.”. That’s it. No, not because’s or maybe’s or hopefully’s. He choosing of His people happened before the foundation of the earth was in place. He didn’t choose out of some jacked-up game of “Duck Duck Damn”. Instead, He chose His people out of the overflow of His unmatched love because He is Love. This is a love that is not defined by our broken minds in a fallen world within the context a darken culture. This is the absolute truth and the standard bearing of what love actual is—defined by God alone.
 
-Those who would rail against God, say blasphemous and traitorous things against God until their last and final breath, they will then be judged once and be hated in that judgment just like Esau. 3 and not a moment before their dying breath.
+Those who would rail against God, say blasphemous and traitorous things against God until their last and final breath, will then be judged once and be hated in that judgment just like Esau. They will not be *finally* judged before their last breath.
 
 But, for as long as they draw breath on this earth, I know that God saves. How can I say? Because God is the only one who saves. Because the weight of any person’s salvation rests on not that person but rather rests on the person of Jesus Christ and his perfect, definite, complete, and satisfactory work, I will continue preaching, teaching and discussing the precious gospel of the Lord Jesus Christ with all of the world—both believers and non-believers alike—until He comes and gets me or I drop dead in the ground.
 
