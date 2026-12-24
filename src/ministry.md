@@ -55,13 +55,13 @@ In other words, I was dead in my trespasses and sins against the Almighty God (E
 
 But God, being absolutely incomparable in grace and mercy, saved me (Ephesians 2:4–5). Not because I have done anything good in my life (Titus 3:4–5). I have done everything wicked in my life (Romans 5:8). But God looked down on me, dead in my sins, took pity, and called me forth as Christ would call forth Lazarus out of the grave of the dead (John 11:43–44).
 
-Do you see this? My heart turned towards him, and it had nothing to do with my own activation of God's love (John 6:44). No! God made his mind up before the foundation of the world that the Father would send his only begotten Son to live and die to come to save my soul (Ephesians 1:4–6; 1 Peter 1:18–20; John 3:16).
+Do you see this? My heart turned towards him, and it had nothing to do with my own activation of God's love (John 6:44). No! God made up His mind before the foundation of the world to send His only begotten Son to live and die to save my soul (Ephesians 1:4–6; 1 Peter 1:18–20; John 3:16).
 
 The crucifixion of my only, only Lord Jesus Christ happened nearly 2,000 years before I was even born, let alone born again to love God. I did not activate the love of God, but rather, God loved me first (1 John 4:10, 19; John 15:16).
 
 God gave me His Son (Romans 8:32). God gave me His Spirit (Galatians 4:6). God the Father has made his home with me (John 14:23).
 
-What kind of love is this (1 John 3:1)? It can only be the Triune God who is the only one and true God that saves (Isaiah 45:21–22; Zephaniah 3:17).
+What kind of love is this (1 John 3:1)? Only the Triune God can be the one and true God who saves (Isaiah 45:21–22; Zephaniah 3:17).
 
 It stands to reason: if God could save a wretch like me (1 Timothy 1:15–16), then no one is outside the reach of his mighty saving arm (Isaiah 50:2; 59:1).
 
@@ -71,7 +71,7 @@ It is like I ask my kids, "Does God have T-Rex arms?" Of course, He doesn't (Num
 
 **Creedal**: [Apostles](./creed-apostles/index.md), [Nicene](./creed-nicene/index.md), [Chalcedonian](./creed-chalcedonian/index.md), and [Athanasian](./creed-athanasian/index.md).
 
-**Confessional**: First, the [1689 Second London Baptist Confession](./confession-1689/index.md).
+**Confessional**: First, the [1689 Second London Baptist Confession](./confession-1689/index.md) before converting to 
 
 ## MINISTRY EXPERIENCE
 
