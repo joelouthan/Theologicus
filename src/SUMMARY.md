@@ -1,6 +1,6 @@
 # Summary
 
-[Introduction](Theologicus/index.md)
+[Introduction](index.md)
 
 # Creeds
 
