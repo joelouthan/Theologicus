@@ -32,11 +32,11 @@ It was in around the same time I started to seriously read the Bible for the fir
 
 *“That’s unconditional election for sure.”*
 
-*“Crap, that’s obviously limited atonement!”*
+*“OH M, that’s obviously limited atonement!”*
 
 Over and over again, what started as a basic whisper of an introduction to Calvinism made the passages jump off the page.
 
-From what I believe by the Spirit alone, by the will of the Father alone, by the Word of God alone, my mind was able to grab a hold of the Calvinism and make them my own.
+From what I believe by the Spirit alone, by the will of the Father alone, by the Word of God alone, my mind was able to grab a hold of Calvinism and make it my own.
 
 Yes, Limited (or to use a more modern vernacular, perfect, definite, precise, complete) Atonement was the one that I most struggled with the longest. It wasn’t because I struggled with that Christ died on the cross for the possibility of us being saved because that is completely illogical and in a way, antithesis to the attributes of God himself but rather, there were still many passages, most of them Johannine, that suggest that Christ did die for the world.
 
