@@ -31,6 +31,11 @@
 
 -----------
 
+- [Belgic Confession]()
+- [Thirty-Nine Articles]()
+- [First London Baptist Confession of Faith]()
+- [Westminster Confession of Faith]()
+- [The Savoy Declaration]()
 - [Second London Baptist Confession of Faith](confession-1689/index.md)
   - [Introduction](confession-1689/1689-0-introduction.md)
   - [Foreword](confession-1689/1689-0-foreword.md)
@@ -215,11 +220,6 @@
     - [32.3 The Quick & The Dead: Come Lord Jesus--Amen](confession-1689/1689-32-3-the-quick-and-the-dead-come-lord-jesus-amen.md)
   - [Closing](confession-1689/1689-closing.md)
   - [Bibliography](confession-1689/bibliography.md)
-- [Belgic Confession]()
-- [Thirty-Nine Articles]()
-- [First London Baptist Confession of Faith]()
-- [Westminster Confession of Faith]()
-- [The Savoy Declaration]()
 
 # Catechisms
 
