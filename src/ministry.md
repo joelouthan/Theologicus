@@ -5,7 +5,7 @@
 <img class="profile-pic" style="width:179px" src="jlouthan-ai-starry-back-500-01.png">
 Proclaimer of the Gospel ⏵  By the Triune God alone, I will kiss the face of my Savior a million times—for my beloved is mine, and I am his forevermore.
 
-Also, intensely mediocre at StarCraft 2.
+Also, powerfully mediocre at StarCraft 2.
 
 >No pen, no words, no image can express to you the loveliness of my only, only Lord Jesus.
 >
@@ -24,8 +24,6 @@ Also, intensely mediocre at StarCraft 2.
 <p style="clear:both;">
 
 ## MINISTRY VISION
-
-I am a member of my local church, [Reforming Truth Church](https://reformingtruth.church/) (Lexington, KY)--a charter member of the [Grace Reformed Network](https://www.gracereformednetwork.org/).
 
 ### THE GOSPEL of CHRIST
 
@@ -121,7 +119,7 @@ To that end, I am a Reformed Baptist and therefore, credobaptist.
 
 ## MINISTRY EXPERIENCE
 
-### Reforming Truth Church, Lexington, KY (2022 to Present)
+### Reforming Truth Church, Lexington, KY (2022-2026)
 
 - Covenant Member
 - Elder
