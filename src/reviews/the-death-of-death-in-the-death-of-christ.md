@@ -32,27 +32,27 @@ It was in around the same time I started to seriously read the Bible for the fir
 
 *“That’s unconditional election for sure.”*
 
-*“OH M, that’s obviously limited atonement!”*
+*“OH MY, that’s obviously limited atonement!”*
 
 Over and over again, what started as a basic whisper of an introduction to Calvinism made the passages jump off the page.
 
 From what I believe by the Spirit alone, by the will of the Father alone, by the Word of God alone, my mind was able to grab a hold of Calvinism and make it my own.
 
-Yes, Limited (or to use a more modern vernacular, perfect, definite, precise, complete) Atonement was the one that I most struggled with the longest. It wasn’t because I struggled with that Christ died on the cross for the possibility of us being saved because that is completely illogical and in a way, antithesis to the attributes of God himself but rather, there were still many passages, most of them Johannine, that suggest that Christ did die for the world.
+Yes, Limited (or, to use a more modern vernacular, perfect, definite, precise, complete) Atonement was the one that I struggled with the most for the longest time. It wasn’t because I struggled with the idea that Christ died on the cross for the possibility of us being saved because that is completely illogical and, in a way, antithetical to the attributes of God himself, but rather because there were still many passages, most of them Johannine, that suggest that Christ did die for the world.
 
-Still, I was convinced of the truth of Scripture and if I take Proverbs 25:2 to heart and push through any mystery of God using the truth of God, I shall be rewarded with God. I was going to push into this truth once and for all.
+Still, I was convinced of the truth of Scripture, and if I take Proverbs 25:2 to heart and push through any mystery of God using the truth of God, I shall be rewarded with God. I was going to push into this truth once and for all.
 
-That is where this book and John Owen comes in.
+That is where this book and John Owen come in.
 
-This is not an easy book. Don’t turn your nose at the 300 page count. I did the same thing and thought, “Psssh, I can burn through this.” Then you get to Owen’s text itself and the publisher decided to use 7 point font.
+This is not an easy book. Don’t turn your nose at the 300-page count. I did the same thing and thought, “Psssh, I can burn through this.” Then you get to Owen’s text itself and the publisher decided to use 7-point font.
 
-It took me six months to read through this book. Often, I would read the left side of the open book, read the right side of the open book, close the book and then dwell on it for a while.
+It took me six months to read through this book. Often, I would read the left side of the open book, read the right side of the open book, close the book, and then dwell on it for a while.
 
-Those words were thick, heady and weighty. In the weight of those words, Owen takes all the offenses of opponents of Christ’s Perfect Atonement and turns them on their head.
+Those words were thick, heady, and weighty. In the weight of those words, Owen takes all the offenses of opponents of Christ’s Perfect Atonement and turns them on their head.
 
 For example, John 3:16.
 
-There is a book out now called Whosoever Will. The one of the main premises of this book is that John 3:16 is in the defense of the possibility of salvation by God.
+There is a book out now called Whosoever Will. One of the main premises of this book is that John 3:16 is in defense of the possibility of salvation by God.
 
 But let us actually look at the all-time famous verse:
 
@@ -76,9 +76,9 @@ You and I never kept the law and do not possess the ability to keep all of the l
 
 You have two ways to look at these passages: One, despair and rebellion. Why even bother?
 
-Or the other, in the words of the Apostles Paul: "Who is going to save me from this body of death?"
+Or the other, in the words of the Apostle Paul: "Who is going to save me from this body of death?"
 
-The answer is the only man who perfectly obey the law of God and died in our place for our sins: Jesus Christ our Lord. Believe in him and you will be saved (John 3:36)!
+The answer is the only man who perfectly obeyed the law of God and died in our place for our sins: Jesus Christ our Lord. Believe in him, and you will be saved (John 3:36)!
 
 By cherry-picking John’s verses, we can easily make the case that salvation is possible and that possibility rests on us. But when we take in the words of John (inspired by God, 2 Timothy 3:16), as a whole, we can easily see that John is not even contending for the possibility of salvation for all of mankind but laying out actual marks of the Christian.
 
