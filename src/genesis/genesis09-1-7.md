@@ -71,9 +71,7 @@ This verse here sums it up: whatever God has called us to do, he will give grace
 
 In other words, take it all the way back to Genesis 6: "But Noah found favor in the eyes of the Lord."
 
->Ephesians 2:8-9 For you are saved by grace through faith, and this is not from yourselves; it is God’s gift—9 not from works, so that no one can boast.
-
-You and I will need favor and grace to do his will. No exceptions.
+You and I will need favor and grace to do his will (Ephesians 2:8-9). No exceptions.
 
 ><sup> 2 </sup> The fear and terror of you will be in every living creature on the earth, every bird of the sky, every creature that crawls on the ground, and all the fish of the sea. They are placed under your authority.  ><sup> 3 </sup> Every creature that lives and moves will be food for you; as I gave the green plants, I have given you everything. <sup> 4 </sup> However, you must not eat meat with its lifeblood in it.
 
@@ -143,9 +141,7 @@ Jesus Christ is the blessing.
 
 ><sup> 7 </sup> But you, be fruitful and multiply; spread out over the earth and multiply on it.” 
 
-The covenants of God, the promises of God, in the working of God to save his people is because God loves us so much.
-
->John 3:14-17 Just as Moses lifted up the snake in the wilderness, so the Son of Man must be lifted up,so that everyone who believes in him may have eternal life. For God loved the world in this way: He gave his one and only Son, so that everyone who believes in him will not perish but have eternal life. For God did not send his Son into the world to condemn the world, but to save the world through him.
+The covenants of God, the promises of God, in the working of God to save his people is because God loves us so much (John 3:14-17).
 
 Love God. Obey God. And go and tell others of this amazingly good news.
 

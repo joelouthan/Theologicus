@@ -107,11 +107,7 @@ One side note: I don't know why Complementarians use this as a way to defend the
 
 >Romans 8:16-18 The Spirit himself testifies together with our spirit that we are God’s children,and if children, also heirs—heirs of God and coheirs with Christ—if indeed we suffer with him so that we may also be glorified with him. For I consider that the sufferings of this present time are not worth comparing with the glory that is going to be revealed to us.
 
-And yet, Christ subjected himself to that same suffering--even to the point of death.
-
->Isaiah 53:3–5 He was despised and rejected by men, a man of suffering who knew what sickness was. He was like someone people turned away from; he was despised, and we didn’t value him. Yet he himself bore our sicknesses, and he carried our pains; but we in turn regarded him stricken, struck down by God, and afflicted. But he was pierced because of our rebellion, crushed because of our iniquities; punishment for our peace was on him, and we are healed by his wounds.
-
->Philippians 2:5–8 Adopt the same attitude as that of Christ Jesus, who, existing in the form of God, did not consider equality with God as something to be exploited. Instead he emptied himself by assuming the form of a servant, taking on the likeness of humanity. And when he had come as a man, he humbled himself by becoming obedient to the point of death— even to death on a cross.
+And yet, Christ subjected himself to that same suffering--even to the point of death (Isaiah 53:3-5; Philippians 2:5-8).
 
 ### God still blesses us despite the curse
 

@@ -82,9 +82,7 @@ If all the arguments I have ever heard against the Doctrines of God or what we c
 
 Don't look at it like God is giving you a multiple choice like Morpheus in The Matrix with the blue or the red pill. Or for our non-sci-fi fans, another choice, "Should I have Reese's Puffs or Cocoa Puffs for breakfast?"
 
-The choice to be with God is the dead coming alive. Don't look at it like a mere choice, "Should I get a green or a red truck?" Look at this choice in the right manner:
-
->John 11:41–43  So they removed the stone. Then Jesus raised his eyes and said, “Father, I thank you that you heard me. I know that you always hear me, but because of the crowd standing here I said this, so that they may believe you sent me.”After he said this, he shouted with a loud voice, “Lazarus, come out!”
+The choice to be with God is the dead coming alive. Don't look at it like a mere choice, "Should I get a green or a red truck?" Look at this choice in the right manner (John 11:41-43).
 
 Dead people do not choose. They are dead. They just lay be dead. Lazarus was 4 days dead. Super dead. Likewise, in our sins, we are super dead in our sins and trespasses. But what happens? But God, in his great love our us, calls out to our dead souls and cold hearts, pulls our expired hearts out, gives us his own heart and his own spirit. And now, we get to live. Now we are alive. Now we choose to live. There is only one way to live--live to God. To not live to God, to sin and trespass against God is death.
 
@@ -98,17 +96,11 @@ Since you and me are alive to Christ, you and I get to minister and love and ser
 
 Remember when I asked you to look in the gap between chapters 11 and 12. What is happening between verses is just as important in this passage as the verses themselves. All of Scriptures is breathed out by God (2 Timothy 3:16)--every period, comma, tittle, and iota is his word was breathed out by God and even the gaps, pauses, and half pauses are breathed out by God.
 
-We could read verses 1-4 where God speaks to Abram and then read the rest of the chapter as Abram merely responding to that calling. But you and I know that when God speaks, it is not mere data being exchanged between two beings but rather, something supernatural is going on, for:
-
->Isaiah 55:11  so my word that comes from my mouth will not return to me empty, but it will accomplish what I please and will prosper in what I send it to do.”
+We could read verses 1-4 where God speaks to Abram and then read the rest of the chapter as Abram merely responding to that calling. But you and I know that when God speaks, it is not mere data being exchanged between two beings but rather, something supernatural is going on (Isaiah 55:11).
 
 When the children of God are called by God to live to God, the moment we believe and trust in him (because our dead hearts could not live and trust in him because we are dead).
 
-Now we are truly alive. Now we live to God. 
-
->1 John 5:1  Everyone who believes that Jesus is the Christ has been born of God, and everyone who loves the Father also loves the one born of him.
-
->John 3:3  Jesus replied, “Truly I tell you, unless someone is born again, he cannot see the kingdom of God.”
+Now we are truly alive. Now we live to God (1 John 5:1; John 3:3).
 
 Abram was elected, chosen, thought of, loved by God before the "foundations of the world" (Ephesians 1), that is, before "in the beginning, God created the heavens and the earth" (Genesis 1:1). Because of that great love and affection by God, Abram was born again and born of God.
 
@@ -140,15 +132,11 @@ Paul would double down with rest of the Bible: we are not saved by good works bu
 
 Because we are born in the iniquity of Adam, and death and sin passed from generation to generation until this day, infecting every man, woman, and child, showing no mercy and grace, devouring and crushing all humankind.
 
-There is one man, who walked this earth, prophesied by certain preachers of old, that would be the Messiah that humanity longed for:
-
->Isaiah 9:6–7  For a child will be born for us, a son will be given to us, and the government will be on his shoulders. He will be named Wonderful Counselor, Mighty God, Eternal Father, Prince of Peace. The dominion will be vast, and its prosperity will never end. He will reign on the throne of David and over his kingdom, to establish and sustain it with justice and righteousness from now on and forever. The zeal of the LORD of Armies will accomplish this.
+There is one man, who walked this earth, prophesied by certain preachers of old, that would be the Messiah that humanity longed for (Isaiah 9:6-7).
 
 And since Jesus was not born of Adam, he did not come to add to our sin which filled all of mankind, but he come to save us from it.
 
-Within the history of mankind, in the middle of chaos, death, and confusion, God elects. God predestined. God foreknew each one of us. Again, let me repeat what the Bible makes abundantly clear. That God did not look down the corridors of time, saw that those who were doing good or picked God as their Savior and picked those people to be saved. No! But that God saw all of humanity, foreknew our hearts were cold and and dead, and saw in our weakness, faithless, worthless, sinful selves--he took pity, he gave us grace, mercy, and love--and he did so by sending his precious only begotten Son, Jesus Christ, to die for us:
-
->Romans 5:8  But God proves his own love for us in that while we were still sinners, Christ died for us.
+Within the history of mankind, in the middle of chaos, death, and confusion, God elects. God predestined. God foreknew each one of us. Again, let me repeat what the Bible makes abundantly clear. That God did not look down the corridors of time, saw that those who were doing good or picked God as their Savior and picked those people to be saved. No! But that God saw all of humanity, foreknew our hearts were cold and and dead, and saw in our weakness, faithless, worthless, sinful selves--he took pity, he gave us grace, mercy, and love--and he did so by sending his precious only begotten Son, Jesus Christ, to die for us (Romans 5:8).
 
 Abram was effectually, effectively, called-to-the-living, heart-exchanged, spirit-indwelt, righteousness-deposited by God through the simple words:
 
@@ -158,9 +146,7 @@ Abram was effectually, effectively, called-to-the-living, heart-exchanged, spiri
 >
 ><sup> 3 </sup> I will bless those who bless you, I will curse anyone who treats you with contempt, and all the peoples on earth will be blessed through you. 
 
-Jesus, on this earth, had more than a few words to say about Abraham, whom Galatians and Hebrews calls, "the father of our faith". He says:
-
->John 8:56 Your father Abraham rejoiced to see my day; he saw it and was glad.”
+Jesus, on this earth, had more than a few words to say about Abraham, whom Galatians and Hebrews calls, "the father of our faith". He says: "Your father Abraham rejoiced to see my day; he saw it and was glad" (John 8:56).
 
 Abraham was born again. And now he saw the kingdom of God.
 

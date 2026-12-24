@@ -36,9 +36,7 @@ Let us start off by reading the text first and then go to God in prayer:
 
 ## The Support
 
-Before we even mention Noah's name, we must stop here and examine the effects of sin for:
-
->Romans 6:23a For the wages of sin is death...
+Before we even mention Noah's name, we must stop here and examine the effects of sin (Romans 6:23).
 
 ### Before we get to death, sin will lead us straight to the demonic
 
@@ -48,9 +46,7 @@ Compare: Angelic/Demonic vs. Royals vs. Sethite debates.
 
 Remember Gen 3 to 4 to 5.
 
-I have said this time and time before: the supernatural forces has more to do with your life than you can possible see and imagine. You cannot see but it has a great impact on your life than anything circumstance within the material plane.
-
->Ephesians 6:12 For our struggle is not against flesh and blood, but against the rulers, against the authorities, against the cosmic powers of this darkness, against evil, spiritual forces in the heavens.
+I have said this time and time before: the supernatural forces has more to do with your life than you can possible see and imagine. You cannot see but it has a great impact on your life than anything circumstance within the material plane (Ephesians 6:12).
 
 Without God, you are fighting the wrong fight and against the wrong people. You spend your time being hateful and hating one another instead waging war on the real enemies of God--namely Satan and demons, hell, sin, and death. 
 
@@ -60,9 +56,7 @@ Without God, you are fighting the wrong fight and against the wrong people. You 
 
 We already know the spirit within mankind departed mankind when Adam and Eve sinned against man. We know by perusing through the Old Testament that the Spirit never rests upon the mankind permanently until the Holy Spirit descended upon Jesus until his death. Now that Christ has lived the perfect life, died the saving death of his people, and was resurrected by the Spirit back into life, the Spirit of God rests upon all Christians to take them home.
 
-This is not Holy Spirit but rather, the breath of life of God by God. Don't forget that God was still in the business of multiplying mankind despite our sinful ways. God declared that Man shall die. In this decree in verse 3, God declares that man will not live forever nor even for a long time. (The life expectancy of man starts to decline after God makes this decree.)
-
->Romans 5:12-14 Therefore, just as sin entered the world through one man, and death through sin, in this way death spread to all people, because all sinned. In fact, sin was in the world before the law, but sin is not charged to a person’s account when there is no law. Nevertheless, death reigned from Adam to Moses, even over those who did not sin in the likeness of Adam’s transgression. He is a type of the Coming One.
+This is not Holy Spirit but rather, the breath of life of God by God. Don't forget that God was still in the business of multiplying mankind despite our sinful ways. God declared that Man shall die (Romans 5:12-14). In this decree in verse 3, God declares that man will not live forever nor even for a long time. (The life expectancy of man starts to decline after God makes this decree.)
 
 ## God
 
@@ -118,9 +112,7 @@ Here's something else that's crystal clear:
 
 ><sup> 7 </sup>Then the LORD said, “I will wipe mankind, whom I created, off the face of the earth, together with the animals, creatures that crawl, and birds of the sky—for I regret that I made them.”
 
-Let us, once and for all, dismiss the foolish notion of "Old Testament God / New Testament God." There is one God and he is the maker of heaven and hell. Let us also dismiss the wrong notion of "Father is the God in the Old Testament and Jesus is the God of the New Testament because the Father is so angry and Jesus just preaches love one another.
-
->John 3:36 The one who believes in the Son has eternal life, but the one who rejects the Son will not see life; instead, the wrath of God remains on him.
+Let us, once and for all, dismiss the foolish notion of "Old Testament God / New Testament God." There is one God and he is the maker of heaven and hell. Let us also dismiss the wrong notion of "Father is the God in the Old Testament and Jesus is the God of the New Testament because the Father is so angry and Jesus just preaches love one another (John 3:36).
 
 Also, go and read Acts 5 and see what the Holy Spirit does to Ananias and Sapphira for lying to God.
 

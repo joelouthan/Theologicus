@@ -56,9 +56,7 @@ Let us get into the text and let us see God for who he really is.
 
 Satan here will immediately attack the children of God and lie about God's perfect provision and generosity.
 
-The counter punch to this Satanic lie comes from Christ himself:
-
->Matthew 6:31-34So don’t worry, saying, ‘What will we eat?’ or ‘What will we drink?’ or ‘What will we wear?’For the Gentiles eagerly seek all these things, and your heavenly Father knows that you need them. But seek first the kingdom of God and his righteousness, and all these things will be provided for you. Therefore don’t worry about tomorrow, because tomorrow will worry about itself. Each day has enough trouble of its own.
+The counter punch to this Satanic lie comes from Christ himself (Matthew 6:31-34).
 
 God is generous by default. Listen, he created everything out of nothing. Do you think he is limited in his provision?
 
@@ -108,9 +106,7 @@ In this, the serpent told a half-true, which is always a full lie. But the Devil
 
 They didn't die instantly. But they did die. The spirit of God that was in them left their now mortal, sin-filled bodies to rot and perish.
 
-The counter punch to this was the life and existence of Jesus Christ.
-
->Romans 8:10-11 Now if Christ is in you, the body is dead because of sin, but the Spirit gives life because of righteousness. And if the Spirit of him who raised Jesus from the dead lives in you, then he who raised Christ from the dead will also bring your mortal bodies to life through his Spirit who lives in you.
+The counter punch to this was the life and existence of Jesus Christ (Romans 8:10-11).
 
 Jesus was born just like we were. Grew in stature and wisdom. And when the time came to step into his ministry, the Spirit of God descended upon him and remained in Christ until Jesus gave up his spirit on the cross so that the children of God would live forever!
 
@@ -162,19 +158,11 @@ You followed your heart. And you end up in the deepest, darkest trenches, left f
 
 >3:6 The woman saw that the tree was good for food and delightful to look at, and that it was desirable for obtaining wisdom. So she took some of its fruit and ate it; she also gave some to her husband, who was with her, and he ate it.
 
-Here's how Paul describes that moment:
-
->Romans 1:21-23 For though they knew God, they did not glorify him as God or show gratitude. Instead, their thinking became worthless, and their senseless hearts were darkened. Claiming to be wise, they became foolsand exchanged the glory of the immortal God for images resembling mortal man, birds, four-footed animals, and reptiles.
+Here's how Paul describes that moment (Romans 1:21-23).
 
 In this great exchange, we swapped God for something that we thought for something that would make us happy. But in the end, we exchanged God for death.
 
-Christ arrives and he exchanges death for Himself.
-
->John 6:65-69 He said, “This is why I told you that no one can come to me unless it is granted to him by the Father.”
->
->66 From that moment many of his disciples turned back and no longer accompanied him. So Jesus said to the Twelve, “You don’t want to go away too, do you?”
->
->68 Simon Peter answered, “Lord, to whom will we go? You have the words of eternal life. We have come to believe and know that you are the Holy One of God.”
+Christ arrives and he exchanges death for Himself (John 6:65-69).
 
 ### Realize and know: sin brings shame into our souls
 
@@ -190,9 +178,7 @@ The only way you can be free from shame is to be open and confess your sins to t
 
 >3:8 Then the man and his wife heard the sound of the LORD God walking in the garden at the time of the evening breeze, and they hid from the LORD God among the trees of the garden.
 
-Christ will do this for each and every one of us:
-
->Matthew 11:28 “Come to me, all of you who are weary and burdened, and I will give you rest.
+Christ will do this for each and every one of us (Matthew 11:28).
 
 You do not need to be afraid. Christ has come to save you, commune with you, and be with you.
 
@@ -246,17 +232,13 @@ I was introduced to porn when I was 8. I was addicted to porn longer than some o
 
 That was the moment that single human born of a woman would be born into sin. There would be no escaping from it--not even death.
 
-Paul puts it like this:
-
->Ephesians 2:1-3 And you were dead in your trespasses and sinsin which you previously walked according to the ways of this world, according to the ruler of the power of the air, the spirit now working in the disobedient. We too all previously lived among them in our fleshly desires, carrying out the inclinations of our flesh and thoughts, and we were by nature children under wrath as the others were also.
+Paul puts it like this (Ephesians 2:1-3).
 
 We were so foolish, dumb, blind, and dead that we didn't know we were being deceived and led astray right into death.
 
 But this what God is offering: Himself.
 
-This is his response to his lost and forsaken children:
-
->Ephesians 2:4-5 But God, who is rich in mercy, because of his great love that he had for us,made us alive with Christ even though we were dead in trespasses. You are saved by grace!
+This is his response to his lost and forsaken children (Ephesians 2:4-5).
 
 You are not going to think right and love right on your own. If you sit and think I don't need God to do those things, then I have no good news for you. But if you know you are desperate and need to be rescued from the world and this life, call to Jesus.
 
@@ -264,6 +246,4 @@ Call upon his name and he will give himself over to you.
 
 He is going to ask for your life--all of your thoughts, your heart, your sin, your wrongdoings, everything. But in exchange he gives you eternal life, complete satisfaction, fullness of joy and pleasures evermore.
 
-Paul says it like this:
-
->Galatians 2:20 I have been crucified with Christ, and I no longer live, but Christ lives in me. The life I now live in the body, I live by faith in the Son of God, who loved me and gave himself for me.
+Paul says it like this (Galatians 2:20).

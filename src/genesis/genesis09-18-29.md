@@ -75,50 +75,25 @@ God is exalted and high and lifted up--infinitely far above us.
 
 Man is mortal and born in sin and depravity--far from the glory of God.
 
-Make no mistake: look at Religious History. Man will go to great lengths to either exalt Man above his place or make God a little lower than he ought.  Once you do that, you are no longer orthodox and proper and history. Congratulations, you have just created a false religion which the Bible rightfully declares is led by demons (Deuteronomy 32:16-17; 1 Corinthians 10:20)
-
->Deuteronomy 32:16-17 They provoked his jealousy with different gods;
-they enraged him with detestable practices.
-17 They sacrificed to demons, not God,
-to gods they had not known,
-new gods that had just arrived,
-which your ancestors did not fear.
-
->1 Corinthians 10:20 No, but I do say that what they sacrifice, they sacrifice to demons and not to God. I do not want you to be participants with demons!
+Make no mistake: look at Religious History. Man will go to great lengths to either exalt Man above his place or make God a little lower than he ought.  Once you do that, you are no longer orthodox and proper and history. Congratulations, you have just created a false religion which the Bible rightfully declares is led by demons (Deuteronomy 32:16-17; 1 Corinthians 10:20).
 
 God has saved man. God has wiped wickedness from the earth. Yet, Noah sins in the eyes of God.
 
-And I don't have short-term memory loss: I remember the declaration in Genesis 6.
-
->Genesis 6:8-9 Noah, however, found favor with the LORD.These are the family records of Noah. Noah was a righteous man, blameless among his contemporaries; Noah walked with God.
+And I don't have short-term memory loss: I remember the declaration in Genesis 6 (Genesis 6:8-9).
 
 How do we reconcile the these two opposing issues?
 
-I think that any Christian who has been saved for longer than a moment already feel this strain. We believe in God, trust in God, and by the Spirit alone, obey Christ but yet we fall.
+I think that any Christian who has been saved for longer than a moment already feel this strain. We believe in God, trust in God, and by the Spirit alone, obey Christ but yet we fall (Romans 7:22-24).
 
->Romans 7:22-24 For in my inner self I delight in God’s law,but I see a different law in the parts of my body, waging war against the law of my mind and taking me prisoner to the law of sin in the parts of my body. What a wretched man I am! Who will rescue me from this body of death?
-
-Guess what? Salvation is not a one time thing. It is an every day, every hour, every second type of thing.
+Guess what? Salvation is not a one time thing. It is an every day, every hour, every second type of thing (Romans 8:12-13).
 
 I look back at my life with God and see how he will rescue me from my sins over and over again; from despair over and over again; from darkness over and over again; from wickedness over and over again.
 
 God don't stop. God can't stop. Never stop rescuing us. It is what he does.
 
->Romans 8:12-13 So then, brothers and sisters, we are not obligated to the flesh to live according to the flesh,because if you live according to the flesh, you are going to die. But if by the Spirit you put to death the deeds of the body, you will live.
+God sees you and knows you and sees that you stumble. But he gives himself to you and with his strength and Spirit, you always get back up one more time (Proverbs 24:16).
 
-> Proverbs 24:16 Though a righteous person falls seven times,
-he will get up,
-but the wicked will stumble into ruin.
-
-God sees you and knows you and sees that you stumble. But he gives himself to you and with his strength and Spirit, you always get back up one more time.
-
-He never grows tired. He never weakens. He never gives up. He doesn't become exasperated with you. In fact, it is the opposite:
-
->Zephaniah 3:17 The LORD your God is among you,
-a warrior who saves.
-He will rejoice over you with gladness.
-He will be quiet in his love.
-He will delight in you with singing.”
+He never grows tired. He never weakens. He never gives up. He doesn't become exasperated with you. In fact, it is the opposite (Zephaniah 3:17).
 
 He rejoices because you stumble to get up once more.
 
@@ -171,9 +146,7 @@ What does God do about the problem of evil? Everything, continuous for all time 
 
 Let me address something real quick: it has been the wickedness of preachers before me that would say that all African descendants were from the family of Ham and because of the curse of Noah, descendants of Ham--more specifically, Ham's son, Cush--were to always be slaves of the white race.
 
-That is wickedness. That is evil. That is blasphemy. And if you believe and teach that, you are the son of Satan and a child of hell by the declaration of Jesus Christ.
-
->John 8:44 You are of your father the devil, and you want to carry out your father’s desires. He was a murderer from the beginning and does not stand in the truth, because there is no truth in him. When he tells a lie, he speaks from his own nature, because he is a liar and the father of lies.
+That is wickedness. That is evil. That is blasphemy. And if you believe and teach that, you are the son of Satan and a child of hell by the declaration of Jesus Christ (John 8:44).
 
 In Noah's drunken stupor and hangover, he probably felt like the smallest person in the world and it shows. Leaning on his own shame and guilt, he attempts to curse one of his son's descendants. Now, did it work? We don't know a Canaanite today so you can make the argument it did work.
 
