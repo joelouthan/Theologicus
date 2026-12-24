@@ -61,13 +61,11 @@
 
 *Why is God so quick to judge sin?*
 
-> **2 Pet. 3:9-10** The Lord is not slow to fulfill his promise as some count slowness, but is patient toward you, not wishing that any should perish, but that all should reach repentance. But the day of the Lord will come like a thief, and then the heavens will pass away with a roar, and the heavenly bodies will be burned up and dissolved, and the earth and the works that are done on it will be exposed.
-
-Both the prophet Jonah and we know that God is, "&#91;. . .&#93; a gracious and compassionate God, slow to anger, abounding in faithful love, and one who relents from sending disaster." (Jon. 4:2)
+Both the prophet Jonah and we know that God is, "&#91;. . .&#93; a gracious and compassionate God, slow to anger, abounding in faithful love, and one who relents from sending disaster" (Jonah 4:2).
 
 God is not slow
 
-He gives ample time for any of us to repent
+He gives ample time for any of us to repent (2 Peter 3:9-10)
 
 *Selah*
 
@@ -242,14 +240,7 @@ in all their actions.
 
 *homework* I dare you to search Revelation for "sexual immorality" - *pornea* (*Gk.*) and see what God's response to that sin
 
-We know Jerusalem sinned the exact same way --
-
-> **Zeph. 1:4** I will stretch out my hand against Judah
-and against all the residents of Jerusalem.
-I will cut off every vestige of Baal
-from this place,
-the names of the pagan priests
-along with the priests;
+We know Jerusalem sinned the exact same way (Zephaniah 1:4)
 
 ### He cleanses our sin and iniquities and then causes us to obey him
 
@@ -259,22 +250,11 @@ Vengeance is mine, says the Lord
 
 Don't you know, that God will do whatever it takes, in order to conquer the our enemies of our sin, Satan, demons, hell and death -- in order to save us from our sins?
 
-Contrast v9 with Rom. 3:13
+Contrast v9 with Romans 3:13-18
 
-> **Rom. 3:13-18** Their throat is an open grave;
-they deceive with their tongues.
-Vipers' venom is under their lips.
-Their mouth is full of cursing and bitterness.
-Their feet are swift to shed blood;
-ruin and wretchedness are in their paths,
-and the path of peace they have not known.
-There is no fear of God before their eyes.
+*Wait for me (Zephaniah 3:8)... I will give you a new heart and I will place my Spirit within you and cause you to follow my statutes and carefully observe my ordinances. (Ezek 36)*
 
-*Wait for me (Zeph 3:9)... I will give you a new heart and I will place my Spirit within you and cause you to follow my statutes and carefully observe my ordinances. (Ezek 36)*
-
-If the Lord our God has to separate you & cleanse you from your sin -- guaranteed cleaned -- gave you a new heart, his Spirit -- and we known this because he has given his only begotten Son to us in Jesus Christ -- in order for us to begin to obey him (Ezek. 36:24-28), do you not think he has unmuted and cleansed our venomous tongues so that we will call upon the name of the Lord?
-
-> **Mk. 9:25** When Jesus saw that a crowd was quickly gathering, he rebuked the unclean spirit, saying to it, "You mute and deaf spirit, I command you: Come out of him and never enter him again."
+If the Lord our God has to separate you & cleanse you from your sin -- guaranteed cleaned -- gave you a new heart, his Spirit -- and we known this because he has given his only begotten Son to us in Jesus Christ -- in order for us to begin to obey him (Ezek. 36:24-28), do you not think he has unmuted and cleansed our venomous tongues so that we will call upon the name of the Lord (Mark 9:25)?
 
 > **Is. 35:4-6** Say to the cowardly:
 
@@ -340,15 +320,9 @@ Our repentance is not good enough
 
 That is why God gave his only begotten Son
 
-In pure grace upon grace --
+In pure grace upon grace (1 John 1:9)
 
-> **1 Jn. 1:9** If we confess our sins, he is faithful and righteous to forgive us our sins and to cleanse us from all unrighteousness.
-
-If you have the Christ, guess what, God has given you the gift of repentance
-
-> **Acts 11:18** When they heard this they became silent. And they glorified God, saying, "So then, God has given repentance resulting in life even to the Gentiles."
-
-> **2 Tm. 2:25** instructing his opponents with gentleness. Perhaps God will grant them repentance leading them to the knowledge of the truth.
+If you have the Christ, guess what, God has given you the gift of repentance (Acts 11:18; 2 Timothy 2:25)
 
 > **Heb. 12:17** *On Esau* For you know that later, when he wanted to inherit the blessing, he was rejected because he didn't find any opportunity for repentance, though he sought it with tears.
 
