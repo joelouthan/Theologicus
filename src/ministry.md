@@ -110,9 +110,9 @@ It is like I ask my kids, "Does God have T-Rex arms?" Of course, He doesn't. He 
 
 ## DOCTRINAL STATEMENT
 
-Creedal: [Apostles](./creed-apostles/index.md), [Nicene](./creed-nicene/index.md), [Chalcedonian](./creed-chalcedonian/index.md), and Athanasian Creed.
+**Creedal**: [Apostles](./creed-apostles/index.md), [Nicene](./creed-nicene/index.md), [Chalcedonian](./creed-chalcedonian/index.md), and [Athanasian](./creed-athanasian/index.md).
 
-I am Confessional and confess the 1689 Second London Baptist Confession. My exposition of the 1689 Confession is [here](./confession-1689/index.md).
+**Confessional**: First
 
 To that end, I am a Reformed Baptist and therefore, credobaptist.
 
