@@ -62,9 +62,7 @@ That is powerful love.
 
 Yours to do: is to give the only thing you and I have to offer to the Son of God who is God: our sin.
 
-Christ does not invite us and the world into his kingdom. Christ does not have a soft "come if you want to--if you are not too busy" under his rule as though he is throwing some sort of party.
-
->Matthew 22:8-14 “Then he told his servants, ‘The banquet is ready, but those who were invited were not worthy. 9 Go then to where the roads exit the city and invite everyone you find to the banquet.’ 10 So those servants went out on the roads and gathered everyone they found, both evil and good. The wedding banquet was filled with guests. 11 When the king came in to see the guests, he saw a man there who was not dressed for a wedding. 12 So he said to him, ‘Friend, how did you get in here without wedding clothes? ’ The man was speechless. 13 “Then the king told the attendants, ‘Tie him up hand and foot, and throw him into the outer darkness, where there will be weeping and gnashing of teeth.’ 14 “For many are invited, but few are chosen.”
+Christ does not invite us and the world into his kingdom. Christ does not have a soft "come if you want to--if you are not too busy" under his rule as though he is throwing some sort of party (Matthew 22:8-14).
 
 This is the gospel--this is the good news: Christ is commanding you and me and every single child born of Adam to repent of our sins. 
 

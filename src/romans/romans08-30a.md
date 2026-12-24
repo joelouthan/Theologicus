@@ -45,8 +45,6 @@ Or flip it the other way: I have done so well all of my life. I did the right th
 
 The argument of “From eternity past, God saw me and saw that I choose him.” We know that Romans 5:8 says otherwise.
 
->Romans 5:8  But God proves his own love for us in that while we were still sinners, Christ died for us.
-
 Jesus said it distinctly:
 
 >John 15:16 You did not choose me, but I chose you. I appointed you to go and produce fruit and that your fruit should remain, so that whatever you ask the Father in my name, he will give you.
