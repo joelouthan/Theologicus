@@ -82,11 +82,11 @@ The answer is the only man who perfectly obey the law of God and died in our pla
 
 By cherry-picking John’s verses, we can easily make the case that salvation is possible and that possibility rests on us. But when we take in the words of John (inspired by God, 2 Timothy 3:16), as a whole, we can easily see that John is not even contending for the possibility of salvation for all of mankind but laying out actual marks of the Christian.
 
-Hear me out: what I am not contending is the apparent opposite, that is, “Joe, are you say that there are some people (many people if you believe Jesus 1) who have no possibility of being saved?”
+Hear me out: what I am not contending is the apparent opposite; that is, “Are you saying that, for some people, there is no possib
 
 No, what I am adamantly, vehemently, boldly, loudly, and passionately contending for is this:
 
-The only way somebody is saved is by God alone for salvation is of the Lord alone and He alone is mighty to save.
+The only way somebody is saved is by God alone, for salvation is of the Lord alone, and He alone is mighty to save.
 
 One and done.
 
