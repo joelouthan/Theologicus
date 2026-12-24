@@ -18,9 +18,7 @@
 
 ### First, believe and trust in God
 
-How do you do that? First, God has to do the work in order for you to believe and trust in him.
-
->Ezekiel 11:19-20 And I will give them one heart, and a new spirit I will put within them. I will remove the heart of stone from their flesh and give them a heart of flesh, that they may walk in my statutes and keep my rules and obey them. And they shall be my people, and I will be their God.
+How do you do that? First, God has to do the work in order for you to believe and trust in him (Ezekiel 11:19-20).
 
 All of the Sunday School, seminary, church services, being a preacher's kid, read all the theology books, consistent on your daily Bible readings--none of that will get you to love and worship God. God will have to change your heart and change your mind first.
 
@@ -94,9 +92,7 @@ If you stop praying for a while, get back on the horse. Don't grieve over not pr
 
 Some of y'all act like prayer doesn't work.
 
->James 1:5-8 Now if any of you lacks wisdom, he should ask God—who gives to all generously and ungrudgingly—and it will be given to him. But let him ask in faith without doubting. For the doubter is like the surging sea, driven and tossed by the wind. That person should not expect to receive anything from the Lord, being double-minded and unstable in all his ways.
-
-That's called double-mindedness. Don't pray if you don't think God will answer. You pray because you know that God will answer.
+That's called double-mindedness (James 1:5-8). Don't pray if you don't think God will answer. You pray because you know that God will answer.
 
 Let me give you a real life example.
 

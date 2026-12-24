@@ -128,9 +128,7 @@ Trust in God because God has saved you to himself and he gives you his word
 >You have tried me and found nothing evil;  
 >I have determined that my mouth will not sin.
 
-When you turn to God and believe and trust in him, that same righteousness belongs to you.
-
->2 Corinthians 5:21 He made the one who did not know sin to be sin for us, so that in him we might become the righteousness of God.
+When you turn to God and believe and trust in him, that same righteousness belongs to you (2 Corinthians 5:21).
 
 ### Turn from sin, run with boldness and audacity to Christ and confess your sins
 
@@ -146,9 +144,7 @@ Not letting you stew in your your filth. Instant. Now. Quick as a wink he will f
 
 Here is more gifts you get when you turn to God.
 
->Hebrews 4:16 Therefore, let us approach the throne of grace with boldness, so that we may receive mercy and find grace to help us in time of need.
-
-God gives mercy and God gives grace to help us in our time of need.
+God gives mercy and God gives grace to help us in our time of need (Hebrews 4:16).
 
 I have seen this play out in two ways in my own life. When I was first saved by God, the porn habit vanished. I was doing deep erasures of my server hard drives. And people in IT and Data Recovery know what this means: I would delete my terabyte drives of all the porn I had stored up every since the Internet became public 7 times over and then rewrite my drives with 1s and 0s. I knew how to recover such data and I knew how to erase data.
 

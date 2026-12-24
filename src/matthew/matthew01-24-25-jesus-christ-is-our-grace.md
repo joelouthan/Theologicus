@@ -16,28 +16,19 @@ I want us not only to see God in his word but to see God’s grace in the life o
 
 ### When Joseph woke up
 
-Our tomorrow is never a guarantee by God.
-
-For:
-
->Proverbs 27:1 Don’t boast about tomorrow,  
-for you don’t know what a day might bring.
+Our tomorrow is never a guarantee by God (Proverbs 27:1).
 
 Let us give thanks to God for he has given us grace!
 
 ### he did as the Lord’s angel had commanded him.
 
-God gives all grace for you to obey him. For:
-
->Ezekiel 36:24–27 “ ‘For I will take you from the nations and gather you from all the countries, and will bring you into your own land. I will also sprinkle clean water on you, and you will be clean. I will cleanse you from all your impurities and all your idols. I will give you a new heart and put a new spirit within you; I will remove your heart of stone and give you a heart of flesh. I will place my Spirit within you and cause you to follow my statutes and carefully observe my ordinances.
+God gives all grace for you to obey him (Ezekiel 36:24-27).
 
 Let us give thanks to God for he has given us grace!
 
 ### He married her
 
-Before the sin entered into our world, we were blessed with a few things: love, righteousness, holiness, rest, work, and marriage. These were gifts of God. For:
-
->Genesis 2:24 This is why a man leaves his father and mother and bonds with his wife, and they become one flesh.
+Before the sin entered into our world, we were blessed with a few things: love, righteousness, holiness, rest, work, and marriage. These were gifts of God (Genesis 2:24).
 
 Let us give thanks to God for he has given us grace!
 
