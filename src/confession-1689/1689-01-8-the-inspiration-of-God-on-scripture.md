@@ -18,21 +18,27 @@
 
 ### The Old Testament in Hebrew (which was the native language of the people of God of old), and the New Testament in Greek (which at the time of the writing of it was most generally known to the nations), being immediately inspired by God, and by his singular care and providence kept pure in all ages, are therefore authentic
 
-The 1689 teaches that only the original manuscripts can be declared to be inerrant and infallible. In other words, the words written down from the hand of the author from the inspiration of the Holy Spirit can only be called inerrant and infallible. 
+God breathed out the Old Testament in Hebrew, with a few passages in Aramaic, and the New Testament in Greek. "Immediately inspired" means that nothing stood between God and what was written. The words that the prophets and apostles set down were the very words God meant for them to write.
 
-Copies and translations will have minor differences and errors in them. Are we to worry? Are we missing out? Have we gotten the gospel wrong?
+But notice that the confession goes further than that. It does not only say that the Scriptures were pure when they were first written. It says that by God's "singular care and providence" they have been "*kept* pure in all ages." The God who gave his word has also guarded it.
 
-No. Not even in the least bit.
+What about the copies? For centuries, the Scriptures were copied by hand, and those copies have differences. Most of them are small matters, like spelling and word order. Are we to worry? Are we missing out? Have we gotten the gospel wrong?
 
-What is mind boggling about the translations from the Hebrew and the Greek manuscripts is that despite the minor differences and errors, no, none, zero primary and secondary doctrines were changed and affected. The gospel is always the gospel. Christ is still Christ. The Triune God is still Triune. Creeds are still the Creeds. Confessions (that came 1200 years after the Creeds) are still Confessional.
+No. Not in the least bit.
 
-You and I don't have to worry that we have missed something. We have God and his word. We haven't missed a thing.
+What is mind-boggling is that, with so many manuscripts and with so many differences among them, not one doctrine of our faith hangs on a disputed reading. The gospel is still the gospel. Christ is still Christ. The Triune God is still Triune. The churches that confessed the faith in the 300s and the churches that confessed it in the 1600s were reading the same Scriptures and worshiping the same Lord.
 
-Or you can be like every single human in history who overthought this point went searching the Scriptures for some other kind of life when the Scriptures testify about Jesus Christ:
+God did not preserve his word by locking up one perfect copy in a vault. He spread thousands of copies across the world, so that no king, pope, or heretic could ever get his hands on all of them to change them.
+
+So you and I don't have to worry that we have missed something. We have God, and we have his word.
+
+What we *should* worry about is searching the Scriptures for some other kind of life when the Scriptures testify about Jesus Christ:
 
 >John 5:39 You pore over the Scriptures because you think you have eternal life in them, and yet they testify about me.
 
 ### so as in all controversies of religion, the church is finally to appeal to them
+
+Why do the original languages matter? Compare these two translations:
 
 >John 1:1 (New World Translation) In the beginning was the Word, and the Word was with God, and **the Word was a god**.
 
@@ -40,7 +46,7 @@ vs.
 
 >John 1:1 In the beginning was the Word, and the Word was with God, and **the Word was God**.
 
-This is a quote from the Bible translation used from cult known as Jehovah's Witnesses. The Jehovah's Witnesses uses all the same terminology that Christians do: Jesus, God, Spirit. But their version means something completely different. The prime example is that, to them, Jesus is not god.
+The first is from the New World Translation, the Bible of the Jehovah's Witnesses. The Jehovah's Witnesses use many of the same words that Christians do, such as Jesus, God, and Spirit, but they mean something completely different by them. The prime example is that they deny that Jesus is Almighty God.
 
 >John 8:58 (New World Translation) Jesus said to them: “Most truly I say to you, before Abraham came into existence, **I have been.**”
 
@@ -48,22 +54,28 @@ vs.
 
 >John 8:58 Jesus said to them, “Truly I tell you, before Abraham was, **I am.**”
 
-Through scholastic dishonesty, they have twisted the translation to make their Bible deny that Jesus is God. No reputable Greek scholar will support that claim.
+They have bent the translation to fit their doctrine, so that their Bible denies that Jesus is God. The overwhelming majority of Greek scholars reject "a god" in John 1:1, whatever their own theology may be.
 
-This is where Christians can make their appeal to: the original ancient languages of Hebrew for the Old Testament and Greek and some Aramaic for the New Testament.
+How do we settle a controversy like that? We go back to the text that God gave us, the Hebrew of the Old Testament and the Greek of the New. A translation has authority because, and only as far as, it faithfully tells us what the original says.
 
-For the English language, we are incredibly blessed to have multiple translations. Not only can we find one we prefer to read and *will read* but any major errors in translation will automatically be spotlighted because it will go off sideways versus the other major English translations.
+In English, we are incredibly blessed to have many good translations. Not only can we find one that we *will read*, but we can also lay them side by side. When one translation goes off sideways from all the rest, it stands out, and we know to ask why.
 
-From that, minor differences are just minor differences and again, they do not affect any primary or secondary doctrines of our faith. Even doctrines like baptism: who gets baptized and how they are baptized. Consider the differences between the paedo- and credobaptists. I know many Presbyterians and Baptists use the same translation. There isn't a translation that slants against one mode of baptism over the other.
+Among the major translations, most of the differences are just differences in wording. They don't change what Christians believe. Take baptism: who gets baptized, and how? Presbyterians and Baptists disagree, yet many of them read the very same translation. The debate is over what the text means and not over whose Bible is right.
 
-Where translations go wrong, they go wrong all the way.
-
-And this is what the orthodox, catholic church appeals to: the original languages for all matters and all controversies.
+So this is where the whole church, in every place and in every age, makes her final appeal: not to a council, a tradition, or a favorite translation, but to the Scriptures as God gave them.
 
 ### But because these original tongues are not known to all the people of God, who have a right unto, and interest in the Scriptures, and are commanded in the fear of God to read and search them, therefore they are to be translated into the vulgar language of every nation unto which they come, that the Word of God dwelling plentifully in all, they may worship him in an acceptable manner, and through patience and comfort of the Scriptures may have hope
 
-Knowing ancient language is a gift, blessing and privilege by God. 1% of the population know it. Here is the real blessing: because ancient language knowledge is such a privilege, God has sought it right and good through his blessing and provision to translate the Bible into every language of the world. In many times, when a language did not have a written language, the Bible was translated to provide a written language for those people. Why?
+"Vulgar" does not mean crude here. It means *common*. The vulgar language is the language that ordinary people speak at the supper table.
+
+Knowing the ancient languages is a gift, a blessing, and a privilege from God, and very few people have it. But look at what the confession says about everyone else. *All* the people of God have a right to the Scriptures. They have an interest, or a share, in them. And they are commanded to read and search them. God would not command his people to read a book and then leave it locked up in a language that they cannot read.
+
+Men paid for that conviction with their lives. William Tyndale was strangled and burned in 1536 after giving the English people the New Testament in their own tongue.
+
+So God has seen fit to bring the Bible into language after language. In many places, the people had no written language at all, and the translators first had to give them an alphabet so that they could read the word of God. Why go to all that trouble?
 
 >they may worship him in an acceptable manner, and through patience and comfort of the Scriptures may have hope
 
-God sought it to gospel of his Son that his word would be preserved through out all time--even prior to the invention of the printing press or the Internet--to bring it to every person in the world today and unto the future until Christ returns. That is such an extraordinary feat that it must be of God. Look at church history--mankind will always disagree. But God preserves. Blessed be his name.
+That is why. Worship and hope. A mother in a village you have never heard of can open the Scriptures in her own language, learn how to worship the living God, and have hope when her child is sick.
+
+God has preserved his word through all of these centuries, long before the printing press and the internet, and he is still carrying it to the nations until Christ returns. That is such an extraordinary feat that it must be of God. Look at church history. Mankind will always disagree. But God preserves. Blessed be his name.

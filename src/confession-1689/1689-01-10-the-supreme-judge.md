@@ -16,34 +16,50 @@
 
 ## A Thought
 
-I think Spurgeon said it best:
+A line often credited to Spurgeon says it best:
 
->The Word of God is the anvil upon which the opinions of men are smashed. None are more unjust in their judgments of others than those who have a high opinion of themselves.
+>The Word of God is the anvil upon which the opinions of men are smashed.
 
-In the Reformed doctrine of *sola Scriptura*, one key teaching remains primary: that the Scripture remains infallible in all matters. Faith and practice to be sure. What about the areas of science, philosophy, and history and the like?
+When Christians disagree, who gets the last word? The confession answers that the supreme judge "can be no other but the Holy Scripture delivered by the Spirit." Then it brings four witnesses into the courtroom and has each of them take a seat below the bench.
 
-This reminds me of Luther and Calvin's hard counter to the Nicolaus Copernicus' theory of heliocentric (that is our system revolves around the sun). Luther and Calvin's view held to a widely accepted common belief that our system revolved around the earth.[^mathison-copernicus] Calvin and Luther held staunchly to this and defended it because of the account in Joshua 10:
+**The decrees of councils.** Councils can be a great gift. When Arius denied that the Son is truly God, the Council of Nicaea answered him in 325, and we are still blessed by it. But why do we receive what Nicaea said? Because it is what the Scriptures say. The council was right because it bowed to the word of God. Other councils have been wrong, and we know it the same way.
+
+**The opinions of ancient writers.** We should read Augustine, Athanasius, and Chrysostom. We should read the Reformers and the Puritans, too. They saw things that we miss. But they also disagreed with each other, and sometimes with themselves. Being old does not make a man infallible.
+
+**The doctrines of men.** This includes your favorite preacher, your denomination, and your confession. It includes the 1689 itself. A confession that says that Scripture is the supreme judge is asking to be examined by Scripture. And it certainly includes me.
+
+**Private spirits.** These are the people who say, "God told me." Maybe the voice is sincere. Maybe the feeling is strong. But no inner voice gets to overrule what the Spirit has already said in the Scriptures. He does not contradict himself.
+
+Notice that the confession does not tell us to throw these witnesses out. They "are to be *examined*." We listen to them, we learn from them, and then we hold them up to the word of God. Paul says that not even he gets a pass, nor an angel from heaven, if the gospel being preached is a different gospel (Galatians 1:8).
+
+So what about the times when *we* get Scripture wrong?
+
+In the days of Luther and Calvin, nearly everybody believed that the sun revolved around the earth, and most Christians thought that the Bible said so. After all, look at Joshua:
 
 >Joshua 10:13 And the sun stood still and the moon stopped until the nation took vengeance on its enemies. Isn’t this written in the Book of Jashar? So the sun stopped in the middle of the sky and delayed its setting almost a full day.
 
-The Bible said. "The sun and the moon stood still. Obviously, that means they rotate around the earth." Which we now know, thanks to the works of Galileo Galilei, among many others, that indeed, our system revolves around the sun.
+Then Copernicus proposed that the earth revolves around the sun. An offhand remark against the idea is attributed to Luther at his dinner table, and a famous quotation against Copernicus has been pinned on Calvin, though no one has ever been able to find it in his writings.[^mathison-copernicus] In time, thanks to Galileo Galilei and many others, it became clear that the earth does indeed revolve around the sun.
 
-Wny do I say all of that? I have long told others, "The Bible is not a science book primarily but a theology book." That is not to say, when it does speak on matters outside of theology, like science or history, that it can be ignored because it does not have to be infallible on those subjects.
+Was the Bible wrong? No. Joshua described what he saw, just as we still talk about the sunrise. The Bible had not failed. Some of its readers had asked it to say something that it was not saying.
 
-Yet, the author of the Bible is the Creator of all things. All things include historical events and scientific facts. For all events are by his sovereignty, for:
+I have long told others, "The Bible is not primarily a science book but a theology book." Please don't hear me say that the Bible can be wrong when it touches on science or history. It cannot be. It is infallible in everything that it teaches because its author is the Creator of all things. Every event in history is under his sovereign hand:
 
 >Job 42:2 I know that you can do anything and no plan of yours can be thwarted.
 
-And all science and knowledge come from him, for:
+And everything that is true is his. We don't need to be afraid of any honest discovery, for:
 
 >1 Corinthians 3:21-23 So let no one boast in human leaders, for everything is yours — whether Paul or Apollos or Cephas or the world or life or death or things present or things to come — everything is yours, and you belong to Christ, and Christ belongs to God.
 
 That is all fine and good, but what about the theory of evolution?
 
-We should be mindful that, with all the advancements that mankind has been able to accomplish, this is at the sovereign kindness and mercy of God our Father and of the Lord Jesus Christ. In that end, we will always have theories. Yet, in due time, the truth will come to light, and we will have a better grasp of how our universe came into existence.
+Christians know, without a shadow of a doubt, that God created the heavens and the earth. The confession says that he did it "in the space of six days," and we will take that up in 4.1. Someone will come along and say, "Wait, that is impossible. It must have taken billions of years." Interesting theory. But theories come and go, and the word of God stays. How God did it, *scientifically*, may be more than we will ever know on this side of heaven.
 
-Christians know, without a shadow of a doubt, *theologically*, that God created the heavens and the earth in six days. Someone has come along and said, "wait that is impossible--it must have taken billions of years." Interesting theory. Let us depend on God to figure out how God created the universe *scientifically*. It seems lofty to think that we will know that information on this side of heaven. But just in my lifetime, I stand in amazement and awe over the advancements in science and technology. Because, as Paul said, everything that God provided is ours because we belong to Christ and Christ belongs to God.
+I do stand in amazement at how far science and technology have come in my own lifetime. All of it is the sovereign kindness of God our Father. We can receive it with thanks and still remember who the judge is.
 
-To that end, **our faith is finally resolved**. 
+And so we come to the end of the chapter on the Holy Scriptures. Scripture is the only sufficient, certain, and infallible rule. God had it written down for us. Its authority comes from him. His Spirit opens our eyes to it. It lacks nothing that we need, and it is clear about how we are saved. God has preserved it, and it is its own best interpreter. So where do we go when everyone is arguing and we don't know whom to believe? We go to the word of God, and we rest there. The confession uses that very word: "in whose sentence we are to *rest*."
+
+You don't have to win every argument. You don't have to figure out everything. The Judge has spoken, and to all who trust in his Son, his sentence is life.
+
+There, **our faith is finally resolved**.
 
 [^mathison-copernicus]: A much better explanation of this whole ordeal can be found in Keith Mathison, "Luther, Calvin, and Copernicus: A Reformed Approach to Science and Scripture," Ligonier Ministries, June 1, 2012, <https://www.ligonier.org/learn/articles/luther-calvin-and-copernicus-reformed-approach-science-and-scripture>.

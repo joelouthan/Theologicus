@@ -245,6 +245,6 @@ And when Satan tempted Christ, he answered:
 
 We live on every word that comes from the mouth of God, and he has given us those words in the Scriptures. God has spoken. Are we listening?
 
-[^strawman]: In fairness to Charismatics, I don't care for the argument that they claim to heal the sick by their own power. Every Charismatic I would take seriously says that it is God who heals. Anyone who claims that power for himself is a false shepherd.
+[^strawman]: In fairness to Charismatics, I don't care for the argument that they claim to heal the sick by their own power. No sound Charismatic would say that. It is God who heals, and anyone who claims that power for himself is a false shepherd.
 
 [^dawkins-red-chair]: Richard Dawkins, "Red Chair Interview," CNN, September 5, 2012, video, <https://www.cnn.com/videos/living/2012/09/05/orig-red-chair-richard-dawkins.cnn>.
