@@ -63,17 +63,13 @@ When you study the Gospels, you see this Romans 8:30 theme played out. When we r
 
 This is not a stretch. This is the word of God which is divinely inspired--breathed out by God. All of it is profitable for teaching, correction and reproof. (2 Timothy 3:16-17)
 
-And there is no stretch of the imagination when Christ called the Scriptures, "the mouth of God".
-
->Matthew 4:4 He answered, “It is written: Man must not live on bread alone but on every word that comes from the mouth of God.”
+And there is no stretch of the imagination when Christ called the Scriptures, "the mouth of God" (Matthew 4:4).
 
 From that end, I want us to ...
 
 ### See Christ in the book of Ruth
 
-Christ declared that the Scriptures were all about him:
-
->Luke 24:27 Then beginning with Moses and all the Prophets, he interpreted for them the things concerning himself in all the Scriptures.
+Christ declared that the Scriptures were all about him (Luke 24:27).
 
 The Bible is all about Jesus Christ. As it has been said famously before, "Old Testament is Christ concealed while the New Testament is Christ revealed."
 
@@ -97,9 +93,7 @@ To quote Dr Bird:
 >
 >Bird. The Christ Key. 23.
 
-While it is true that the authors in the OT could not have seen the revealed Christ for he was not revealed as the Messiah yet, you best be sure when Moses wrote Genesis 3:15, he knew and believe the gospel of God. For Christ said:
-
->John 8:56 Your father Abraham rejoiced to see my day; he saw it and was glad.”
+While it is true that the authors in the OT could not have seen the revealed Christ for he was not revealed as the Messiah yet, you best be sure when Moses wrote Genesis 3:15, he knew and believe the gospel of God. For Christ said, "Your father Abraham rejoiced to see my day; he saw it and was glad" (John 8:56).
 
 And same goes for the author of Ruth. "Hmm, I already see how in the revealed Messiah that God has grafted in the Gentiles into the family of God. And of course, we are not born of the natural seed of Abraham but the spiritual seed that in the revealed Messiah." Of course the authors of the Old Testament could not see it.
 
@@ -164,15 +158,7 @@ Ruth 1
 
 In God's provision and predestination and leading and directing saves the people of God but then people of God end up in gross sins and wickedness (Judges), sins of slavery (Exodus), sins of incest (Genesis 41), or our deaths (Ruth 1), is God the author of evil?
 
-> **1689.3.1 Sovereignty of God**: God hath decreed in himself, from all eternity, by the most wise and holy counsel of his own will, freely and unchangeably, all things, whatsoever comes to pass; yet so as thereby is God neither the author of sin nor hath fellowship with any therein;
-
->Isaiah 46:10 I declare the end from the beginning, and from long ago what is not yet done, saying: my plan will take place, and I will do all my will.
-
->Ephesians 1:11 In him we have also received an inheritance, because we were predestined according to the plan of the one who works out everything in agreement with the purpose of his will,
-
->James 1:13 No one undergoing a trial should say, “I am being tempted by God,” since God is not tempted by evil, and he himself doesn’t tempt anyone.
-
->1 John 1:5 This is the message we have heard from him and declare to you: God is light, and there is absolutely no darkness in him.
+> **1689.3.1 Sovereignty of God**: God hath decreed in himself, from all eternity, by the most wise and holy counsel of his own will, freely and unchangeably, all things, whatsoever comes to pass; yet so as thereby is God neither the author of sin nor hath fellowship with any therein (Isaiah 46:10; Ephesians 1:11; James 1:13; 1 John 1:5);
 
 >Where have you seen evil done against you that God has turned into good? Can you believe that God allowed that to happen?
 
