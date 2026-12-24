@@ -456,7 +456,7 @@ Simply put:
 
 >Exodus 34:6–7 The LORD passed in front of him and proclaimed: **The LORD—the LORD is a compassionate and gracious God, slow to anger and abounding in faithful love and truth, maintaining faithful love to a thousand generations, forgiving iniquity, rebellion, and sin.** But he will not leave the guilty unpunished, bringing the consequences of the fathers’ iniquity on the children and grandchildren to the third and fourth generation.
 
-Grace does not leave us in our sin. Some people want grace only because they got caught. They have no intention of turning from their sin. Oh, they would stop if all of their circumstances were good, their spouse acted right, and work were easy. But the moment that life gets a little tough, they go right back to it. I know how that goes.
+Grace does not leave us in our sin. Some people want grace only because they got caught. They have no intention of turning from their sin. Oh, they would stop if all of their circumstances were good, their spouse acted right, and work were easy. But the moment that life gets a little tough, they go right back to it.
 
 God is far more gracious than that. He frees us from sin, and he takes care of it all:
 
