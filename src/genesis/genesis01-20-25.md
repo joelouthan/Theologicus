@@ -129,13 +129,13 @@ If we are to believe and trust in him, we must understand a couple of things.
 
 Here is the call: change your mind about what you have and where it comes from.
 
-Our paychecks, our livelihood, the knowledge in our brains, the strength in our hands, the college we attended, the cars we drive, the clothes on our back, 5G and high speed internet--all of it--comes from God.
+Our paychecks, our livelihood, the knowledge in our brains, the strength in our hands, the college we attended, the cars we drive, the clothes on our back, 5G, and high speed internet--all of it--comes from God.
 
 ## Our Response
 
 ### Believe in God as Provision
 
-But to say we believe in God, trust in Christ and take him at his word, means that we know that He will provide for all of our needs (Matthew 6:31-32).
+But to say we believe in God, trust in Christ, and take him at his word, means that we know that He will provide for all of our needs (Matthew 6:31-32).
 
 God spoke all of creation out of nothing into existence. Do you think he struggles with providing for our needs? Absolutely not.
 

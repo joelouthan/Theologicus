@@ -67,7 +67,7 @@ But when these laws start to dictate that you should sin against God, that is th
 
 But get this: you might face consequences from the wicked rulers that God has placed over you. Each of the Apostles except for one were martyred and slain by their wicked governors. As American as we are, we are no better than that.
 
-Obey your leaders. When they tell you to sin against God, then you defy. Cannot do so by sinning more but doing the things that God has commanded us to do: love him, love others, serve one another and within our power, to live peaceably with one another.
+Obey your leaders. When they tell you to sin against God, then you defy. Cannot do so by sinning more but doing the things that God has commanded us to do: love him, love others, serve one another, and within our power, to live peaceably with one another.
 
 ><sup>5</sup> Therefore, you must submit, not only because of wrath but also because of your conscience.
 

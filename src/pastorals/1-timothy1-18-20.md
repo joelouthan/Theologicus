@@ -27,7 +27,7 @@ Yet, Paul is giving instruction "in keeping with the prophecies previously made 
 
 >1 Corinthians 14:22 speaking in tongues, then, is intended as a sign, not for believers but for unbelievers, while prophecy is not for unbelievers but for believers.
 
-Let us demystify prophecy. Prophecy, in short, points to all of what Christ has done. In the OT, it is what Christ was going to do based on the promises of God. Now we have Christ revealed, crucified, resurrected and ascended, we get to admonish, encourage and point all believers back to the finish work of Christ. We have all received godly encouragement in one form or another. Prophecy is a bit more specific. It hits closer to the heart. But it is no less tested by the word of the Lord.
+Let us demystify prophecy. Prophecy, in short, points to all of what Christ has done. In the OT, it is what Christ was going to do based on the promises of God. Now we have Christ revealed, crucified, resurrected, and ascended, we get to admonish, encourage, and point all believers back to the finish work of Christ. We have all received godly encouragement in one form or another. Prophecy is a bit more specific. It hits closer to the heart. But it is no less tested by the word of the Lord.
 
 Side note: Anybody who says you cannot test all prophecy against Scripture isn't trying hard enough. There is no need to rush the testing (Deuteronomy 18:18-22; 1 Thessalonians 5:20-22). Just pray to the Spirit and he will bring to remembrance all that God has said and taught.
 

@@ -30,17 +30,17 @@ Jesus Christ even promised the “laying on of hands”. My Charismatic friends,
 
 The Gospel authors Matthew, Mark, Luke, and John all testify that Christ said these words.
 
-Tribulation, grievous trouble, severe trials, and suffering, is coming for those who love, believe, trust and follow Christ.
+Tribulation, grievous trouble, severe trials, and suffering, is coming for those who love, believe, trust, and follow Christ.
 
-Distress, great pain, anxiety, or sorrow; acute physical or mental suffering; affliction and trouble is coming for those who love, believe, trust and follow Christ.
+Distress, great pain, anxiety, or sorrow; acute physical or mental suffering; affliction and trouble is coming for those who love, believe, trust, and follow Christ.
 
-Persecution, judgment, and execution based on one’s faith, is coming for those who love, believe, trust and follow Christ.
+Persecution, judgment, and execution based on one’s faith, is coming for those who love, believe, trust, and follow Christ.
 
-Famine, the loss of basic necessities in order to live, is coming for those who love, believe, trust and follow Christ.
+Famine, the loss of basic necessities in order to live, is coming for those who love, believe, trust, and follow Christ.
 
-Nakedness, that is, the loss of basic material possessions, is coming for those who love, believe, trust and follow Christ.
+Nakedness, that is, the loss of basic material possessions, is coming for those who love, believe, trust, and follow Christ.
 
-Sword, terrible violence, is coming for those who love, believe, trust and follow Christ.
+Sword, terrible violence, is coming for those who love, believe, trust, and follow Christ.
 
 ## The Gospel
 

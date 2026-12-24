@@ -98,7 +98,7 @@ Let me give you a real life example.
 
 I know this little old lady. Lived to about 88 years old. Love the Lord her God. Was blessed with a husband, three boys and adopted a little girl. This little old lady prayed every day and every night that God would save her family.
 
-Husband lost his good sense and ran away with some other woman. This lady promptly drove to Phoenix in their family station wagon, picked his sorry butt up and brought him home. A few months later was diagnosed with prostate cancer and passed away after that diagnosis pretty quickly.
+Husband lost his good sense and ran away with some other woman. This lady promptly drove to Phoenix in their family station wagon, picked his sorry butt up, and brought him home. A few months later was diagnosed with prostate cancer and passed away after that diagnosis pretty quickly.
 
 The little old lady continued to pray.
 

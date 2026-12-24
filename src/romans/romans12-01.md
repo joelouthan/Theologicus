@@ -10,7 +10,7 @@
 
 We have spent the first eleven chapters of Romans extolling and magnifying and praising our great God and gone to the greatest details--within our finite wisdom and understanding--on how Christ has saved his people from their sins.
 
-Romans 1-11, with the utmost authority, primacy and beginning of what I would call: a systematic theology. Romans is essentially an exposition on the Old Testament and the life, ministry, words, death, burial resurrection, and ascension of Jesus Christ our Lord. You want to know why those of who love theology love the book of Romans. Because Paul goes into the greatest detail on the power of the gospel.
+Romans 1-11, with the utmost authority, primacy, and beginning of what I would call: a systematic theology. Romans is essentially an exposition on the Old Testament and the life, ministry, words, death, burial resurrection, and ascension of Jesus Christ our Lord. You want to know why those of who love theology love the book of Romans. Because Paul goes into the greatest detail on the power of the gospel.
 
 The gospel is the power of God in salvation for those who believe. It is the only thing that saves us. Nothing else by God--not our minds, hearts, works, his laws, his provision, his creation--can save us. Just this gospel which is Jesus Christ and him crucified. What Paul does in Romans is being able to supernaturally describe this power. It is simply amazing. And for the people of God, it takes our breath away in awe and gives us breath to worship and sing and praise his holy name.
 
@@ -329,8 +329,8 @@ We were evil
 We were dead  
 and We were not looking and could not look for you whatsoever.  
 
-But Your beautiful, sweet and tender  
-love, mercy and grace  
+But Your beautiful, sweet, and tender  
+love, mercy, and grace  
 overflowed for us  
 overwhelmingly  
 undeservedly  
@@ -474,7 +474,7 @@ our Joy
 our Song  
 our Love  
 
-our Jesus Christ, King, Lord, Savior and Messiah  
+our Jesus Christ, King, Lord, Savior, and Messiah  
 our Father, our Father, our Abba, our heart  
 our Holy Spirit, our comfort, our peace, our gift, our breath.  
 

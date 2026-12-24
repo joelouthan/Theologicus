@@ -94,7 +94,7 @@ God does this because God is kind and he is love and his affections were set upo
 
 Again and again, Christ calls you, encourages you, exhorts you, preaches you, invites you, commands you **not** to work harder. For Christ knows we are from dust (Psalm 103) and it is a impossible task to obey the law of God perfectly. You and I cannot. And we have a history of obeying the laws of God that are easy for us and the ignoring the laws of God that are too difficult for us to obey.
 
-No! Christ commands you to give up, give in and **rest in him** (Matthew 11:28-30).
+No! Christ commands you to give up, give in, and **rest in him** (Matthew 11:28-30).
 
 God has the sweetest rest for the soul. Will you take it? Or are you going to keep trying harder to gain the love of God who already loved you because he sent his Son to live and die for you some 2000 years ago. Or to further break your back, crush your soul, and break your heart: go and try to please the world. You will never stop working and it will be for nothing.
 
@@ -106,11 +106,11 @@ The Father sends the Son to do what we could not do and to die in our place. But
 
 >John 16:7 Nevertheless, I am telling you the truth. It is for your benefit that I go away, because if I don’t go away the Counselor will not come to you. If I go, I will send him to you.
 
-God himself will dwell in the hearts of men. He does so by sending His Spirit to come and dwell in the hearts of his people--not temporarily like we saw in the Old Testament--but forever. By the almighty power of the Triune God, he gives you his heart, his Spirit, makes his home in you and gives you peace and righteousness.
+God himself will dwell in the hearts of men. He does so by sending His Spirit to come and dwell in the hearts of his people--not temporarily like we saw in the Old Testament--but forever. By the almighty power of the Triune God, he gives you his heart, his Spirit, makes his home in you, and gives you peace and righteousness.
 
 From there, you are saved. No second baptism of the Holy Spirit. No waiting around for the filling of the Holy Spirit. God from the day he saved you went to work in you to conform you to the image of his son (Romans 8:29; Zechariah 13:8-9; Isaiah 48:10).
 
-See what God has promised. See what God has done. See what God has done. He has told you and me to rest in his Son. Are there sins we must repent? Everyday. But God gave His Son, His Spirit and as a result, the gift of repentance to turn away from sin and death and to turn to him that is life, fullness of joy, and pleasures evermore.
+See what God has promised. See what God has done. See what God has done. He has told you and me to rest in his Son. Are there sins we must repent? Everyday. But God gave His Son, His Spirit, and as a result, the gift of repentance to turn away from sin and death and to turn to him that is life, fullness of joy, and pleasures evermore.
 
 That work in you to conform you to the image of His Son. That is a promise of God. Do we obey? Yes, but that is because God dwells in you. But God promises, He will finish it (Philippians 1:6). All the promises of God are yes and amen.
 

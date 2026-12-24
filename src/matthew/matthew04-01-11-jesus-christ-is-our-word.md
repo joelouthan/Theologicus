@@ -48,7 +48,7 @@ If an unbeliever picked up this Bible, will they hear God speak?
 >that he may instruct him?  
 >But we have the mind of Christ.
 
-The answer is: unless the Triune God regenerates that unbeliever, exchanges their heart, the Holy Spirit dwells in them, Christ is with them and the Father has made his home in them, then the answer is no. The Spirit certainly moves and does as he pleases--he will work on all people in various ways. John 3 does not let us discount that.
+The answer is: unless the Triune God regenerates that unbeliever, exchanges their heart, the Holy Spirit dwells in them, Christ is with them, and the Father has made his home in them, then the answer is no. The Spirit certainly moves and does as he pleases--he will work on all people in various ways. John 3 does not let us discount that.
 
 But to you and I, believers in God, we have the perfect words of God because we have the perfect Son of God.
 

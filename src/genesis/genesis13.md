@@ -12,7 +12,7 @@ Why would I say so strongly that Abram was depraved? Remember the latter half of
 
 Genesis 13 is the new life in Christ. But just like what Romans 7 tells us and if you have been a Christian for longer than five minutes, so that Genesis 12 & 13 shows us our new lives in the gospel.
 
-Genesis 12:1-6 is the Election, Predestination and Calling of God on those whom he has saved. Verse 7-20 is life--guess what--you are going to sin and you can break the promises of God. Not even God can break his own promises--you and I lack a great amount of strength to break something that God has made.
+Genesis 12:1-6 is the Election, Predestination, and Calling of God on those whom he has saved. Verse 7-20 is life--guess what--you are going to sin and you can break the promises of God. Not even God can break his own promises--you and I lack a great amount of strength to break something that God has made.
 
 Now that we have leveled it all out. Here is the mundane everyday life in the gospel. The ordinary. The grind. The toil.
 

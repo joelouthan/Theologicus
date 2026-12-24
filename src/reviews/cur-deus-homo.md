@@ -10,6 +10,6 @@ The format is quite unique in that this is the first theological book I have rea
 
 I was pleased and fortunately to read this book after finishing Athanasius' On the Incarnation of the Word (which was a double joy to read around Christmas) and I felt like Athanasius' work serves as great, worshipful setup to this book. Athanasius lobs the pitch up and Anselm swings for the fences. If I could give the highest recommendation, it would to read On The Incarnation followed by Cur Deus Homo.
 
-After reading, praying, processing and meditating, I would summed up the entire book in this:
+After reading, praying, processing, and meditating, I would summed up the entire book in this:
 
-In man's sinful nature, man lacks the power, ability and free will to fully live for God. However, in His divine nature, God has the power, ability and the free will to die for man so that man might fully live for Him.
+In man's sinful nature, man lacks the power, ability, and free will to fully live for God. However, in His divine nature, God has the power, ability, and the free will to die for man so that man might fully live for Him.

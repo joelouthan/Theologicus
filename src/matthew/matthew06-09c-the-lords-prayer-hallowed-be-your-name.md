@@ -161,7 +161,7 @@ laid out the path to You,
 
 I get to enjoy Your presence. 
 
-Because of Your Son’s life, death and resurrection,
+Because of Your Son’s life, death, and resurrection,
 
 the absolute truth is that
 

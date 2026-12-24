@@ -57,7 +57,7 @@ The question is, are you going to pay for your sins or is the one who who sits o
 
 > Therefore, since we know the fear of the Lord, we try to persuade people. What we are is plain to God, and I hope it is also plain to your consciences. 
 
-This is the free offer of the gospel: preach the good news to every creature (Mark 16:15). That is, we have failed to obey the law but God who gave the law has sent his Son to obey, live and die for sinners who failed to obey. Trust in his Son and you will be saved. Else, you will face the wrath of his Son.
+This is the free offer of the gospel: preach the good news to every creature (Mark 16:15). That is, we have failed to obey the law but God who gave the law has sent his Son to obey, live, and die for sinners who failed to obey. Trust in his Son and you will be saved. Else, you will face the wrath of his Son.
 
 >We are not commending ourselves to you again, but giving you an opportunity to be proud of us, so that you may have a reply for those who take pride in outward appearance rather than in the heart. For if we are out of our mind, it is for God; if we are in our right mind, it is for you. For the love of Christ compels us, since we have reached this conclusion, that one died for all, and therefore all died. And he died for all so that those who live should no longer live for themselves, but for the one who died for them and was raised.
 

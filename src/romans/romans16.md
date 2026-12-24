@@ -90,7 +90,7 @@ Amen.
 
 >Mark 15:20-21 After they had mocked him, they stripped him of the purple robe and put his clothes on him. They led him out to crucify him. They forced a man coming in from the country, who was passing by, to carry Jesus’s cross. He was **Simon of Cyrene, the father of Alexander and Rufus**.
 
-Where we cannot be absolutely sure, most Bible scholars have determined that Mark's Gospel was the first gospel to be written, finished and distributed (in around 60AD). This means that Mark's (secretary of Peter) account, more than likely got into the hands of the other Gospel writers, (Matthew, Luke, and John) as well as the Apostles Paul and the writer of Hebrews. 
+Where we cannot be absolutely sure, most Bible scholars have determined that Mark's Gospel was the first gospel to be written, finished, and distributed (in around 60AD). This means that Mark's (secretary of Peter) account, more than likely got into the hands of the other Gospel writers, (Matthew, Luke, and John) as well as the Apostles Paul and the writer of Hebrews. 
 
 Now why is that so important. The writing style of Mark was very action-oriented, almost a journalistic style of writing--documenting what Christ has actively done in his ministry. In other words, the actions of Christ. Think of that as a news report.
 

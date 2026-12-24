@@ -47,7 +47,7 @@ That is the Christian life. That is what the local church looks like. That is wh
 
 This noble and prominent distant relative of Naomi is a picture of provision in our lives. All that God has given Boaz--nobility, prominence, wealth, stability--whatever that might be was never intended to terminate on Boaz but rather for one another.
 
-Some might push back, for whatever reasons, "Wouldn't some people take advantage of that?" To which I would say, "Yes, they would and I hope they do." Don't we take full advantage of God's grace? No. But we do take advantage of it because God is a good God with never-ending goodness, grace, mercies and love for us. He gives generously and without measure so that we can give generously. Our Source is infinite. God provides so we get to give (Romans 12:8, 13).
+Some might push back, for whatever reasons, "Wouldn't some people take advantage of that?" To which I would say, "Yes, they would and I hope they do." Don't we take full advantage of God's grace? No. But we do take advantage of it because God is a good God with never-ending goodness, grace, mercies, and love for us. He gives generously and without measure so that we can give generously. Our Source is infinite. God provides so we get to give (Romans 12:8, 13).
 
 God is not calling us to have your stuff together so you can be ready to be blessing. Life is hard and we go through hard things. But God has given His Son and His Spirit and each other to get through this life together so he can bring us all the way home.
 
@@ -119,7 +119,7 @@ But work is just part of God's provision. Don't we all know this? The right job 
 
 God blesses us. We are to bless the Lord. And we are called to bless one another. Never to curse even when others mean you harm, we are to bless them (Luke 6:27-28; 1 Peter 3:8-9).
 
-To bless one another to pray for God's favor on them. I am struck by this verse. On the one hand, we know the power of a blessing from one person to another. Jacob literally schemed, lied and deceived for his father's blessing (Genesis 27). Every Sunday, we receive the Lord's blessing in every benediction. And often, with distant associates that I might not know so well, I have blessed others in messaging. But face to face? I am pretty sure I have not blessed my wife or my children or my friends or co-workers. I am not sure why it isn't in our vernacular.
+To bless one another to pray for God's favor on them. I am struck by this verse. On the one hand, we know the power of a blessing from one person to another. Jacob literally schemed, lied, and deceived for his father's blessing (Genesis 27). Every Sunday, we receive the Lord's blessing in every benediction. And often, with distant associates that I might not know so well, I have blessed others in messaging. But face to face? I am pretty sure I have not blessed my wife or my children or my friends or co-workers. I am not sure why it isn't in our vernacular.
 
 I think often when we can't say with our hearts, "I love you", we can say to someone we don't know well, "May the Creator God of the heavens and earth bless you and keep you for all of your days."
 

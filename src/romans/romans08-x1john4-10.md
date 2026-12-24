@@ -78,7 +78,7 @@ Only if you turn to, believe, and trust in the Holy One of God who alone has the
 
 What the world fails to know and what Satan wants to keep from you: God loved us so much that he was willing to do whatever it took to bring His people back to himself.
 
-And if that meant God's only begotten Son, would have to die an excruciating death upon that cross on that hill of skulls, then he would please to send His Son, place our sins upon him and crush him for those whom he thought, seen, knew and loved infinitely before the foundations of the world were in place.
+And if that meant God's only begotten Son, would have to die an excruciating death upon that cross on that hill of skulls, then he would please to send His Son, place our sins upon him, and crush him for those whom he thought, seen, knew, and loved infinitely before the foundations of the world were in place.
 
 Likewise, Jesus Christ, Son of God, who is God, would gladly be obedient to His Father with the joy that was set before him, nailed Himself to that tree all for the sake of atoning, bearing punishment for, cleansing, removing, and saving His people from their sins.
 

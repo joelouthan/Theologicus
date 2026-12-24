@@ -55,6 +55,6 @@ We point all creatures
 
 We are here just for a little while.
 
-You are our home, sustainer and portion.
+You are our home, sustainer, and portion.
 
 Amen.

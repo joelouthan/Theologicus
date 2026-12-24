@@ -76,13 +76,13 @@ Now that you are alive, you **get** to live to God.
 
 ### Rest in Christ: Trust in the Gospel
 
-Paul, Timothy, Titus and rest of the year zero Christians could not imagine the day we live today. For these literally new Christians (because it was fraction of a lifetime ago that Christ lived, died, rose, and ascended.) Most of the people in that time could not read. If they did, it wasn't well. And many of the Apostles either insisted on scribes (Paul, Luke) or had no choice but to enlist scribes (Peter, John) to write down what they said in an letter or a book that would be known as a book of God's Holy Bible.
+Paul, Timothy, Titus, and rest of the year zero Christians could not imagine the day we live today. For these literally new Christians (because it was fraction of a lifetime ago that Christ lived, died, rose, and ascended.) Most of the people in that time could not read. If they did, it wasn't well. And many of the Apostles either insisted on scribes (Paul, Luke) or had no choice but to enlist scribes (Peter, John) to write down what they said in an letter or a book that would be known as a book of God's Holy Bible.
 
 Paper was expensive. Ink was expensive. Scribes were expensive. And that is just to get the manuscript in place. Now you have got to cross the massive, incredible Greco-Roman empire filled with a massive, huge army that will be historically famous. You think sneaking out that precious manuscript was going to be easy? Not on your life.
 
 Look at us. We send massive amounts of text to someone across the country in a blink of an eye. I can send currency to my friends in Ukraine or Kenya in a moment. Paul and co. could not imagine our world.
 
-Yet, I would suggest that they didn't have an philosophical mountain to climb. Paul, Luke, Peter, John, Matthew, Mark and the author of Hebrews did not have to fight, scrape, claw, kickback, pushback against all of social media and the barrage of information in this age where we are getting way more data but not getting smarter nor wiser.
+Yet, I would suggest that they didn't have an philosophical mountain to climb. Paul, Luke, Peter, John, Matthew, Mark, and the author of Hebrews did not have to fight, scrape, claw, kickback, pushback against all of social media and the barrage of information in this age where we are getting way more data but not getting smarter nor wiser.
 
 But even Paul says: 
 

@@ -92,7 +92,7 @@ How does one grieve God?
 
 In other words:
 
-Letting all bitterness, anger and wrath, shouting, slander and malice be stored up in you--letting hate and anger and sin rule your heart and affections and letting sin dictate your thoughts. Keeping yourself from forgiving others despite the fact Christ was quick to forgive you.
+Letting all bitterness, anger and wrath, shouting, slander, and malice be stored up in you--letting hate and anger and sin rule your heart and affections and letting sin dictate your thoughts. Keeping yourself from forgiving others despite the fact Christ was quick to forgive you.
 
 And don't think for a moment your sin is overlooked or missed by God.
 

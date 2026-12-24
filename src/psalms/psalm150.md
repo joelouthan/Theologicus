@@ -54,7 +54,7 @@ I pray because You are the Spirit inside of me.
 
 And this I know, You have declared Your sweets words to be true (Psalm 119). Your words come from Your very breath (2 Timothy 3:16) and they are sufficient—no, more than sufficient—necessary for life. (Genesis 2:7 cf. John 11:43) 
 
-How can I begin to describe the feeling when your sweet words falls upon my ears, eyes, mind and heart?
+How can I begin to describe the feeling when your sweet words falls upon my ears, eyes, mind, and heart?
 
 Psalm 19:7–10  
 
@@ -127,8 +127,8 @@ I was evil
 I was dead  
 and I was not looking and could not look for you whatsoever.  
 
-But Your beautiful, sweet and tender   
-love, mercy and grace  
+But Your beautiful, sweet, and tender   
+love, mercy, and grace  
 overflowed for me  
 overwhelmingly  
 undeservingly  
@@ -263,7 +263,7 @@ my Joy
 my Song  
 my Love  
 
-my Jesus Christ, King, Lord, Savior and Messiah  
+my Jesus Christ, King, Lord, Savior, and Messiah  
 my Father, my Father, my Abba, my heart  
 my Holy Spirit, my comfort, my peace, my gift, my breath.  
 

@@ -94,7 +94,7 @@ God is sending every single person who trusts and obeys His Son Jesus Christ to 
 
 Go and tell them that there is a God who made you, who loves you, who is not far from you, who is inviting you change your mind about your life, to trust in Him, and come on home to him forever.
 
-### In his presence, there is only life, there is only fullness of joy and there is only pleasures forevermore
+### In his presence, there is only life, there is only fullness of joy, and there is only pleasures forevermore
 
 >Psalm 16:11 (ESV)  
 >You make known to me the path of life;  

@@ -152,7 +152,7 @@ Do not fret or worry or be anxious on how to love your neighbor. It will come to
 
 Trust in the Lord and in his work in you. And his work in you to change your mind about what you once were (1 Corinthians 2:16).
 
-Now, we a mind by God, you can discern what is good, pleasing and the perfect will of God. And then you get to go do those things.
+Now, we a mind by God, you can discern what is good, pleasing, and the perfect will of God. And then you get to go do those things.
 
 Praise be to God. He has it all figured out. Just be in him and worship him today.
 

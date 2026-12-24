@@ -52,7 +52,7 @@ And I would say that John would be contradicting himself in his own gospel accou
 
 Yes, John did write in verse 17 “For God did not send his Son into the world to condemn the world, but in order that the world might be saved through him.” but see how he ends the chapter with verse 36 “Whoever believes in the Son has eternal life; whoever does not obey the Son shall not see life, but the wrath of God remains on him.” (John 3:36)
 
-Both John, Matthew and the writers of the Bible are not mincing words when we speak of who God does and does not save (especially when you read about the Kingdom of God in Matthew chapter 13]. Instead of looking at individual verses and making them stand on their own, let us be like Christ when he walked on the road to Emmaus and understand the entire Bible speaks about himself, Jesus Christ.
+Both John, Matthew, and the writers of the Bible are not mincing words when we speak of who God does and does not save (especially when you read about the Kingdom of God in Matthew chapter 13]. Instead of looking at individual verses and making them stand on their own, let us be like Christ when he walked on the road to Emmaus and understand the entire Bible speaks about himself, Jesus Christ.
 
 So we know that God is powerful to save. We know it wasn’t our “good works” or right decision that attracted the grace and favor of God upon us. We have established that God didn’t send his Son to die in mere hopes that we would make the right decision. Think about this:.
 
@@ -124,7 +124,7 @@ Do you know because of Christ, the Triune God looks upon you and delights you in
 
 As a dad, I delight in my children but I cannot do so perfectly nor continuously because I am broken man who is being healed and sanctified by God. As your brother-in-Christ, I am delight in you because I love you so much but not 100% all the time--because I am limited.
 
-God can and does because He is unlimited, infinite and compassionate. Forever and ever.
+God can and does because He is unlimited, infinite, and compassionate. Forever and ever.
 
 Amen.
 

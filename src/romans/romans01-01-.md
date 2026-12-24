@@ -76,6 +76,6 @@ My friends, God is not a "Escape From Hell" fire insurance card that you keep in
 >in your presence there is fullness of joy;  
 >at your right hand are pleasures forevermore.  
 
-Don't be insane. Choose real life, fullness of joy and pleasures forevermore. Trust in God. Your circumstances might not change. God does not promise that. You might have to go through a lot of healing of your mind and heart. Hey, God promises that we will be conformed to the image of His Son. Trust in him. Don't wait. Right now. Trust in him.
+Don't be insane. Choose real life, fullness of joy, and pleasures forevermore. Trust in God. Your circumstances might not change. God does not promise that. You might have to go through a lot of healing of your mind and heart. Hey, God promises that we will be conformed to the image of His Son. Trust in him. Don't wait. Right now. Trust in him.
 
 [^1]: Romans 3:23

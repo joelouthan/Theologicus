@@ -10,7 +10,7 @@ Do you think that something in space and time didn't break? Could you even imagi
 
 Did it happen all at once or over time? I think the answer is yes.
 
-Could we imagine going from righteousness to sinfulness? No. None of us can imagine the transition because all we have known all of our lives is our mind cracking, the vacancy of the spirit, the weakness of our bodies, the cancer over our wills and the coldness of our hearts.
+Could we imagine going from righteousness to sinfulness? No. None of us can imagine the transition because all we have known all of our lives is our mind cracking, the vacancy of the spirit, the weakness of our bodies, the cancer over our wills, and the coldness of our hearts.
 
 Is there even a cure for this? As Paul cries out at the end of Romans 7, "Who will save me from this body of death?"
 
@@ -46,7 +46,7 @@ The Almighty God was well within his rights to wipe mankind from the face of the
 
 Do you know of a better way? Yes, Jesus Christ. That is because you know him. But without knowing Christ--think like the world for just a second--what is the best thing to do?
 
-Here's what the world wants: I just want the things of God like provision, riches, beauty, influence, power, talent and glory. All the things to make my life really super easy and fun and then for God to leave me alone and stop bothering me.
+Here's what the world wants: I just want the things of God like provision, riches, beauty, influence, power, talent, and glory. All the things to make my life really super easy and fun and then for God to leave me alone and stop bothering me.
 
 Every inclination of mankind was nothing but evil all the time.
 
@@ -107,6 +107,6 @@ God is your friend. Father is your Father. The Spirit is your witness that you a
 
 ### Go and be with God
 
-Do what you must to know him more and to love him more. Don't walk away. Don't go your own way. This is the best route. This is the only way to get to life everlasting, fullness of joy, pleasures evermore and complete satisfaction.
+Do what you must to know him more and to love him more. Don't walk away. Don't go your own way. This is the best route. This is the only way to get to life everlasting, fullness of joy, pleasures evermore, and complete satisfaction.
 
 Put your trust in him. He will be with you forever.

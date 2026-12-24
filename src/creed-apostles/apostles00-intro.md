@@ -16,7 +16,7 @@ Some were interested but that could have been because they have never heard such
 
 But some mocked and scoffed (Acts 17:32)--because to them it was old news. They have heard it all before. They dismissed it because it didn't give them what they wanted: more of themselves and more of the world. They rejected it because it didn't answer their questions because they were asking the wrong questions.
 
-There is no new revelation. There is no new thing. There is no new prophecy. There is no new gospel. New good news is old heresy--every single time. And to declare that there is no new theology and no gospel fights against our modern mind. We have grown up thinking that we always have to be on the cutting edge of everything. We have to be the first to know. We have to be the first to see. We have to be the first to experience. We have to always be discovering everything. And in areas of science, medicine and technology, praise God for his revealed common grace.
+There is no new revelation. There is no new thing. There is no new prophecy. There is no new gospel. New good news is old heresy--every single time. And to declare that there is no new theology and no gospel fights against our modern mind. We have grown up thinking that we always have to be on the cutting edge of everything. We have to be the first to know. We have to be the first to see. We have to be the first to experience. We have to always be discovering everything. And in areas of science, medicine, and technology, praise God for his revealed common grace.
 
 But what God has revealed about himself is as old as Genesis 1:1. And his great gospel is this: "She will give birth to a son, and you are to name him Jesus, because he will save his people from their sins" (Matthew 1:21).
 

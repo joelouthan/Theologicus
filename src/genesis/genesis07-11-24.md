@@ -79,7 +79,7 @@ See the difference? What is the drive behind perspective?
 
 The unbeliever does not have the Triune God within them and fears everyone but God.
 
-For the believer, the possess the heart of God, the Spirit of God, the Son of God and Father God within them--they fear nothing but God.
+For the believer, the possess the heart of God, the Spirit of God, the Son of God, and Father God within them--they fear nothing but God.
 
 The unbeliever foolishly hopes that this Bible is not real, that God is not real, and God will not do what he says he will do.
 
