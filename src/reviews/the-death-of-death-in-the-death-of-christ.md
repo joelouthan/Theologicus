@@ -76,7 +76,7 @@ You and I never kept the law and do not possess the ability to keep all of the l
 
 You have two ways to look at these passages: One, despair and rebellion. Why even bother?
 
-Or the other, in the words of the Apostle Paul: "Who is going to save me from this body of death?"
+Or the other, in the words of the Apostle Paul: "Who is going to save me from this body of death?" (Romans 7:24)
 
 The answer is the only man who perfectly obeyed the law of God and died in our place for our sins: Jesus Christ our Lord. Believe in him, and you will be saved (John 3:36)!
 
@@ -86,13 +86,13 @@ Hear me out: what I am not contending is the apparent opposite; that is, “Are 
 
 No, what I am adamantly, vehemently, boldly, loudly, and passionately contending for is this:
 
-The only way somebody is saved is by God alone, for salvation is of the Lord alone, and He alone is mighty to save.
+The only way somebody is saved is by God alone, for salvation is of the Lord alone, and He alone is mighty to save (Isaiah 63:1).
 
 One and done.
 
-We are not going to sit here and try to determine who is elect and who is not. If Salvation is of God alone then Election completely is on God alone. The Doctrine of Predestination and Election is this absolute truth, “God predestines those destined to death into life.” and “God elects.”. That’s it. No, not because’s or maybe’s or hopefully’s. He choosing of His people happened before the foundation of the earth was in place. He didn’t choose out of some jacked-up game of “Duck Duck Damn”. Instead, He chose His people out of the overflow of His unmatched love because He is Love. This is a love that is not defined by our broken minds in a fallen world within the context a darken culture. This is the absolute truth and the standard bearing of what love actual is—defined by God alone.
+We are not going to sit here and try to determine who is elect and who is not. If Salvation is of God alone then Election completely is on God alone. The Doctrine of Predestination and Election is this absolute truth, “God predestines those destined to death into life.” and “God elects.”. That’s it. No, not because’s or maybe’s or hopefully’s. He choosing of His people happened before the foundation of the earth was in place (Ephesians 1:4). He didn’t choose out of some jacked-up game of “Duck Duck Damn”. Instead, He chose His people out of the overflow of His unmatched love because He is Love (1 John 4:8). This is a love that is not defined by our broken minds in a fallen world within the context a darken culture. This is the absolute truth and the standard bearing of what love actual is—defined by God alone.
 
-Those who would rail against God, say blasphemous and traitorous things against God until their last and final breath, will then be judged once and be hated in that judgment just like Esau. They will not be *finally* judged before their last breath.
+Those who would rail against God, say blasphemous and traitorous things against God until their last and final breath, will then be judged once and be hated in that judgment just like Esau (Romans 9:13). They will not be *finally* judged before their last breath.
 
 But, for as long as they draw breath on this earth, I know that God saves. How can I say? Because God is the only one who saves. Because the weight of any person’s salvation rests on not that person but rather rests on the person of Jesus Christ and his perfect, definite, complete, and satisfactory work, I will continue preaching, teaching and discussing the precious gospel of the Lord Jesus Christ with all of the world—both believers and non-believers alike—until He comes and gets me or I drop dead in the ground.
 
