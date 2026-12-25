@@ -711,7 +711,7 @@ Every passage of Scripture cited in this book, in canonical order, with the page
 - **Psalms 16:5–6** — [Genesis 1:20-25 Our Forever Creator](genesis/genesis01-20-25.md) · [Genesis 2:4-25 Our Forever Righteousness](genesis/genesis02-4-25.md) · [Ruth 3:10-18 God's Justifying Work for His People](ruth/ruth3-10-18.md) · [Mark 6:30-44 Jesus is the Lord of Provision](mark/mark06-30-44.md) · [Mark 10:32-45 God Alone Receives the Dead](mark/mark10-32-45.md) · [2 Timothy 4:6-22 Glorified by God](pastorals/2-timothy4-6-22.md)
 - **Psalms 16:5–9** — [1 Timothy 6:2-10 Be Content in Christ](pastorals/1-timothy6-2-10.md)
 - **Psalms 16:5–11** — [Matthew 6:9b Pray Like This--Our Father in Heaven](matthew/matthew06-09b-the-lords-prayer-our-father-in-heaven.md) · [Luke 12:13-13:5 Christ Our All](luke/luke12-13-to-t3-5.md)
-- **Psalms 16:7–11** — [Genesis 1:1-5 Our Forever Wisdom](genesis/genesis01-1-5.md)
+- **Psalms 16:8–11** — [Genesis 1:1-5 Our Forever Wisdom](genesis/genesis01-1-5.md)
 - **Psalms 16:9–11** — [Genesis 14:1-16 The Gospel Rescue](genesis/genesis14-1-16.md) · [Romans 8:29e To Whom Are We Saved?](romans/romans08-29e.md)
 - **Psalms 16:10** — [Mark 8:22–26 Jesus Opens Our Eyes So That We Would See God](mark/mark08-22-26.md)
 - **Psalms 16:10–11** — [Genesis 8:1-14 The Gospel Certainty: The Restoration of God](genesis/genesis08-1-14.md)
@@ -1380,9 +1380,10 @@ Every passage of Scripture cited in this book, in canonical order, with the page
 - **Song of Solomon 1:2–4** — [Genesis 2:4-25 Our Forever Righteousness](genesis/genesis02-4-25.md)
 - **Song of Solomon 1:4** — [Second London Baptist Confession of Faith](confession-1689/index.md)
 - **Song of Solomon 2:4** — [Romans 11:25-32 Ours To Do: Be in God's Kindness](romans/romans11-25-32.md)
-- **Song of Solomon 2:16** — [The Apostles' Creed: Jesus Christ, His Only Son, Our Lord](creed-apostles/apostles03-Jesus-Christ-only-Son.md) · [Romans 11:25-32 Ours To Do: Be in God's Kindness](romans/romans11-25-32.md)
+- **Song of Solomon 2:16** — [Romans 11:25-32 Ours To Do: Be in God's Kindness](romans/romans11-25-32.md)
 - **Song of Solomon 3:7** — [VI. The Power of God](doctrine-christ-saves/06-the-power-of-god.md)
 - **Song of Solomon 5:2–3** — [Second London Baptist Confession of Faith](confession-1689/index.md)
+- **Song of Solomon 6:3** — [The Apostles' Creed: Jesus Christ, His Only Son, Our Lord](creed-apostles/apostles03-Jesus-Christ-only-Son.md)
 
 ## Isaiah
 
@@ -2843,7 +2844,7 @@ Every passage of Scripture cited in this book, in canonical order, with the page
 - **John 1:12–13** — [1680 An Orthodox Catechism: Being the Sum of Christian Religion, Contained in the Law and Gospel](catechism-1680/index.md) · [XIII. Spirit Gives Us Belonging](doctrine-christ-saves/13-spirit-gives-us-belonging.md) · [Genesis 1:14-19 Our Forever Light](genesis/genesis01-14-19.md) · [Genesis 10 The Gospel Certainty: The Lineage of God](genesis/genesis10.md) · [Genesis 16 The Gospel Inclusion](genesis/genesis16.md) · [Ruth 2:1-6 God's Calling for His People](ruth/ruth2-1-6.md) · [Matthew 3:7-12 Jesus Christ is Our Repentance](matthew/matthew03-07-12-jesus-christ-is-our-repentance.md) · [Matthew 6:11 Pray Like This: Give Us This Day Our Daily Bread](matthew/matthew06-11-the-lords-prayer-our-daily-bread.md) · [Mark 9:43-48 God Alone Is Far Above Sin](mark/mark09-43-48.md) · [Romans 1:1 God Alone Saves](romans/romans01-01-.md) · [Romans 8:29c By Whom We Are Saved?](romans/romans08-29c.md) · [Romans 9:23-33 Great is His Faithfulness](romans/romans09-23-33.md) · [Romans 10:14-21 God Proclaims](romans/romans10-14-21.md) · [Romans 11:11-15 Ours To Do: Be Saved by God](romans/romans11-11-15.md) · [Romans 11:16-24 Ours To Do: Be in God's Mercies](romans/romans11-16-24.md) · [Romans 15:14-21 Ours to Do: We Truly Know God!](romans/romans15-14-21.md) · [2 Timothy 4:6-22 Glorified by God](pastorals/2-timothy4-6-22.md)
 - **John 1:14** — [The Apostles' Creed: Jesus Christ, His Only Son, Our Lord](creed-apostles/apostles03-Jesus-Christ-only-Son.md) · [Second London Baptist Confession of Faith](confession-1689/index.md) · [1680 An Orthodox Catechism: Being the Sum of Christian Religion, Contained in the Law and Gospel](catechism-1680/index.md) · [The Baptist Catechism 1693](catechism-1693/index.md) · [Matthew 4:1-11 Jesus Christ is Our Word](matthew/matthew04-01-11-jesus-christ-is-our-word.md) · [Matthew 4:18-22 Jesus Christ is Our Calling](matthew/matthew04-18-22-jesus-christ-is-our-calling.md) · [Luke 9 What is Christ Calling Us To?](luke/luke09.md) · [Cur Deus Homo by Anselm of Canterbury](reviews/cur-deus-homo.md)
 - **John 1:14–18** — [Matthew 4:12-17 Jesus Christ is Our Preacher](matthew/matthew04-12-17-jesus-christ-is-our-preacher.md) · [Mark 7:1-7 The Word of God is Love](mark/mark07-01-7.md) · [Romans 3:1-8 All Goodness and Glory Belongs to God](romans/romans03-01-08.md) · [Titus 2:9-15 Teach Like This: One with Christ](pastorals/titus2-9-15.md)
-- **John 1:16** — [Second London Baptist Confession of Faith](confession-1689/index.md) · [Ruth 2:7-13 God's Prepared Good Works for His People](ruth/ruth2-7-13.md) · [Romans 3:1-8 All Goodness and Glory Belongs to God](romans/romans03-01-08.md) · [Romans 8 The Conclusion: Here is Love](romans/romans08-x1john4-10.md)
+- **John 1:16** — [Second London Baptist Confession of Faith](confession-1689/index.md) · [Ruth 2:7-13 God's Prepared Good Works for His People](ruth/ruth2-7-13.md) · [Zephaniah 3](zephaniah/zephaniah03-sermon.md) · [Romans 3:1-8 All Goodness and Glory Belongs to God](romans/romans03-01-08.md) · [Romans 8 The Conclusion: Here is Love](romans/romans08-x1john4-10.md)
 - **John 1:16–18** — [Mark 9:43-48 God Alone Is Far Above Sin](mark/mark09-43-48.md) · [Romans 11:25-32 Ours To Do: Be in God's Kindness](romans/romans11-25-32.md) · [Romans 15:14-21 Ours to Do: We Truly Know God!](romans/romans15-14-21.md) · [Titus 3:1-7 Live Like This: Christ Appeared](pastorals/titus3-1-7.md)
 - **John 1:18** — [Second London Baptist Confession of Faith](confession-1689/index.md) · [1680 An Orthodox Catechism: Being the Sum of Christian Religion, Contained in the Law and Gospel](catechism-1680/index.md) · [The Baptist Catechism 1693](catechism-1693/index.md) · [1 Samuel 3 The Calling of God's Anointed](samuel-1/samuel-1-03.md) · [Mark 13:24-27 What Does Christ Want? Our Eternity](mark/mark13-24-27.md) · [Romans 10:14-21 God Proclaims](romans/romans10-14-21.md) · [Romans 11:11-15 Ours To Do: Be Saved by God](romans/romans11-11-15.md) · [1 Timothy 3:14-16 Mystery of Christ](pastorals/1-timothy3-14-16.md)
 - **John 1:29** — [Mark 14:32-42 Every Step is Joy: Christ Is Condemned For Us](mark/mark14-32-42.md)
@@ -2918,9 +2919,8 @@ Every passage of Scripture cited in this book, in canonical order, with the page
 - **John 6:22–59** — [Mark 7:31-8:6](mark/mark07-31-8-26-sermon.md)
 - **John 6:26–29** — [Mark 9:43-48 God Alone Is Far Above Sin](mark/mark09-43-48.md)
 - **John 6:28–34** — [Matthew 6:11 Pray Like This: Give Us This Day Our Daily Bread](matthew/matthew06-11-the-lords-prayer-our-daily-bread.md)
-- **John 6:32–35** — [1 Samuel: The Sovereignty That Raises The King](samuel-1/samuel-1-00-1-ruth.md)
 - **John 6:32–37** — [Mark 8:1-10 Jesus Feeds Us So We May Have Life](mark/mark08-01-10.md)
-- **John 6:35** — [1680 An Orthodox Catechism: Being the Sum of Christian Religion, Contained in the Law and Gospel](catechism-1680/index.md)
+- **John 6:35** — [1680 An Orthodox Catechism: Being the Sum of Christian Religion, Contained in the Law and Gospel](catechism-1680/index.md) · [1 Samuel: The Sovereignty That Raises The King](samuel-1/samuel-1-00-1-ruth.md)
 - **John 6:35–37** — [Genesis 7:11-24 The Gospel Certainty: The Will of God](genesis/genesis07-11-24.md)
 - **John 6:35–40** — [Matthew 6:11 Pray Like This: Give Us This Day Our Daily Bread](matthew/matthew06-11-the-lords-prayer-our-daily-bread.md) · [Romans 11:33-36 Ours To Do: Praise God](romans/romans11-33-36.md)
 - **John 6:37** — [Second London Baptist Confession of Faith](confession-1689/index.md) · [The Baptist Catechism 1693](catechism-1693/index.md)
@@ -3566,7 +3566,6 @@ Every passage of Scripture cited in this book, in canonical order, with the page
 - **Romans 8:1–4** — [1680 An Orthodox Catechism: Being the Sum of Christian Religion, Contained in the Law and Gospel](catechism-1680/index.md) · [V. The Covenant of God](doctrine-christ-saves/05-the-covenant-of-god.md) · [Matthew 1:18-20 Jesus Christ is Our Righteousness](matthew/matthew01-18-20-jesus-christ-is-our-righteousness.md) · [Luke 13:6-30 Grace Upon Grace](luke/luke13-06-30.md) · [Luke 13:31-15:32 What Did Christ Come To Do](luke/luke13-31-to-15-32.md) · [Luke 20-21 Christ Has All Authority](luke/luke20-21.md) · [Romans 8:1-4 No Condemnation in Christ Jesus](romans/romans08-01-04.md) · [Romans 8:29c By Whom We Are Saved?](romans/romans08-29c.md)
 - **Romans 8:1–8** — [Romans 8:30c Loved & Justified by God](romans/romans08-30c.md)
 - **Romans 8:1–11** — [XIII. Spirit Gives Us Belonging](doctrine-christ-saves/13-spirit-gives-us-belonging.md)
-- **Romans 8:1–13** — [2 Timothy 3:13-17 Called by God](pastorals/2-timothy3-13-17.md)
 - **Romans 8:1–17** — [1680 An Orthodox Catechism: Being the Sum of Christian Religion, Contained in the Law and Gospel](catechism-1680/index.md)
 - **Romans 8:2** — [IX. Finished Work of Christ](doctrine-christ-saves/09-finished-work-of-christ.md) · [Romans 8:31 Christ Saved Us](romans/romans08-31.md)
 - **Romans 8:3** — [Second London Baptist Confession of Faith](confession-1689/index.md) · [Romans 8:31 Christ Saved Us](romans/romans08-31.md)
@@ -3575,7 +3574,7 @@ Every passage of Scripture cited in this book, in canonical order, with the page
 - **Romans 8:3–8** — [V. The Covenant of God](doctrine-christ-saves/05-the-covenant-of-god.md) · [1 Timothy 4:6-10 Train in Christ](pastorals/1-timothy4-6-10.md)
 - **Romans 8:4** — [Romans 8:31 Christ Saved Us](romans/romans08-31.md)
 - **Romans 8:4–6** — [IX. Finished Work of Christ](doctrine-christ-saves/09-finished-work-of-christ.md)
-- **Romans 8:5** — [III. The Perfection of His Word](doctrine-christ-saves/03-the-perfection-of-his-word.md)
+- **Romans 8:5** — [III. The Perfection of His Word](doctrine-christ-saves/03-the-perfection-of-his-word.md) · [2 Timothy 3:13-17 Called by God](pastorals/2-timothy3-13-17.md)
 - **Romans 8:5–6** — [Ruth 2:1-6 God's Calling for His People](ruth/ruth2-1-6.md)
 - **Romans 8:5–8** — [Genesis 2:4-25 Our Forever Righteousness](genesis/genesis02-4-25.md) · [Romans 6:15–23 God Buries Our Sin](romans/romans06-15-23.md) · [Romans 8:28 Who Define Us in the Midst of Sin Around Us?](romans/romans08-28.md) · [Romans 8:31 Christ Saved Us](romans/romans08-31.md)
 - **Romans 8:5–11** — [Romans 8:5-11 How Can I Walk This Path?](romans/romans08-05-11.md)
@@ -3635,11 +3634,11 @@ Every passage of Scripture cited in this book, in canonical order, with the page
 - **Romans 8:30** — [The Apostles' Creed: I Believe in God the Father Almighty](creed-apostles/apostles01-God-the-Father.md) · [The Apostles' Creed: Life Everlasting](creed-apostles/apostles13-life-everlasting.md) · [Second London Baptist Confession of Faith](confession-1689/index.md) · [The Baptist Catechism 1693](catechism-1693/index.md) · [I. Behold Our God](doctrine-christ-saves/01-behold-our-god.md) · [V. The Covenant of God](doctrine-christ-saves/05-the-covenant-of-god.md) · [VII. Perfect Work of Christ](doctrine-christ-saves/07-perfect-work-of-christ.md) · [Genesis 12:1-6 The Gospel Predestination](genesis/genesis12-1-6.md) · [Ruth 1:1-7 By God's Goodness, He Predestined Us](ruth/ruth1-1-7.md) · [Matthew 6:9b Pray Like This--Our Father in Heaven](matthew/matthew06-09b-the-lords-prayer-our-father-in-heaven.md) · [Mark 7:24-30 The Word of God Saves](mark/mark07-24-30.md) · [Luke 9 What is Christ Calling Us To?](luke/luke09.md) · [Romans 3:27-4:5 No One May Boast](romans/romans03-27-4-5.md) · [Romans 4:13-25 God Fulfills His Promises, Not Us](romans/romans04-13-25.md) · [Romans 8:5-11 How Can I Walk This Path?](romans/romans08-05-11.md) · [Romans 8:12-13 What Do I Do When I Sin?](romans/romans08-12-13.md) · [Romans 8:18-25 Who Defines Us?](romans/romans08-18-25.md) · [Romans 8:30a Loved & Predestined by God](romans/romans08-30a.md) · [Romans 8:30b Loved & Called by God](romans/romans08-30b.md) · [Romans 8:30c Loved & Justified by God](romans/romans08-30c.md) · [Romans 8:30d Loved & Glorified by God](romans/romans08-30d.md) · [Romans 8:31 Christ Saved Us](romans/romans08-31.md) · [Romans 9:1-13 For His Mercies Will Never Come to An End](romans/romans09-01-13.md) · [Romans 11:1-10 God Preserves](romans/romans11-01-10.md) · [Romans 11:25-32 Ours To Do: Be in God's Kindness](romans/romans11-25-32.md) · [2 Timothy 3:1-12 Refined By God](pastorals/2-timothy3-1-12.md) · [Titus 3:1-7 Live Like This: Christ Appeared](pastorals/titus3-1-7.md)
 - **Romans 8:31** — [Mark 8:27-9:1](mark/mark08-27-9-1-sermon.md) · [Romans 8:31 Christ Saved Us](romans/romans08-31.md)
 - **Romans 8:31–32** — [1680 An Orthodox Catechism: Being the Sum of Christian Religion, Contained in the Law and Gospel](catechism-1680/index.md) · [Genesis 19:30-38 The Gospel Reach](genesis/genesis19-30-38.md) · [2 Timothy 1:13-2:2 Taught By God](pastorals/2-timothy1-13-2-2.md)
-- **Romans 8:31–34** — [1 Samuel 1:1-18 The Work That Is Done For A King](samuel-1/samuel-1-01-01-18.md) · [Luke 20-21 Christ Has All Authority](luke/luke20-21.md) · [Romans 3:27-4:5 No One May Boast](romans/romans03-27-4-5.md) · [Titus 2:6-8 Teach Like This: Spirit of Christ](pastorals/titus2-6-8.md)
+- **Romans 8:31–34** — [Luke 20-21 Christ Has All Authority](luke/luke20-21.md) · [Romans 3:27-4:5 No One May Boast](romans/romans03-27-4-5.md) · [Titus 2:6-8 Teach Like This: Spirit of Christ](pastorals/titus2-6-8.md)
 - **Romans 8:31–39** — [1680 An Orthodox Catechism: Being the Sum of Christian Religion, Contained in the Law and Gospel](catechism-1680/index.md) · [V. The Covenant of God](doctrine-christ-saves/05-the-covenant-of-god.md)
-- **Romans 8:32** — [Second London Baptist Confession of Faith](confession-1689/index.md) · [1680 An Orthodox Catechism: Being the Sum of Christian Religion, Contained in the Law and Gospel](catechism-1680/index.md) · [V. The Covenant of God](doctrine-christ-saves/05-the-covenant-of-god.md) · [Romans 8:29b How Did God Save Us?](romans/romans08-29b.md) · [Romans 8:32 Christ Is For Us](romans/romans08-32.md)
+- **Romans 8:32** — [Second London Baptist Confession of Faith](confession-1689/index.md) · [1680 An Orthodox Catechism: Being the Sum of Christian Religion, Contained in the Law and Gospel](catechism-1680/index.md) · [V. The Covenant of God](doctrine-christ-saves/05-the-covenant-of-god.md) · [1 Samuel 4 The Execution of God's Anointed](samuel-1/samuel-1-04.md) · [Romans 8:29b How Did God Save Us?](romans/romans08-29b.md) · [Romans 8:32 Christ Is For Us](romans/romans08-32.md)
 - **Romans 8:33** — [Romans 8:33 Christ Justified Us](romans/romans08-33.md)
-- **Romans 8:34** — [Second London Baptist Confession of Faith](confession-1689/index.md) · [1680 An Orthodox Catechism: Being the Sum of Christian Religion, Contained in the Law and Gospel](catechism-1680/index.md) · [Matthew 6:5-13 Pray Like This--An Introduction](matthew/matthew06-05-15-the-lords-prayer.md) · [Mark 1:35-39 Jesus Prays](mark/mark01-35-39.md) · [Luke 22-23 Christ Descends](luke/luke22-23-25.md) · [Romans 8:34 Romans 8:34 Christ Raised For Us](romans/romans08-34.md)
+- **Romans 8:34** — [Second London Baptist Confession of Faith](confession-1689/index.md) · [1680 An Orthodox Catechism: Being the Sum of Christian Religion, Contained in the Law and Gospel](catechism-1680/index.md) · [1 Samuel 1:1-18 The Work That Is Done For A King](samuel-1/samuel-1-01-01-18.md) · [Matthew 6:5-13 Pray Like This--An Introduction](matthew/matthew06-05-15-the-lords-prayer.md) · [Mark 1:35-39 Jesus Prays](mark/mark01-35-39.md) · [Luke 22-23 Christ Descends](luke/luke22-23-25.md) · [Romans 8:34 Romans 8:34 Christ Raised For Us](romans/romans08-34.md)
 - **Romans 8:34–36** — [Mark 14:53-65 Every Step is Joy: Christ Is Accused For Us](mark/mark14-53-65.md)
 - **Romans 8:35** — [Romans 8:35 Christ Defined Us](romans/romans08-35.md) · [Romans 8:36 Christ Died For Us](romans/romans08-36.md)
 - **Romans 8:35–37** — [Romans 16 God Has Overcome--Amen](romans/romans16.md)
@@ -4133,7 +4132,7 @@ Every passage of Scripture cited in this book, in canonical order, with the page
 - **Ephesians 1:6** — [Second London Baptist Confession of Faith](confession-1689/index.md)
 - **Ephesians 1:7** — [Second London Baptist Confession of Faith](confession-1689/index.md)
 - **Ephesians 1:7–8** — [1680 An Orthodox Catechism: Being the Sum of Christian Religion, Contained in the Law and Gospel](catechism-1680/index.md) · [Genesis 9:18-29 The Gospel Certainty: The Glory of God](genesis/genesis09-18-29.md)
-- **Ephesians 1:7–10** — [1 Samuel 4 The Execution of God's Anointed](samuel-1/samuel-1-04.md) · [1 Timothy 3:14-16 Mystery of Christ](pastorals/1-timothy3-14-16.md)
+- **Ephesians 1:7–10** — [1 Timothy 3:14-16 Mystery of Christ](pastorals/1-timothy3-14-16.md)
 - **Ephesians 1:8** — [Second London Baptist Confession of Faith](confession-1689/index.md)
 - **Ephesians 1:9** — [Second London Baptist Confession of Faith](confession-1689/index.md)
 - **Ephesians 1:10** — [Second London Baptist Confession of Faith](confession-1689/index.md)
@@ -4141,7 +4140,7 @@ Every passage of Scripture cited in this book, in canonical order, with the page
 - **Ephesians 1:11** — [Second London Baptist Confession of Faith](confession-1689/index.md) · [1680 An Orthodox Catechism: Being the Sum of Christian Religion, Contained in the Law and Gospel](catechism-1680/index.md) · [Ruth 1:1-7 By God's Goodness, He Predestined Us](ruth/ruth1-1-7.md)
 - **Ephesians 1:11–14** — [Matthew 6:10b Pray Like This, Your Will Be Done](matthew/matthew06-10b-the-lords-prayer-your-will-be-done.md)
 - **Ephesians 1:13** — [The Baptist Catechism 1693](catechism-1693/index.md) · [2 Timothy 1:1-7 Thanks Be To God!](pastorals/2-timothy1-1-7.md)
-- **Ephesians 1:13–14** — [1680 An Orthodox Catechism: Being the Sum of Christian Religion, Contained in the Law and Gospel](catechism-1680/index.md) · [Mark 9:38-41 God Alone Saves His People](mark/mark09-38-41.md)
+- **Ephesians 1:13–14** — [1680 An Orthodox Catechism: Being the Sum of Christian Religion, Contained in the Law and Gospel](catechism-1680/index.md) · [1 Samuel 4 The Execution of God's Anointed](samuel-1/samuel-1-04.md) · [Mark 9:38-41 God Alone Saves His People](mark/mark09-38-41.md)
 - **Ephesians 1:14** — [The Baptist Catechism 1693](catechism-1693/index.md)
 - **Ephesians 1:15–23** — [Romans 8:34 Romans 8:34 Christ Raised For Us](romans/romans08-34.md)
 - **Ephesians 1:17–18** — [Second London Baptist Confession of Faith](confession-1689/index.md)
@@ -4604,7 +4603,7 @@ Every passage of Scripture cited in this book, in canonical order, with the page
 - **Hebrews 1:1–2** — [1680 An Orthodox Catechism: Being the Sum of Christian Religion, Contained in the Law and Gospel](catechism-1680/index.md) · [III. The Perfection of His Word](doctrine-christ-saves/03-the-perfection-of-his-word.md) · [V. The Covenant of God](doctrine-christ-saves/05-the-covenant-of-god.md) · [VII. Perfect Work of Christ](doctrine-christ-saves/07-perfect-work-of-christ.md) · [XIII. Spirit Gives Us Belonging](doctrine-christ-saves/13-spirit-gives-us-belonging.md) · [Genesis 12:7-20 The Gospel Preservation](genesis/genesis12-7-20.md) · [Genesis 14:17-24 The Gospel Blessing](genesis/genesis14-17-24.md) · [Psalm 1 Christ Is The Blessed One](psalms/psalm01-sermon-Christ-is-the-blessed-one.md) · [Matthew 4:1-11 Jesus Christ is Our Word](matthew/matthew04-01-11-jesus-christ-is-our-word.md) · [Matthew 6:9b Pray Like This--Our Father in Heaven](matthew/matthew06-09b-the-lords-prayer-our-father-in-heaven.md) · [Mark 3:31-35 Jesus is Family](mark/mark03-31-35.md) · [Luke 12:13-13:5 Christ Our All](luke/luke12-13-to-t3-5.md) · [Romans 1:1-7 God Alone Fulfills His Promises](romans/romans01-01-07.md) · [Romans 5:6–11 Future Sin, Future Grace](romans/romans05-06-11.md) · [Romans 8:14-17 Who Bears Witness For Us?](romans/romans08-14-17.md) · [Romans 8:26 Who Defines Us in the Midst of Our Weakness?](romans/romans08-26.md) · [Titus 2:9-15 Teach Like This: One with Christ](pastorals/titus2-9-15.md)
 - **Hebrews 1:1–3** — [Romans 16 God Has Overcome--Amen](romans/romans16.md)
 - **Hebrews 1:1–4** — [V. The Covenant of God](doctrine-christ-saves/05-the-covenant-of-god.md)
-- **Hebrews 1:2** — [Second London Baptist Confession of Faith](confession-1689/index.md) · [IX. Finished Work of Christ](doctrine-christ-saves/09-finished-work-of-christ.md) · [Genesis 19:1-29 The Gospel Wrath](genesis/genesis19-1-29.md) · [Mark 12:38-40 So That We Might Live and Be In His Family Forever](mark/mark12-38-40.md)
+- **Hebrews 1:2** — [Second London Baptist Confession of Faith](confession-1689/index.md) · [IX. Finished Work of Christ](doctrine-christ-saves/09-finished-work-of-christ.md) · [Genesis 19:1-29 The Gospel Wrath](genesis/genesis19-1-29.md) · [1 Samuel 4 The Execution of God's Anointed](samuel-1/samuel-1-04.md) · [Mark 12:38-40 So That We Might Live and Be In His Family Forever](mark/mark12-38-40.md)
 - **Hebrews 1:3** — [Second London Baptist Confession of Faith](confession-1689/index.md) · [1680 An Orthodox Catechism: Being the Sum of Christian Religion, Contained in the Law and Gospel](catechism-1680/index.md) · [The Baptist Catechism 1693](catechism-1693/index.md)
 - **Hebrews 1:3–4** — [XV. Spirit Gives Us Life Forever](doctrine-christ-saves/15-spirit-gives-us-life-forever.md)
 - **Hebrews 1:8** — [Romans 1:26-32 All Wrath Belongs to God](romans/romans01-26-32.md)
@@ -4735,8 +4734,8 @@ Every passage of Scripture cited in this book, in canonical order, with the page
 - **Hebrews 11:16** — [X. Rescuing Work of Christ](doctrine-christ-saves/10-rescuing-work-of-christ.md)
 - **Hebrews 11:32–40** — [V. The Covenant of God](doctrine-christ-saves/05-the-covenant-of-god.md)
 - **Hebrews 11:34** — [VI. The Power of God](doctrine-christ-saves/06-the-power-of-god.md)
-- **Hebrews 12:1–2** — [V. The Covenant of God](doctrine-christ-saves/05-the-covenant-of-god.md) · [IX. Finished Work of Christ](doctrine-christ-saves/09-finished-work-of-christ.md) · [Spirit Gives Us Faith](doctrine-christ-saves/12-spirit-gives-us-faith.md) · [1 Samuel 1:1-18 The Work That Is Done For A King](samuel-1/samuel-1-01-01-18.md) · [Mark 8:27-9:1](mark/mark08-27-9-1-sermon.md) · [Luke 5 Christ is Lord Over Everything](luke/luke05.md) · [Romans 10:1–13 God Saves](romans/romans10-01-13.md) · [Romans 15:1-6 Ours to Do: Encourage Boldly](romans/romans15-01-06.md) · [2 Timothy 2:3-14 Life by God](pastorals/2-timothy2-3-14.md) · [2 Timothy 4:6-22 Glorified by God](pastorals/2-timothy4-6-22.md) · [Titus 3:1-7 Live Like This: Christ Appeared](pastorals/titus3-1-7.md)
-- **Hebrews 12:2** — [Second London Baptist Confession of Faith](confession-1689/index.md) · [The Baptist Catechism 1693](catechism-1693/index.md)
+- **Hebrews 12:1–2** — [V. The Covenant of God](doctrine-christ-saves/05-the-covenant-of-god.md) · [IX. Finished Work of Christ](doctrine-christ-saves/09-finished-work-of-christ.md) · [Spirit Gives Us Faith](doctrine-christ-saves/12-spirit-gives-us-faith.md) · [Mark 8:27-9:1](mark/mark08-27-9-1-sermon.md) · [Luke 5 Christ is Lord Over Everything](luke/luke05.md) · [Romans 10:1–13 God Saves](romans/romans10-01-13.md) · [Romans 15:1-6 Ours to Do: Encourage Boldly](romans/romans15-01-06.md) · [2 Timothy 2:3-14 Life by God](pastorals/2-timothy2-3-14.md) · [2 Timothy 4:6-22 Glorified by God](pastorals/2-timothy4-6-22.md) · [Titus 3:1-7 Live Like This: Christ Appeared](pastorals/titus3-1-7.md)
+- **Hebrews 12:2** — [Second London Baptist Confession of Faith](confession-1689/index.md) · [The Baptist Catechism 1693](catechism-1693/index.md) · [1 Samuel 1:1-18 The Work That Is Done For A King](samuel-1/samuel-1-01-01-18.md)
 - **Hebrews 12:3** — [The Baptist Catechism 1693](catechism-1693/index.md)
 - **Hebrews 12:3–11** — [XIII. Spirit Gives Us Belonging](doctrine-christ-saves/13-spirit-gives-us-belonging.md) · [Genesis 1:1-5 Our Forever Wisdom](genesis/genesis01-1-5.md)
 - **Hebrews 12:5–6** — [XIV. Spirit Gives Us Growth](doctrine-christ-saves/14-spirit-gives-us-growth.md)
@@ -5101,7 +5100,7 @@ Every passage of Scripture cited in this book, in canonical order, with the page
 
 ## Coverage
 
-**800 of 1,189 chapters (67%)** are cited at least once. A chapter counts as cited if any reference touches it, even a single verse.
+**801 of 1,189 chapters (67%)** are cited at least once. A chapter counts as cited if any reference touches it, even a single verse.
 
 ### Never cited
 
@@ -5149,7 +5148,7 @@ Ezra · Obadiah · Philemon · 2 John
 | Psalms | ▓▓▓▓▓▓▓▓▓▓ | 150/150 | 448 | ✓ all |
 | Proverbs | ▓▓▓▓▓▓▓▓░░ | 25/31 | 28 | 5, 7, 10, 15, 17, 26 |
 | Ecclesiastes | ▓▓▓▓░░░░░░ | 5/12 | 13 | 2, 5–6, 8–11 |
-| Song of Solomon | ▓▓▓▓▓░░░░░ | 4/8 | 5 | 4, 6–8 |
+| Song of Solomon | ▓▓▓▓▓▓░░░░ | 5/8 | 5 | 4, 7–8 |
 | Isaiah | ▓▓▓▓▓▓▓░░░ | 47/66 | 87 | 2–3, 14–23, 27, 30–31, 36, 47, 51–52 |
 | Jeremiah | ▓▓▓▓▓░░░░░ | 24/52 | 33 | 2, 6, 12, 15–16, 18–19, 21, 25–28, 34–35, 37–47, 49–50, 52 |
 | Lamentations | ▓▓▓▓▓▓░░░░ | 3/5 | 14 | 2, 4 |
@@ -5190,7 +5189,7 @@ Ezra · Obadiah · Philemon · 2 John
 | 2 Timothy | ▓▓▓▓▓▓▓▓▓▓ | 4/4 | 54 | ✓ all |
 | Titus | ▓▓▓▓▓▓▓▓▓▓ | 3/3 | 58 | ✓ all |
 | Philemon | ░░░░░░░░░░ | 0/1 | 0 | all |
-| Hebrews | ▓▓▓▓▓▓▓▓▓▓ | 13/13 | 102 | ✓ all |
+| Hebrews | ▓▓▓▓▓▓▓▓▓▓ | 13/13 | 103 | ✓ all |
 | James | ▓▓▓▓▓▓▓▓▓▓ | 5/5 | 46 | ✓ all |
 | 1 Peter | ▓▓▓▓▓▓▓▓▓▓ | 5/5 | 28 | ✓ all |
 | 2 Peter | ▓▓▓▓▓▓▓▓▓▓ | 3/3 | 17 | ✓ all |
