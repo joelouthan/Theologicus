@@ -250,8 +250,6 @@ Vengeance is mine, says the Lord
 
 Don't you know, that God will do whatever it takes, in order to conquer the our enemies of our sin, Satan, demons, hell, and death -- in order to save us from our sins?
 
-Contrast v9 with Romans 3:13-18
-
 *Wait for me (Zephaniah 3:8)... I will give you a new heart and I will place my Spirit within you and cause you to follow my statutes and carefully observe my ordinances. (Ezek 36)*
 
 If the Lord our God has to separate you & cleanse you from your sin -- guaranteed cleaned -- gave you a new heart, his Spirit -- and we known this because he has given his only begotten Son to us in Jesus Christ -- in order for us to begin to obey him (Ezek. 36:24-28), do you not think he has unmuted (Mark 9:25) and cleansed our venomous tongues so that we will call upon the name of the Lord?
