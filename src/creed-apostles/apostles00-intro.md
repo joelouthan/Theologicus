@@ -12,7 +12,7 @@ Now I know, in today's modern evangelicalism world, this is all old and passé. 
 
 In Acts 17, when Paul preaches the good news of Christ to the Greeks upon the Areopagus (also known as Mars Hill), he quotes their own poets and philosophers. He meets them where they are at and reveals who is behind what they think is the Unknown God. That is the true and only God who created the heavens and hell. And this God sent his only begotten Son, Jesus Christ, Son of God who is God, to take on flesh, live a perfect life, die a sinner's death, and rise again on the third day. And this Jesus is the only way to the Father.
 
-Some were interested, but that could have been because they had never heard such a thing before (Acts 17:21). Some believed and followed.
+Some were interested, but that could have been because they had never heard such a thing before (Acts 17:31). Some believed and followed.
 
 But some mocked and scoffed (Acts 17:32)--because to them it was old news. They have heard it all before. They dismissed it because it didn't give them what they wanted: more of themselves and more of the world. They rejected it because it didn't answer their questions because they were asking the wrong questions.
 
