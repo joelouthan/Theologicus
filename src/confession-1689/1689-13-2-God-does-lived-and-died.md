@@ -35,11 +35,11 @@
 
 >1 Thessalonians 5:23 Now may the God of peace himself sanctify you completely. And may your whole spirit, soul, and body be kept sound and blameless at the coming of our Lord Jesus Christ.
 
-Having recently put away Evangelical associations and stepping into the Reformed tradition, I am sure not a day goes by when I am reminded of some of the error in teaching that I have taught and sat under.
+God is not sanctifying only your "spiritual" side. He is after all of you: your mind, your will, your emotions, your habits, and your body.
 
-From a general non-Reformed, Evangelical teaching, even those with Calvinistic leanings, will declare, "We know that election is of God, calling is of God, justification is of God but sanctification is of God in joint with our obedience. There is no sanctification without our obedience."
+I recently stepped away from my evangelical associations and into the Reformed tradition, and hardly a day goes by that I am not reminded of some error that I sat under and also taught. Here is one of them: "Election is from God, calling is from God, and justification is from God. But sanctification is a joint effort. God does his part, and we do ours."
 
-That is a fine notion. It is just not found anywhere in the Scriptures. For:
+It is a fine notion. It just doesn't hold up. For:
 
 >Philippians 1:6 I am sure of this, that he who started a good work in you will carry it on to completion until the day of Christ Jesus.
 
@@ -47,15 +47,11 @@ That is a fine notion. It is just not found anywhere in the Scriptures. For:
 
 >Romans 8:29 For those he foreknew he also predestined to be conformed to the image of his Son, so that he would be the firstborn among many brothers and sisters.
 
-When I read of sanctification, what I see is the work of God in us.
+Now, we really do obey. We really do run the race, lay aside our sin, and fight. The Bible commands us to, over and over. But even our obedience is something that God is working in us. (Philippians 2:12--13) He doesn't do half of it. He is behind *all* of it.
 
-Tell me something, Christian: in your action, did you perfectly obey the will of God and perfectly abstain from sin? Well, of course not. That question is ludicrous. No Christian in their right mind would be so bold to make a claim that they have been without sin since being saved.
+So tell me something, Christian. Have you perfectly obeyed God since he saved you? Of course not. Then did your sanctification stop every time that you disobeyed and start again when you did better? What a frightening thought. You would have your hand on the switch, and God would be waiting to see what you did with it.
 
-So, dear brother and sister, did your sanctification start and stop since you were disobedient to God? What a frightening thought? That somehow we control the sanctification process and turn it on and off like a light switch.
-
-Your salvation wasn't a on/off switch you could flip. Your glorification is not a faucet that you can turn off and on. Why would sanctification be any different? The answer is that it is not.
-
-Salvation belongs to God alone. From election to glorification and all points in between, it is God who does everything in order that we will be conformed ot the image of his only begotten Son.
+You did not flip a switch to save yourself. You won't flip one to glorify yourself. And your sanctification isn't up to a switch, either. Salvation belongs to the Lord, from election to glorification and at every point in between.
 
 ### yet imperfect in this life; there abides still some remnants of corruption in every part
 
@@ -63,13 +59,17 @@ Salvation belongs to God alone. From election to glorification and all points in
 
 >Romans 7:23 but I see a different law in the parts of my body, waging war against the law of my mind and taking me prisoner to the law of sin in the parts of my body.
 
-We are dead to sin and alive to Christ. That old man we once was is now dead.
+The old man whom we used to be has died:
 
 >Romans 6:6 For we know that our old self was crucified with him so that the body ruled by sin might be rendered powerless so that we may no longer be enslaved to sin,
 
-But as we all know and experience this daily: "the dead man floats" as Martin Luther once said. And we still sin because we were born in the flesha and apart from God. And God takes our entire lifetime to do his work.
+And yet we still sin. The confession says that there are **remnants of corruption in every part** of us. There isn't one corner of your heart that you can point to and say, "Well, at least that part is finished."
 
-The process is slow. This is the long game. Where people are at now is not where they will be. It goes for unbelievers and for God to save them. It goes especially true for believers who struggle with sin every day. But know this, beloved, God is at work within us. God is eternal, he will not stop. And he is perfect--he will do the work until he is done.
+(This is why I believe that Paul, in Romans 7, is talking about himself *as a Christian*. An unbeliever doesn't delight in God's law and hate his own sin. That is what it sounds like when a saint is at war.)
+
+So don't believe anybody who tells you that he has stopped sinning.
+
+The process is slow. This is the long game. Where people are today is not where they will be. Remember that when you look at your brother, and remember it when you look in the mirror. God is eternal, and he does not get tired. He will not stop until he is done.
 
 ### wherefrom arises a continual and irreconcilable war; the flesh lusting against the Spirit, and the Spirit against the flesh
 
@@ -79,4 +79,6 @@ The process is slow. This is the long game. Where people are at now is not where
 
 >James 4:1 What is the source of wars and fights among you? Don’t they come from your passions that wage war within you?
 
-But take real heart, dear Christian. Your salvation is not future secure sometime in the future when God is good and ready to do so. His salvation of your soul, to rescue you from the licks of flames from the pits of hell, from the bottom of the soul crushing ocean of your sins, through your backsliding, struggles, addictions, despair, and doubt, you have have been rescued by the Lamb that was slain. And I know because over 2,000 years ago, Christ came to live and to die. Once and for all. Now you are free. Now you are saved. And God will complete that work. He promised. And he is faithful even when we are faithless.
+The confession calls it a **continual and irreconcilable war**. There will be no peace treaty. You and your sin will never come to an understanding. One of you is going to die, and it's going to be your sin.
+
+But take heart, dear Christian. Your salvation does not hang on how today's battle turns out. You have already been rescued, through your backsliding, your struggles, your addictions, your despair, and your doubt, by the Lamb who was slain. About two thousand years ago, Christ came to live and to die, once and for all. God will complete the work that he has started. He promised. And he is faithful even when we are faithless.

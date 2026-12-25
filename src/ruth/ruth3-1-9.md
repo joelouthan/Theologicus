@@ -167,7 +167,7 @@ Look at God:
 
 ### God's Redeeming Work: Christ is the Only One
 
-This is the shrewdness of God: he alone knows the ends from the beginning. Christ's death on the cross was not a reaction to the sin that already happened. He knew that his creation was going to break. But instead of uncreating, wiping, starting over fresh or just undoing everything, Christ chose to redeem his creation. He chose to redeem us. For:
+This is the shrewdness of God: he alone knows the ends from the beginning. Christ's death on the cross was not a reaction to the sin that already happened. He knew that his creation was going to break. But instead of uncreating, wiping, starting over fresh, or just undoing everything, Christ chose to redeem his creation. He chose to redeem us. For:
 
 - not surprised by our works of sin
 - expected you not to come

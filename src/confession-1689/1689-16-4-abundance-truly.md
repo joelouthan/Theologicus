@@ -22,30 +22,26 @@
 
 >Luke 17:10 In the same way, when you have done all that you were commanded, you should say, ‘We are unworthy servants; we’ve only done our duty.’ ”
 
-Let me sum this up: without God, whatever good you have done and will ever do will fall short of what God requires.
+Some people have taught that a really good Christian can do even *more* than God requires. The word for it is **supererogate**. You keep all of the commandments, and then you go above and beyond, and you earn some extra credit. Rome taught that the saints had so much left over that it could be put into a treasury and given to the rest of us.
 
-Without God, you cannot earn your way into the kingdom of God. You will not stand faultless before his throne. You will not get to peer into the loving face of your Savior who saved your from your sins and his glory.
+The confession says that this is impossible. Not even the greatest saint has ever done all that he *ought* to do, let alone more.
 
->Isaiah 64:6 All of us have become like something unclean, and all our righteous acts are like a polluted garment; all of us wither like a leaf, and our iniquities carry us away like the wind.
+Think about it. God has told us to love him with all of our heart, soul, mind, and strength. What would "more than all" even look like?
 
-Even unto salvation, you still cannot earn your way more into the kingdom of God. That is why there are no degrees of salvation. No varsity nor junior varsity. No degrees like in black belt. No levels like in video games. No ranks in Christianity. I don't care if you are filled with Spirit and you can speak in tongues. I don't care. You are not ranked any higher than the thief on the cross next to Christ--whom could do nothing but believe upon the Lord Jesus, hang there and die. Ranking within Christianity is foolishness and the Paul's letter to the Galatians deals with that full stop.
+So there is no varsity team in the kingdom of God. There are no black belts. You don't level up as you would in a video game. I don't care if you can speak in tongues. You don't outrank the thief who hung on the cross beside Jesus, who could do nothing but believe, hang there, and die. Paul wrote an entire letter to people who had begun to forget that:
 
 >Galatians 3:1–3 You foolish Galatians! Who has cast a spell on you, before whose eyes Jesus Christ was publicly portrayed as crucified? I only want to learn this from you: Did you receive the Spirit by the works of the law or by believing what you heard? Are you so foolish? After beginning by the Spirit, are you now finishing by the flesh?
 
-What must you do?
+"What must I do, then?" You must be born again:
 
 >John 3:3 Jesus replied, “Truly I tell you, unless someone is born again, he cannot see the kingdom of God.”
 
-You must do nothing but be more again. How do you know if you are born again?
+And how do you know that you have been?
 
 >John 6:28–29 “What can we do to perform the works of God?” they asked. Jesus replied, “This is the work of God—that you believe in the one he has sent.”
 
-You must believe and trust in the Jesus Christ!
+You believe in him.
 
-But do I trust him enough? No, no. You and I don't trust him like we should. But God already knew that. That is why he sent his Son whom explicitly, completely, wholeheartedly, full on, perfected trusted the Father. Read through the law of God from the Father's prespective as he instructs his children: "Trust in me." But we all have failed. That is why Christ came to save sinners.
+"But do I trust him *enough*?" No. Neither do I. God already knew that. He sent his Son, who trusted the Father completely, wholeheartedly, and perfectly, in our place.
 
-You and I don't have anything to earn. Because we are in Christ, we get to rest in his amazing grace.
-
-Good works? God doesn't need them because he is not served by human hands. But somebody in this world who is not you needs them. Love them as you would love God. Give to them like you would give to God. Serve them like you would serve God. Because in doing so, you are serving God.
-
-It is not a have to do. In the kingdom of God, it is a *get* to do.
+So you have no extra credit to earn, and you have nothing left to prove. You get to rest in his amazing grace. And there is still somebody in this world who needs your good works, and it isn't God. It's your neighbor. So love them. In the kingdom of God, it isn't a *have to*. It's a *get to*.

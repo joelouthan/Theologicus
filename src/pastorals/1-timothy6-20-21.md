@@ -108,11 +108,9 @@ We have so many people wanting to deconstruct something not Biblical, Orthodox, 
 
 Young people are deconstructing. Old people are hearing silly myths. Most of us in-between just shrug our shoulders and give up. We are believing everything we are hearing but we have not turned our ears to God and his word. 
 
->Matthew 6:33 But seek first the kingdom of God and his righteousness, and all these things will be provided for you.
-
 Life everlasting, joy, satisfaction, peace, and pleasures forever can only be found in God.
 
-Listen to him. Pray and seek him. Listen to his word more so than anything else the world is trying to tell you.
+Listen to him. Pray and seek him (Matthew 6:33). Listen to his word more so than anything else the world is trying to tell you.
 
 >Grace be with you all.
 

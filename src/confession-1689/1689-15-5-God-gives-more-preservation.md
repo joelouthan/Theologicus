@@ -18,24 +18,28 @@
 
 >Isaiah 1:16–18 “Wash yourselves. Cleanse yourselves. Remove your evil deeds from my sight. Stop doing evil. Learn to do what is good. Pursue justice. Correct the oppressor. Defend the rights of the fatherless. Plead the widow’s cause. “Come, let’s settle this,” says the LORD. “Though your sins are scarlet, they will be as white as snow; though they are crimson red, they will be like wool.
 
-When the Christ has opened our eyes, opened our ears, changes our mind, unmutes our tongue, gives us a new heart, give us the same Spirit that raised him from the dead, you and I will see the face of the blessed Savior and the darkness of our wickedness and sin.
+There are two ways to get sin wrong, and the confession deals with both of them in one sentence.
+
+The first is to think that some of our sins are too small to matter. They aren't. **There is no sin so small but it deserves damnation.** Even my smallest sin helped to hang my Christ on that cursed tree.
+
+The second is to think that some of our sins are too big to be forgiven. They aren't, either. **There is no sin so great that it shall bring damnation on them that repent.** Not yours. Not mine. Read [15.1](./1689-15-1-God-gives-more-repentance.md) again if you think that I don't know what I am talking about.
 
 >Isaiah 55:7 Let the wicked one abandon his way and the sinful one his thoughts; let him return to the LORD, so he may have compassion on him, and to our God, for he will freely forgive.
 
-We see how deep and dark our sins go because my sins are the one that hung my Christ on that cursed tree. My sins are numerous. And I continue to sin. And my heart aches. 
+"He will *freely* forgive." God isn't stingy with his pardon.
 
 >1 John 1:9 If we confess our sins, he is faithful and righteous to forgive us our sins and to cleanse us from all unrighteousness.
 
-But Christ descended into his creation with me, as a sinner, on his heart and mind since before he created time and space. He has sovereignly dictated and ordain everything so that Christ would be born of a woman and of God, perfect in every way, and did it so to do one thing: to save us from our sins.
+That is why the confession says that **the constant preaching of repentance** is necessary. We need to hear it all of the time. If we forget the first half, then we will get comfortable with our sin. If we forget the second half, then we will lose all hope.
 
-My beloved, I would be a liar unto God if I told you stop sinning on this side of heaven. Then where is the hope for relief from our sins? We look upon the risen Christ to save us, to sustain us, to sanctify us, to glorify us and bring us all the way to the Father.
+My beloved, I would be a liar if I told you that you will stop sinning on this side of heaven. So where is our hope? It is in the risen Christ, who saves us, sustains us, sanctifies us, and will bring us all the way home to the Father.
 
-I know my sins are deep. They have infected me in every way.
+Corrie ten Boom and her sister Betsie were sent to the Ravensbrück concentration camp for hiding Jews from the Nazis. As she was dying there, Betsie told Corrie that they must tell people what they had learned: that there is no pit so deep that God is not deeper still.[^ten-boom]
 
->"There is no pit so deep, that God's love is not deeper still.”
->
->Corrie Ten Boom
+I know that my sins are deep. They have infected every part of me.
 
 Christ is deeper still.
 
 Praise be to God!
+
+[^ten-boom]: Corrie ten Boom tells the story in *The Hiding Place*, written with John and Elizabeth Sherrill (1971).

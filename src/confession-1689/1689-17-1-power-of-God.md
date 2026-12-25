@@ -26,37 +26,45 @@
 
 >1 John 2:19 They went out from us, but they did not belong to us; for if they had belonged to us, they would have remained with us. However, they went out so that it might be made clear that none of them belongs to us.
 
-Let us get to down to the brass tacks. If you are of the Arminianist, or as I like to call it, of the Non-Calvinist persuasion, if you get to choose God, you can simply unchoose God.[^non-Calvinism]
+Let's get down to brass tacks. If *you* chose God, then you can simply unchoose him. If your salvation began with your decision, then your next decision could end it.
 
-Many people, especially Americans, given our Modernist and Post-Modernist tendencies, with a high view on mankind and our destiny and our abilities and our right to choose sometimes have a rough time reading the Bible and letting the text speak--especially in doctrines that have been oddly labeled as Calvinist. I say, oddly, because those doctrines, such as predestination, election, and perseverance of the saints, are not Calvinist doctrines. They are right, proper, historical, orthodox doctrines.
+But if God chose you, then that is another matter entirely.
 
-Yet, if you believe that we get to choose God first rather than God choosing us:
+This doctrine is called the **perseverance of the saints**. People like to label it, along with election and predestination, as "Calvinist." I think that's odd. They are simply what the Bible teaches, and the church was teaching them long before John Calvin was born.
+
+God chose us first:
 
 >Ephesians 1:3–6 Blessed is the God and Father of our Lord Jesus Christ, who has blessed us with every spiritual blessing in the heavens in Christ. For he chose us in him, before the foundation of the world, to be holy and blameless in love before him. He predestined us to be adopted as sons through Jesus Christ for himself, according to the good pleasure of his will, to the praise of his glorious grace that he lavished on us in the Beloved One.
 
-If you contend that Christ made salvation possible to believe rather than Christ actually saving his people from their sins:
+Christ didn't only make it *possible* for us to be saved:
 
 >Matthew 1:21 She will give birth to a son, and you are to name him Jesus, because he will save his people from their sins.”
 
-That we are able to thwart God's will vs God's will being done:
+And nobody will be turned away:
 
 >John 6:37 Everyone the Father gives me will come to me, and the one who comes to me I will never cast out.
 
-If your soteriology (theology of salvation) stands in opposition to handful of Biblical doctrines, then what is your end? What is your natural out working of your theology if you stand opposing to what the Bible says. If you abide and you are so adamant that we choose God first, then you will arrive that you can lose your salvation.
+Put those together, and it follows. The confession says that the saints **can neither totally nor finally fall from the state of grace**. Look at those two words. They may fall. But they won't fall *totally*, all of the way out of grace, and they won't fall *finally*, for good.
 
-Why do people want to arrive at the conclusion that we can unchoose God and lose our salvation? Experience. I am not saying for themselves. But ask any Christian who balks at the thought of God preserving his people till the end are the same ones who know a dear and close loved one--a dad, a mom, sibling, best friend, pastor--who did not just profess Christ. They were all in. These people they knew--they were on fire. They were zealous for God. They were all in. They led worship. They sung loudly to God. They came forward to the alter call. They had cried tear of repentance--these loved ones did. They were baptized. They will filled with the Holy Spirit.
+So why do so many Christians believe that you can lose your salvation? I don't think that it's usually because of an argument. It's because of somebody they love.
 
-But then life happened. Life got hard. Life kicked them in the teeth. And I cannot tell you what was going on at the heart level of your loved ones that now disown Christ. But Christ already told you that this was going to happen.
+They had a dad, a mom, a sibling, a best friend, or a pastor who didn't just profess Christ. That person was *all in*. They led worship. They sang loudly. They came forward at the altar call, and they wept over their sins. They were baptized.
+
+And then life happened. It got hard. It kicked them in the teeth. And now they want nothing to do with Christ.
+
+Jesus told us that this would happen:
 
 >Matthew 13:20–21 And the one sown on rocky ground—this is one who hears the word and immediately receives it with joy. Yet he has no root in himself, but is short-lived. When distress or persecution comes because of the word, immediately he falls away.
 
-Christ said this would happen. Why? Have you consider the power of an Almighty God. Do you not think that when God shows up, and puts his full power on display, and people come to know him, do you think that some of that power can be felt from even unbelievers? 
+And so does Hebrews:
 
 >Hebrews 6:4-6 For it is impossible to renew to repentance those who were once enlightened, who tasted the heavenly gift, who shared in the Holy Spirit, who tasted God’s good word and the powers of the coming age, and who have fallen away. This is because, to their own harm, they are recrucifying the Son of God and holding him up to contempt.
 
-I grieve with you. I, too, have known too many loved ones who have fallen from the faith. And the only thing that makes sense is not that God is not loving enough but rather, mankind has the ultimate ability to walk away from God. I can see how that would help with the grief and the pain of losing a loved one in the faith--doubly so if that person is still alive here on earth: breathing God's air, taking in God's provision, and giving him no thanks.
+That is a frightening passage. These people had been very close to it. They had been *enlightened*. They had *tasted* the goodness of God. When God shows up in power, even people who don't belong to him can feel it. (I talk about that in [10.4](./1689-10-4-the-calling-of-god-not-by-us.md).) But notice what the writer says a few verses later. After he has warned them, he turns to his readers and says that he is confident of "things that are better and that pertain to salvation." (Hebrews 6:9) You can taste something and never swallow it.
 
-I am not here to cut your grief and coldly and heartlessly respond with, "I guess they were never saved to begin with."
+And John says it plainly in the verse above: "They went out from us, but they did not belong to us." Their leaving didn't undo their salvation. It showed that they had never really had it.
+
+I grieve with you. I have known too many of these people, too. And I am not here to cut off your grief by coldly saying, "Well, I guess that they were never saved to begin with." You and I can't see that far. Peter looked like one of them, on the worst night of his life.
 
 ### Our God Saves In His Power Alone: and though many storms and floods arise and beat against them, yet they shall never be able to take them off that foundation and rock which by faith they are fastened upon; notwithstanding, through unbelief and the temptations of Satan, the sensible sight of the light and love of God may for a time be clouded and obscured from them
 
@@ -64,7 +72,13 @@ I am not here to cut your grief and coldly and heartlessly respond with, "I gues
 
 >1 Corinthians 11:32 but when we are judged by the Lord, we are disciplined, so that we may not be condemned with the world.
 
-My only response with is the same all emcompassing message of the Bible:
+God never promised us that it wouldn't storm. **Many storms and floods arise and beat against them.** There will be days when you can't see or feel God's love at all. The confession says that it can be **clouded and obscured**.
+
+But a cloud doesn't put out the sun. You can't see it, and it's still there.
+
+And God uses even those days. When he disciplines us, it is so that we *won't* be condemned with the world.
+
+So what do I say to you, when the storm is beating on somebody whom you love? I only have one thing to say, and it is what the whole Bible says:
 
 Our God saves! Our God saves! Our God saves!
 
@@ -72,14 +86,14 @@ Our God saves! Our God saves! Our God saves!
 
 >Malachi 3:6 “Because I, the LORD, have not changed, you descendants of Jacob have not been destroyed.
 
-Let me tell you in hopes of comforting their soul: where they are at now is not where they will end up. They might be shrouded in darkness. In continuous sin. Blaspheming the name of Christ and of the Father. Rejecting everything about the church (see ex-evangelical movement).
+**Yet he is still the same.** We change by the hour. He doesn't.
 
-We see people, sons of Adam, fall in and out of sin. Lives are chaotic. We are not stable. But we are not the Holy Spirit. We are not the ones who was at work before we were born and is at work while we still breath God's air.
+So if you are grieving over somebody who has walked away, then let me tell you this. Where they are now is not necessarily where they will end up. They may be in the dark. They may be blaspheming the name of Christ and rejecting everything about his church. But we are not the Holy Spirit. He was at work before any of us was born, and he is still at work for as long as we are breathing God's air.
 
 >John 3:8 The wind blows where it pleases, and you hear its sound, but you don’t know where it comes from or where it is going. So it is with everyone born of the Spirit.”
 
-I cannot give you any assurance that your dad or your brother or your pastor will come back to Christ. 
+I can't promise you that your dad, your brother, or your pastor will come back to Christ. Only God knows that.
 
-My only assurance is that if they belong to Christ they will end up with Christ. And not our circumstances, choices, sins, wickedness, and doubt and moments of disbelief with changing the overflowing heart of love and the Almighty power of the Triune God.
+But I can tell you this. If they belong to Christ, then they *will* end up with Christ. Their names are engraved on the palms of his hands. (Isaiah 49:16) No choice, sin, doubt, or circumstance will ever change the heart of the Triune God toward his own.
 
-[^non-Calvinism]: I say non-Calvinism ecause no one identifies their theology as Arminianism but they will be quick to point that they disagree with Calvinism. I bring this up briefly just to illustrate a point--so bear with me. I promise you we are not here to bring up debating points between Calvinism and Non-Calvinism.
+So keep praying for them.

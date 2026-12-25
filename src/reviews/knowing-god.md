@@ -10,7 +10,7 @@ Not too big to be overwhelming.
 
 This is the perfect book to give you a fine taste into Systematic Theology.
 
-More importantly, this book will show you just how good our God is. For many Christians, this might just show how great, sovereign, loving, kind and wonderful our Lord truly is.
+More importantly, this book will show you just how good our God is. For many Christians, this might just show how great, sovereign, loving, kind, and wonderful our Lord truly is.
 
 Highly recommended to be taught.
 

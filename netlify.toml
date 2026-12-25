@@ -24,3 +24,10 @@
   to = "/genesis/genesis19-30-38.html"
   status = 301
   force = true
+
+# 1689 commentary pages are no longer published (2026-12-24).
+# No "force", so files that still exist (the 1689 page, images) are served as usual.
+[[redirects]]
+  from = "/confession-1689/*"
+  to = "/confession-1689/index.html"
+  status = 301

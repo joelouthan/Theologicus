@@ -10,7 +10,7 @@ Do you think that something in space and time didn't break? Could you even imagi
 
 Did it happen all at once or over time? I think the answer is yes.
 
-Could we imagine going from righteousness to sinfulness? No. None of us can imagine the transition because all we have known all of our lives is our mind cracking, the vacancy of the spirit, the weakness of our bodies, the cancer over our wills and the coldness of our hearts.
+Could we imagine going from righteousness to sinfulness? No. None of us can imagine the transition because all we have known all of our lives is our mind cracking, the vacancy of the spirit, the weakness of our bodies, the cancer over our wills, and the coldness of our hearts.
 
 Is there even a cure for this? As Paul cries out at the end of Romans 7, "Who will save me from this body of death?"
 
@@ -46,7 +46,7 @@ The Almighty God was well within his rights to wipe mankind from the face of the
 
 Do you know of a better way? Yes, Jesus Christ. That is because you know him. But without knowing Christ--think like the world for just a second--what is the best thing to do?
 
-Here's what the world wants: I just want the things of God like provision, riches, beauty, influence, power, talent and glory. All the things to make my life really super easy and fun and then for God to leave me alone and stop bothering me.
+Here's what the world wants: I just want the things of God like provision, riches, beauty, influence, power, talent, and glory. All the things to make my life really super easy and fun and then for God to leave me alone and stop bothering me.
 
 Every inclination of mankind was nothing but evil all the time.
 
@@ -54,15 +54,7 @@ Every inclination of mankind was nothing but evil all the time.
 
 To say Noah was the exception or in the case with our church culture, the normal and the usual. "God has to save Noah because Noah was doing the right things" wasn't the case because there isn't another case like that in the Bible.
 
-What I do find in the Bible is that we are sinners and God came to us:
-
->Mark 2:17 When Jesus heard this, he told them, “It is not those who are well who need a doctor, but those who are sick. I didn’t come to call the righteous, but sinners.”
-
->Matthew 1:21 She will give birth to a son, and you are to name him Jesus, because he will save his people from their sins.”
-
->Romans 5:8 But God proves his own love for us in that while we were still sinners, Christ died for us.
-
->Ephesians 2:1-5 And you were dead in your trespasses and sinsin which you previously walked according to the ways of this world, according to the ruler of the power of the air, the spirit now working in the disobedient. We too all previously lived among them in our fleshly desires, carrying out the inclinations of our flesh and thoughts, and we were by nature children under wrath as the others were also. But God, who is rich in mercy, because of his great love that he had for us,made us alive with Christ even though we were dead in trespasses. You are saved by grace!
+What I do find in the Bible is that we are sinners and God came to us (Mark 2:17; Matthew 1:21; Romans 5:8; Ephesians 2:1-5).
 
 Do a character study. Tell me what Adam was doing or Abraham or Jacob or David or Ruth or Isaiah or John the Baptist.
 
@@ -76,28 +68,13 @@ You might contend that the Scriptures say, "Noah was a righteous man." Yes it do
 
 When God gives us grace, this is the gospel:
 
-We are declared righteous.
+We are declared righteous (2 Corinthians 5:21).
 
 >Noah was a righteous man
 
->2 Corinthians 5:21 He made the one who did not know sin to be sin for us, so that in him we might become the righteousness of God.
-
-We are declared blameless.
+We are declared blameless (Isaiah 43:25; Psalm 103:10-12).
 
 >blameless among his contemporaries
-
->Isaiah 43:25 “I am the one,I sweep away your transgressions  
->for my own sake  
->and remember your sins no more.
-
->Psalm 103:10-12 He has not dealt with us as our sins deserve  
->or repaid us according to our iniquities.  
->11 For as high as the heavens are above the earth,  
->so great is his faithful love  
->toward those who fear him.  
->12 As far as the east is from the west,  
->so far has he removed  
->our transgressions from us.
 
 ## Our Response
 
@@ -130,6 +107,6 @@ God is your friend. Father is your Father. The Spirit is your witness that you a
 
 ### Go and be with God
 
-Do what you must to know him more and to love him more. Don't walk away. Don't go your own way. This is the best route. This is the only way to get to life everlasting, fullness of joy, pleasures evermore and complete satisfaction.
+Do what you must to know him more and to love him more. Don't walk away. Don't go your own way. This is the best route. This is the only way to get to life everlasting, fullness of joy, pleasures evermore, and complete satisfaction.
 
 Put your trust in him. He will be with you forever.

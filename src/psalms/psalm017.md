@@ -81,7 +81,7 @@ I am your darling
 I was once wicked
 
 * I was once violently opposed your glorious name
-* But you spoke to me, called to me and made me your friend.
+* But you spoke to me, called to me, and made me your friend.
 
 Although your enemies try to turn against me, your Son has delivered the killing blow to sin, tragically crippled Satan and his demons, and struck the death-knell unto Death
 

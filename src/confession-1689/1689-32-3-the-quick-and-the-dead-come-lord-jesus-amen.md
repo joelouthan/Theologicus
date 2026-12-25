@@ -38,6 +38,14 @@
 
 >Luke 12:35–40 “Be ready for service and have your lamps lit. You are to be like people waiting for their master to return from the wedding banquet so that when he comes and knocks, they can open the door for him at once. Blessed will be those servants the master finds alert when he comes. Truly I tell you, he will get ready, have them recline at the table, then come and serve them. If he comes in the middle of the night, or even near dawn, and finds them alert, blessed are those servants. But know this: If the homeowner had known at what hour the thief was coming, he would not have let his house be broken into. You also be ready, because the Son of Man is coming at an hour you do not expect.”
 
+Christ wants us to be sure of two things. He is coming back. And we don't know when.
+
+Why would he tell us the first one? If you're playing around with your sin, then it ought to wake you up. And if you're suffering, then it ought to hold you up. Somebody is coming who will make it right.
+
+And why wouldn't he tell us *when*? It's because he knows us. If we had the date, then we would all wait until the night before. So don't listen to anybody who tells you that he has worked it out. Jesus said that nobody knows the day or the hour. (Matthew 24:36)
+
+So how do we get ready? We don't stand around staring at the sky. We love God, we love our neighbors, and we do the work that is in front of us. We keep our lamps lit. And we keep the porch light on, because we actually *want* him to come.
+
 ### and may ever be prepared to say, Come Lord Jesus; come quickly
 
 So in all of this, what shall I pray?  
@@ -64,9 +72,9 @@ I pray because You are my Savior.
 
 I pray because You are the Spirit inside of me.
 
-And this I know, You have declared Your sweets words to be true (Psalm 119). Your words come from Your very breath (2 Timothy 3:16) and they are sufficient—no, more than sufficient—necessary for life. (Genesis 2:7 cf. John 11:43) 
+And this I know, You have declared Your sweet words to be true (Psalm 119). Your words come from Your very breath (2 Timothy 3:16) and they are sufficient—no, more than sufficient—necessary for life. (Genesis 2:7 cf. John 11:43) 
 
-How can I begin to describe the feeling when your sweet words falls upon my ears, eyes, mind and heart?
+How can I begin to describe the feeling when Your sweet words fall upon my ears, eyes, mind and heart?
 
 Psalm 19:7–10  
       The instruction of the LORD is perfect,  
@@ -92,36 +100,36 @@ They are more desirable than gold—
 If Your promises hold true—if You say You will make all things right despite our folly and sin (Genesis 3:15); if You say You will bear our iniquities and our trespasses (Isaiah 53) and You will draw near to us just when we think You are so far away (Psalm 22), then my life and my love is all in Your Word. I have nowhere else to go and no one else to turn to. 
 
 Who can I trust?  
-Where I can seek refuge in?  
+Where can I seek refuge?  
 Whom have I in heaven but You?  
 Is there anyone on earth I desire besides You? (Psalm 73:25)
 
-This much is true: for you are my God. You loved me and you are always mindful of me even before you created time and space. 
+This much is true: for You are my God. You loved me and You are always mindful of me even before You created time and space. 
 
-You have shown the awesome worth of your love by sending and giving Your precious Son to me.
+You have shown the awesome worth of Your love by sending and giving Your precious Son to me.
 
-You have shown the infinite might of your power by giving your Spirit to me.
+You have shown the infinite might of Your power by giving Your Spirit to me.
 
 So what then can I say?
 
 So what then can I do?
 
-All I can do is simply thank you.
+All I can do is simply thank You.
 
 So from the bottom of my heart,  
-I thank you for giving me strength.   
-Thank you my Father God.  
-Thank you my Christ Jesus.  
-Thank you my Holy Spirit.  
+I thank You for giving me strength.   
+Thank You my Father God.  
+Thank You my Christ Jesus.  
+Thank You my Holy Spirit.  
 
 You judged me faithful.  
-You appointed to Your service.  
-Despite my dishonoring and blaspheming,   
+You appointed me to Your service.  
+Despite my dishonoring and blaspheming  
  Your holy name,  
-despite my persecution and hatred,  
- of those who love you,  
-despite my perverted and violent opposition,  
- towards you,  
+despite my persecution and hatred  
+ of those who love You,  
+despite my perverted and violent opposition  
+ towards You,  
 
 Still  
 I only received mercy  
@@ -133,7 +141,7 @@ I was stupid
 I was ignorant  
 I was evil  
 I was dead  
-and I was not looking and could not look for you whatsoever.  
+and I was not looking and could not look for You whatsoever.  
 
 But Your beautiful, sweet and tender   
 love, mercy and grace  
@@ -141,8 +149,8 @@ overflowed for me
 overwhelmingly  
 undeservingly  
 ill-deservingly  
-with your unbroken faithfulness  
-and your relentless love  
+with Your unbroken faithfulness  
+and Your relentless love  
 that can only be by You,   
 for You,   
 through You,  
@@ -154,26 +162,26 @@ are true
 and with all of my hope and dreams   
 and desires and wishes  
 I pray  
-that these words would be sweet to your ears.  
+that these words would be sweet to Your ears.  
 
 I know  
-that you came in this world  
-to rescue your people  
+that You came in this world  
+to rescue Your people  
 to pull them out of despair  
-to give your people life  
+to give Your people life  
 to save them from their sins  
-to bring them to you  
+to bring them to You  
 evil sinners  
-at war with you  
+at war with You  
 All of us  
 And I lead this group.  
 I am the foremost  
 I am their chief  
 I am their victor  
-I am their champion of those who would face Your terrifying wrath!  
+I am the champion of those who would face Your terrifying wrath!  
 
 Yet,  
-in this reason  
+for this reason  
 that Your grace abounds all the more  
 that Your mercy renews every morning  
 that Your love never ceases  
@@ -185,10 +193,10 @@ might display
 Your perfection, beauty, tenderness, quickness,  
 Your love, mercy, grace, patience  
 for all of those who You call Yours  
-and those would believe upon Your holy name for life forever.  
+and those who would believe upon Your holy name for life forever.  
 
 This is why I will sing  
-to the God of the everlasting to the everlasting  
+to the God from everlasting to everlasting  
 the Triune  
 the Father  
 the Son  

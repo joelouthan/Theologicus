@@ -29,19 +29,13 @@
 
 >Hebrews 13:21 equip you with everything good to do his will, working in us what is pleasing in his sight, through Jesus Christ, to whom be glory forever and ever. Amen.
 
-All of us as sons of Adam fall easily to the notion that we have decided what is good and not good and take action accordingly. But what is actually good can only be determined by one who is actually good--that is, of course, being God almighty.
+Who gets to decide what is good?
 
-The law and the gospel of Christ states this: you are not good by what you do. You and I cannot do some good things and then call ourselves good. Even when we do something that is stated by God good, our own fallen and wicked selves have tinctured those good works with sin.
+We all think that we do. We decide what a good person looks like, we do it (more or less), and then we feel good about ourselves. But only someone who is truly good can tell us what good is, and that is God alone.
 
-Again, we have argued for this: choosing God is an actual good thing. But can you choose God when you are wicked? No. You cannot.
+So a **good work** isn't whatever feels noble to us. It is what God has commanded. And that is freeing! You don't have to lie awake and wonder what God wants from you. He has told you. Act justly. Love faithfulness. Walk humbly with your God.
 
-You need a perfect goodness outside of yourself to choose God. You need someone to give you this righteousness, a new heart and his Spirit in order to choose God.
-
-In other words, you must be born again.
-
-No other way.
-
-So, what makes us think we get to choose what is good and then do our chosen good? Nevermind the fact that in our fallen and wicked estate, we have conveniently forgotten to do the other good things that God has commanded use to do.
+But doing something good doesn't make *you* good. It works the other way around. You have to be made good before you can do good. (We'll get to that.)
 
 ### Only God is Good: and not such as without the warrant thereof are devised by men out of blind zeal, or upon any pretense of good intentions
 
@@ -49,16 +43,10 @@ So, what makes us think we get to choose what is good and then do our chosen goo
 
 >Isaiah 29:13 The Lord said: These people approach me with their speeches to honor me with lip-service, yet their hearts are far from me, and human rules direct their worship of me.
 
-We can, with every good intention within us, be the most passionate, the most zealous, seeming the most pure intentions, and even presumably, do the most good and that would not get us closer to God nor make us good in the sight of God.
+This is where religious people get into trouble. We love to add things. We can be passionate, zealous, and completely sincere, and still be doing something that God never asked for.
 
-All of our sincerity and our zeal and our passion for God is not the litmus test to determine our salvation. Because think about it: are you always affection towards God? Do you always feel good about God?
+The Pharisees were very good at it. So are we. Every church has a few rules that aren't in the Bible, and we often keep those more carefully than the ones that are.
 
-Let me press the real question: when was the last time you were sinless?
+**Good intentions** do not turn a human rule into God's command. So before you lay something on your own conscience, or on somebody else's, ask, "Where did God say that?"
 
-If you and I are completely honest with ourselves: there hasn't been a moment in our lives that we have been sinless against God. We can think we have good days or do good things, but again, our hearts are corrupted and our good works are filthy rags before God.
-
-You and I cannot do good things with a perfect heart. Our affections cannot be high enough nor consistent enough. We cannot feel good all the time. Because we were never good nor perfect. Because our hearts are broken. Because we are weighed down by sin/
-
-We must have the Almighty Holy One of God to look upon our wickedness, save us from our sin and give us rest.
-
-Blessed be his holy name that our salvation is never determined on us in any way. If it were, we are all doomed. But since our salvation is completely, wholly, totally dependent on the risen Son of God, then and only then we are saved to God forever and ever.
+And don't use your zeal to measure where you stand with God. Are you always affectionate toward him? Do you always feel good about him? I don't. Our feelings go up and down. Thank God that our salvation doesn't ride on them. It depends completely on the risen Son of God, and he never changes.

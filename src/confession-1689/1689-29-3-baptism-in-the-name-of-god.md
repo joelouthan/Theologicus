@@ -18,29 +18,25 @@
 
 >Acts 8:38 So he ordered the chariot to stop, and both Philip and the eunuch went down into the water, and he baptized him.
 
-Some might feel like Chapter 29 on Baptism is deeply specific detailed--almost to a fault.
+Does it really matter how we baptize somebody? Does it matter what the words are? Does it have to be water?
 
-Why does it matter if only those ordained baptize you?
+It does. Christ told us what to use, and he told us what to say. We baptize **in the name of the Father, and of the Son, and of the Holy Spirit**. (Matthew 28:19) Look at that verse again sometime. It says *name*, not *names*. One God, three persons, and his name is put on you. You belong to him now.
 
-Why does it matter the method of baptism?
-
-Why does it matter the words said during baptism?
-
-Why does it matter if it is water?
-
-The scriptural prooftext for baptism to be done in water is too numerous to list here in a commentary like the one you hold in your hand. But let me start with the first three just in the Old Testament that pointed forward to the baptism in the New Testament.
+And we use water. God had been teaching his people about water for a very long time.
 
 ## Sheer power of water washes everything away
 
 >Genesis 6:17 “Understand that I am bringing a flood—floodwaters on the earth to destroy every creature under heaven with the breath of life in it. Everything on earth will perish.
 
-All those who were not in the gracious favor of the Almighty God were washed away in the flood--sparing no one but Noah and his family. Remember the teaching from Genesis 6. Did Noah and his family sin? Yes, did so continuously (Genesis 6:5). But they were in the favor of God--they were saved by grace through faith (Genesis 6:8).
+In the days of Noah, God washed the whole earth. Only Noah and his family were left. That wasn't because they had never sinned. It was because Noah had found favor with God. (Genesis 6:8) God's grace put them in the boat, and the same water that drowned the world carried them. (See [6.3](./1689-06-3-the-corruption-of-mankind.md).)
 
 ### Sheer power of water washes away all of your real enemies
 
 >Exodus 14:26-28 Then the LORD said to Moses, “Stretch out your hand over the sea so that the water may come back on the Egyptians, on their chariots and horsemen.” So Moses stretched out his hand over the sea, and at daybreak the sea returned to its normal depth. While the Egyptians were trying to escape from it, the LORD threw them into the sea. The water came back and covered the chariots and horsemen, plus the entire army of Pharaoh that had gone after them into the sea. Not even one of them survived.
 
-Those sins that continuously haunt you and chase you--the Lord was so good to cleanse you of them. You fallen into sin? Do not despair. Exercise freely the gift of faith and repentance. Turn away from your sin, turn to the Christ, and he will wash you clean.
+The Egyptians had been chasing Israel, and Israel couldn't have beaten them. So God buried them in the sea. His people looked back, and there was nobody behind them.
+
+That is what he has done with your sins. They still like to make noise. But the ones that you think are chasing you are at the bottom of the ocean. (Micah 7:19) So when you fall, turn to Christ again:
 
 >1 John 1:9 If we confess our sins, he is faithful and righteous to forgive us our sins and to cleanse us from all unrighteousness.
 
@@ -48,13 +44,13 @@ Those sins that continuously haunt you and chase you--the Lord was so good to cl
 
 >2 Kings 5:14 So Naaman went down and dipped himself in the Jordan seven times, according to the command of the man of God. Then his skin was restored and became like the skin of a small boy, and he was clean.
 
-Americans, by and large, bath everyday. We want to be clean and smell good. And water is the best method of cleaning our bodies. Ahhh, it feels good to be clean.
+Naaman didn't want to do it. It was too simple, and the river was dirty. But he went down into the water with a disease that nobody could cure, and he came up with the skin of a little boy.
 
-Why do I keep mentioning the sheer power of water? Remember John 3:
+Americans, by and large, bathe every day. We know what it's like to be filthy, and we know how good it feels to be clean. *Ahhh.* So God took the most ordinary thing in the world, and he used it to show us what he does to a sinner:
 
 >John 3:5 Jesus answered, “Truly I tell you, unless someone is born of water and the Spirit, he cannot enter the kingdom of God.
 
-I used to think water in this case was "being born of a woman" but that doesn't hold up to the rest of Scripture. What does line up is water, being used by God, as a means of cleansing.
+I used to think that being "born of water" meant being born from your mother. But that doesn't fit with the rest of Scripture. Again and again, God uses water as a picture of being made clean:
 
 >Titus 3:5 he saved us—not by works of righteousness that we had done, but according to his mercy—through the washing of regeneration and renewal by the Holy Spirit.
 
@@ -64,6 +60,6 @@ I used to think water in this case was "being born of a woman" but that doesn't 
 
 >1 Peter 3:21 Baptism, which corresponds to this, now saves you (not as the removal of dirt from the body, but the pledge of a good conscience toward God) through the resurrection of Jesus Christ,
 
-How we think of the sheer power to clean what is dirty, just think how much more powerful that the Almighty Spirit does in your heart and soul and cleanses you from all unrighteousness--all because of what Christ has done for you and me.
+Peter is careful to say that it isn't the bath that saves you. It's what the bath is pointing to. If a little water can do that much for your skin, then think of what the Almighty Spirit has done to your heart.
 
-Let us praise the Lord.
+Let us praise the Lord!

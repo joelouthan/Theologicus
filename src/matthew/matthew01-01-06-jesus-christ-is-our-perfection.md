@@ -61,11 +61,7 @@ But this elaborate plan by the Father and the Son--why would they include such v
 
 But whom did Christ come for? The righteous? The wealthy? The healthy? The perfect ones?
 
->Mark 2:16-17 When the scribes who were Pharisees saw that he was eating with sinners and tax collectors, they asked his disciples, “Why does he eat with tax collectors and sinners? ” When Jesus heard this, he told them, “It is not those who are well who need a doctor, but those who are sick. I didn’t come to call the righteous, but sinners.”
-
-No. He came for the sinners, The deplorable. The depraved. The wicked.
-
->Romans 5:8-9 But God proves his own love for us in that while we were still sinners, Christ died for us. How much more then, since we have now been justified by his blood, will we be saved through him from wrath.
+No. He came for the sinners, The deplorable. The depraved. The wicked (Mark 2:16-17; Romans 5:8-9).
 
 We are no longer under the weight of being perfect because we are not and we would be crushed by those expectations. We must obey the law but we have always fallen way way short. Christ came as our Perfection so that, in fulfilling the obedience of the law, we are then saved by God and we *get* to obey God because why? We have been made perfectly righteous by the Perfect Law Keeper.
 

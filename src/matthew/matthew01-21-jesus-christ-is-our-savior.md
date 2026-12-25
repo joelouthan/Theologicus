@@ -16,11 +16,7 @@ It is one thing to say Mary, who is pregnant at the time, to give birth. It is a
 
 See the audacity. Know the boldness. Feel the weight of this prediction.
 
-Jesus will save his people from their sins.
-
->Romans 1:16 For I am not ashamed of the gospel, because it is the power of God for salvation to everyone who believes, first to the Jew, and also to the Greek.
-
->John 3:16 For God loved the world in this way: He gave his one and only Son, so that everyone who believes in him will not perish but have eternal life.
+Jesus will save his people from their sins (Romans 1:16; John 3:16).
 
 We want to deal with the possibilities. "Oh, I hope my son knows Jesus." "I hope my neighbor knows Christ." When in reality, our hope is in the God, whom Isaiah called, "mighty to save". Not might save--not possibility of saving but will actually save us from our sins.
 

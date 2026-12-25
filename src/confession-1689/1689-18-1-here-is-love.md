@@ -33,11 +33,11 @@
 
 >Matthew 7:22–23 On that day many will say to me, ‘Lord, Lord, didn’t we prophesy in your name, drive out demons in your name, and do many miracles in your name?’ Then I will announce to them, ‘I never knew you. Depart from me, you lawbreakers!’
 
-We have spoken of the power of God and the overflow from believers to unbelievers. To be honest, I cannot really explain this phenomenon. I just know it happens. Like in a high emotional, revival type atmosphere, passer-bys and onlookers might be curious, and get caught up in the excitement and don't want to miss out.
+This chapter is about being *sure*. And before it talks about true assurance, it warns us about the false kind.
 
-And before you think that I am going to bust on Charles Finley, or Billy Graham type revivals, I just think it is going to happen. If the gospel is the power of God in salvation to those who believe, then it is reasonable to think that something like salvation is so magnanimous and wonderful, it can't help but be fully attractive to anybody.
+People can be certain that they are right with God and be wrong. Some of them had a powerful experience once. In a highly emotional service, somebody who has just wandered in can get caught up in the excitement and not want to miss out. I am not here to bust on Charles Finney or Billy Graham. The gospel is wonderful, and of course people will be drawn to it. But being stirred up isn't the same thing as being made alive.
 
-But we do not have to speculate or figure out how or why because the Lord Jesus Christ already said it was going to happen.
+Jesus told us to expect it:
 
 >Matthew 13:18–23  
 ><sup>18</sup> “So listen to the parable of the sower: 
@@ -52,19 +52,9 @@ But we do not have to speculate or figure out how or why because the Lord Jesus 
 >
 ><sup>23</sup> But the one sown on the good ground—this is one who hears and understands the word, who does produce fruit and yields: some a hundred, some sixty, some thirty times what was sown.”
 
-Some people hear the gospel and it won't even faze them. They are not even stirred--not even a little bit. Some would say, "What? Are they dead?" Well, Ephesians 2:1 gives us any indication, we are all dead in our trespasses and sins.
+Some people hear the gospel, and it doesn't faze them. Some love it for a while, until it costs them something. For some, it gets choked out by worry or by money. And in some, by the grace of God, it takes root and grows.
 
-But then Christ explains further: for some people, the gospel is a joy to hear--it is, after all, the good news. They love it for a moment but when real life comes their way, they let go of the good news and be moved by the world.
-
-For some, it is the distress, worries, doubt, disbelief or the temptations of this world that makes them forget the good news.
-
-But God's people, to the ones whom he has given a new heart and his Spirit--that good soil--the gospel takes root and grows and produces fruit.
-
-What did the Christ preached? **You must be born again in order to see the kingdom of God.**
-
-Salvation is a complete, perfect, whole supernatural work of God. No exceptions.
-
----
+What makes the difference? The good soil didn't make itself good. You must be born again:
 
 >John 1:12–13 But to all who did receive him, he gave them the right to be children of God, to those who believe in his name, who were born, not of natural descent, or of the will of the flesh, or of the will of man, but of God.
 
@@ -76,42 +66,36 @@ Salvation is a complete, perfect, whole supernatural work of God. No exceptions.
 
 >1 John 5:13 I have written these things to you who believe in the name of the Son of God so that you may know that you have eternal life.
 
-Our good works do not prove our salvation. If that be the case, then the bar for salvation is set abysmally low. What do I mean by that? If we are saved by our good works, then each person born of Adam can fake it just long enough to fool his neighbor, their kids, or even their spouse for a moment. It is mankinds' proclivity to do the bare minimum just to get by--that looks different depending on the person--just to look righteous. Yet, God calls those works of righteousness filthy rags. They are useless to him.
+But don't let the false kind of assurance scare you away from the real kind. John wrote his letter so that you *may know* that you have eternal life. Not hope so. Not guess so. *Know*.
 
-Why is that? Because sees and knows the heart. God knew our wicked, depraved hearts.
+God isn't trying to keep you nervous.
+
+So how do our good works fit into this? John says that we can know by the way that we love each other. But they aren't *proof* in the way that people often mean it. Anybody can fake it for long enough to fool his neighbors, his kids, or even his spouse. And if you are looking for works that are good enough to prove that God should have you, then you won't find any.
+
+They are more like a pulse. A pulse doesn't make you alive. But if there is one, then somebody is alive in there. If you love God's people, if you want to please him, and if you are grieved when you don't, then where did that come from? It didn't come from here:
 
 >Jeremiah 17:9–10 The heart is deceitful above all things and incurable—who can understand it? I, the LORD, examine the mind, I test the heart to give to each according to his way, according to what his actions deserve.
 
-God saw and knew our hearts. He knew that we were unable to save ourselves and because of the depths of our wickedness, we don't want to save us. In your born state, you did not want to do save yourself--you just want to do what you want to do. Me too. I am right there with you. All I wanted was to look at porn all time, numb out my feelings, sacrifice all of my relationships, die and go straight to hell.
+I know what I wanted before God saved me. All that I wanted was my sin, and I would have gone straight to hell with it.
 
 But God.
 
----
-
 ### which hope shall never make them ashamed
 
-God knew and did something about it.
+This hope will never make us **ashamed**. It will never let us down, because it isn't built on us:
 
 >Romans 5:8 But God proves his own love for us in that while we were still sinners, Christ died for us.
 
-God knew our hearts and actually did something about it. Who has free will but God alone.
-
 >Titus 3:4-7 But when the kindness of God our Savior and his love for mankind appeared, he saved us—not by works of righteousness that we had done, but according to his mercy—through the washing of regeneration and renewal by the Holy Spirit. He poured out his Spirit on us abundantly through Jesus Christ our Savior so that, having been justified by his grace, we may become heirs with the hope of eternal life.
-
-God knew our wickedness and made unbreakable covenant with his Son:
 
 >Ephesians 1:3–14 Blessed is the God and Father of our Lord Jesus Christ, who has blessed us with every spiritual blessing in the heavens in Christ. For he chose us in him, before the foundation of the world, to be holy and blameless in love before him. He predestined us to be adopted as sons through Jesus Christ for himself, according to the good pleasure of his will, to the praise of his glorious grace that he lavished on us in the Beloved One. In him we have redemption through his blood, the forgiveness of our trespasses, according to the riches of his grace that he richly poured out on us with all wisdom and understanding. He made known to us the mystery of his will, according to his good pleasure that he purposed in Christ as a plan for the right time—to bring everything together in Christ, both things in heaven and things on earth in him. In him we have also received an inheritance, because we were predestined according to the plan of the one who works out everything in agreement with the purpose of his will, so that we who had already put our hope in Christ might bring praise to his glory. In him you also were sealed with the promised Holy Spirit when you heard the word of truth, the gospel of your salvation, and when you believed. The Holy Spirit is the down payment of our inheritance, until the redemption of the possession, to the praise of his glory.
 
-God knew the depths of our depravity and he fixed it all by sending his only begotten Son!
-
 >Ephesians 2:4–10 But God, who is rich in mercy, because of his great love that he had for us, made us alive with Christ even though we were dead in trespasses. You are saved by grace! He also raised us up with him and seated us with him in the heavens in Christ Jesus, so that in the coming ages he might display the immeasurable riches of his grace through his kindness to us in Christ Jesus. For you are saved by grace through faith, and this is not from yourselves; it is God’s gift—not from works, so that no one can boast. For we are his workmanship, created in Christ Jesus for good works, which God prepared ahead of time for us to do.
 
-God knew us and he perfectly saved us.
+God knew our hearts, and he did something about it. He made an unbreakable covenant with his Son. He knew the depths of our depravity, and he sent his only begotten Son into them.
 
 >Romans 5:2–5 We have also obtained access through him by faith into this grace in which we stand, and we boast in the hope of the glory of God. And not only that, but we also boast in our afflictions, because we know that affliction produces endurance, endurance produces proven character, and proven character produces hope. This hope will not disappoint us, because God’s love has been poured out in our hearts through the Holy Spirit who was given to us.
 
-We get to boast because the Christ has us! Christ has us, the Father has made his home in us, and the Spirit dwells in us. We have the Triune God! We have the fullness of God! We have the presence of God with us! We are his Beloved and he is ours!
+So we get to boast! The Father has made his home in us, the Son has us, and the Spirit dwells in us.
 
 >Psalm 23:6 Only goodness and faithful love will pursue me all the days of my life, and I will dwell in the house of the LORD as long as I live.
-
-[^1]: William Rees, “Here is Love,” 1876.

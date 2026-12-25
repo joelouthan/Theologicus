@@ -58,7 +58,7 @@ Why are we to "go, and raise disciples, baptizing them in the name of the Father
 
 Why are we to "go into all the world and preach the gospel to all creation." (Mark 16:15)?
 
-Why are we to be His "witnesses" in our city, our nation, and all over the world? (Acts 1:8)
+Why are we to be His "witnesses" in our city, our nation, and all over the world (Acts 1:8)?
 
 ### Here is the gospel command
 
@@ -94,7 +94,7 @@ God is sending every single person who trusts and obeys His Son Jesus Christ to 
 
 Go and tell them that there is a God who made you, who loves you, who is not far from you, who is inviting you change your mind about your life, to trust in Him, and come on home to him forever.
 
-### In his presence, there is only life, there is only fullness of joy and there is only pleasures forevermore
+### In his presence, there is only life, there is only fullness of joy, and there is only pleasures forevermore
 
 >Psalm 16:11 (ESV)  
 >You make known to me the path of life;  
@@ -109,9 +109,4 @@ Go and tell them that there is a God who made you, who loves you, who is not far
 
 There is nothing else ever--not your life, being married, sex, success, power, wealth, kids--nothing at all will give you complete satisfaction and pleasures forevermore.
 
-Once God opens our eyes, renews our minds, and exchanges our hearts, we worship like the sons of Korah once sang:
-
->Psalm 84:10 Better a day in your courts  
->than a thousand anywhere else.  
->I would rather stand at the threshold of the house of my God  
->than live in the tents of wicked people.
+Once God opens our eyes, renews our minds, and exchanges our hearts, we worship like the sons of Korah once sang (Psalm 84:10).

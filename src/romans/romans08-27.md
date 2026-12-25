@@ -17,7 +17,7 @@ This is a fantastic God
 
 What compares to the knowledge of God when He alone reveals all truth and science to us? Yet, he is not merely the best supercomputer in the world with every single piece of knowledge and scientific fact ever.
 
-What compares to the knowledge of God that he numbers the stars in the all of the cosmos, grains of sand on all the beaches and even the number of the hairs on your head? But he is not the greatest calculator that can count really, really high.
+What compares to the knowledge of God that he numbers the stars in the all of the cosmos, grains of sand on all the beaches, and even the number of the hairs on your head? But he is not the greatest calculator that can count really, really high.
 
 What compares to the knowledge of God that he not only knows the past but knows the future. He is not some brilliant scientist who has discovered time travel. He knows the future because he made the future.
 
@@ -39,21 +39,11 @@ Who is truly like this God who is not scared nor frightened of your deepest sins
 
 Ah, but he knows you and sees you _truly_ for who you are.
 
-His reaction is not one of condemnation and tosses you away. He does not strike you down where you stand. He does not turn his back on you. Instead, he comes after you: not like the Devil Lion who would only consume your soul but the like the Protective Hound who simple chases you down, places you gently into his jaws and carries you back to safety.
+His reaction is not one of condemnation and tosses you away. He does not strike you down where you stand. He does not turn his back on you. Instead, he comes after you: not like the Devil Lion who would only consume your soul but the like the Protective Hound who simple chases you down, places you gently into his jaws, and carries you back to safety.
 
 I know this to be true because he sent his only begotten Son, Jesus Christ, who came not into the world to condemn you but only through him, to save you.
 
-My Beloved, if you are his adoptive, precious child then do not fear that God knows you inside and out as he is only here to remind you of your fears and weaknesses. That is the Devil’s job. But Rejoice! For God sees you, knows you, loves you and wrote your name in His Son’s book of life. Run to him! Flee to him! Let him comfort you in the only way a perfect Father could ever do.
-
->Hosea 2:14 Therefore, I am going to persuade her,
-lead her to the wilderness,
-and speak tenderly to her.
-
->Zephaniah 3:17 The LORD your God is among you,
-a warrior who saves.
-He will rejoice over you with gladness.
-He will be quiet in his love.
-He will delight in you with singing.”
+My Beloved, if you are his adoptive, precious child then do not fear that God knows you inside and out as he is only here to remind you of your fears and weaknesses. That is the Devil’s job. But Rejoice! For God sees you, knows you, loves you, and wrote your name in His Son’s book of life. Run to him! Flee to him! Let him comfort you in the only way a perfect Father could ever do (Hosea 2:14; Zephaniah 3:17).
 
 Because he loves you.
 
@@ -65,4 +55,4 @@ But what if you don’t know God like this? What if this is all foreign to you? 
 
 Let the Almighty God take you into his strong arms as he begins to constantly, consistently, thoughtfully, and lovingly pray and intercede for you according His own will because he loves you.
 
-I pray that everyone who reads these words would know that God didn’t create you and left you behind. He didn’t save you and then distance from you. God didn’t rescue you and then be disconnected from you. No! He saved you, pulled you in close, whispers blessings into your ear, rejoices and sings over you in gladness!
+I pray that everyone who reads these words would know that God didn’t create you and left you behind. He didn’t save you and then distance from you. God didn’t rescue you and then be disconnected from you. No! He saved you, pulled you in close, whispers blessings into your ear, rejoices, and sings over you in gladness!

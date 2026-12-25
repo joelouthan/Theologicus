@@ -19,9 +19,7 @@
 
 If you know me or if you been on this channel for a while, you know I grew up Charismatic (Assemblies of God)--yes I think the gifts of the Spirit are still here today mostly because if for nothing else, the word of God did not declare them to cease. I could go off church history and perhaps other people's experience and point to that as proof positive that the gifts of the Spirit have been stopped. But I also know that Christ said that the power of the Spirit, comes and goes as He pleases and you will see the effects of this power and not a moment before. So if God was silent for 400 years between the Old and New Testament, then I see where the Holy Spirit throughout the NT church has either pulled away or moved mightily through the people of God whom God has set his gracious affections upon since before Genesis 1:1.
 
-Within that, as a Charismatic, I know that God speaks to his people even today. And you might ask, "Joseph, we don't hear the voice of God anymore. How can that be?" My wife made an astute observation upon this subject: "When God communicates, is it always through some sort of voice? No. Majority of the time, it is through the Scriptures, through others, through the turning of the heart, the redirection of affections and desires, or then changing of the mind." I know I hear from God. It is a clear as a bell. But the vast of majority of time, it is through the word, my heart being redirected, my mind changed, my soul's desire--these are all effects of the Spirit's power within us.
-
->Romans 8:16 The Spirit himself testifies together with our spirit that we are God’s children...
+Within that, as a Charismatic, I know that God speaks to his people even today. And you might ask, "Joseph, we don't hear the voice of God anymore. How can that be?" My wife made an astute observation upon this subject: "When God communicates, is it always through some sort of voice? No. Majority of the time, it is through the Scriptures, through others, through the turning of the heart, the redirection of affections and desires, or then changing of the mind." I know I hear from God. It is a clear as a bell. But the vast of majority of time, it is through the word, my heart being redirected, my mind changed, my soul's desire--these are all effects of the Spirit's power within us (Romans 8:16).
 
 I say all of that to say this:
 
@@ -57,9 +55,9 @@ Yet, when the effectual, powerful, saving calling of God comes to one of his peo
 
 ><sup> 14 </sup> But as for you, continue in what you have learned and firmly believed. You know those who taught you,  <sup> 15 </sup> and you know that from infancy you have known the sacred Scriptures, which are able to give you wisdom for salvation through faith in Christ Jesus. 
 
-If you believe and trust and obey Jesus Christ, you are no longer on the path of evil people and imposters or as Paul also says, "those who live according to the flesh have their minds set on things of the flesh." (Romans 8:1-13)
+If you believe and trust and obey Jesus Christ, you are no longer on the path of evil people and imposters or as Paul also says, "those who live according to the flesh have their minds set on things of the flesh" (Romans 8:5).
 
-You are now on a new path that is to actual real life, fullness of joy, and pleasures evermore. (Psalm 16:11) This is your assignment:
+You are now on a new path that is to actual real life, fullness of joy, and pleasures evermore (Psalm 16:11). This is your assignment:
 
 >But as for you, continue in what you have learned and firmly believed.
 
@@ -75,9 +73,7 @@ Yet, always despite our circumstances and our environment growing up, it is the 
 
 >and you know that from infancy you have known the sacred Scriptures, which are able to give you wisdom for salvation through faith in Christ Jesus.
 
-Because some of us, by God's grace, were born into a believing family, knowing the sacred Scriptures, we know the salvation through faith in Jesus Christ.
-
->Ephesians 2:8-9 For you are saved by grace through faith, and this is not from yourselves; it is God’s gift— not from works, so that no one can boast.
+Because some of us, by God's grace, were born into a believing family, knowing the sacred Scriptures, we know the salvation through faith in Jesus Christ (Ephesians 2:8-9).
 
 Let me tell you something, whether we were born in a family of believers or heathens, every single one of us have to be born again. Maybe you didn't know Christ since your physical infancy but you've know him since your spiritual infancy. Praise be to God!
 
@@ -97,7 +93,7 @@ Let's start off by asking: Do we even read the Bible?
 
 Look, on this channel, I have told you over and over again: you are not going to going to know the Bible on your own. I don't care what your IQ is or how many degrees you might have, you are not going to know the word of God unless the Holy Spirit gives you that understanding and writes it on your heart. What good is knowledge if you don't live by knowing God.
 
-We must pick up the Scriptures and *believe*. We must trust the Lord. We must obey the gospel commandment of Christ. We must believe the words of God, that inspired and breathed out by God, and is eternally profitable for God to teach us, to rebuke us, to correct us, to train us in righteousness, so that you and I will be complete and equipped for every good work, which God has prepared ahead of time for us to do. (Ephesians 2:10)
+We must pick up the Scriptures and *believe*. We must trust the Lord. We must obey the gospel commandment of Christ. We must believe the words of God, that inspired and breathed out by God, and is eternally profitable for God to teach us, to rebuke us, to correct us, to train us in righteousness, so that you and I will be complete and equipped for every good work, which God has prepared ahead of time for us to do (Ephesians 2:10).
 
 ## The Discussion
 

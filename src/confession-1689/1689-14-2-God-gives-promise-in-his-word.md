@@ -20,15 +20,19 @@
 
 >Acts 24:14 But I admit this to you: I worship the God of my ancestors according to the Way, which they call a sect, believing everything that is in accordance with the law and written in the prophets.
 
-I know that some well-meaning people want to doubly make sure that you are not just nodding your head blindly to everything that is being preached and taught from the Bible without thinking much of it.
+What does a Christian believe? He believes whatever God has said. And he believes it because *God* said it.
 
-Listen, the fact that we can actually understand and know that it is true is completely dependent on the Triune God residing and dwelling within us. Not our command of the written language of the translation of the Bible. Not in our education. Not in our reading comprehension. Not the ability to get an A+ on this supposed upcoming pop quiz. None of that but the Spirit of God dwelling in us, giving us the fullness of life in Christ and by then any only then, can we believe and trust the word of God.
+Some well-meaning people worry that we might just be nodding our heads at everything we hear from the pulpit. That is fair. You should test what you hear. But when you have tested it, and you find that God really did say it, that settles it.
+
+And being able to believe it is itself a gift. It doesn't come from our education or our reading comprehension. You could get an A+ on the quiz and still not believe a word of it. It comes from the Spirit of God, who lives in us:
 
 >1 John 5:1 Everyone who believes that Jesus is the Christ has been born of God, and everyone who loves the Father also loves the one born of him.
 
-We were dead in our trespasses and sins. Because of Christ, we are now fully alive. Since we are have been made fully alive, we can now believe and trust the Holy One of God who alone has the words of eternal life.
+When many people walked away from Jesus because of what he had said, he asked the Twelve whether they were going to leave, too:
 
 >John 6:68-69 Simon Peter answered, “Lord, to whom will we go? You have the words of eternal life. We have come to believe and know that you are the Holy One of God.”
+
+Peter didn't claim to understand it all. He just knew who was talking.
 
 ### and also apprehendeth an excellency therein above all other writings and all things in the world
 
@@ -40,35 +44,35 @@ We were dead in our trespasses and sins. Because of Christ, we are now fully ali
 
 >Psalm 69:36 The descendants of his servants will inherit it, and those who love his name will live in it.
 
-How important is it to believe the word of God and take it at face value and not to interject our only wisdom and understanding and philosophy into it in order to rationalize it and make it more palatable to our own sensibilities?
+Faith doesn't only say that the Bible is *true*. It finds an **excellency** in it. It says that the Bible is *good*. You begin to love it more than thousands of pieces of gold and silver.
 
-In the Portland Monthly interview with Christopher Hitchens, the interviewer, Marilyn Swell, a Unitarian Minister, was asked about his book, *God is Not Great* and the following exchange took place:
+That is the part that can't be faked. The late Christopher Hitchens was a militant atheist. In 2009, he was interviewed for *Portland Monthly* by Marilyn Sewell, a Unitarian minister, about his book *God Is Not Great*:
 
 > **Marilyn Sewell** The religion you cite in your book is generally the fundamentalist faith of various kinds. I’m a liberal Christian, and I don’t take the stories from the scripture literally. I don’t believe in the doctrine of atonement (that Jesus died for our sins, for example). Do you make and distinction between fundamentalist faith and liberal religion?
 > 
 > **Christopher Hitchens** I would say that if you don’t believe that Jesus of Nazareth was the Christ and Messiah, and that he rose again from the dead and by his sacrifice our sins are forgiven, you’re really not in any meaningful sense a Christian. 
 
-The Unitarian minister had nothing more to respond to that other than, "Let me go someplace else."[^hitchens-portland-monthly]
+She answered, "Let me go someplace else."[^hitchens-portland-monthly]
 
-So this Mr. Hitchens knows the gospel. Big deal. What is a big deal is that Mr. Hitchens could clearly articulate the gospel of Christ more so than most Christian. But calling himself a militant-atheist, he does not believe the gospel.
+So Mr. Hitchens knew what the gospel says. He could state it more clearly than a lot of Christians can. And he did not believe it.
 
-Just because someone can articulate the gospel, write lectures, preach sermons, and write books about the gospel does not mean that they believe the gospel.
+You can explain the gospel, preach sermons about it, and write books about it without believing it. For:
 
 >James 2:19 You believe that God is one. Good! Even the demons believe—and they shudder.
+
+The demons have excellent theology. They just hate it.
 
 ### as it bears forth the glory of God in his attributes, the excellency of Christ in his nature and offices, and the power and fullness of the Holy Spirit in his workings and operations: and so is enabled to cast his soul upon the truth thus believed
 
 >2 Timothy 1:12 and that is why I suffer these things. But I am not ashamed, because I know whom I have believed and am persuaded that he is able to guard what has been entrusted to me until that day.
 
-This is the difference between the non-believer and the believer. Both are depraved and wicked in the eyes of God. Both are dead in their trespasses and sins. Both are enemies of God. Both are under the wrath of God. Both are in need of a Savior. Both are in need of the gospel.
+Look at what Paul says there. It isn't "I know *what* I have believed." It is "I know *whom* I have believed." The Bible shows us how glorious the Father is, how excellent the Son is, and how powerful the Spirit is. And faith sees that and **casts its soul** on it. You put your whole weight down.
 
-Only one believes. One one has seen the wretchedness of their soul and have thrown themselves at the mercy of God. 
+That is the difference between the believer and the unbeliever. They were both dead. They were both under wrath. They both needed a Savior. But one of them has been shown his own wretched heart, and he has thrown himself on the mercy of God.
 
-But what you might not realize is that actual insight of are own heart and the grace to run to Christ is because God dwells in us.
+And we don't do it only once. How many times does a child run to his parents? You could never count them. We went to God the first time, and we will go to him a million times more.
 
-It is not a one time thing. For we are the children of God. How many times do children run back to their parents? The amount is countless. We are no less than so. We will go to him the first time. We will go to him a million times more.
-
-But unlike our earthly parents, God never tires of you coming back to him. He isn't waiting for you to figure it out and stop messing up. He knows you are going to sin again and again. He knows you are--you are not good enough. That is why he sent his Son to live and die so you will die and live unto him.
+Unlike our earthly parents, he never gets tired of it. He isn't waiting for you to figure it out and stop messing up. He knew that you would sin again. That is why he sent his Son.
 
 >1 John 3:1 See what great love the Father has given us that we should be called God’s children—and we are! The reason the world does not know us is that it didn’t know him.
 
@@ -78,19 +82,15 @@ But unlike our earthly parents, God never tires of you coming back to him. He is
 
 >John 15:14 You are my friends if you do what I command you.
 
-We are to obey God. There is no doubt. For you to actually obey God, God must make you fully alive and then dwell in you. For:
+God's Word isn't all one kind of thing, so faith doesn't always respond to it in the same way. When God gives us a command, faith **obeys**.
 
-Ezekiel 36:26–27 I will give you a new heart and put a new spirit within you; I will remove your heart of stone and give you a heart of flesh. I will place my Spirit within you and cause you to follow my statutes and carefully observe my ordinances.
-
-But as sons of Adam who made from dust, we are broken in loving God with all of heart and soul as we are commanded to. And we fallen short in loving him and loving others well. When we do, we are half hearted at best.
-
-We are called to obedience to God but we cannot obey him perfectly.
+But we can only obey him because he has made us alive and has put his Spirit in us. (Ezekiel 36:26--27) And even then, we are halfhearted at best. We don't love God with all of our hearts, and we don't love our neighbors as we love ourselves. So our obedience is real, but it's never what saves us.
 
 ### trembling at the threatenings
 
 >Isaiah 66:2 My hand made all these things, and so they all came into being. This is the LORD’s declaration. I will look favorably on this kind of person: one who is humble, submissive in spirit, and trembles at my word.
 
-We know God and we fear God because he alone is so worthy and we are so little. He is so majestic and we are worms, not people. Who is he that he should even look upon us? Who are we that we should even be in his presence?
+When God gives us a warning, faith **trembles**. It doesn't roll its eyes. God is majestic, and we are small. We know what we were, and we know what we deserved:
 
 >Ephesians 2:1-3 And you were dead in your trespasses and sins in which you previously walked according to the ways of this world, according to the ruler of the power of the air, the spirit now working in the disobedient. We too all previously lived among them in our fleshly desires, carrying out the inclinations of our flesh and thoughts, and we were by nature children under wrath as the others were also.
 
@@ -98,13 +98,19 @@ We know God and we fear God because he alone is so worthy and we are so little. 
 
 >Romans 3:23 For all have sinned and fall short of the glory of God.
 
+If you can read God's warnings and feel nothing at all, then ask him to wake you up.
+
 ### and embracing the promises of God for this life and that which is to come
 
 >Hebrews 11:13 These all died in faith, although they had not received the things that were promised. But they saw them from a distance, greeted them, and confessed that they were foreigners and temporary residents on the earth.
 
 >Romans 3:21-26 But now, apart from the law, the righteousness of God has been revealed, attested by the Law and the Prophets. The righteousness of God is through faith in Jesus Christ to all who believe, since there is no distinction. For all have sinned and fall short of the glory of God. They are justified freely by his grace through the redemption that is in Christ Jesus. God presented him as an atoning sacrifice in his blood, received through faith, to demonstrate his righteousness, because in his restraint God passed over the sins previously committed. God presented him to demonstrate his righteousness at the present time, so that he would be righteous and declare righteous the one who has faith in Jesus.
 
-And here is the good news:
+And when God makes us a promise, faith **embraces** it.
+
+Those saints in Hebrews 11 died before they had received what they were promised. But they saw it from a distance, and they greeted it. They waved at it, as you wave at somebody whom you love from across the airport.
+
+Here is the good news:
 
 >Ephesians 2:4-10 But God, who is rich in mercy, because of his great love that he had for us, made us alive with Christ even though we were dead in trespasses. You are saved by grace! He also raised us up with him and seated us with him in the heavens in Christ Jesus, so that in the coming ages he might display the immeasurable riches of his grace through his kindness to us in Christ Jesus. For you are saved by grace through faith, and this is not from yourselves; it is God’s gift— not from works, so that no one can boast. For we are his workmanship, created in Christ Jesus for good works, which God prepared ahead of time for us to do.
 
@@ -126,7 +132,9 @@ And here is the good news:
 
 >Acts 15:11 On the contrary, we believe that we are saved through the grace of the Lord Jesus in the same way they are.”
 
-And here is the good news:
+This is the heart of it. Faith believes everything that God has said. But what *saves* us is Christ. The main things that faith does are **accepting, receiving, and resting upon him alone**. Look at those verbs. None of them is about earning.
+
+Here is the good news:
 
 >Romans 6:23 For the wages of sin is death, but the gift of God is eternal life in Christ Jesus our Lord.
 
@@ -142,12 +150,10 @@ And here is the good news:
 
 >Matthew 11:28-30 “Come to me, all of you who are weary and burdened, and I will give you rest. Take up my yoke and learn from me, because I am lowly and humble in heart, and you will find rest for your souls. For my yoke is easy and my burden is light.”
 
-Everything that we are--completely, none of us, by us, from us--rests in the person and work of Christ alone. We had nothing to do with our salvation except the sin that crucified our Savior on the cross some two thousand years ago.
-
-Christ did it all. And the word of God testifies that Christ did it all of us.
+Everything that we are rests on the person and the work of Christ alone. Our only contribution was the sin that put him on the cross.
 
 >Matthew 1:21 She will give birth to a son, and you are to name him Jesus, because he will save his people from their sins.”
 
-Salvation is of the Lord for he alone is mighty to save. Amen
+Salvation belongs to the Lord, and he alone is mighty to save. Amen.
 
 [^hitchens-portland-monthly]: Christopher Hitchens, interview by Marilyn Sewell, "The Hitchens Transcript," *Portland Monthly*, December 2009, <https://www.pdxmonthly.com/news-and-city-life/2009/12/christopher-hitchens>.

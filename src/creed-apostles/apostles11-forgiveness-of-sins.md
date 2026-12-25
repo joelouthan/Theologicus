@@ -49,7 +49,7 @@ God is not a God who just speaks. God is the God of Action. He says he will do s
 
 Make no mistake
 
-Christ has died for our sin because in order to cleanse the sin away, their must be a sacrifice (Hebrews 9:22-28).
+Christ has died for our sin because in order to cleanse the sin away, there must be a sacrifice (Hebrews 9:22-28).
 
 That is where even some Christians will balk at the law of God. "Why does someone have to die for one little mistake." But we forget that all have sinned and fallen way, way short of the glory of God. God is holy and pure and untouched by sin and we are infected by sin. He cannot permit sin in his presence. 
 

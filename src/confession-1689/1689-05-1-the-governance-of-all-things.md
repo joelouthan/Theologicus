@@ -26,15 +26,19 @@
 
 >Psalm 135:6 The LORD does whatever he pleases in heaven and on earth, in the seas and all the depths.
 
-God created the heavens and the earth. There is no contesting this among Christians. 
+God created the heavens and the earth. No Christian contests that.
 
-But what is might be contested is the idea that God is actively involved in the day to day affairs of the world. It is the oft debate of the neo-atheists that, if God exists, then surely he just created the world and let it go on its own as thought God is some sort of divine watchmaker who wound up the world like a clock.
+What might be contested is the idea that God is actively involved in the day-to-day affairs of the world. There is an old belief called Deism. It says that God made the world and then let it run on its own, as though he were a divine watchmaker who wound up the world like a clock and walked away.
 
-But the Bible is clear about God and his relationship to his creation. Aside from creating the material plane, God is actively and intrinsically involved in every minute detail and all the events of the world in a grand scale.
+Plenty of people who have never heard the word "Deism" still think about God that way. They believe that he exists. They just don't expect him to *do* anything.
+
+But the Bible is clear about how God relates to his creation. He is actively involved in all of it, from the grand scale of world events down to the most minute detail.
 
 >Colossians 1:17 He is before all things, and by him all things hold together.
 
-In other words, Christ, with his mind, actively and perfectly holding every single atom of creation together. That is the opposite of the Divine Watchmaker caricature of God.
+Christ is actively and perfectly holding together every single atom of creation, right now. If he were to stop, then there would be nothing left. That is the opposite of a divine watchmaker.
+
+This is what we mean by **providence**. God did not only make all things. He upholds them, directs them, and governs them.
 
 ### from the greatest even to the least
 
@@ -42,16 +46,20 @@ In other words, Christ, with his mind, actively and perfectly holding every sing
 
 >Matthew 6:26 Consider the birds of the sky: They don’t sow or reap or gather into barns, yet your heavenly Father feeds them. Aren’t you worth more than they?
 
-Watch a National Geographic documentary. What you see, captured on film, is God providing for the life and death of his creation. 
+Watch a nature documentary. What you are seeing, captured on film, is God providing for his creatures, in their living and in their dying.
 
-Then compare your own life and see how God has provided for you. To the good and evil and the just and unjust (Matthew 5:45), he whom all the animals belong to and the owner of all the cattle on a thousand hills (Psalm 50:10) is actively holding everything together and is actively providing your life and well-being--whether you acknowledge or not.
+Then look at your own life, and see how God has provided for you. All of the animals belong to him, including the cattle on a thousand hills. (Psalm 50:10) He sends his sun and his rain on the good and the evil, the just and the unjust. (Matthew 5:45) He is holding everything together, and he is providing for your life and your well-being, whether you acknowledge him or not.
 
 ### by His most wise and holy providence, to the end for the which they were created, according unto His infallible foreknowledge, and the free and immutable counsel of His own will; to the praise of the glory of His wisdom, power, justice, infinite goodness, and mercy.
 
 >Ephesians 1:11 In him we have also received an inheritance, because we were predestined according to the plan of the one who works out everything in agreement with the purpose of his will,
 
-What the Christian must realize and embrace is why is God so involved in the details of the world. More so, why my life? Why would I be interesting enough to garner attention of the Creator of the universe?
+Why is God so involved in the details of the world? More to the point, why *my* life? Why would I be interesting enough to get the attention of the Creator of the universe?
 
-God sees you and knows you. If the God who knows the number of hairs of on your head, would it stand to reason that he might just see your heart and your thoughts and your will. He knows that with every waking moment of your life, your thought, and your heart, you do not love God has much as you should and you don't love your neighbor as you out.
+God sees you, and he knows you. If he knows the number of the hairs on your head, then he also knows your thoughts, your heart, and your will. He knows that you do not love him as much as you should and that you do not love your neighbor as you ought.
 
-God sees the details of your heart and knows every single detail. He knows. How do I know? Because he sent his Son to live because you and I could not live perfectly and to die the death we should have died so that we would gain the righteousness of Christ and be made right with God and be with God forever.
+He knows every single detail, and he did not walk away.
+
+How do I know? Because he sent his Son. Jesus lived the perfect life that you and I could not live, and he died the death that we should have died, so that we would be given his righteousness and be with God forever.
+
+That is the **end**, the goal, to which God is steering all things: the praise of his glory. And in his goodness and mercy, he has made our rescue part of it.

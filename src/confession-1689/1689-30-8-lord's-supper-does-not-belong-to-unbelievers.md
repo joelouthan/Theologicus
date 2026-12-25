@@ -20,38 +20,36 @@
 
 >Matthew 7:6 Don’t give what is holy to dogs or toss your pearls before pigs, or they will trample them under their feet, turn, and tear you to pieces.
 
-Unbelievers, why do you want this bread and wine? It is a tiny meal. It will not sustain you. It will not give you life. It will not make you right with God. It will not cleansed you of your unrighteousness so you are free to go back to sinning. You will not save you so you can go back being afraid of the wrath and judgment of the Holy God!
+Unbeliever, why would you want this bread and this wine?
 
-Why would you want this bread and wine? It does not make sense! It is not for you because it will not benefit you at all.
+It's a tiny meal. It won't fill you up. It won't make you right with God. It won't wash away your sins, and it won't take away your fear of the judgment that is coming. If you eat it without believing in the one whom it's about, then it won't help you at all. It will only make things worse.
 
-But, do you know of God? Do you really know him? I mentioned his judgment and wrath. Why is he so vengeful? Because we are born in sin and we are all born to wage war against his holy name. We are treasonous people. We are worthless. We are rebels. We are enemies of God.
+So it isn't for you. Not yet.
 
-We are sinners.
+But let me ask you something. Do you know God?
 
-And without someone to save us, we are most certainly doomed to eternal just wrath of God forever.
+I mentioned his judgment. Why is he angry? It's because we have all been at war with him from the day that we were born. We are rebels. We are his enemies. And if nobody saves us, then we are doomed.
 
-But God did not leave us to eternal damnation. He has come to save his people. He sent himself--he sent his only begotten Son. He was named Jesus because he has save his people from their sins.
+But God didn't leave it there. He sent his only begotten Son. He was named Jesus, because he would save his people from their sins. (Matthew 1:21)
 
-Jesus did not sin. Born of a woman but never sinned. That goes beyond just doing all the right things--he loved the Lord his God with all of his heart. And he loved his neighbor as himself. No deceit. No malice. No hatred. No lust. No sin.
+Jesus never sinned. That's more than just doing all of the right things. He loved God with all of his heart, and he loved his neighbor as himself, every day of his life. He had no deceit in him, no malice, no hatred, and no lust.
 
-In his sinless perfection, he is the perfect sacrifice. For:
+And because he was perfect, he could be the sacrifice for us:
 
 >Hebrews 9:22 According to the law almost everything is purified with blood, and without the shedding of blood there is no forgiveness.
 
-There must be a perfect sacrifice to God to atone for the sins of all of his people to wash them pure and clean. Christ is that perfect sacrifice. He is the Worthy Lamb of God that takes away the sins of the world.
-
-And we know that the Christ was some madman preacher who claimed to be the Son of God. He was the actual righteous Son of God:
+And Christ was not some madman of a preacher who only *claimed* to be the Son of God. He is the Son of God, and the resurrection declared it:
 
 >Romans 1:1-4 Paul, a servant of Christ Jesus, called as an apostle and set apart for the gospel of God — which he promised beforehand through his prophets in the Holy Scriptures — concerning his Son, Jesus Christ our Lord, who was a descendant of David according to the flesh and was appointed to be the powerful Son of God according to the Spirit of holiness **by the resurrection of the dead**.
 
-Christ is the only Messiah whose tomb is empty. It is empty because he is alive. Only dead people fill tombs. Our Christ is alive and well and sits at the right hand of God the Father Almighty which in the future he will come again to judge the living and the dead.
+His tomb is empty. Only dead people fill tombs. He is alive, he is seated at the right hand of the Father, and he will come again to judge the living and the dead.
 
-And I tell you, unbeliever, that this meal is not for you. It is not for you--unless you believe the things I have told you about the Christ.
+So I tell you that this meal is not for you, *unless* you believe what I have just told you about him.
 
-Oh, do you believe the Christ who came to save sinners? Do you believe in in the historical perfect work and life of the Christ.
+Do you? Do you believe that he came to save sinners, and that he came to save *you*?
 
-If you believe, if you believe, then you have given the Son. You can now repent of your sins! Be baptized because Christ has saved you!
+Then he is yours! Turn away from your sins. Be baptized, because Christ has saved you.
 
-And now you can partake of this meal. At one time in your life, this meal was not for you. But only because Christ is for you, then this meal is for you.
+And then come and eat. There was a time when this meal wasn't for you. But Christ is for you now, and so the meal is, too.
 
 Amen.

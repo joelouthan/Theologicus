@@ -108,9 +108,9 @@ In a way, this is the gospel. God Almighty demands sheer perfection--that our go
 
 Here's the thing. He looked upon us, saw that the intentions of our minds and hearts were continuously evil. What does God the Father ends up doing for us wicked and perverted people?
 
-He gave us everything (Ephesians 1:7-10)!
+He gave us everything (Romans 8:32)!
 
-How do I know this? Because he gave his only begotten Son, Jesus Christ (John 3:16)! And to seal the deal once and for all, he gave his Holy Spirit!
+How do I know this? Because he gave his only begotten Son, Jesus Christ (John 3:16)! And to seal the deal once and for all, he gave his Holy Spirit (Ephesians 1:13-14)!
 
 Who is like our God and who dares to compare to him?
 
@@ -160,13 +160,13 @@ The books of Samuel are to declare one thing. Judges may come and go. Prophets m
 
 >John 17:14-16 I have given them your word. The world hated them because they are not of the world, just as I am not of the world. I am not praying that you take them out of the world but that you protect them from the evil one. They are not of the world, just as I am not of the world.
 
-We are co-heirs with the Son who is heir of all things (Romans 8:17).
+We are co-heirs with the Son who is heir of all things (Romans 8:17; Hebrews 1:2).
 
 We have it all. We have his glory. But we also have his sufferings. 
 
 And yet, we have his blessed assurance that the Father and the Son will never let us go and we are in the family of God the Father forever and ever.
 
-Sin has broken this world and our hearts, souls and mind. But Christ was given to us to make all things new.
+Sin has broken this world and our hearts, souls, and mind. But Christ was given to us to make all things new.
 
 Who can stand against us? We have the Christ.
 

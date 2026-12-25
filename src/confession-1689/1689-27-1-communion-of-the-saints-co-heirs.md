@@ -24,6 +24,10 @@
 
 >Romans 6:5–6 For if we have been united with him in the likeness of his death, we will certainly also be in the likeness of his resurrection. For we know that our old self was crucified with him so that the body ruled by sin might be rendered powerless so that we may no longer be enslaved to sin,
 
+We are united to Christ!
+
+Stop and think about that. What belongs to him now belongs to us. We share in his grace, in his sufferings, in his death, in his resurrection, and in his glory. The confession is careful to add that we don't become *him*. You are still you. But you are never without him again.
+
 ### and, being united to one another in love, they have communion in each others gifts and graces
 
 >Ephesians 4:15–16 But speaking the truth in love, let us grow in every way into him who is the head—Christ. From him the whole body, fitted and knit together by every supporting ligament, promotes the growth of the body for building itself up in love by the proper working of each individual part.
@@ -31,6 +35,10 @@
 >1 Corinthians 12:7 A manifestation of the Spirit is given to each person for the common good:
 
 >1 Corinthians 3:21–23 So let no one boast in human leaders, for everything is yours—whether Paul or Apollos or Cephas or the world or life or death or things present or things to come—everything is yours, and you belong to Christ, and Christ belongs to God.
+
+And if I'm united to Christ, and you're united to Christ, then we're united to each other. That goes for every believer, from Adam to the last one who will be saved before Christ comes back.
+
+So whatever God has given to you, he has given to you *for me*. And whatever he has given to me is for you. That is the **communion of the saints**.
 
 ### and are obliged to the performance of such duties, public and private, in an orderly way, as do conduce to their mutual good, both in the inward and outward man
 
@@ -42,28 +50,24 @@
 
 >Galatians 6:10 Therefore, as we have opportunity, let us work for the good of all, especially for those who belong to the household of faith.
 
-We are united to the Christ! We are in union with the Christ.
+And so we owe each other something. We take care of each other's souls, **the inward man**, and we take care of each other's bodies, **the outward man**. If your brother is hungry, then don't just pray for him. Make him a sandwich, and *then* pray for him.
 
-Here's the thing: since we are in union with Christ, who has shed his blood for our souls and ransom us to him, we then are also join together, you and I and all believers since Adam till Christ comes back.
+Somebody asked Jesus which commandment was the greatest:
 
 >Matthew 22:37–38 He said to him, “Love the Lord your God with all your heart, with all your soul, and with all your mind. This is the greatest and most important command.
 
-Christ said, "This is the greatest and most command." But do not miss what he says next:
+But don't miss what he said next:
 
 >Matthew 22:39–40 The second is like it: Love your neighbor as yourself. All the Law and the Prophets depend on these two commands.”
 
-We tend to see "Love your neighbor as yourself" and then often pontificate what it means "as yourself". That is almost not the point. Christ said, "Love your neighbor as yourself" is like "Love the Lord your God". Loving others is like loving the Lord your God.
+People like to talk about what "as yourself" means. But look at the words in front of it: "**The second is like it.**" Loving your neighbor is *like* loving God. If you want to know how to love a God whom you can't see, then he has put somebody next to you whom you can.
 
-Those who know their Bible knows that this sounds awfully familiar. Feast on this:
+If that sounds familiar, then you know your Bible. Feast on this:
 
 >1 John 4:7–21 Dear friends, let us love one another, because love is from God, and everyone who loves has been born of God and knows God. The one who does not love does not know God, because God is love. God’s love was revealed among us in this way: God sent his one and only Son into the world so that we might live through him. Love consists in this: not that we loved God, but that he loved us and sent his Son to be the atoning sacrifice for our sins. Dear friends, if God loved us in this way, we also must love one another. No one has ever seen God. If we love one another, God remains in us and his love is made complete in us. This is how we know that we remain in him and he in us: He has given us of his Spirit. And we have seen and we testify that the Father has sent his Son as the world’s Savior. Whoever confesses that Jesus is the Son of God—God remains in him and he in God. And we have come to know and to believe the love that God has for us.
 
-The emphasis on loving one another is paramount and crucial. And then if we think it is going to be easy because we get to just love church folks (which can be its only challenge--God's grace for us all), Christ established just who is our neighbor--every living soul that walks this earth. (Luke 10:25-37)
+It isn't going to be easy. Church people can be hard enough to love. And then Jesus tells us that our neighbor is everybody. (Luke 10:25--37)
 
-Why is that? Why the emphasis on loving each other and it is like loving God? Because God is love:
-
->God is love, and the one who remains in love remains in God, and God remains in him. In this, love is made complete with us so that we may have confidence in the day of judgment, because as he is, so also are we in this world. There is no fear in love; instead, perfect love drives out fear, because fear involves punishment. So the one who fears is not complete in love. We love because he first loved us. If anyone says, “I love God,” and yet hates his brother or sister, he is a liar. For the person who does not love his brother or sister whom he has seen cannot love God whom he has not seen. And we have this command from him: The one who loves God must also love his brother and sister.
-
-The command: to love God and love our neighbor because it is like loving God. We do this because we see our Father in heaven do this. We know he loves us because he sent his only begotten Son to live and die for us so that we could die and live to him forever and ever.
+So why do we do it? We do it because we have watched our Father do it:
 
 >John 3:16 For God loved the world in this way: He gave his one and only Son, so that everyone who believes in him will not perish but have eternal life.

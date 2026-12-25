@@ -21,17 +21,7 @@
 
 ## Minister Like This: Love God and Be Under Authority
 
-Every Christian is under the authority of Christ under the power of the Almighty Spirit within the Father's sovereign grace and mercy. Those are basic facts.
-
->Ephesians 1:22-23 And he subjected everything under his feet and appointed him as head over everything for the church, which is his body, the fullness of the one who fills all things in every way.
-
->Ephesians 5:22-23 Wives, submit to your husbands as to the Lord, because the husband is the head of the wife as Christ is the head of the church. He is the Savior of the body.
-
->Colossians 1:18 He is also the head of the body, the church;
-he is the beginning,
-the firstborn from the dead,
-so that he might come to have
-first place in everything.
+Every Christian is under the authority of Christ under the power of the Almighty Spirit within the Father's sovereign grace and mercy. Those are basic facts (Ephesians 1:22-23; 5:22-23; Colossians 1:18).
 
 We know that Christ is the Head Pastor of the Church. We know that he has appointed shepherds to love and care for his lambs. But because we live in a broken, sin-filled world where since Genesis 3, people will blaspheme the name of God by starting what looks to be a church and then deceiving his elect and preying and devouring them for their own twisted hearts. These are false shepherds. They have been with us since God first proclaimed the gospel--people who rose in power here on earth with no fear of the Almighty God of the Universe.
 
@@ -41,7 +31,7 @@ What I have seen is people stepping away from church because they cannot make se
 
 If church is not even a safe place, where can we go?
 
-And then we end up not being shepherd, not under authority, not care for and not feed.
+And then we end up not being shepherd, not under authority, not care for, and not feed.
 
 Christ saw those without shepherds and had compassion.
 
@@ -125,9 +115,9 @@ But parents with children at home, answer this question: who is in charge at hom
 
 And just to be crystal clear, if you think that this God's call upon your life to "rule your home with an iron fist", let me ask you this, "What if our Father ruled over you like that?" It would suck, wouldn't it?
 
-Our Father in heaven loves us, rejoices over us, provides for our every need and takes care of us. We know this for a fact because He sent his only begotten son to live and die for us so that we can be with him whose presence is the fullness of joy and at his right hand are pleasures forevermore. (Psalm 16:11)
+Our Father in heaven loves us, rejoices over us, provides for our every need, and takes care of us. We know this for a fact because He sent his only begotten son to live and die for us so that we can be with him whose presence is the fullness of joy and at his right hand are pleasures forevermore. (Psalm 16:11)
 
-Don't be that parent! Be like your Father in heaven who is perfect. (Matthew 5:48)
+Don't be that parent! Be like your Father in heaven who is perfect (Matthew 5:48).
 
 ><sup> 7 </sup>As an overseer of God’s household, he must be blameless, not arrogant, not hot-tempered, not an excessive drinker, not a bully, not greedy for money <sup> 8 </sup>but hospitable, loving what is good, sensible, righteous, holy, self-controlled, 
 
@@ -137,9 +127,7 @@ What is the Bible saying here? You have to be absolutely perfect? We cannot. Tha
 
 And this passage even gives grace for wherever we are at. For some Christians--if not most Christians--are saved but still struggle with unbelief. "I am a Christian but I cuss a little." That's fine (although we are called tp put away filthy language from our mouths--Colossians 3:8). The point is that the office of the overseer is one who does not struggle with cussing or anger or greed or being a bully or alcohol.
 
-It is really a man marked with the fruit of the Spirit:
-
->Galatians 5:22-23 But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, and self-control.
+It is really a man marked with the fruit of the Spirit (Galatians 5:22-23).
 
 Which of us would be a mark of kindness or gentleness or joy? Which of us are patient? Have you met someone marked with faithfulness? These men might be make great elders if they desire to serve as one.
 

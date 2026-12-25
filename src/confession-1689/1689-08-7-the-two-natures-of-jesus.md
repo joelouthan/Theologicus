@@ -20,93 +20,75 @@
 
 >John 3:13 No one has ascended into heaven except the one who descended from heaven—the Son of Man.
 
-The Athanasian Creed--which some modern scholars contend was not written by Athanasius himself but rather, because in the same way he defended the doctrine of the Trinity, this creed likewise.
+Everything that Christ does as our mediator, he does as one person, both God and man. But his two natures do not blur together. **Each nature** does **that which is proper to itself**.
 
-And because of the times in which I write this exposition, I must explicitly protest and contest the modern-day revival of the heresy we call the Eternal Subordination (or Submission) of the Son. Whatever you want to call it, my friend calls it heterodoxy because he is a gracious and kind man. I call it heresy because it stands in contrast to the Nicene and Athanasian Creeds.
+He was asleep in the boat, because he was a man, and he was tired. Then he stood up and told the storm to be quiet, and it obeyed, because he is God. (Mark 4:38--39) It was one Jesus in one boat.
+
+The clearest place to see it is in the garden of Gethsemane:
 
 >Luke 22:42 “Father, if you are willing, take this cup away from me — nevertheless, not my will, but yours, be done.”
 
-Teachers of the ESS heresy are trying to deal with that passage. Their erroneous conclusions state that "Well, the Son must have always been submitted to the Father." when we pair that up with:
+"Not my will, but yours." Christ has two wills, because he has two natures. As God, he has the one divine will that he shares with the Father and the Holy Spirit. As a man, he has a human will, and that is the will that shrank back from the cup and then, in perfect obedience, submitted to the Father.
+
+This is where the people who teach the Eternal Subordination of the Son go wrong. They look at Gethsemane and say, "Well, the Son must *always* have been submitted to the Father." Then they pair it with this:
 
 >1 Corinthians 11:3 But I want you to know that Christ is the head of every man, and the man is the head of the woman, and God is the head of Christ.
 
-Which in itself is harmful because it is not Orthodox Christianity. But then, if that wasn't well enough, they apply the Doctrine of the Trinity to the their hierarchial views on gender roles. It is not enough that we live in an age where people struggle with gender identity, but some churches want to double down and apply what is meant for the Godhead as a back-breaking burden upon the people of God.
+And, as if that weren't enough, they apply it to men and women. We already live in an age when people are struggling with who they are. Some churches have taken what belongs to the mystery of God and laid it as a back-breaking burden on the people of God.
 
-I have said often: ESS goes against the Creeds. In case you are not familiar, in dealing with the two natures of Christ, here is what the Athanasian Creed says:
+I have a friend who calls ESS *heterodoxy*, because he is a gracious and kind man. I call it heresy, because it stands against the creeds. The Athanasian Creed, which I quoted in [8.3](./1689-08-3-the-son-of-man.md), says it perfectly: Christ is "equal to the Father as regards divinity, less than the Father as regards humanity."
 
->  That we believe and confess
-  that our Lord Jesus Christ, God's Son,
-  is both God and human, equally.
+(Most scholars today do not think that Athanasius wrote it. It carries his name because it defends the doctrine that he defended.)
 
-  He is God from the essence of the Father,
+The Son obeyed *as a man*. He did it for us, because Adam had not.
 
-  begotten before time;
-
-  and he is human from the essence of his mother,
-
-  born in time;
-
-  completely God, completely human,
-
-  with a rational soul and human flesh;
-
-  equal to the Father as regards divinity,
-
-  less than the Father as regards humanity.
-
-  Although he is God and human,
-
-  yet Christ is not two, but one.
-
-I would love to exposit the Athanasian Creed, but that is another book for another day. The point I am driving here is that we **do not** have to re-toil the work of the relationship between the Father and the Son because we have over 2,000 years of Historical Orthodox Christianity to draw from. And the ESS heresy is not Orthodox Christianity.
-
-Our forefathers in the faith already did the hard work. Why would we re-plow the field when we are bountiful in their harvest?
+Our forefathers in the faith have already done the hard work. Why would we re-plow the field when we can enjoy the harvest?
 
 ### that which is proper to one nature is sometimes in Scripture, attributed to the person denominated by the other nature
 
 >Acts 20:28 Be on guard for yourselves and for all the flock of which the Holy Spirit has appointed you as overseers, to shepherd the church of God, which he purchased with his own blood.
 
-This is what is so amazing about the two natures of Christ.
+Did you catch that? Paul says that God purchased the Church **with his own blood**. But God is spirit. He does not have blood.
 
-Christ, eternally begotten of the Father, was and is and forever shall be. Since Christ is God, and God is immutable, Christ did not change one single bit when he became incarnate.
+Jesus does. And Jesus is God.
 
-When he was born of Mary, he took on flesh. He himself unchanged but he took on humanity as his own.
+That is what the confession is explaining here. Because Christ is one person, the Bible will sometimes call him by a name that belongs to one of his natures while it speaks of something that belongs to the other. God, as God, cannot bleed. But the *person* who bled is God. In the same way, Paul can say that the rulers of this age crucified the Lord of glory. (1 Corinthians 2:8) And in John 3:13, the *Son of Man* is the one who came down from heaven, even though his humanity began in Mary's womb.
 
-Let me explain it this way. The first instance we see of this was all the way back in Genesis 3. Remember the first preaching of the gospel?
+This is not a word game. If it were only a man who bled on the cross, then we would have the blood of a man, and that cannot save anybody. But this blood is of infinite worth, because of whose blood it is.
+
+God had promised this from the start:
 
 >Genesis 3:15 I will put hostility between you and the woman, and between your offspring and her offspring. He will strike your head, and you will strike his heel.
 
-Adam and Eve, sinful and corrupted to the core, yet in the presence of the God, heard the good news. Like every Christian born again, they were saved by grace through faith. They believed the gospel of Christ and it was counted to them as righteousness.
+The one who would crush the serpent would be a true son of Eve. And only God is strong enough to do it. So the Savior would have to be both.
 
-We know this because just a few verses down:
+Adam and Eve, standing there guilty, heard that good news. And look at what God did a few verses later:
 
 >Genesis 3:21 The LORD God made clothing from skins for the man and his wife, and he clothed them.
 
-Stop me when you've heard this before. God slays an animal and clothes us with what he does.
+Stop me if you've heard this before. Something dies, and God covers our shame with what he has provided.
 
-Yet, Christ takes on humanity. Now you have two wills of Christ. But in the two wills, divine and humanity, both reside in the one Jesus Christ. The divine of Christ was going to carry out what God does because Christ is God. But the human will of Christ will also carry out and fulfill the covenant of works because Adam failed to do so.
-
-In the sharpest contrast, how Christ models this is exactly what is going on in us. When Christ put on flesh, he had two wills and two desires. The difference between Christ has us is that his wills were in submission to the Holy God. While the Spirit bears witness with our Spirit that we are children of God, our flesh is still at war with our spirit on this side of heaven.
+Now, there is comfort here for us. We know what it is to have a war going on inside of us. Christ never had *that* war. His human will was never sinful, and it was never at odds with God. But ours has been, and it still is:
 
 >Romans 7:18-20 For I know that nothing good lives in me, that is, in my flesh. For the desire to do what is good is with me, but there is no ability to do it. For I do not do the good that I want to do, but I practice the evil that I do not want to do. Now if I do what I do not want, I am no longer the one that does it, but it is the sin that lives in me.
 
-How do we know we are in Christ with this war waging inside of us?
+And yet, there is something else in us, too:
 
 >Romans 7:22 For in my inner self I delight in God’s law,
 
-Listen to me: unbelievers do not delight in God's law. They do not want to obey God's law. For:
+Unbelievers do not delight in God's law:
 
 >Romans 8:7-8 The mindset of the flesh is hostile to God because it does not submit to God’s law. Indeed, it is unable to do so. Those who are in the flesh cannot please God.
 
-Okay. But we still struggle. We still sin. 
+But we still struggle. We still sin:
 
 >Romans 7:23-24 but I see a different law in the parts of my body, waging war against the law of my mind and taking me prisoner to the law of sin in the parts of my body. What a wretched man I am! Who will rescue me from this body of death?
 
-Who is going to rescue me from this body of death and sin? The only answer is the only Man whose both divine and human will was in perfect submission to the Father. That is Christ Jesus our Lord.
+Who will rescue us? The only man who has ever obeyed God perfectly:
 
 >Romans 7:25 Thanks be to God through Jesus Christ our Lord! So then, with my mind I myself am serving the law of God, but with my flesh, the law of sin.
 
-When we see the will of Christ, you must distinguished, "Is this the divine or human will of the Son?" But do not worry if you get it right--distinguishing is not a test of faith. Just know that you are in Christ and because he perfectly obeyed the covenant of works, you are saved. And because of what Christ has done, you have zero condemnation coming your way.
+You may not always be able to say, in a given verse, whether it is speaking of Christ's divine nature or of his human nature. Don't worry. That is not a test of your faith. Just know that he is both and that you are in him. And because of what he has done, you have zero condemnation coming your way:
 
 >Romans 8:1-2 Therefore, there is now no condemnation for those in Christ Jesus, because the law of the Spirit of life in Christ Jesus has set you free from the law of sin and death.
 

@@ -26,33 +26,27 @@
 
 >2 Thessalonians 2:13–14 But we ought to thank God always for you, brothers and sisters loved by the Lord, because from the beginning God has chosen you for salvation through sanctification by the Spirit and through belief in the truth. He called you to this through our gospel, so that you might obtain the glory of our Lord Jesus Christ.
 
-As humans, we are made to reflect the image of our Creator. Needless, to say, while we are not all the way exactly like God, we have distinct traits with God in that separates us from the rest of creation. Not cute puppy dogs nor the angels in heavens nor Satan and demons reflect the image of God like we do. With that said, it should be no surprised that the imagebearers of God would do what pleases us because God does exactly what he wants to do that pleases him.
+There are two kinds of calls in the Bible. One goes out to everybody who hears the gospel. "Come to Christ!" Many people hear that call, and they walk away.
 
-The obvious difference is that God is the Supreme Ruler, omniscient, omnipotent, ever present, holy, good, righteous, just, merciful, compassion, tender, kind, perfect and glorious--he is perfection. When he does that pleases him, he is the source of good and all that he does is good.
+The other is the one that this chapter is about. It is the **effectual** call, the call that actually accomplishes what it says. When God calls a person in this way, that person comes. Look at Romans 8:30. Everyone whom he called, he also justified. Nobody goes missing.
 
-But we, as his creation, will always do what pleases us. So why is that a bad thing? Because we have no good within us and we are not the source of good and because of our fallen sinful state, whatever we do is infected with sin and is not wholly good.
+And notice that the confession says that **he is pleased** to do it. We have a hard time with that.
+
+We all do what pleases us. That is part of being made in the image of God. He does whatever pleases him, too. The difference is that he is good and we are not. Everything that pleases him is good, because he is the source of all good. But what pleases us has been infected by sin:
 
 >Isaiah 64:6 All of us have become like something unclean, and all our righteous acts are like a polluted garment; all of us wither like a leaf, and our iniquities carry us away like the wind.
 
 >Jeremiah 17:9 The heart is deceitful above all things and incurable—who can understand it?
 
-All throughout the history of mankind, we will do something that is evil and sinful and because of God's judgment, we can be turned over to a debased mind to worship what we have created rather the Creator. (Romans 1:18-31).
-
-And we always take it one step more and *celebrate* our sin.
+We don't only do what is evil. We *celebrate* it:
 
 >Romans 1:32 Although they know God’s just sentence—that those who practice such things deserve to die—they not only do them, but even applaud others who practice them.
 
-Yet, when God, who is good and the source of all good and does only good, does exactly what pleases him and we *balk* at his audacity.
+And yet, when the God who is only good does exactly what pleases him, we balk at his audacity.
 
-We do we balk at that?
+Why do we balk at that?
 
-The best and most succinct passage that deals with the pleasure of God in his calling of his elect to himself is a particular passage that many Christians, and most Evangelicals have balk at.
-
-Romans 9.
-
-And instead of taking Romans 9 in context of chapter 8, Romans, and the Bible, many Christians have a difficult time dealing with what God does as he pleases and will then try to explain away the text.
-
-What does God, source of all good and is good, wants to do in this case?
+The passage that Christians balk at the most is Romans 9. Many of us will do almost anything to explain it away. But read what it is that God wants to do:
 
 >Romans 9:22-26 And what if God, wanting to display his wrath and to make his power known, endured with much patience objects of wrath prepared for destruction? And what if he did this to make known the riches of his glory on objects of mercy that he prepared beforehand for glory — on us, the ones he also called, not only from the Jews but also from the Gentiles? As it also says in Hosea,  
 >I will call Not My People, My People,  
@@ -61,65 +55,59 @@ What does God, source of all good and is good, wants to do in this case?
 >you are not my people,  
 >there they will be called sons of the living God.
 
-According to Romans 9, God wants to show mercy.
+He wants to make known the riches of his glory on objects of *mercy*. He wants to take people who were not his people and call them sons of the living God.
 
-Why do we balk at that?
+Why would we balk at *that*?
 
-God does as he pleases. He is God. He is not like us under some sort of authority. The Triune God is himself authority because he is God. He created everything and he rules and reigns over all.
-
-In the blessing of the temple, David corporately prays to our God in the midst of the entire nation of Israel. Look at the distinction between God and us.
+God does not answer to anybody. When King David gave thanks for the gifts that the people had brought for building the temple, he prayed in front of all of Israel. Look at the difference between God and us:
 
 >1 Chronicles 29:10–12 Then David blessed the LORD in the sight of all the assembly. David said, May you be blessed, LORD God of our father Israel, from eternity to eternity. Yours, LORD, is the greatness and the power and the glory and the splendor and the majesty, for everything in the heavens and on earth belongs to you. Yours, LORD, is the kingdom, and you are exalted as head over all. Riches and honor come from you, and you are the ruler of everything. Power and might are in your hand, and it is in your hand to make great and to give strength to all.
 
-God is Lord. God is our Father. God is eternal. God holds greatness, power, glory, splendor and majesty. More so, everything in the heavens and on earth belong to God. His is the kingdom. He is exalted far above all our gods. Whatever riches and honors we think we have, it comes from him. Power and might are in his great and he alone raises up kings and leaders and tears them done.
-
-When we read of this greatness and at the same time, God wants to bestow pure mercy and grace and love and affections upon his people. Should we try, in complete vanity and futility, dismiss what he has done or should we thank our great God?
+Everything in the heavens and on the earth belongs to God. Whatever riches or honor we have came from him. So what should we do with a God who is that great and who wants to pour out his mercy on people like us?
 
 >1 Chronicles 29:13 Now therefore, our God, we give you thanks and praise your glorious name.
 
-Why should we?
+And who are we to receive it?
 
 >1 Chronicles 29:14 But who am I, and who are my people, that we should be able to give as generously as this? For everything comes from you, and we have given you only what comes from your own hand. 
 
-Because we can only receive what is good because nothing in us is good. (Psalm 14; Romans 3:10-12)
-
 >1 Chronicles 29:15 For we are aliens and temporary residents in your presence as were all our ancestors. Our days on earth are like a shadow, without hope. 
 
-Because we are temporal creatures temporarily walking through this temporary home just like all the sons of Adam before and after us. We are here but for a fraction of a moment. Our lives are like a vapor on grass and the noon sun comes quickly. (James 4:14)
+We are here for a moment, and then we are gone. Our lives are like a vapor. (James 4:14) And everything that we could ever bring to God was his to begin with:
 
 >1 Chronicles 29:16 LORD our God, all this wealth that we’ve provided for building you a house for your holy name comes from your hand; everything belongs to you. 
 
-Whatever we think we can do--build, create, restore, renew or even choose--that comes from God alone.
-
 >1 Chronicles 29:17 I know, my God, that you test the heart and that you are pleased with what is right. I have willingly given all these things with an upright heart, and now I have seen your people who are present here giving joyfully and willingly to you. 
 
-Goodness, pleasure, righteousness--God alone.
+David even asks God to keep the people's hearts pointed toward him, because he knows that they can't do that by themselves:
 
 >1 Chronicles 29:18 LORD God of Abraham, Isaac, and Israel, our ancestors, keep this desire forever in the thoughts of the hearts of your people, and confirm their hearts toward you.
 
-Affections, desires, love, thoughts, our new hearts? God alone.
+Our gifts, our affections, our desires, and our new hearts all come from God alone.
 
 ### by his Word and Spirit, out of that state of sin and death in which they are by nature, to grace and salvation by Jesus Christ
 
 >Ephesians 2:1–6 And you were dead in your trespasses and sins in which you previously walked according to the ways of this world, according to the ruler of the power of the air, the spirit now working in the disobedient. We too all previously lived among them in our fleshly desires, carrying out the inclinations of our flesh and thoughts, and we were by nature children under wrath as the others were also. But God, who is rich in mercy, because of his great love that he had for us, made us alive with Christ even though we were dead in trespasses. You are saved by grace! He also raised us up with him and seated us with him in the heavens in Christ Jesus,
 
-And
+And:
 
 >Titus 3:3–7 For we too were once foolish, disobedient, deceived, enslaved by various passions and pleasures, living in malice and envy, hateful, detesting one another. But when the kindness of God our Savior and his love for mankind appeared, he saved us—not by works of righteousness that we had done, but according to his mercy—through the washing of regeneration and renewal by the Holy Spirit. He poured out his Spirit on us abundantly through Jesus Christ our Savior so that, having been justified by his grace, we may become heirs with the hope of eternal life.
 
-And
+And:
 
 >John 3:7-8 Do not be amazed that I told you that you must be born again. The wind blows where it pleases, and you hear its sound, but you don’t know where it comes from or where it is going. So it is with everyone born of the Spirit.”
 
-And
+And:
 
 >John 3:14-17 “Just as Moses lifted up the snake in the wilderness, so the Son of Man must be lifted up, so that everyone who believes in him may have eternal life. For God loved the world in this way: He gave his one and only Son, so that everyone who believes in him will not perish but have eternal life. For God did not send his Son into the world to condemn the world, but to save the world through him.
 
-The Triune God--Father, Son, and the Holy Spirit--from eternity to eternity, saw a most wicked and depraved people who strived to run from his presence and goodness. We were made from dust and we are futile in everything we do. We sometimes even pretend to do what is good but only not to face all the consequences. But this lie only delays the evitable.
+God saw us in all of our wickedness. We were running from his presence and from his goodness. Sometimes we pretended to do good, but only to dodge the consequences, and that only delayed the inevitable. He saw that not one of us was going to choose him.
 
-God saw us in our vain, debased, depravity, and wickedness. He saw that no one was going to choose him. And in his tender mercies and sweetest grace, he rescues and redeems us. Not just a promises but the ultimate accomplish done--by the life and death of his wonderful, only begotten Son, Jesus Christ, Son of God, who is God, who perfectly, definitely, completely saved his people from their sins by the power of the Holy Spirit.
+And in his tender mercy, he rescued us. It was not only a promise. It was done, by the life and the death of his Son. And now, **by his Word and Spirit**, he comes and gets us.
 
-Who is like our God and who can compare to him? He alone is worthy.
+Notice that the Word and the Spirit go together. The Spirit does not usually zap people who have never heard of Christ. He takes the gospel, preached by ordinary people with ordinary voices, and he brings the dead to life with it.
+
+Who is like our God?
 
 ### enlightening their minds spiritually and savingly to understand the things of God
 
@@ -129,17 +117,21 @@ Who is like our God and who can compare to him? He alone is worthy.
 
 >1 Corinthians 2:12 Now we have not received the spirit of the world, but the Spirit who comes from God, so that we may understand what has been freely given to us by God.
 
-Knowing God is not a intellectual pursuit. It is not based on what you know. For you and I to know God, God must make us new creatures from the inside out.
+Knowing God is not an intellectual pursuit. You can learn a great many facts about God and still not know him. For us to know him, he has to make us new from the inside out. Here is what he had to work with:
 
 >Romans 3:10–12 as it is written: There is no one righteous, not even one. There is no one who understands; there is no one who seeks God. All have turned away; all alike have become worthless. There is no one who does what is good, not even one.
 
-If someone who is not righteous, does not understand, does not seek after God but in fact, turned away from God, is worthless before God, does not do good **and** yet, for us to see God and understand God is good in the sight of God, how is this possible?
+"There is no one who understands." So if you *do* understand, if you have looked at Christ and seen that he is good and that he is yours, then how is that possible?
+
+God turned on the lights.
 
 ### taking away their heart of stone, and giving unto them a heart of flesh
 
 >Ezekiel 36:26 I will give you a new heart and put a new spirit within you; I will remove your heart of stone and give you a heart of flesh.
 
-Swapping our old dead, rock hearts for a new soft heart with new desires for him. And a new heart is not complete without his Spirit inside of us to give us life and keep us alive to him forever.
+You can't argue a stone into beating. You can't warm it up or train it. It has to be taken out.
+
+So God performs the transplant. He takes out the dead heart, and he puts in a living one, with new desires for him. And he does not leave that new heart by itself. He gives us his own Spirit, who will keep us alive to God forever.
 
 ### renewing their wills, and by his almighty power determining them to that which is good, and effectually drawing them to Jesus Christ
 
@@ -149,9 +141,13 @@ Swapping our old dead, rock hearts for a new soft heart with new desires for him
 
 >Ephesians 1:19 and what is the immeasurable greatness of his power toward us who believe, according to the mighty working of his strength.
 
-Does the Spirit does this saving work over the course of one's life or in a moment? The answer is yes. The Holy Spirit is all powerful, eternal, and never ceasing--he constantly and consistently at work within each of us--not just for believers but for the unbelievers and Satan and demons as well.
+Look at who is doing all of the work in those verses. *God* will circumcise your heart. *I* will place my Spirit within you. *I* will cause you to follow my statutes.
+
+Does the Spirit do this over the course of somebody's life or in a moment? The new birth itself happens in a moment. You are either dead or alive. But the Spirit has often been at work on us long before that, putting people in our path, bringing the Word to our ears, and convicting us of our sin:
 
 >John 16:7–11 Nevertheless, I am telling you the truth. It is for your benefit that I go away, because if I don’t go away the Counselor will not come to you. If I go, I will send him to you. When he comes, he will convict the world about sin, righteousness, and judgment: About sin, because they do not believe in me; about righteousness, because I am going to the Father and you will no longer see me; and about judgment, because the ruler of this world has been judged.
+
+And once he has made us alive, he never stops working in us.
 
 ### yet so as they come most freely, being made willing by his grace.
 
@@ -170,7 +166,9 @@ Does the Spirit does this saving work over the course of one's life or in a mome
 >Psalm 34:4 I sought the LORD, and he answered me  
 >and rescued me from all my fears.
 
-We too were once disobedient and enslaved and dead in our sins. How does God respond?
+Now listen to how the confession ends this sentence. After all that God has done to us and for us, we **come most freely**.
+
+God does not drag us into his kingdom while we kick and scream and beg to be let go. He makes us **willing**. When a drowning man is pulled out of the water, nobody has to force him to breathe.
 
 >Psalm 81:7 You called out in distress, and I rescued you;  
 >I answered you from the thundercloud.  
@@ -181,13 +179,11 @@ We too were once disobedient and enslaved and dead in our sins. How does God res
 >For he knows what we are made of,  
 >remembering that we are dust.
 
-We have been rescued and redeemed by the precious blood of Christ. And God rescues >us from sin, Satan, demons, hell, and death.
-
-Now we possess the heart of the Father and the Spirit of the only begotten Son! What shall we do?
+God has rescued us from sin, Satan, hell, and death by the precious blood of Christ. And now that he has given us new hearts, what do we do?
 
 >Psalm 110:3 Your people will volunteer on your day of battle. In holy splendor, from the womb of the dawn, the dew of your youth belongs to you.
 
-And now we rest because we have assurance because we have the Christ!
+We *volunteer*. We run to him, and we find that he is what we wanted all along:
 
 >Song of Solomon 1:4 Take me with you—let’s hurry. Oh, that the king would bring me to his chambers. We will rejoice and be glad in you; we will celebrate your caresses more than wine. It is only right that they adore you.
 

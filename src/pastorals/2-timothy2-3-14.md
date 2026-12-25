@@ -39,13 +39,9 @@ Consider these three ways
 
 ><sup> 3 </sup> Share in suffering as a good soldier of Christ Jesus.  <sup> 4 </sup> No one serving as a soldier gets entangled in the concerns of civilian life; he seeks to please the commanding officer. 
 
-There will be some fighting. Ephesians 6 makes that abundantly clear:
+There will be some fighting. Ephesians 6 makes that abundantly clear (Ephesians 6:10-12).
 
->Ephesians 6:10-12 Finally, be strengthened by the Lord and by his vast strength. 11 Put on the full armor of God so that you can stand against the schemes of the devil. 12 For our struggle is not against flesh and blood, but against the rulers, against the authorities, against the cosmic powers of this darkness, against evil, spiritual forces in the heavens.
-
-There will be some suffering. Christ suffered and therefore we are going to suffer. The Bible and especially Romans 8 calls that out:
-
->Romans 8:16-18 The Spirit himself testifies together with our spirit that we are God’s children, 17 and if children, also heirs—heirs of God and coheirs with Christ—if indeed we suffer with him so that we may also be glorified with him. For I consider that the sufferings of this present time are not worth comparing with the glory that is going to be revealed to us.
+There will be some suffering. Christ suffered and therefore we are going to suffer. The Bible and especially Romans 8 calls that out (Romans 8:16-18).
 
 In so many ways, the Christian life is much like the military life in the United States. In many countries, like South Korea, 18 year old males are obligated to join the military and serve. In the US, we are a volunteer force. Christ has commanded you to come and follow him--but he is also commanded you to count the cost of following him.
 
@@ -59,17 +55,11 @@ For some of us, I bet, that felt like the greatest relief in the world. Take tha
 
 ><sup> 5 </sup> Also, if anyone competes as an athlete, he is not crowned unless he competes according to the rules. 
 
-Are we to run the race well? Yes.
+Are we to run the race well? Yes (Hebrews 12:1-2).
 
->Hebrews 12:1-2 Therefore, since we also have such a large cloud of witnesses surrounding us, let us lay aside every hindrance and the sin that so easily ensnares us. Let us run with endurance the race that lies before us, 2 keeping our eyes on Jesus, the pioneer and perfecter of our faith. For the joy that lay before him, he endured the cross, despising the shame, and sat down at the right hand of the throne of God.
+Are we fight the good fight? Yes (1 Timothy 6:12).
 
-Are we fight the good fight? Yes.
-
->1 Timothy 6:12 Fight the good fight of the faith. Take hold of eternal life to which you were called and about which you have made a good confession in the presence of many witnesses.
-
-Are we to train spiritually? Yes.
-
->Hebrews 5:13-14 Now everyone who lives on milk is inexperienced with the message about righteousness, because he is an infant. 14 But solid food is for the mature—for those whose senses have been trained to distinguish between good and evil.
+Are we to train spiritually? Yes (Hebrews 5:13-14).
 
 But what God is calling all Christians to do is obey His Son. There is no easy believism. There is no one time raise your hand, say a sinners prayer but the rest of your life is not change at all.
 
@@ -93,11 +83,7 @@ Repentance is a gift from God. If you call yourself a Christian but you keep goi
 
 ><sup> 7 </sup> Consider what I say, for the Lord will give you understanding in everything. 
 
-If you are in Christ, you are not your own.
-
->1 Corinthians 6:16-20 Don’t you know that anyone joined to a prostitute is one body with her? For Scripture says, The two will become one flesh. 17 But anyone joined to the Lord is one spirit with him.
->
->18 Flee sexual immorality! Every other sin a person commits is outside the body, but the person who is sexually immoral sins against his own body. 19 Don’t you know that your body is a temple of the Holy Spirit who is in you, whom you have from God? You are not your own, 20 for you were bought at a price. So glorify God with your body.
+If you are in Christ, you are not your own (1 Corinthians 6:16-20).
 
 You were bought with a price.
 

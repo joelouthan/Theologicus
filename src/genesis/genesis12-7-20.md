@@ -6,17 +6,13 @@
 
 We are in Genesis 12. Let me set the stage: every word of this Bible is inspired--literally breathed out by God--so every word here holds weight.
 
-When we talk about the Christian faith, teachers will point to certain important passages to speak about the foundations of our faith and religion. We will then talk about covenants or the promises of God. And just to be crystal clear, when God promises anything, it is an unbreakable promise--meaning, God has or will fulfill it because He is unable to break a promise or tell a lie. Because he is holy, right, good and perfect. I would like to say my word is bond. But my word and promises do not dare to compare to the Holy One of God.
+When we talk about the Christian faith, teachers will point to certain important passages to speak about the foundations of our faith and religion. We will then talk about covenants or the promises of God. And just to be crystal clear, when God promises anything, it is an unbreakable promise--meaning, God has or will fulfill it because He is unable to break a promise or tell a lie. Because he is holy, right, good, and perfect. I would like to say my word is bond. But my word and promises do not dare to compare to the Holy One of God.
 
-When teachers of the word talk about covenant, they will label it by whom the covenant was spoken to. Already, we have read of one covenant:
-
->Genesis 3:15  I will put hostility between you and the woman, and between your offspring and her offspring. He will strike your head, and you will strike his heel.
+When teachers of the word talk about covenant, they will label it by whom the covenant was spoken to. Already, we have read of one covenant (Genesis 3:15).
 
 This is the good news--the gospel--within the Adamic Covenant. This is the unbreakable promise of God given to Adam. 
 
-The next one is the Noahic Covenant we find in:
-
->Genesis 9:8–15  Then God said to Noah and his sons with him,“Understand that I am establishing my covenant with you and your descendants after you,and with every living creature that is with you—birds, livestock, and all wildlife of the earth that are with you—all the animals of the earth that came out of the ark. I establish my covenant with you that never again will every creature be wiped out by floodwaters; there will never again be a flood to destroy the earth.”And God said, “This is the sign of the covenant I am making between me and you and every living creature with you, a covenant for all future generations:I have placed my bow in the clouds, and it will be a sign of the covenant between me and the earth. Whenever I form clouds over the earth and the bow appears in the clouds,I will remember my covenant between me and you and all the living creatures: water will never again become a flood to destroy every creature.
+The next one is the Noahic Covenant we find in Genesis 9:8-15.
 
 Last week, we just covered the Abrahamic covenant at the beginning of Genesis 12. God spoke his promise to mankind. When that happens, we should be settled in our hearts that we are good with God and God is for us and God is near and God is good. In other words, you would think that receiving a promise of God that mankind would lean towards not sinning. You would think that.
 
@@ -88,13 +84,7 @@ Keep reading Acts 17:
 
 >Acts 17:27  He did this so that they might seek God, and perhaps they might reach out and find him, though he is not far from each one of us.
 
-You and I are to seek God, to reach out and find him. And if you and I have found God, then you are commissioned by Christ to tell everybody else the good news that Jesus Christ is Lord. For:
-
->Hebrews 1:1–2  Long ago God spoke to our ancestors by the prophets at different times and in different ways. In these last days, he has spoken to us by his Son. God has appointed him heir of all things and made the universe through him.
-
-And
-
->Romans 8:14–17  For all those led by God’s Spirit are God’s sons. For you did not receive a spirit of slavery to fall back into fear. Instead, you received the Spirit of adoption, by whom we cry out, “Abba, Father!”The Spirit himself testifies together with our spirit that we are God’s children,and if children, also heirs—heirs of God and coheirs with Christ—if indeed we suffer with him so that we may also be glorified with him.
+You and I are to seek God, to reach out and find him. And if you and I have found God, then you are commissioned by Christ to tell everybody else the good news that Jesus Christ is Lord (Hebrews 1:1-2; Romans 8:14-17).
 
 You are not your own. You belong to Christ. Christ is your Lord and he will let you know where you are going to live.
 
@@ -211,13 +201,7 @@ and
 
 >Titus 3:4-6 But when the kindness of God our Savior and his love for mankind appeared, he saved us —not by works of righteousness that we had done, but according to his mercy — through the washing of regeneration and renewal by the Holy Spirit. He poured out his Spirit on us abundantly through Jesus Christ our Savior
 
-My friends, the Bible is crystal clear. You have the Triune God who has made His home in you. God lives in you. The whole earth is filled with his glory. And at one time, temples were built so that his glory could rest there. For:
-
->1 Corinthians 3:16 Don’t you yourselves know that you are God’s temple and that the Spirit of God lives in you?
-
-And
-
->1 Corinthians 6:19-20 Don’t you know that your body is a temple of the Holy Spirit who is in you, whom you have from God? You are not your own, for you were bought at a price. So glorify God with your body.
+My friends, the Bible is crystal clear. You have the Triune God who has made His home in you. God lives in you. The whole earth is filled with his glory. And at one time, temples were built so that his glory could rest there (1 Corinthians 3:16; 6:19-20).
 
 Because God has sent his Son to die so we might live. But did you know that God sent his Son to live the perfect life so that we can trust and obey his Son. Do you think that Jesus Christ did this on his own by his lonesome?
 
@@ -227,15 +211,13 @@ And
 
 >John 5:19-21 Jesus replied, “Truly I tell you, the Son is not able to do anything on his own, but only what he sees the Father doing. For whatever the Father does, the Son likewise does these things. For the Father loves the Son and shows him everything he is doing, and he will show him greater works than these so that you will be amazed. And just as the Father raises the dead and gives them life, so the Son also gives life to whom he wants.
 
-If Jesus Christ, Son of God, who is fully God, did not live his life on his own by himself, do you think he would expect you to do the same?  The same God who remembers we are from dust? (Psalm 103)
+If Jesus Christ, Son of God, who is fully God, did not live his life on his own by himself, do you think he would expect you to do the same?  The same God who remembers we are from dust (Psalm 103)?
 
 If Christ did only what the Father did by the power and indwelling of the Holy Spirit, how can we, his own brothers and sisters, do it less than? We need all the help we can get. Fortunately, we worship the Almighty God who will never leave us nor forsake us.
 
 ### Preserved by God: Here is where God is with us
 
-It stands to reason: if God determines where we live, when we live, and what we will do, gives us his Son and his Spirit to so that we can love him, love others and minister to others to glorify and worship his name, then that means that God is with us!
-
->Matthew 1:21–23  She will give birth to a son, and you are to name him Jesus, because he will save his people from their sins.”Now all this took place to fulfill what was spoken by the Lord through the prophet:See, the virgin will become pregnant and give birth to a son, and they will name him Immanuel, which is translated “God is with us.”
+It stands to reason: if God determines where we live, when we live, and what we will do, gives us his Son and his Spirit to so that we can love him, love others, and minister to others to glorify and worship his name, then that means that God is with us (Matthew 1:21-23)!
 
 ### Preserved by God: Here is where God was tempted in every way
 
@@ -271,9 +253,7 @@ Dearly beloved, you and I are going to sin. You and I are going to fail. When yo
 
 Because Christ is at work in you. You know who doesn't struggle with sin? Unbelievers. They are not at war within themselves because they do not have God in him.
 
-Paul said it best in Romans 7:
-
->Romans 7:21–24  So I discover this law: When I want to do what is good, evil is present with me. For in my inner self I delight in God’s law,but I see a different law in the parts of my body, waging war against the law of my mind and taking me prisoner to the law of sin in the parts of my body. What a wretched man I am! Who will rescue me from this body of death?
+Paul said it best in Romans 7:21-24.
 
 Do you delight in the word of God and the promises of God? Then you are with God and God dwells in you. You are in Christ! You are in Christ! 
 

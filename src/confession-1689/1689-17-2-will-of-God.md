@@ -31,13 +31,15 @@
 
 >John 1:12–13 But to all who did receive him, he gave them the right to be children of God, to those who believe in his name, who were born, not of natural descent, or of the will of the flesh, or of the will of man, but of God.
 
-I need somebody, anybody to make it make sense. If you did not have the will to save yourself, how do you think your will is strong enough to take you all the way home to God. Spoiler alert: you are not strong enough. We are tiny. Weak and fragile. We don't just need a little power--we need someone who is able to save, has the power to save, and is willing to save. And that alone is the magnificent Triune God.
+I need somebody, anybody, to make this make sense. If your will wasn't strong enough to save you, then why do you think that it's strong enough to get you all the way home?
 
-And this argument "if you didn't start it, you can't finish it" should be familiar to some of you. It is the entire book of Galatians. While Paul lays the bedrock of the gospel of Christ in letter to the Romans, he takes the Cliff's Notes version and doubles down in the Galatians.
+Spoiler alert: it isn't. We are tiny, weak, and fragile. We don't need just a little help. We need somebody who is able to save, who is willing to save, and who doesn't quit.
+
+"What you didn't start, you can't finish" is pretty much the whole book of Galatians:
 
 >Galatians 3:1–3 You foolish Galatians! Who has cast a spell on you, before whose eyes Jesus Christ was publicly portrayed as crucified? I only want to learn this from you: Did you receive the Spirit by the works of the law or by believing what you heard? Are you so foolish? After beginning by the Spirit, are you now finishing by the flesh?
 
-Anytime you hear someone speaking of "We are saved by God but we must cooperate with God in our obedience for our sanctification." Tread carefully. They are about to embark on the Galatian heresy.
+So if you ever hear, "God saved you, but now it's up to you to stay saved," then tread carefully. Paul had strong words for that.
 
 What God starts, God completes. For:
 
@@ -45,15 +47,17 @@ What God starts, God completes. For:
 
 >Romans 8:28–30 We know that all things work together for the good of those who love God, who are called according to his purpose. For those he foreknew he also predestined to be conformed to the image of his Son, so that he would be the firstborn among many brothers and sisters. And those he predestined, he also called; and those he called, he also justified; and those he justified, he also glorified.
 
+(People often call this "once saved, always saved." That's true. But I like the older word better, because the saints *persevere*. God doesn't save us and then leave us as we were. He keeps us believing, and he keeps us coming back.)
+
 ### God Saves By His Will Alone: flowing from the free and unchangeable love of God the Father, upon the efficacy of the merit and intercession of Jesus Christ and union with him
 
 >Romans 5:9–10 How much more then, since we have now been justified by his blood, will we be saved through him from wrath. For if, while we were enemies, we were reconciled to God through the death of his Son, then how much more, having been reconciled, will we be saved by his life.
 
 >John 14:19 In a little while the world will no longer see me, but you will see me. Because I live, you will live too.
 
-If you take nothing from anything I have ever said or will ever say, take this to your heart: God has got you. God has got you and he is never letting go. Once more, Christ has got you and he is never letting go. You have the Almighty Father and the ALmighty Son with the double snatch grip upon your life. Do you think you can wiggle out of that? Do you think your sin, doubt, despair, anguish, falling to temptation, disqualification from public ministry, every stupid thing that has came out of our mouths, is going to loosen the infinite double grip clasp upon your life? Father has got you. The Son has got you. The Spirit seals the Father, Son and you together forever. Oh, right, I forgot--Spirit is Almighty.
+If you don't remember anything else that I ever say, then take this one to heart: God has got you, and he is never letting go. The Father has you. The Son has you. It is an almighty double grip, and the Spirit has sealed you in it. Do you think that you can wiggle out of that? Do you think that your sin, your doubt, your despair, or every stupid thing that has ever come out of your mouth is going to loosen it?
 
-And here is a quick theological lesson: THE LORD THY GOD DOES NOT CHANGE.
+Here is a quick theology lesson: THE LORD THY GOD DOES NOT CHANGE.
 
 >Malachi 3:6 “Because I, the LORD, have not changed, you descendants of Jacob have not been destroyed.
 
@@ -61,11 +65,9 @@ And here is a quick theological lesson: THE LORD THY GOD DOES NOT CHANGE.
 
 >Hebrews 13:8 Jesus Christ is the same yesterday, today, and forever.
 
-He is not like us--finicky, capricious, and whimsical. We change our minds all the time--"because my coffee is too hot"[^too-hot] or life got too hard. All of the image bearers of God have made war with God. 
+He isn't like us. We are finicky. We change our minds because our coffee is too hot.[^too-hot] He set his love on us when we were at war with him, and he sent his Son to die for us then. So what could we do now that would surprise him?
 
-What did God do? How did this Holy God respond when his creation collectively rebelled against him?
-
-He sent his only begotten Son to die for us so that we would live with him.
+And Jesus isn't finished. He is alive, and he is interceding for you today. If he reconciled you when you were his enemy, then he will certainly keep you now that you are his friend.
 
 ### God Saves By His Will Alone: the oath of God
 
@@ -73,11 +75,13 @@ He sent his only begotten Son to die for us so that we would live with him.
 
 >Hebrews 7:21 but Jesus became a priest with an oath made by the one who said to him, The Lord has sworn and will not change his mind, “You are a priest forever.”
 
-From the start, God made a solemn vow publicly:
+God's word should have been enough. He can't lie. But he wanted us to be *sure*, and so he put himself under an oath.
+
+He made his promise all the way back in the garden:
 
 >Genesis 3:15 I will put hostility between you and the woman, and between your offspring and her offspring. He will strike your head, and you will strike his heel.
 
-Which the plan was revealed all the way in revealing his Son, Jesus Christ. Turns to find out, God knew this was going to happen and was Almighty in his will to destined us to be saved.
+He kept it in his Son. And he had planned it before there was a garden:
 
 >Ephesians 1:3–6 Blessed is the God and Father of our Lord Jesus Christ, who has blessed us with every spiritual blessing in the heavens in Christ. For he chose us in him, before the foundation of the world, to be holy and blameless in love before him. He predestined us to be adopted as sons through Jesus Christ for himself, according to the good pleasure of his will, to the praise of his glorious grace that he lavished on us in the Beloved One.
 
@@ -87,6 +91,10 @@ Which the plan was revealed all the way in revealing his Son, Jesus Christ. Turn
 
 >1 John 5:18 We know that everyone who has been born of God does not sin, but the one who is born of God keeps him, and the evil one does not touch him.
 
+Those verses have scared a lot of people. "Is not able to sin"? But the same letter says that if we claim to have no sin, then we are deceiving ourselves. (1 John 1:8) John isn't saying that a Christian never sins. He is saying that a Christian can't make himself at home in it. God has planted something in him, and it won't leave him alone.
+
+And that seed **remains**. The Spirit doesn't move out:
+
 >John 3:5 Jesus answered, “Truly I tell you, unless someone is born of water and the Spirit, he cannot enter the kingdom of God.
 
 >1 John 5:1 Everyone who believes that Jesus is the Christ has been born of God, and everyone who loves the Father also loves the one born of him.
@@ -95,23 +103,25 @@ Which the plan was revealed all the way in revealing his Son, Jesus Christ. Turn
 
 >Romans 8:11 And if the Spirit of him who raised Jesus from the dead lives in you, then he who raised Christ from the dead will also bring your mortal bodies to life through his Spirit who lives in you.
 
-The promise is this: Christ will save us from our sins forever.
-
 ### God Saves By His Will Alone: and the nature of the covenant of grace
 
 >Jeremiah 32:40 “I will make a permanent covenant with them: I will never turn away from doing good to them, and I will put fear of me in their hearts so they will never again turn away from me.
 
-And God cannot sin. God cannot lie. God cannot break his promise. Once done is done. Once saved is saved. Once saved is always saved.
+This may be my favorite verse in this chapter. Look at both halves of it. God says that he will never turn away from *us*. And then he says that he will put the fear of him in our hearts so that *we* will never turn away from *him*. He has taken care of both sides of the covenant.
 
 ### God Saves By His Will Alone: from all which ariseth also the certainty and infallibility thereof
 
 >John 10:28–29 I give them eternal life, and they will never perish. No one will snatch them out of my hand. My Father, who has given them to me, is greater than all. No one is able to snatch them out of the Father’s hand.
 
+So it is certain. It is as certain as God is. If one of his sheep could be lost, then his decree would have failed, his Son's blood would have been wasted, his Spirit would have been driven out, and his oath would have been broken.
+
 Remember who God is!
 
-### 1689 Chapter 1 Part 1 - The Lord our God is but one only living and true God; whose subsistence is in and of himself, infinite in being and perfection; whose essence cannot be comprehended by any but himself; a most pure spirit, invisible, without body, parts, or passions, who only hath immortality, dwelling in the light which no man can approach unto; who is immutable, immense, eternal, incomprehensible, almighty, every way infinite, most holy, most wise, most free, most absolute; working all things according to the counsel of his own immutable and most righteous will for his own glory; most loving, gracious, merciful, long-suffering, abundant in goodness and truth, forgiving iniquity, transgression, and sin; the rewarder of them that diligently seek him, and withal most just and terrible in his judgments, hating all sin, and who will by no means clear the guilty.
+This is the God whom we met in [2.1](./1689-02-1-the-attributes-of-God.md):
 
-In other words...
+>The Lord our God is but one only living and true God; whose subsistence is in and of himself, infinite in being and perfection; whose essence cannot be comprehended by any but himself; a most pure spirit, invisible, without body, parts, or passions, who only hath immortality, dwelling in the light which no man can approach unto; who is immutable, immense, eternal, incomprehensible, almighty, every way infinite, most holy, most wise, most free, most absolute; working all things according to the counsel of his own immutable and most righteous will for his own glory; most loving, gracious, merciful, long-suffering, abundant in goodness and truth, forgiving iniquity, transgression, and sin; the rewarder of them that diligently seek him, and withal most just and terrible in his judgments, hating all sin, and who will by no means clear the guilty.
+
+In other words:
 
 >Psalm 90:2 Before the mountains were born, before you gave birth to the earth and the world, from eternity to eternity, you are God.
 
@@ -125,6 +135,8 @@ In other words...
 
 >Isaiah 14:24 The LORD of Armies has sworn: As I have purposed, so it will be; as I have planned it, so it will happen.
 
-God has set to save his people. God has executed the plan to save his people. God has saved his people. God is perfect and not one of us will be lost once found. We know this because all the promises, oaths, and vows of God have been perfectly answered in his Son, our only, only Lord Jesus Christ, the Worthy Lamb That Was Slain. For Holy, Holy, Holy is He!
+God set out to save his people. God carried out the plan to save his people. God has saved his people. Not one of us will be lost, because all of God's promises have been answered in his Son, the Worthy Lamb Who Was Slain.
+
+Holy, holy, holy is he!
 
 [^too-hot]: That's me. I am a friggin' weenie.

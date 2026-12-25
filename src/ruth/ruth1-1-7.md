@@ -61,7 +61,7 @@ When you study the Gospels, you see this Romans 8:30 theme played out. When we r
 3. Justified
 4. Glorified
 
-This is not a stretch. This is the word of God which is divinely inspired--breathed out by God. All of it is profitable for teaching, correction and reproof. (2 Timothy 3:16-17)
+This is not a stretch. This is the word of God which is divinely inspired--breathed out by God. All of it is profitable for teaching, correction, and reproof. (2 Timothy 3:16-17)
 
 And there is no stretch of the imagination when Christ called the Scriptures, "the mouth of God" (Matthew 4:4).
 

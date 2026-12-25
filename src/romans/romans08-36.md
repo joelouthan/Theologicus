@@ -22,56 +22,25 @@ Right away, you know that choosing Christ as your God and Savior and Lord might 
 
 And that is just one example in my own life.
 
->Mark 10:23–31 Jesus looked around and said to his disciples, “How hard it is for those who have wealth to enter the kingdom of God!” The disciples were astonished at his words. Again Jesus said to them, “Children, how hard it is to enter the kingdom of God! It is easier for a camel to go through the eye of a needle than for a rich person to enter the kingdom of God.” They were even more astonished, saying to one another, “Then who can be saved?” Looking at them, Jesus said, “With man it is impossible, but not with God, because all things are possible with God.” Peter began to tell him, “Look, we have left everything and followed you.” “Truly I tell you,” Jesus said, “there is no one who has left house or brothers or sisters or mother or father or children or fields for my sake and for the sake of the gospel, who will not receive a hundred times more, now at this time—houses, brothers and sisters, mothers and children, and fields, with persecutions—and eternal life in the age to come. But many who are first will be last, and the last first.”
+We could forsake everything like Peter (Mark 10:23-31) and the world will still persecute us.
 
-We could forsake everything like Peter and the world will still persecute us.
+And that is a sign of the times we live in (Luke 21:7-19).
 
-And that is a sign of the times we live in:
-
->Luke 21:7–19  
-><sup> 7  </sup>“Teacher,” they asked him, “so when will these things happen? And what will be the sign when these things are about to take place?” 
->
-><sup> 8  </sup>Then he said, “Watch out that you are not deceived. For many will come in my name, saying, ‘I am he,’ and, ‘The time is near.’ Don’t follow them. 
->
-><sup> 9  </sup>When you hear of wars and rebellions, don’t be alarmed. Indeed, it is necessary that these things take place first, but the end won’t come right away.” 
->
-><sup> 10  </sup>Then he told them, “Nation will be raised up against nation, and kingdom against kingdom. 
->
-><sup> 11  </sup>There will be violent earthquakes, and famines and plagues in various places, and there will be terrifying sights and great signs from heaven. 
->
-><sup> 12  </sup>But before all these things, they will lay their hands on you and persecute you. They will hand you over to the synagogues and prisons, and you will be brought before kings and governors because of my name. 
->
-><sup> 13  </sup>This will give you an opportunity to bear witness. 
->
-><sup> 14  </sup>Therefore make up your minds not to prepare your defense ahead of time, 
->
-><sup> 15  </sup>for I will give you such words and a wisdom that none of your adversaries will be able to resist or contradict. 
->
-><sup> 16  </sup>You will even be betrayed by parents, brothers, relatives, and friends. They will kill some of you. 
->
-><sup> 17  </sup>You will be hated by everyone because of my name, 
->
-><sup> 18  </sup>but not a hair of your head will be lost. 
->
-><sup> 19  </sup>By your endurance, gain your lives.
-
-Jesus Christ even promised the “laying on of hands”. My Charismatic friends, that is not the good kind but the opposite of good-“bar fight with a bunch of drunk dudes at 2am in the morning” kind of laying of hands.
-
->John 15:18–25 “If the world hates you, understand that it hated me before it hated you. If you were of the world, the world would love you as its own. However, because you are not of the world, but I have chosen you out of it, the world hates you. Remember the word I spoke to you: ‘A servant is not greater than his master.’ If they persecuted me, they will also persecute you. If they kept my word, they will also keep yours. But they will do all these things to you on account of my name, because they don’t know the one who sent me. If I had not come and spoken to them, they would not be guilty of sin. Now they have no excuse for their sin. The one who hates me also hates my Father. If I had not done the works among them that no one else has done, they would not be guilty of sin. Now they have seen and hated both me and my Father. But this happened so that the statement written in their law might be fulfilled: They hated me for no reason.
+Jesus Christ even promised the “laying on of hands”. My Charismatic friends, that is not the good kind but the opposite of good-“bar fight with a bunch of drunk dudes at 2am in the morning” kind of laying of hands (John 15:18-25).
 
 The Gospel authors Matthew, Mark, Luke, and John all testify that Christ said these words.
 
-Tribulation, grievous trouble, severe trials, and suffering, is coming for those who love, believe, trust and follow Christ.
+Tribulation, grievous trouble, severe trials, and suffering, is coming for those who love, believe, trust, and follow Christ.
 
-Distress, great pain, anxiety, or sorrow; acute physical or mental suffering; affliction and trouble is coming for those who love, believe, trust and follow Christ.
+Distress, great pain, anxiety, or sorrow; acute physical or mental suffering; affliction and trouble is coming for those who love, believe, trust, and follow Christ.
 
-Persecution, judgment, and execution based on one’s faith, is coming for those who love, believe, trust and follow Christ.
+Persecution, judgment, and execution based on one’s faith, is coming for those who love, believe, trust, and follow Christ.
 
-Famine, the loss of basic necessities in order to live, is coming for those who love, believe, trust and follow Christ.
+Famine, the loss of basic necessities in order to live, is coming for those who love, believe, trust, and follow Christ.
 
-Nakedness, that is, the loss of basic material possessions, is coming for those who love, believe, trust and follow Christ.
+Nakedness, that is, the loss of basic material possessions, is coming for those who love, believe, trust, and follow Christ.
 
-Sword, terrible violence, is coming for those who love, believe, trust and follow Christ.
+Sword, terrible violence, is coming for those who love, believe, trust, and follow Christ.
 
 ## The Gospel
 

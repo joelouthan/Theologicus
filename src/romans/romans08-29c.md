@@ -36,7 +36,7 @@ I know that Paul answers all the cries of all the saints who clearly see their o
 
 Let that be one of the many banners over our souls and hearts: **“THERE IS NO CONDEMNATION BECAUSE I AM IN CHRIST AND HE IS IN ME FOREVER!”**
 
-But this is not some standalone “theory” that we have to do doctrinal gymnastics in order to arrive at this point. The world wants to make the Bible more difficult than it needs to be. By either claiming to be nonsense, or it is a book filled with fantasy, or that God is an angry god or there are just too many contradictions. To such counters I will say two things: One, you cannot understand any gift of God without the Holy Spirit of God[^2]. Two, once you have the Holy Spirit and by his will, power and wisdom alone, you can now begin to grasp the Bible for it really is—the word of God.  All of a sudden, when we read passages like Luke 24 when Jesus taught his disciples about all the Scriptures, we realize that the Bible is really all about Him.
+But this is not some standalone “theory” that we have to do doctrinal gymnastics in order to arrive at this point. The world wants to make the Bible more difficult than it needs to be. By either claiming to be nonsense, or it is a book filled with fantasy, or that God is an angry god or there are just too many contradictions. To such counters I will say two things: One, you cannot understand any gift of God without the Holy Spirit of God[^2]. Two, once you have the Holy Spirit and by his will, power, and wisdom alone, you can now begin to grasp the Bible for it really is—the word of God.  All of a sudden, when we read passages like Luke 24 when Jesus taught his disciples about all the Scriptures, we realize that the Bible is really all about Him.
 
 If the Bible is all about Jesus, then logic and reason dictate that salvation comes through Christ alone.
 
@@ -74,7 +74,7 @@ We know that those old saints were under the burden of the law with sacrifices a
 
 Jesus Christ was born, lived, died, rose again, and ascended to the right hand of the Father to rule and reign over everyone, everywhere, and everything.
 
-And Christ rules, reigns and saved his people because He went to the cross in humility and joy.
+And Christ rules, reigns, and saved his people because He went to the cross in humility and joy.
 
 Jesus Christ is the literal crux where God’s steadfast love and God’s faithfulness meet and He is where His righteousness and His perfect peace kiss each other.[^5]
 
@@ -86,11 +86,11 @@ But then, the Holy Spirit bears witness with my spirit, “Father of Lights, thi
 
 And I can imagine Christ turning to his Father and the Father’s voice booms the heavens, “THIS IS MY SON IN WHOM I AM WELL-PLEASED!”
 
-And upon that declarative state, Christ descends from his rightful throne, lifts me up to stand with him and finishes the holy judgment before angels, elders, and the other saints:
+And upon that declarative state, Christ descends from his rightful throne, lifts me up to stand with him, and finishes the holy judgment before angels, elders, and the other saints:
 
 NO CONDEMNATION! Come and enter in the joy of your master.
 
-It is then and only then that I will have a chance to hold my lovely Savior’s face, look deeply into his eyes and kiss him a thousand kisses all because of what He has done for me.
+It is then and only then that I will have a chance to hold my lovely Savior’s face, look deeply into his eyes, and kiss him a thousand kisses all because of what He has done for me.
 
 [^1]: Luke 18:13
 [^2]: 1 Corinthians 2:12

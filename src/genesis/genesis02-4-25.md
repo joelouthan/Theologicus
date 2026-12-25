@@ -92,13 +92,9 @@ The psalmist describes creation and righteousness in this way:
 >For the LORD watches over the way of the righteous,  
 >but the way of the wicked leads to ruin.
 
-That should sound familiar based on what John the Baptist said about Christ:
+That should sound familiar based on what John the Baptist said about Christ (Matthew 3:11-12).
 
->Matthew 3:11-12 “I baptize you with water for repentance, but the one who is coming after me is more powerful than I. I am not worthy to remove his sandals. He himself will baptize you with the Holy Spirit and fire. His winnowing shovel is in his hand, and he will clear his threshing floor and gather his wheat into the barn. But the chaff he will burn with fire that never goes out.”
-
-Here's Paul explaining it all the way home:
-
->Romans 8:5-8 For those who live according to the flesh have their minds set on the things of the flesh, but those who live according to the Spirit have their minds set on the things of the Spirit. Now the mindset of the flesh is death, but the mindset of the Spirit is life and peace. The mindset of the flesh is hostile to God because it does not submit to God’s law. Indeed, it is unable to do so. Those who are in the flesh cannot please God.
+Here's Paul explaining it all the way home (Romans 8:5-8).
 
 ### God is righteous in our vocation, calling, and work
 
@@ -106,19 +102,7 @@ We were not simply made to exist and merely survive. No, God has given us a purp
 
 ><sup>15</sup> The LORD God took the man and placed him in the garden of Eden to work it and watch over it.
 
-Sin changed all of that. We must still work. We must still respond to the calling of God but God promises that it would be difficult.
-
->Genesis 3:17-19 And he said to the man, “Because you listened to your wife and ate from the tree about which I commanded you, ‘Do not eat from it’:  
->The ground is cursed because of you.  
->You will eat from it by means of painful labor  
->all the days of your life.  
->It will produce thorns and thistles for you,  
->and you will eat the plants of the field.  
->You will eat bread by the sweat of your brow  
->until you return to the ground,  
->since you were taken from it.  
->For you are dust,  
->and you will return to dust.”
+Sin changed all of that. We must still work. We must still respond to the calling of God but God promises that it would be difficult (Genesis 3:17-19).
 
 God in Genesis 3 calls it "toil" and "painful labor". Look how Jesus describes his calling and purpose upon us:
 
@@ -221,7 +205,7 @@ Jesus' righteousness comes from a place so completely alien to us. Jesus is righ
 
 ## Our Response
 
-We have got to stop thinking that we, within ourselves, with the work of our hands, the thoughts in our heads, the voices we are listening to and the world at large is the standard for life.
+We have got to stop thinking that we, within ourselves, with the work of our hands, the thoughts in our heads, the voices we are listening to, and the world at large is the standard for life.
 
 Nothing outside of God is the standard for nothing. We are not progressing away from God. We are not even trying to get back to the way it once was. We came from God, created by God, loved by God, called by God, saved by God, adopted by God, justified by God, sanctified (I said what I said) by God and glorified by God. Therefore, we have to get to God.
 
@@ -235,24 +219,4 @@ Christ is our Righteousness!
 
 What are we to do?
 
-Believe in, trust, and obey the one who is True and Right and has, is, and will make all things right with Him--Jesus Christ.
-
->Revelation 22:8-21 I, John, am the one who heard and saw these things. When I heard and saw them, I fell down to worship at the feet of the angel who had shown them to me. But he said to me, “Don’t do that! I am a fellow servant with you, your brothers the prophets, and those who keep the words of this book. Worship God!”
->
->Then he said to me, “Don’t seal up the words of the prophecy of this book, because the time is near. Let the unrighteous go on in unrighteousness; let the filthy still be filthy; let the righteous go on in righteousness; let the holy still be holy.”
->
->“Look, I am coming soon, and my reward is with me to repay each person according to his work. I am the Alpha and the Omega, the first and the last, the beginning and the end.
->
->“Blessed are those who wash their robes, so that they may have the right to the tree of life and may enter the city by the gates. Outside are the dogs, the sorcerers, the sexually immoral, the murderers, the idolaters, and everyone who loves and practices falsehood.
->
->“I, Jesus, have sent my angel to attest these things to you for the churches. I am the Root and descendant of David, the bright morning star.”
->
->Both the Spirit and the bride say, “Come!” Let anyone who hears, say, “Come!” Let the one who is thirsty come. Let the one who desires take the water of life freely.
->
->I testify to everyone who hears the words of the prophecy of this book: If anyone adds to them, God will add to him the plagues that are written in this book. And if anyone takes away from the words of the book of this prophecy, God will take away his share of the tree of life and the holy city, which are written about in this book.
->
->He who testifies about these things says, “Yes, I am coming soon.”
->
->Amen! Come, Lord Jesus!
->
->The grace of the Lord Jesus be with everyone. Amen.
+Believe in, trust, and obey the one who is True and Right and has, is, and will make all things right with Him--Jesus Christ (Revelation 22:8-21).

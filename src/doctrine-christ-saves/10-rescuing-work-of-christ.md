@@ -10,7 +10,7 @@
 
 ## The Devotion
 
-What has the Scriptures firmly established? You and I cannot and do not seek after God, go to God, turn to God, repent of sins to God, face God and choose God in our natural state.
+What has the Scriptures firmly established? You and I cannot and do not seek after God, go to God, turn to God, repent of sins to God, face God, and choose God in our natural state.
 
 >Ephesians 2:1 And you were dead in your trespasses and sins
 

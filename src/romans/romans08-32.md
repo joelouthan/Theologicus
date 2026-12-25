@@ -10,9 +10,7 @@ I could sit here and blast you with God’s holy words about God alone provides 
 
 >Psalm 23:1 The Lord is my shepherd; I shall not want.
 
-It is more than “I don’t want” like we are monks in Timbuktu living off the land but rather, because God adopted us, we are co-heirs with the One who has inherited all things.
-
->Romans 8:16-17 The Spirit himself bears witness with our spirit that we are children of God, and if children, then heirs—heirs of God and fellow heirs with Christ, provided we suffer with him in order that we may also be glorified with him.
+It is more than “I don’t want” like we are monks in Timbuktu living off the land but rather, because God adopted us, we are co-heirs with the One who has inherited all things (Romans 8:16-17).
 
 But is it that simple? To live in the world that we do now?
 
@@ -52,9 +50,7 @@ For you see, my friend, He has given me His Son, Jesus Christ.
 
 You might reject this because it is an easy answer. I assured you when the Father gave up His Son so that His children are saved to Him, that was not easy! We do know that Christ gave up his Spirit and the Father pour his wrath upon His Son—the two most God-awful things that will ever happen to a person. But Isaiah says, "It pleased God to bruised his Son."
 
-And what's even more incredible than that? Jesus Christ wanted to give his life up for mine.
-
->Galatians 2:20 I have been crucified with Christ. It is no longer I who live, but Christ who lives in me. And the life I now live in the flesh I live by faith in the Son of God, who loved me and gave himself for me.
+And what's even more incredible than that? Jesus Christ wanted to give his life up for mine (Galatians 2:20).
 
 And Christ went to the cross and hung himself there with great joy for my sake so that I would be set free in Him.
 

@@ -22,15 +22,17 @@
 
 >Romans 6:5–6 For if we have been united with him in the likeness of his death, we will certainly also be in the likeness of his resurrection. For we know that our old self was crucified with him so that the body ruled by sin might be rendered powerless so that we may no longer be enslaved to sin,
 
-The Romans 8:30 passage cannot be overly emphasized enough:
+I can't overemphasize this verse:
 
 >Romans 8:30 And those he predestined, he also called; and those he called, he also justified; and those he justified, he also glorified.
 
-Many have stated, "No wait... why didn't Paul include the process of sanctification within this statement?" That is because he *just* mentioned in the last verse:
+People often ask, "Wait, why did Paul leave out sanctification?" He didn't. He had just talked about it, one verse earlier:
 
 >Romans 8:29 For those he foreknew he also predestined to be conformed to the image of his Son, so that he would be the firstborn among many brothers and sisters.
 
-It is God who will not only elect his people, call his people, and justify his people but he will sanctify his people. How does he do this?
+To be **sanctified** is to be made holy. It is to be made to look like Jesus. When God justifies us, he *declares* us righteous, and he does it once. When he sanctifies us, he *makes* us holy, and he does it for the rest of our lives. The confession says that it happens **really and personally**. It is not only on paper. Something actually changes in you.
+
+God chose his people, he called them, and he justified them. He will also sanctify them. How does he do it?
 
 ### through the same virtue, by his Word and Spirit dwelling in them
 
@@ -40,7 +42,7 @@ It is God who will not only elect his people, call his people, and justify his p
 
 >1 Thessalonians 5:21–23 but test all things. Hold on to what is good. Stay away from every kind of evil. Now may the God of peace himself sanctify you completely. And may your whole spirit, soul, and body be kept sound and blameless at the coming of our Lord Jesus Christ.
 
-By the almighty power of the Holy Spirit, he will conform us to the image of his only begotten Son. The same Son, who shed his blood, have perfectly ransomed his people from their sins, once and for all time through his cross.
+He uses his Word, and he sends his Spirit to live in us. It is the same power, from the same cross and the same empty tomb, that saved us in the first place. We do not graduate from the gospel and move on to something else in order to grow.
 
 ### the dominion of the whole body of sin is destroyed
 
@@ -48,21 +50,23 @@ By the almighty power of the Holy Spirit, he will conform us to the image of his
 
 >Colossians 2:13-15 And when you were dead in trespasses and in the uncircumcision of your flesh, he made you alive with him and forgave us all our trespasses. He erased the certificate of debt, with its obligations, that was against us and opposed to us, and has taken it away by nailing it to the cross. He disarmed the rulers and authorities and disgraced them publicly; he triumphed over them in him.
 
-God makes the covenant of grace with his Son to save his people. (Think of it like this: Almighty Promise Perfect Keeper made a Promise with the Almighty Promise Perfect Keeper to save his people.) God sent his Son to do what only God can do: Perfection. And real Holy Perfection--not the watered down perfection that mankind overuses. No. And everything that Christ did is Perfect: obeyed His holy law, did not even know sin, loved God perfectly with his perfect being and loved his neighbor as he loved himself perfectly. He died perfect. He rose again because he was perfect. And he was ascended to the right hand of God perfectly because he perfectly carried out and completely fulfilled the first covenant and every covenent thereafter.
+Sin used to be your king. It gave the orders, and you obeyed. Christ has dethroned it. It still lives in the country, and it still causes trouble, but it does not rule you anymore.
 
-So, within the children of God, is the dominion of sin within us completely destroyed? The proof is not in us but in the perfect works of Christ.
+How do we know? We don't always *feel* like it's true. But the proof isn't in us. It is in the perfect work of Christ. He kept God's law perfectly. He loved God perfectly, and he loved his neighbor perfectly. He died, he rose again, and he was seated at the right hand of God because he had finished everything that he came to do. If you have been united to him, then sin's reign over you is over.
 
 ### and the several lusts of it are more and more weakened and mortified
 
 >Galatians 5:24 Now those who belong to Christ Jesus have crucified the flesh with its passions and desires.
 
-"But, but, but," you might object, "Christians are not perfect. Christians sin all the time" And you would be right.
+"But," you might object, "Christians still sin all the time." And you would be right.
 
-Let me not address unbelievers who would object and question this. Let me address to the believers who love the Lord but see the sin in their lives and cry out, "How can I be saved when I keep sinning!"
+The word is **mortified**. It means "put to death." And look at how the confession says that it happens: **more and more**. Not all at once.
 
-My beloved, it is because you see your sin and you wage war against it is **only** because of the Triune God dwelling in you and made his home you. Do you get that?
+Let me talk to the believers who love the Lord but see the sin in their lives and cry out, "How can I be saved when I keep sinning?"
 
-You are only crying out just like every single child of God upon being saved by God.
+My beloved, why do you hate it? Why are you fighting it? It is *only* because the Triune God has made his home in you. Dead people don't grieve over being dead.
+
+And you are in very good company. Listen to how the people of God have talked about themselves:
 
 >1 Chronicles 29:14-15 But who am I, and who are my people, that we should be able to give as generously as this? For everything comes from you, and we have given you only what comes from your own hand. For we are aliens and temporary residents in your presence as were all our ancestors. Our days on earth are like a shadow, without hope.
 
@@ -87,7 +91,7 @@ You are only crying out just like every single child of God upon being saved by 
 
 >1 Corinthians 15:9 For I am the least of the apostles, not worthy to be called an apostle, because I persecuted the church of God.
 
-And that same Apostle who wrote the majority of the books of the New Testament, Paul, is the same Apostle who cried out:
+And that same apostle, who wrote more of the letters in the New Testament than anyone else, cried out:
 
 >Romans 7:24 What a wretched man I am! Who will rescue me from this body of death?
 
@@ -95,9 +99,9 @@ And that same Apostle who wrote the majority of the books of the New Testament, 
 
 >Colossians 1:11 being strengthened with all power, according to his glorious might, so that you may have great endurance and patience, joyfully
 
-Dearest believer, you doubt of your salvation because you struggle mightily with sin and you feel that sin crouches, ready to destroy you? That only means you belong with the rest of the children of God. You belong prominently in Hebrews 11--alongside with whom we call, "The Hall of Fame of Faith."
+While God is putting your sin to death, he is also making something else come alive. Love. Patience. Kindness. Self-control. You may not notice it, because you can still see how far you have to go. But ask somebody who has known you for ten years.
 
-How can we dare to be confident and sure?
+Dearest believer, do you doubt your salvation because you struggle so mightily with sin? Then you belong with the rest of the children of God. You would fit right in with the people in Hebrews 11, which we like to call the "Hall of Fame of Faith." Read their stories. They were a mess, too.
 
 ### to the practice of all true holiness, without which no man shall see the Lord
 
@@ -105,30 +109,22 @@ How can we dare to be confident and sure?
 
 >Hebrews 12:14 Pursue peace with everyone, and holiness—without it no one will see the Lord.
 
-Because we have the Christ! We possess him because he holds fast to us!
+That last verse frightens people. "Without it no one will see the Lord." It ought to be taken seriously. Nobody whom God has saved will be left as he was. If somebody has no desire at all to be holy, then he should ask whether he has ever met the Holy One.
+
+But it is not telling you to get holy *enough* to be let in. The holiness that God requires, he also gives. And we can be confident of that, because Christ is holding on to us:
 
 >John 10:27–30 My sheep hear my voice, I know them, and they follow me. I give them eternal life, and they will never perish. No one will snatch them out of my hand. My Father, who has given them to me, is greater than all. No one is able to snatch them out of the Father’s hand. I and the Father are one.”
 
->Oh close and blessed union! Justified by God, accepted in Christ, condemnation there cannot be. I stand in the Divine presence as Joshua stood before the Lord, or as the woman stood before the Savior, charged, accused, guilty; but I am in the presence of him who, though now he sits upon the throne as my Judge, once hung upon the cross as my Savior. And, investing me with his own spotless robe, he proceeds to pronounce the sentence- "NO CONDEMNATION!"
->
->"These things write I unto you that your joy may be full."[^winslow-joy]
+This is a wonderful thing to be sure of. (I quote Octavius Winslow on it in [8.1](./1689-08-1-the-pleasure-of-god.md).)
 
-Our God is most glorious. Only God would come up with a redemption so simple and so perfect. We want to tack on more laws and more stipulations and more back breaking works just to prove we are salvation.
+God came up with a redemption that is so simple and so perfect. We are the ones who want to tack on more laws, more stipulations, and more backbreaking work to prove that we are really saved. So let me answer the voice in your head.
 
-"You have done too many bad things" - You are right. I have outsinned everyone in this room. And yet, "the grace of the Lord overflowed for me in the faith and love that can only be found in my Lord Jesus Christ. This saying is trustworthy and deserving of full acceptance: that Christ Jesus came into the world to save sinners, of whom I am worst of them all."
+"You have done too many bad things." You're right. I have outsinned everyone in this room. And yet the grace of the Lord overflowed for me, because Christ Jesus came into the world to save sinners, and I am the worst of them all. (1 Timothy 1:14--15)
 
-"You have done no good things" - you are absolutely correct. But as the doctor does not come for the healthy but the sick, so too the Son of Man came not for the righteous but the unrighteous.
+"You haven't done any good things." You are absolutely correct. But a doctor doesn't come for the healthy. He comes for the sick. (Mark 2:17)
 
-"You are not strong enough. You are too weak." You are right. Jesus loves me this I know for the Bible tells me so. Little ones to him belong. **I** am weak but he is strong.
+"You aren't strong enough." You are right again. Jesus loves me, this I know, for the Bible tells me so. Little ones to him belong. **I** am weak, but **he** is strong.
 
-You doubt God has saved you? God doesn't keep the kids who are have lots of faith.
-
->The gulf between the unbeliever and the ones with the smallest faith is abysmally infinite. However, there is no gap between the ones with the smallest faith and the arms and the heart of the loving Savior.
->
->Charles Spurgeon
-
-Because that faith doesn't come from within us but it was God who gave us that to faith to believe and trust his only begotten Son.
+"You don't have enough faith." God doesn't only keep the kids who have a lot of faith. The faith that I do have didn't come from me, anyway. God gave it to me.
 
 Praise be to his name!
-
-[^winslow-joy]: Octavius Winslow, *No Condemnation in Christ Jesus: As Unfolded in the Eighth Chapter of the Epistle to the Romans* (Edinburgh: Banner of Truth Trust, 1991), 191.

@@ -156,10 +156,7 @@ Let me bring up a super hot topic now: Critical Race Theory. Let me again, overs
 
 Now those with the Christian Nationalist bent (which is an oxymoron) will wanna cheer me on. But you think CRT is wrong because you don't like being called a racist and not because CRT misses the mark.
 
-Here's God's way: the gospel is the only thing that is going to fix the hatred of man:
-
->Titus 3:3-7 For we too were once foolish, disobedient, deceived, enslaved by various passions and pleasures, living in malice and envy, hateful, detesting one another.
-But when the kindness of God our Savior and his love for mankind appeared, he saved us—not by works of righteousness that we had done, but according to his mercy—through the washing of regeneration and renewal by the Holy Spirit. He poured out his Spirit on us abundantly through Jesus Christ our Savior so that, having been justified by his grace, we may become heirs with the hope of eternal life.
+Here's God's way: the gospel is the only thing that is going to fix the hatred of man (Titus 3:3-7).
 
 The world already rejects this notion. It's supernatural, divine, and robs us of our glory. Christians balk at this because it is "the easy way out". But I wonder, if some Christians or ex-Evangelicals has seen the blasphemous use of the gospel and the name of God to promote all kinds of evil--especially in the name of hatred and bigotry and racism.
 
@@ -184,7 +181,7 @@ Yet, the good news of God is not a way to protect us from being hurt. The gospel
 
 Try as we might, we cannot separate God from this world. Because of the life, death, resurrection, and ascension of Christ on high, He is now King of kings and Lord of lords--that means he rules and reigns over people and all nations.
 
-Wanna go Communist in a country like China and completely try to rip out God in your goverment. Then watch as the mystery, might, sovereignty and the love of God as he begins to move and plant seeds in such a way where in the year of our Lord 2022, there are more Christians in China then there are people living in America.  Noticed I didn't say more Christians than the number of Christians in America. But there are more Christians in China than the population of America.
+Wanna go Communist in a country like China and completely try to rip out God in your goverment. Then watch as the mystery, might, sovereignty, and the love of God as he begins to move and plant seeds in such a way where in the year of our Lord 2022, there are more Christians in China then there are people living in America.  Noticed I didn't say more Christians than the number of Christians in America. But there are more Christians in China than the population of America.
 
 And I thought America was a Christian nation. Yet, the Christian population in America is shrinking. Chinese spent decades trying to persecute and murder Christians only Christians shrewdly figure ways out to spread the gospel.
 

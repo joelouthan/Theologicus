@@ -101,27 +101,13 @@ That is where I land: men and women of the body, don't become disruptive nor unr
 
 ### For Adam was formed first, then Eve. And Adam was not deceived, but the woman was deceived and transgressed. But she will be saved through childbearing, if they continue in faith, love, and holiness, with good sense
 
-We keep this in mind with Romans 5:12-21. In other words, no one in their right mind would suggest that Paul is saying that Adam did not sin. Woman was deceived and transgressed. Paul is not saying anything controversial here. He is quoting Eve:
-
->Genesis 3:13 So the LORD God asked the woman, “What have you done? ” And the woman said, “The serpent deceived me, and I ate.”
+We keep this in mind with Romans 5:12-21. In other words, no one in their right mind would suggest that Paul is saying that Adam did not sin. Woman was deceived and transgressed. Paul is not saying anything controversial here. He is quoting Eve: "The serpent deceived me, and I ate" (Genesis 3:13).
 
 Adam was passively not protecting his wife and transgressed. I know because of Genesis 3 and Romans 5:12-21.
 
-As far as being saved through childbearing. This ties straight back to Genesis 3:
+As far as being saved through childbearing. This ties straight back to Genesis 3: "The man named his wife Eve because she was the mother of all the living" (Genesis 3:20).
 
->Genesis 3:20 The man named his wife Eve because she was the mother of all the living.
-
-That is exclusively for all believers. This ties right back to the first proclamation of the gospel:
-
->Genesis 3:15
-> I will put hostility between you and the woman,  
->and between your offspring and her offspring.  
->He will strike your head,  
->and you will strike his heel.
-
-And
-
->Galatians 3:16 Now the promises were spoken to Abraham and to his seed. He does not say “and to seeds,” as though referring to many, but referring to one, and to your seed, who is Christ.
+That is exclusively for all believers. This ties right back to the first proclamation of the gospel (Genesis 3:15; Galatians 3:16).
 
 What is the Bible about? Jesus Christ. When in doubt, ask yourself, "What does this say about God?"
 

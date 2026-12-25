@@ -85,9 +85,7 @@ Let us examine the passage and get into it.
 
 This is almost a repeat of Genesis 4, 5, & 6 in the sense we are talking about genealogies.
 
-In Genesis 5, we spoke about the descendants from Adam to Noah. Right at the beginning of chapter 6, Moses writes about the rise of powerful men.
-
->Genesis 6:4 The Nephilim were on the earth both in those days and afterward, when the sons of God came to the daughters of mankind, who bore children to them. They were the powerful men of old, the famous men.
+In Genesis 5, we spoke about the descendants from Adam to Noah. Right at the beginning of chapter 6, Moses writes about the rise of powerful men (Genesis 6:4).
 
 What was God's response?
 
@@ -117,9 +115,7 @@ Much like our fall started with Adam, this second go-around starts with Noah. Ev
 
 Notice something back in Genesis 9 that is the same as Genesis 3. What was Noah's response to his drunkenness? Did he repent of his sin and pray to the Holy God who just saved Noah from the wrath of God or was he quick to blameshift to someone else for his own sin?
 
-Adam blamed Eve. Noah blamed and tries to curse his grandson?
-
->Genesis 9:24-25 When Noah awoke from his drinking and learned what his youngest son had done to him, he said: Canaan is cursed. He will be the lowest of slaves to his brothers.
+Adam blamed Eve. Noah blamed and tries to curse his grandson (Genesis 9:24-25)?
 
 #### Born out of power
 
@@ -226,21 +222,7 @@ But the nations--even including the descendants of Shem and Japheth--were judged
 
 Read Ezekiel 12-35. The prophet Ezekiel prophesies the end of the nations around Israel and then including judgments against Israel. All of those judgments came true.
 
-The kingdoms out of the lineage of Christ was also judged for their wickedness
-
->Jeremiah 22:25-30 In fact, I will hand you over to those you dread, who intend to take your life, to Nebuchadnezzar king of Babylon and the Chaldeans. I will hurl you and the mother who gave birth to you into another land, where neither of you were born, and there you will both die. They will never return to the land they long to return to.”
-Is this man Coniah a despised, shattered pot,
-a jar no one wants?
-Why are he and his descendants hurled out
-and cast into a land they have not known?
-Earth, earth, earth,
-hear the word of the LORD!
-This is what the LORD says:
-Record this man as childless,
-a man who will not be successful in his lifetime.
-None of his descendants will succeed
-in sitting on the throne of David
-or ruling again in Judah.
+The kingdoms out of the lineage of Christ was also judged for their wickedness (Jeremiah 22:25-30)
 
 Reminder of Jeremiah 23 - woe to false shepherds
 
@@ -338,9 +320,7 @@ But you keep reading the Bible. You turn the page. You go from the Old to the Ne
 
 >Galatians 2:20 I have been crucified with Christ, and I no longer live, but Christ lives in me. The life I now live in the body, I live by faith in the Son of God, who loved me and gave himself for me.
 
-Not upon the strength of our faith but based on the strength of the Almighty God
-
->Ephesians 2:8-9 For you are saved by grace through faith, and this is not from yourselves; it is God’s gift— not from works, so that no one can boast.
+Not upon the strength of our faith but based on the strength of the Almighty God (Ephesians 2:8-9)
 
 What is God's gift? Salvation, grace, faith? The answer is yes--all three.
 
@@ -352,9 +332,7 @@ But the kingdom of God rules and reigns forever--because Jesus Christ is the sam
 
 We are not to live for power. We are to live in the power of the Almighty. We are not of this world but we are merely passing through it.
 
-We are not born into this family by the blood of our ancestors but born again into this family by the blood of the Lamb and our testimony.
-
->John 1:12-13 But to all who did receive him, he gave them the right to be children of God, to those who believe in his name, who were born, not of natural descent, or of the will of the flesh, or of the will of man, but of God.
+We are not born into this family by the blood of our ancestors but born again into this family by the blood of the Lamb and our testimony (John 1:12-13).
 
 My grandfather left his wife and kids to be with another woman. Came back home, stricken with prostate cancer and died in his 40s.
 

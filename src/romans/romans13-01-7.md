@@ -63,21 +63,17 @@ But a Christian nation American is not and cannot be? Why? The Bible never decla
 
 Let us determined, in most part, by and large, not governed by born-again leaders. Because our nation has moved further and further away from the Ten Commmandments, we have to have more and more laws governing us. Do you think these laws are perfect? Absolutely not. Far from it.
 
-But when these laws start to dictate that you should sin against God, that is the only point of defiance.
-
->Acts 5:29 Peter and the apostles replied, “We must obey God rather than people.
+But when these laws start to dictate that you should sin against God, that is the only point of defiance (Acts 5:29).
 
 But get this: you might face consequences from the wicked rulers that God has placed over you. Each of the Apostles except for one were martyred and slain by their wicked governors. As American as we are, we are no better than that.
 
-Obey your leaders. When they tell you to sin against God, then you defy. Cannot do so by sinning more but doing the things that God has commanded us to do: love him, love others, serve one another and within our power, to live peaceably with one another.
+Obey your leaders. When they tell you to sin against God, then you defy. Cannot do so by sinning more but doing the things that God has commanded us to do: love him, love others, serve one another, and within our power, to live peaceably with one another.
 
 ><sup>5</sup> Therefore, you must submit, not only because of wrath but also because of your conscience.
 
 ### Christ is King: He rules over all
 
->Jeremiah 20:3-5 The next day, when Pashhur released Jeremiah from the stocks, Jeremiah said to him, “The LORD does not call you Pashhur, but Terror Is on Every Side, for this is what the LORD says, ‘I am about to make you a terror to both yourself and those you love. They will fall by the sword of their enemies before your very eyes. I will hand Judah over to the king of Babylon, and he will deport them to Babylon and put them to the sword. I will give away all the wealth of this city, all its products and valuables. Indeed, I will hand all the treasures of the kings of Judah over to their enemies. They will plunder them, seize them, and carry them off to Babylon.
-
-God sets up our leaders. He sets up other leaders. And sometimes, with wicked nations, he will let other wicked nations conquer other wicked nations.
+God sets up our leaders. He sets up other leaders. And sometimes, with wicked nations, he will let other wicked nations conquer other wicked nations (Jeremiah 20:3-5).
 
 God did with Israel. Why would America be the exception? There is nothing in his word that would exempt us from this.
 
@@ -89,9 +85,7 @@ Yet, choose on this day of whom you will serve.
 
 ### Christ is King: Give Caesar's what is Caesar's
 
-Christ told us to pay taxes, for:
-
->Matthew 22:21 They said to him, “Caesar’s.” Then he said to them, “Therefore, render to Caesar the things that are Caesar’s, and to God the things that are God’s.”
+Christ told us to pay taxes (Matthew 22:21).
 
 Not to pay taxes is sin against God.
 

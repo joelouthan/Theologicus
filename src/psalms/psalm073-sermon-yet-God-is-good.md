@@ -350,7 +350,7 @@
 - No way we would show those to another human
 - Yet God knows our thoughts perfectly
 
-#### EVERY SINFUL THOUGHT - EVEN WHEN WE ARE JEALOUS, ENVY and COVET WHAT OTHERS HAVE
+#### EVERY SINFUL THOUGHT - EVEN WHEN WE ARE JEALOUS, ENVY, and COVET WHAT OTHERS HAVE
 
 - He has already taken an account of our sins
 - and instead of striking us dead where we stand

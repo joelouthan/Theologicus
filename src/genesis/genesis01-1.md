@@ -26,13 +26,13 @@ What was God doing before he created the heavens and the earth? In other words, 
 
 >John 17:1-5 Jesus spoke these things, looked up to heaven, and said, “Father, the hour has come. Glorify your Son so that the Son may glorify you, since you gave him authority over all people, so that he may give eternal life to everyone you have given him. This is eternal life: that they may know you, the only true God, and the one you have sent —Jesus Christ. I have glorified you on the earth by completing the work you gave me to do. Now, Father, glorify me in your presence with that glory I had with you before the world existed.
 
-To say "relationship" and "community" to describe the Triune God does not do it justice. It feels incomplete--I think mostly so because here on earth, we have never experienced perfect relationships and community with one another. Those concepts and words are marred, tainted and infected with sin and wickedness.
+To say "relationship" and "community" to describe the Triune God does not do it justice. It feels incomplete--I think mostly so because here on earth, we have never experienced perfect relationships and community with one another. Those concepts and words are marred, tainted, and infected with sin and wickedness.
 
 But not so with God.
 
 The best way I have ever heard this explained was my old professor, Dr. Sinclair Ferguson, who loosely quoting Augustine, explained it this way:
 
-"You, me and one other person can be in the same room but we have three minds, wills, and spirits, along with three physical bodies. While the Father, the Son, and the Holy Spirit can be in the same room, three distinct and different people but share one mind, one heart, one will, and one spirit."
+"You, me, and one other person can be in the same room but we have three minds, wills, and spirits, along with three physical bodies. While the Father, the Son, and the Holy Spirit can be in the same room, three distinct and different people but share one mind, one heart, one will, and one spirit."
 
 Look how Christ explained it:
 
@@ -69,9 +69,7 @@ I have heard so many weird explanations from well-intended Christians try to do 
 
 There is one thought called Molinism that attempts to bridge the omniscience and omnipotence of God and the supposed free will of Mankind. Molinism explains it this way: "God sees throughout all of time and in every timeline and see where individuals would choose Him and makes that timeline happen." But there is a couple problems with that:
 
-First, the Bible states that we were dead in our trespasses. So how does a dead person able to choose God unless there is something outside of that dead person to give them life? Have you ever met a dead person who brought himself back to life? Christ did so by the Holy Spirit. How can any one else do more than that? And in this, Romans 5:8 is such a comfort:
-
->Romans 5:6-8 For while we were still helpless, at the right time, Christ died for the ungodly. For rarely will someone die for a just person—though for a good person perhaps someone might even dare to die. But God proves his own love for us in that while we were still sinners, Christ died for us.
+First, the Bible states that we were dead in our trespasses. So how does a dead person able to choose God unless there is something outside of that dead person to give them life? Have you ever met a dead person who brought himself back to life? Christ did so by the Holy Spirit. How can any one else do more than that? And in this, Romans 5:8 is such a comfort (Romans 5:6-8).
 
 The Bible rightly states that we were helpless and ungodly. But God proved his love for us in that while we were still sinners, Christ died for us. Think about this: when did the crucifixion of Christ occurred? A little over two thousand years ago. When did you start sinning against God? Before or after that? Christ never looked down the corridors of time and saw that we were choosing God but rather, he looked down the corridors of time, saw that were running hard into sin and death. Titus 3 says it best:
 

@@ -50,8 +50,6 @@ Amen.
 
 ### 1 How happy is the one who does not walk in the advice of the wicked or stand in the pathway with sinners or sit in the company of mockers!
 
-- Why is that so important? Why does King David starts off this way?
-
 #### Why is Psalm 1 the first psalm of psalms?
 
 >**Whoever collected the psalms of David (probably it was Ezra) with good reason put this psalm first, as a preface to the rest, because it is absolutely necessary to the acceptance of our devotions that we be righteous before God (for it is only the prayer of the upright that is his delight), and therefore that we be right in our notions of blessedness and in our choice of the way that leads to it. Those are not fit to put up good prayers who do not walk in good ways.**

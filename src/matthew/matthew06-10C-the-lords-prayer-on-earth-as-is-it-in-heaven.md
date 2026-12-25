@@ -64,38 +64,9 @@ We know that God created the heavens and the earth. In that, all the heavens and
 
 ### Is the will of God absolute here on earth?
 
-When it comes to doing what he says he will do, absolutely so:
+When it comes to doing what he says he will do, absolutely so (Isaiah 55:10-11).
 
->Isaiah 55:10-11  
->For just as rain and snow fall from heaven  
->and do not return there  
->without saturating the earth  
->and making it germinate and sprout,  
->and providing seed to sow  
->and food to eat,  
->so my word that comes from my mouth  
->will not return to me empty,  
->but it will accomplish what I please  
->and will prosper in what I send it to do.”
-
-When it comes to the salvation of His people, the answer is absolutely yes.
-
->Romans 9:25-28 As it also says in Hosea,  
->I will call Not My People, My People,  
->and she who is Unloved, Beloved.  
->And it will be in the place where they were told,  
->you are not my people,  
->there they will be called sons of the living God.  
->But Isaiah cries out concerning Israel,  
->Though the number of Israelites  
->is like the sand of the sea,  
->only the remnant will be saved;  
->since the Lord will execute his sentence  
->completely and decisively on the earth.
-
-And
-
->Matthew 1:21 She will give birth to a son, and you are to name him Jesus, because he will save his people from their sins.”
+When it comes to the salvation of His people, the answer is absolutely yes (Romans 9:25-28; Matthew 1:21).
 
 If the will of God is not absolute here on earth as it is in heaven, he ceases to be God. Just pick and think upon an attribute of God. Omnipotence, holiness, righteousness, love, just, mercy, wrath, grace--if he is less than perfect in those things here on earth, He would not be God.
 
@@ -113,11 +84,7 @@ I have yet to find one single passage in the Bible where man obeyed first and th
 
 We misjudge our own wills and the wills of others. Because of sin, we often misjudge the will of God.
 
-But the will of God is absolute:
-
->Isaiah 55:9 “For as heaven is higher than earth,  
->so my ways are higher than your ways,  
->and my thoughts than your thoughts.
+But the will of God is absolute (Isaiah 55:9).
 
 So since we have firmly established the will of God in the heavens and on earth, one question remains:
 
@@ -125,31 +92,11 @@ So since we have firmly established the will of God in the heavens and on earth,
 
 Or in another way: why do we pray at all if the will of God is a sure thing?
 
-Is it to take away suffering? No, God promises that we will suffer. Christ suffered. We are "little Christs". The disciple always looks like the teacher. How are we to avoid suffering when Christ did not avoid it:
+Is it to take away suffering? No, God promises that we will suffer. Christ suffered. We are "little Christs". The disciple always looks like the teacher. How are we to avoid suffering when Christ did not avoid it (Luke 24:25-27; 21:10-19; Acts 9:15-16)?
 
->Luke 24:25-27 He said to them, “How foolish you are, and how slow to believe all that the prophets have spoken! Wasn’t it necessary for the Messiah to suffer these things and enter into his glory?” Then beginning with Moses and all the Prophets, he interpreted for them the things concerning himself in all the Scriptures.
+And yet, we must keep our suffering in proper perspective (Romans 8:18).
 
->Luke 21:10-19 Then he told them, “Nation will be raised up against nation, and kingdom against kingdom. There will be violent earthquakes, and famines and plagues in various places, and there will be terrifying sights and great signs from heaven. But before all these things, they will lay their hands on you and persecute you. They will hand you over to the synagogues and prisons, and you will be brought before kings and governors because of my name. This will give you an opportunity to bear witness. Therefore make up your minds not to prepare your defense ahead of time, for I will give you such words and a wisdom that none of your adversaries will be able to resist or contradict. You will even be betrayed by parents, brothers, relatives, and friends. They will kill some of you. You will be hated by everyone because of my name, but not a hair of your head will be lost. By your endurance, gain your lives.
-
->Acts 9:15-16 But the Lord said to him, “Go, for this man is my chosen instrument to take my name to Gentiles, kings, and Israelites. I will show him how much he must suffer for my name.”
-
-And yet, we must keep our suffering in proper perspective:
-
->Romans 8:18 For I consider that the sufferings of this present time are not worth comparing with the glory that is going to be revealed to us.
-
-Is it for riches? No! The Lord God knows what we need.
-
->Matthew 5:44-46 But I tell you, love your enemies and pray for those who persecute you, so that you may be children of your Father in heaven. For he causes his sun to rise on the evil and the good, and sends rain on the righteous and the unrighteous. For if you love those who love you, what reward will you have? Don’t even the tax collectors do the same?
-
->Proverbs 30:8-9 Keep falsehood and deceitful words far from me.  
->Give me neither poverty nor wealth;  
->feed me with the food I need.  
->Otherwise, I might have too much  
->and deny you, saying, “Who is the LORD?”  
->or I might have nothing and steal,  
->profaning the name of my God.
-
->Luke 11:9-13 “So I say to you, ask, and it will be given to you. Seek, and you will find. Knock, and the door will be opened to you. For everyone who asks receives, and the one who seeks finds, and to the one who knocks, the door will be opened. What father among you, if his son asks for a fish, will give him a snake instead of a fish? Or if he asks for an egg, will give him a scorpion? If you then, who are evil, know how to give good gifts to your children, how much more will the heavenly Father give the Holy Spirit to those who ask him?
+Is it for riches? No! The Lord God knows what we need (Matthew 5:44-46; Proverbs 30:8-9; Luke 11:9-13).
 
 Is it for love and romance? No. There is nothing in the Bible that suggests that God is here to make sure you marry. Don't quote 1 Corinthians 7 to me. Go and read the Bible and understand what it means to have the Holy Spirit dwelling within you.
 

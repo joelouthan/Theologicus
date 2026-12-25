@@ -22,37 +22,31 @@
 
 >Ecclesiastes 7:29 Only see this: I have discovered that God made people upright, but they pursued many schemes.”
 
-I am vaguely familiar with this reoccurring debate of the Historical Adam. Stick around long enough in one lifetime, you will see books from well-intended scholars asking open-ended questions like, "Did Adam really exist and why is so important?
+If you stick around for long enough, then you will see a book that asks, "Did Adam really exist, and does it matter?"
 
-One just has to do a simple word search in your Bible-application-of-choice for the key term, "Adam," to see what authors, especially in the New Testament, who penned the Bible had to say.
+It matters a great deal. Do a quick search in your favorite Bible app, and see what the New Testament says about Adam. Luke traces the family line of Jesus all the way back to him:
 
 >Luke 3:38 son of Enos, son of Seth, son of Adam, son of God.
 
-But more so, with all the titles and that names that the Christ has for himself, one of the most important is that of as the last Adam.
+And Paul calls Jesus the *last* Adam:
 
 >1 Corinthians 15:45 So it is written, The first man Adam became a living being; the last Adam became a life-giving spirit.
 
-So why is this so important? The historical Adam is important to the gospel of Christ. If God actually created the first Adam, breathed life into him, what was Adam like before he sinned?
+If there was no first Adam, then it's hard to see what Christ came to put right.
 
->Genesis 1:27 So God created man in his own image;  
->he created him in the image of God;  
->he created them male and female.
-
-Adam, before he fell, was created in the image of God. Adam was an imagebearer. He is like his Father God in heaven. If that is true, then if we can figure out what God is, we can, in part figure out what Adam was like.
-
-Remembering what Christ said about God?
+So what was Adam like, before he sinned? He was made in the image of God. And what is God like?
 
 >Mark 10:18 “Why do you call me good? ” Jesus asked him. “No one is good except God alone.
 
-Again, we are not speaking of a good like the taste of tacos. We are speaking of a good that is perfect, holy, and righteous. If God is good, then what he made had to been good. And it was good. And when he made mankind, God, who is good and the source of all good, declared that it was very good.
+We aren't talking about good like tacos are good. This is a good that is perfect, holy, and righteous. The God who is good made Adam, and he said that what he had made was very good:
 
 >Genesis 1:31 God saw all that he had made, and it was very good indeed. Evening came and then morning: the sixth day.
 
-One of the other things is that God is living. Not mere flesh like you and me but always living. He is the source of life.
+God is also the source of life:
 
 >John 1:3-4 All things were created through him, and apart from him not one thing was created that has been created. In him was life, and that life was the light of men.
 
-So, God being good, and existed before he created, was able to create Adam, and was good because God was good, we know that Adam, as long as he obeyed God, he would have lived forever and never die.
+So Adam was alive, and he was good. God's law was already **written in his heart**. And God gave him one more command:
 
 >Genesis 2:16-17 And the LORD God commanded the man, “You are free to eat from any tree of the garden, but you must not eat from the tree of the knowledge of good and evil, for on the day you eat from it, you will certainly die.”
 
@@ -60,26 +54,22 @@ So, God being good, and existed before he created, was able to create Adam, and 
 
 >Romans 10:5 since Moses writes about the righteousness that is from the law: The one who does these things will live by them.
 
-God created Adam and Eve good like him and in perfect relationship with him. Adam and Eve, created in goodness and perfection, in their will and desire, had the ability to obey God perfectly.
-
-Stay with me here. You might be wondering, "Okay, how did Adam know what was the law of God? How did he know what was right and wrong? How could he obeyed God without God telling him what to do or writing it down like he did with Moses?"
+You might ask, "How did Adam know what God wanted? There weren't any stone tablets yet." Paul tells us that even people who have never seen a page of the law still know something about it:
 
 >Romans 2:14-16 So, when Gentiles, who do not by nature have the law, do what the law demands, they are a law to themselves even though they do not have the law. They show that the work of the law is written on their hearts. Their consciences confirm this. Their competing thoughts either accuse or even excuse them on the day when God judges what people have kept secret, according to my gospel through Christ Jesus.
 
-Remember, Adam was not an Israelite. The Israelites didn't come about until Isaac was born as a son of Abraham. Technically, Abraham being the father of the Israelites, is he himself not Jewish. But I digress.
+If that is true of us, with our broken hearts, then how clearly must Adam and Eve have known it! They didn't have to look it up. They were God's children, and they knew their Father.
 
-Adam and Eve were born in perfection knowing instinctively what was right and wrong. They did not have to be told or shown what was good because they had the moral law inherently within them. How is this possible? They were sons of God.
+Look at the four words that the confession uses for the obedience that God required: **personal, entire, exact, and perpetual**. Adam had to do it himself, he had to do all of it, he had to do it precisely, and he could never stop. And he wasn't doing it only for himself. He was doing it for **all his posterity**. That's us.
 
 ### promised life upon the fulfilling, and threatened death upon the breach of it, and endued him with power and ability to keep it
 
 >Galatians 3:10–12 For all who rely on the works of the law are under a curse, because it is written, Everyone who does not do everything written in the book of the law is cursed. Now it is clear that no one is justified before God by the law, because the righteous will live by faith. But the law is not based on faith; instead, the one who does these things will live by them.
 
-They had the ability to keep it because they were born sons of God.
+Obey, and live. Disobey, and die. And Adam really could have kept it. God had given him everything that he needed.
 
-God did threatened them with death with breaching this. But because I am once born a son of Adam and now born again and alive to Christ, I see this in other way: God preached the law to Adam. In other words, "the wages of sin is death."
+He didn't. And when he and Eve ate, they didn't drop dead on the spot. But they did die. They died spiritually that very day. And from then on, their bodies, and the whole creation around them, began to fall apart.
 
-And when Adam and Eve sinned against God, they did not drop dead. They did not vanish. But death they did die. They died spiritually instantly because the Holy Spirit, was breathed into them by God, departed them. From that moment on, their selves and creation around them began to decompose, fail, and die.
+God had told them about the wages of sin. (Romans 6:23) They hadn't needed to hear any good news yet, because nothing had been wrong. But now they stood in front of him, guilty, and waiting for what they had coming. And they saw something about him that they had never seen before.
 
-God did preach the law. He did preach the wages of sin is death. No need for the good news because they were in perfect relationship with God. But when they sinned, they didn't experience the right wrath of God but they got to see God in ways they have never experienced before:
-
-The God of renewed mercies, grace upon grace, and his steadfast love.
+They met the God of steadfast love, whose mercies are new every morning.

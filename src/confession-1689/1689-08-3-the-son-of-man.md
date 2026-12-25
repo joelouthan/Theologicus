@@ -60,111 +60,69 @@ g { color: Green }
 
 >John 3:34 For the one whom God sent speaks God’s words, since he gives the Spirit without measure.
 
-Second chapter of the 1689 deals with the Attributes of God. So by the time you got to the Chapter 8 on the Person of Christ, you would have seen this statement from Chapter 2 Paragraph 1:
+Kings and priests were anointed with oil. Jesus was anointed with the Holy Spirit, **above measure**. That is what "Messiah" and "Christ" mean: the Anointed One. Everybody else was given a portion of the Spirit. He was given the Spirit without limit.
+
+But be careful here. He was anointed **in his human nature**. God the Son did not need any help to be God. Remember what we confessed about God in 2.1:
 
 >...whose subsistence is in and of himself, infinite in being and perfection; whose essence cannot be comprehended by any but himself; a most pure spirit, invisible, without body, parts...
 
-The authors of the 1689 broke a little from the Westminster in that instead of their use of the word, "essence", we use the word, "subsistence", which is defined as, "the quality or state of being self-derived or self-originated specifically **the absolute self-sufficiency, independence, and autonomy of God**." (Merriam-Webster)
+All of that is true of Christ, because he is fully God. He is eternal, he does not change, and he is equal with the Father and the Spirit. And as a man, he lived by the power of the Spirit from the beginning of his ministry to the end.
 
-Now why is that so important. In the humanity of Christ, it could be easily not remembered that, in everything that Christ is, he is absolutely fully God. So within that, Christ, who is God, is eternal, immutable (does not change), impassible (without passions) and co-equal with Father and Spirit.
+Whenever we forget one side of that, we end up in trouble. In the 4th century, a church leader in Alexandria named Arius taught that the Son was not eternal. There was a time, he said, when the Son did not exist. The Son was the first and the greatest of all that God had made, but he was still *made*. And if he was made, then he is not fully God.
 
-In and around the 4th century, a bishop named Arian was attempting to solve the issue: how can Christ be God and man? His erroneous conclusion was that since that:
+The Council of Nicaea condemned that as heresy in AD 325.
 
-- Christ was human
-- Christ was therefore created
-- Christ was therefore not eternal
-- Christ was therefore not co-equal with the Father and Spirit
-- Christ is submitted to the Father
-- Then, Christ cannot be fully God. 
+You might think that was one and done, and that we would never have to deal with it again. But I, playing the role of the sweet summer child, keep having to be reminded that new revelations are just old heresies. "There is nothing new under the sun." (Ecclesiastes 1:9)
 
-Arianism was a heresy that denied the full deity of Christ. It was a heresy that was condemned by the Council of Nicaea in 325 AD and is heresy in all of Christianity.
+In the 19th century, two groups grew up out of the same weeds. The Mormons teach that the Father was once a mortal man and that Jesus and Satan were both his spirit children. The Jehovah's Witnesses teach that Jesus is a created being and not almighty God. In both cases, Jesus is not the one eternal God. (Islam says that he was a great prophet, but it flatly denies that he is the Son of God.)
 
-One may think, like myself, that this is one and done, and we never have to deal with this again. But I, playing the role of the sweet, summer child, will always have to be reminded that new revelations are just old heresies for "there is nothing new under the sun." (Ecclesiastes 1:9)
+In our own day, we have the Eternal Subordination of the Son, or ESS. I have spoken about how fiercely I oppose it. It does not say everything that Arius said. The people who teach it will affirm that Jesus is fully God, that he is eternal, and that he is equal with the Father. If they didn't, everybody would see the red flags.
 
-In the 19th centuries, two sects of Christianity arose out of the Arian heretic weed growth. One, the Mormons. The believe that God the Father was an mortal being in another universe but came to our universe as a immortal being and thus created the heavens and the earth. From the Father, he created both Jesus, his Son, and Satan, Jesus' brother. In essence, they teach that Jesus was a created being. If created, then he is not co-equal with the Father but rather, in submission to the Father.
+But here is the flaming hot red flag: in the next breath, they say that the Son has *always* been under the Father's authority and always will be. You cannot say that the Son is equal to the Father and then say that he is eternally ranked beneath him. That is talking out of both sides of your mouth.
 
-The other was Jehovah's Witness, who like the Muslims, flat out deny that Christ is God and tht whom we would call Father is the one and true God.
+Why the confusion, when [the Bible is so clear on what we must know to be saved](./1689-01-7-the-clarity-of-scripture-for-salvation.md)? Much of it comes from trying to lay the Trinity on top of gender roles, using 1 Corinthians 11:3 and Ephesians 5. You can find that move in *Recovering Biblical Manhood and Womanhood*, edited by John Piper and Wayne Grudem. If you are doing this, please stop. I make the full case in [2.3](./1689-02-3-the-triune-God.md), so I won't repeat it here.
 
-In our current age, we are dealing with yet another erroneous teaching that has sprung up out of the Arian heresy: Eternal Submission of the Son to the Father (or ESS, for short). In the pervious times I have spoken about ESS, I spoke about my fiercest opposition to the heresy of ESS but I never explained why. So, let me take a moment to explain why now.
+I will only point out that the early church already fought this fight, by the grace of God, and we have what they left us. Here is what the Nicene Creed says about Jesus Christ:
 
-ESS is a clever heresy in that, it never denies:
+>I believe in one Lord Jesus Christ,  
+>the Only Begotten Son of God,  
+>born of the Father before all ages.  
+>God from God, Light from Light,  
+>true God from true God,  
+>begotten, not made, consubstantial with the Father;  
+>through him all things were made.  
+>For us men and for our salvation  
+>he came down from heaven,  
+>and by the Holy Spirit was incarnate of the Virgin Mary,  
+>and became man.
 
-- Jesus is fully God
-- Jesus is fully human
-- Jesus is co-equal with the Father and Spirit
-- Jesus is eternal
+And here is the Athanasian Creed:
 
-Because those would give you red flags and booted out of Christianity.
+>That we believe and confess  
+>that our Lord Jesus Christ, God's Son,  
+>is both God and human, equally.  
+>He is God from the essence of the Father,  
+>begotten before time;  
+>and he is human from the essence of his mother,  
+>born in time;  
+>completely God, completely human,  
+>with a rational soul and human flesh;  
+>equal to the Father as regards divinity,  
+>less than the Father as regards humanity.  
+>Although he is God and human,  
+>yet Christ is not two, but one.  
+>He is one, however,  
+>not by his divinity being turned into flesh,  
+>but by God's taking humanity to himself.  
+>He is one,  
+>certainly not by the blending of his essence,  
+>but by the unity of his person.  
+>For just as one human is both rational soul and flesh,  
+>so too the one Christ is both God and human.
 
-But here is the flaming hot red flag: because of the incarnation of Christ, that is, he took on flesh. <r>Because Christ took on flesh</r>, Christ is subordinate to the Father. And because Christ is eternal, therefore, Christ is eternally subordinate to the Father for all of eternity past and future.
+There it is: "equal to the Father as regards divinity, less than the Father as regards humanity." When the Bible speaks of Christ obeying the Father, it is speaking of him as the man who came to save us.
 
-Proponents of the ESS would insist that Christ does not change because Christ is God and does not change. But because he took on flesh, the incarnation of Christ makes Christ subordinate to the Father.
-
-Why the confusion when [the Bible is so clear especially on matters concerning salvation](./1689-01-7-the-clarity-of-scripture-for-salvation.md)? Defenders of this heresy is trying to overlay the Doctrine of the Trinity onto gender roles based on an eisegesis of 1 Corinthians 11:3 and Ephesians 5:21-33 which was inspired by the work of John Piper and Wayne Grudem in their book, *Recovering Biblical Manhood and Womanhood*.
-
-I don't need to tell you that superimposing the a view of gender roles onto the Doctrine of the Trinity is most unhelpful and unwise. If you are doing this, please stop.
-
-ESS, in short, is having to talk out both sides of your mouth.
-
-Fighting for the truth in the theology of Christ has gone back to the first century church. The Earliest Church already fought this fight and won. We don't need to fight it again only to defend. Out of the Arian controversy, two distinct Creeds were formed to combat this heresy.
-
-Nicene Creed's excerpt on the Jesus Christ as fully God and fully human:
-
->I believe in one Lord Jesus Christ,
-the Only Begotten Son of God,
-born of the Father before all ages.
-God from God, Light from Light,
-true God from true God,
-begotten, not made, consubstantial with the Father;
-through him all things were made.
-For us men and for our salvation
-he came down from heaven,
-and by the Holy Spirit was incarnate of the Virgin Mary,
-and became man.
-
-And the same from the Athanasian Creed:
-
->That we believe and confess
- that our Lord Jesus Christ, God's Son,
- is both God and human, equally.
-
-He is God from the essence of the Father,
-
- begotten before time;
-
- and he is human from the essence of his mother,
-
- born in time;
-
- completely God, completely human,
-
- with a rational soul and human flesh;
-
- equal to the Father as regards divinity,
-
- less than the Father as regards humanity.
-
-Although he is God and human,
-
- yet Christ is not two, but one.
-
- He is one, however,
-
- not by his divinity being turned into flesh,
-
- but by God's taking humanity to himself.
-
- He is one,
-
- certainly not by the blending of his essence,
-
- but by the unity of his person.
-
- For just as one human is both rational soul and flesh,
-
- so too the one Christ is both God and human.
-
-The fight was long won by the grace of God. But we must be vigilant and fight the good fight of faith. We must be ready to give an answer for the hope that is within us. We must be ready to defend the faith once for all delivered to the saints.
+We don't have to win that fight again. We only have to defend what was "delivered to the saints once for all." (Jude 3)
 
 ### having in Him all the treasures of wisdom and knowledge
 
@@ -176,13 +134,17 @@ The fight was long won by the grace of God. But we must be vigilant and fight th
 >
 >Where is the one who is wise? Where is the teacher of the law? Where is the debater of this age? Hasn’t God made the world’s wisdom foolish? For since, in God’s wisdom, the world did not know God through wisdom, God was pleased to save those who believe through the foolishness of what is preached. For the Jews ask for signs and the Greeks seek wisdom, but we preach Christ crucified, a stumbling block to the Jews and foolishness to the Gentiles. Yet to those who are called, both Jews and Greeks, Christ is the power of God and the wisdom of God, because God’s foolishness is wiser than human wisdom, and God’s weakness is stronger than human strength.
 
-At this point, I could have just quoted 1 Corinthians chapters one to three.
+At this point, I could just quote all of 1 Corinthians 1--3.
+
+If you want wisdom, then you do not need to look for a secret. All of the treasure is in one place, and it is a person. The world looked at him hanging on a cross and called it foolish. God calls it his power and his wisdom.
+
+But we cannot see that treasure on our own:
 
 >Romans 8:5-6 For those who live according to the flesh have their minds set on the things of the flesh, but those who live according to the Spirit have their minds set on the things of the Spirit. Now the mindset of the flesh is death, but the mindset of the Spirit is life and peace.
 
-This passage in Romans 8 is an exposition of the ministry of Christ in Mark 8. In other words what God must do in order for us to be believe and trust in his Son. This is not an intelligence or knowledge ascent--all the Christian schooling and seminary won't save you. And this is not an emotional ascent--feel all the good feels to make you feel like you are in the presence of God. God literally has to open your eyes (Mark 8:22–26), open your ears (Mark 7:31-37), swap out your heart (Mark 8:14–21), renew your mind (Mark 8:11–13), and feed us his word (Mark 8:1-10) so that we might be made fully alive (1 John 5:1) and believe in Christ.
+This is not something that we reach by intelligence. All of the Christian schooling and seminary in the world won't save you. And it is not something that we reach by emotion, by feeling all the good feels until you think that you are in the presence of God. God himself has to do it.
 
-Apart from God doing any of that, you and I cannot hope to believe and trust in his Son.
+You can watch Jesus do this in the Gospel of Mark. He opens deaf ears (Mark 7:31--37). He feeds people who have nothing to eat (Mark 8:1--10). He confronts hard hearts (Mark 8:14--21). He opens blind eyes (Mark 8:22--26). What he did to their bodies is a picture of what he must do to us.
 
 >Romans 8:8 Those who are in the flesh cannot please God.
 
@@ -190,7 +152,7 @@ However:
 
 >Romans 8:9-11 You, however, are not in the flesh, but in the Spirit, if indeed the Spirit of God lives in you. If anyone does not have the Spirit of Christ, he does not belong to him. Now if Christ is in you, the body is dead because of sin, but the Spirit gives life because of righteousness. And if the Spirit of him who raised Jesus from the dead lives in you, then he who raised Christ from the dead will also bring your mortal bodies to life through his Spirit who lives in you.
 
-My Beloved, Christ dwells in you. The Spirit who raised Christ from the dead dwells in you. The Father has made his home in you. Because of what God has done, we have the mindset of Christ to truly know him and love him:
+My beloved, Christ dwells in you, by the same Spirit who raised him from the dead. And because of what God has done, you can truly know him and love him:
 
 >1 Corinthians 2:16 For  
 >**who has known the Lord’s mind,**  
@@ -205,47 +167,49 @@ And:
 
 >Colossians 2:9-10 For the entire fullness of God’s nature dwells bodily in Christ, and you have been filled by him, who is the head over every ruler and authority.
 
-When we speak of the fullness of God, it would be easy to think of only the Father. Yet, it is the Spirit, the fullness of God as well, that dwells in the Son, as well. For:
+When we hear "the fullness of God," it would be easy to think only of the Father. But the Father, the Son, and the Holy Spirit are one God, and they never work apart. The Father loves the Son and has given everything into his hands, and he gives him the Spirit without measure:
 
 >John 3:34-35 For the one whom God sent speaks God’s words, since he gives the Spirit without measure. The Father loves the Son and has given all things into his hands.
 
-The Son of Man, fully God and fully man, descended into his Creation, to live perfectly unto his Father. But Jesus, for all of his divine and glory, did not do this by himself. Himself, fully God, having the Father, fully God, and the Spirit, fully God, dwelling in him fully at all times. For:
+It was always this way:
 
 >John 1:1–2 In the beginning was the Word, and the Word was with God, and the Word was God. He was with God in the beginning.
 
-Father, Son, and Spirit were always together from eternity past. They are in perfect love and community and fellowship and relationship and presence with each other. They are in the fullness of joy and pleasures evermore with one another. (Psalm 16:11)
+From all eternity, the Father, the Son, and the Holy Spirit have been together in perfect love, fellowship, and joy.
 
-If Christ came to our world to minister to others, why would we think he did this by himself? If he has called us to love God and love our neighbors, did he think we could do that without the Triune God? Absolutely not. That is why he came to us was so the Son, Father, and the Spirit could make their home in us so we could we be with him forever.
+So when Christ came to minister to us, he was not acting alone. And if he calls *us* to love God and to love our neighbors, did he think that we could do that alone? Absolutely not. That is why he came: so that God would make his home in us and we would be with him forever. (John 14:23)
+
+And look again at Colossians. All of the fullness of God dwells in Christ, "and you have been filled by him." You are not running on fumes.
 
 ### to the end that being holy, harmless, undefiled
 
 >Hebrews 7:26 For this is the kind of high priest we need: holy, innocent, undefiled, separated from sinners, and exalted above the heavens.
 
-When the Bible speaks of the spotless Lamb, it is referring to Jesus Christ, the Worthy Lamb that was Slain.
+When the Bible speaks of the spotless Lamb, it is speaking of Jesus Christ.
 
 >1 Peter 1:18–20 For you know that you were redeemed from your empty way of life inherited from your ancestors, not with perishable things like silver or gold, but with the precious blood of Christ, like that of an unblemished and spotless lamb. He was foreknown before the foundation of the world but was revealed in these last times for you.
 
-He is the Passover Lamb that has saved us from death:
+He is the Passover Lamb who has saved us from death:
 
 >Exodus 12:5-7 You must have an unblemished animal, a year-old male; you may take it from either the sheep or the goats. You are to keep it until the fourteenth day of this month; then the whole assembly of the community of Israel will slaughter the animals at twilight. They must take some of the blood and put it on the two doorposts and the lintel of the houses where they eat them.
 
-He is the Lamb that was slain for our sins:
+He is the Lamb who was slain for our sins:
 
 >John 1:29 The next day John saw Jesus coming toward him and said, “Look, the Lamb of God, who takes away the sin of the world!
 
-Christ is perfect in his obedience to the law of God. But Christ is holy because he is God who is holy.
+The Lamb had to be without a blemish. If Christ had owed anything for his own sins, then he could not have paid for ours. He is holy because he is God, and he is holy because, as a man, he perfectly obeyed God's law.
 
 ### and full of grace and truth
 
 >John 1:14 The Word became flesh and dwelt among us. We observed his glory, the glory as the one and only Son from the Father, full of grace and truth.
 
-For:
+And:
 
 >Psalm 85:10 (ESV) Steadfast love and faithfulness meet; righteousness and peace kiss each other.
 
-When Christ came to live and die upon the cross, this meeting, joining, melding, and intertwining of all that is God--steadfast love, faithfulness, righteousness, and peace--was made manifest in the person of Jesus Christ for us upon the cross.
+How can God be full of grace toward sinners and still be true to his own righteousness? At the cross, all of it met. God did not set his righteousness aside in order to love us. He did not set his love aside in order to be righteous. In Jesus Christ, love and faithfulness, righteousness and peace, came together for us.
 
-It was only because of what Christ did so that we could be made holy, harmless, and undefiled. It is only because of what Christ did that we could be made righteous and at peace with God.
+It is only because of what Christ did that we could ever be made righteous and at peace with God.
 
 >Romans 1:17 For in it the righteousness of God is revealed from faith to faith, just as it is written: The righteous will live by faith.
 
@@ -255,37 +219,35 @@ It was only because of what Christ did so that we could be made holy, harmless, 
 
 >Hebrews 7:22 Because of this oath, Jesus has also become the guarantee of a better covenant.
 
-All of what and who Jesus is the guarantee of a better covenant.
+A **surety** is someone who guarantees a debt. If you can't pay, then he will. "Throughly" is an old spelling of "thoroughly." Christ was completely equipped to stand in for us, and everything in the Old Testament had been leading up to him.
 
-The Better Adam: he is the Second Adam who upheld the covenant of works forever.
+He is the Better Adam. He kept the covenant that Adam broke.
 
-The Better Noah: he has bore the wrath of God for our sins and saved us from our sins forever.
+He is the Better Noah. He did not only pass through the judgment. He bore it, and everyone who is in him is safe.
 
-The Better Abraham: it is not a piece of land that we seek to dwell with God. Yet, God has made is home in us and he dwells with us forever.
+He is the Better Abraham. He left his Father's house, and in him all the nations are blessed.
 
-The Better David: he is the King of Kings and Lord of Lords who sits on the throne forever and ever.
+He is the Better David. He is the King of kings, and his throne will never be empty.
 
-All the Old Testament Covenants were perfectly, distinctly, completely, totally fulfilled by Christ and Christ alone for us forever and ever.
+Every promise that God had made was fulfilled by Christ, and by Christ alone.
 
-Now we lavish in the Covenant of Grace--which was established before the foundation of the world between the Father and the Son, sealed with the Holy Spirit, to save his people from their sins forever.
-
-The previous covenants were good and holy. But they were for a moment in time until Christ came to fulfilled what God preached the good news starting in Genesis 3:15--I will rescue my people.
+The old covenants were good. But they were for a time, until Christ came to do what God had promised since Genesis 3:15: "I will rescue my people."
 
 ### which office he took not upon himself, but was thereunto called by his Father
 
 >Hebrews 5:5 In the same way, Christ did not exalt himself to become a high priest, but God who said to him, You are my Son; today I have become your Father,
 
-Christ did not do this alone. He did not ascend to any of the offices on his own. He was sent here by the Father and he did only what he saw his Father do. Christ is perfectly and eternally begotten of the Father. The Father and the Son are always in perfect lock step and they glorify one another.
+Christ did not appoint himself. He did not climb up into the office. The Father sent him, and he came gladly. The Father and the Son are never at odds, and each delights to glorify the other. (John 17:1)
+
+That should comfort you. Some people imagine a kind Jesus who had to talk an angry Father into loving us. But it was the Father who sent him.
 
 ### who also put all power and judgement in his hand, and gave him commandment to execute the same
 
 >John 5:22–27 The Father, in fact, judges no one but has given all judgment to the Son, so that all people may honor the Son just as they honor the Father. Anyone who does not honor the Son does not honor the Father who sent him. “Truly I tell you, anyone who hears my word and believes him who sent me has eternal life and will not come under judgment but has passed from death to life. “Truly I tell you, an hour is coming, and is now here, when the dead will hear the voice of the Son of God, and those who hear will live. For just as the Father has life in himself, so also he has granted to the Son to have life in himself. And he has granted him the right to pass judgment, because he is the Son of Man.
 
->Matthew 28:18 Jesus came near and said to them, “All authority has been given to me in heaven and on earth.
-
 >Acts 2:36 “Therefore let all the house of Israel know with certainty that God has made this Jesus, whom you crucified, both Lord and Messiah.”
 
-And because Christ, the Son of Man, was perfect in his execution of the salvation of the people of God, God the Father has now given him all authority, power and dominion, glory and honor forever.
+As God, the Son has always had all power. But as the Son of Man, our mediator, he finished the work that he was given to do, and now the Father has given him all authority, dominion, glory, and honor forever:
 
 >Matthew 28:18 Jesus came near and said to them, “All authority has been given to me in heaven and on earth.
 

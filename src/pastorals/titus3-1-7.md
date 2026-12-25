@@ -94,14 +94,7 @@ God does this because God is kind and he is love and his affections were set upo
 
 Again and again, Christ calls you, encourages you, exhorts you, preaches you, invites you, commands you **not** to work harder. For Christ knows we are from dust (Psalm 103) and it is a impossible task to obey the law of God perfectly. You and I cannot. And we have a history of obeying the laws of God that are easy for us and the ignoring the laws of God that are too difficult for us to obey.
 
-No! Christ commands you to give up, give in and **rest in him**.
-
->Matthew 11:28–30  
-><sup> 28 </sup> “Come to me, all of you who are weary and burdened, and I will give you rest. 
->
-><sup> 29 </sup> Take up my yoke and learn from me, because I am lowly and humble in heart, and you will find rest for your souls. 
->
-><sup> 30 </sup> For my yoke is easy and my burden is light.”
+No! Christ commands you to give up, give in, and **rest in him** (Matthew 11:28-30).
 
 God has the sweetest rest for the soul. Will you take it? Or are you going to keep trying harder to gain the love of God who already loved you because he sent his Son to live and die for you some 2000 years ago. Or to further break your back, crush your soul, and break your heart: go and try to please the world. You will never stop working and it will be for nothing.
 
@@ -113,28 +106,15 @@ The Father sends the Son to do what we could not do and to die in our place. But
 
 >John 16:7 Nevertheless, I am telling you the truth. It is for your benefit that I go away, because if I don’t go away the Counselor will not come to you. If I go, I will send him to you.
 
-God himself will dwell in the hearts of men. He does so by sending His Spirit to come and dwell in the hearts of his people--not temporarily like we saw in the Old Testament--but forever. By the almighty power of the Triune God, he gives you his heart, his Spirit, makes his home in you and gives you peace and righteousness.
+God himself will dwell in the hearts of men. He does so by sending His Spirit to come and dwell in the hearts of his people--not temporarily like we saw in the Old Testament--but forever. By the almighty power of the Triune God, he gives you his heart, his Spirit, makes his home in you, and gives you peace and righteousness.
 
-From there, you are saved. No second baptism of the Holy Spirit. No waiting around for the filling of the Holy Spirit. God from the day he saved you went to work in you to conform you to the image of his son: 
+From there, you are saved. No second baptism of the Holy Spirit. No waiting around for the filling of the Holy Spirit. God from the day he saved you went to work in you to conform you to the image of his son (Romans 8:29; Zechariah 13:8-9; Isaiah 48:10).
 
->Romans 8:29 For those he foreknew he also predestined to be conformed to the image of his Son, so that he would be the firstborn among many brothers and sisters.
+See what God has promised. See what God has done. See what God has done. He has told you and me to rest in his Son. Are there sins we must repent? Everyday. But God gave His Son, His Spirit, and as a result, the gift of repentance to turn away from sin and death and to turn to him that is life, fullness of joy, and pleasures evermore.
 
->Zechariah 13:8–9  In the whole land— this is the LORD’s declaration— two-thirds will be cut off and die, but a third will be left in it.  
+That work in you to conform you to the image of His Son. That is a promise of God. Do we obey? Yes, but that is because God dwells in you. But God promises, He will finish it (Philippians 1:6). All the promises of God are yes and amen.
 
-> I will put this third through the fire; I will refine them as silver is refined and test them as gold is tested. They will call on my name, and I will answer them. I will say, ‘They are my people’, and they will say, ‘The LORD is our God.’ ”'
-
->Isaiah 48:10 Look, I have refined you, but not as silver;  
-I have tested you in the furnace of affliction.
-
-See what God has promised. See what God has done. See what God has done. He has told you and me to rest in his Son. Are there sins we must repent? Everyday. But God gave His Son, His Spirit and as a result, the gift of repentance to turn away from sin and death and to turn to him that is life, fullness of joy, and pleasures evermore.
-
-That work in you to conform you to the image of His Son. That is a promise of God. Do we obey? Yes, but that is because God dwells in you. But God promises, He will finish it. All the promises of God are yes and amen.
-
->Philippians 1:6 I am sure of this, that he who started a good work in you will carry it on to completion until the day of Christ Jesus.
-
->Hebrews 12:1-2 Therefore, since we also have such a large cloud of witnesses surrounding us, let us lay aside every hindrance and the sin that so easily ensnares us. Let us run with endurance the race that lies before us, 2 keeping our eyes on Jesus, the pioneer and perfecter of our faith. For the joy that lay before him, he endured the cross, despising the shame, and sat down at the right hand of the throne of God.
-
-Christ is the perfecter and finisher of our faith. He will do the work. Trust in him. Rest in him alone.
+Christ is the perfecter and finisher of our faith (Hebrews 12:1-2). He will do the work. Trust in him. Rest in him alone.
 
 ><sup> 7 </sup> so that, having been justified by his grace, we may become heirs with the hope of eternal life.
 
@@ -148,9 +128,7 @@ If Christ perfectly saved us, sanctified us because He is God and He is perfect 
 
 But you might be saying, "Joseph, how can that be? We are not in the end. We have not yet entered into 'joy of the master.' How can this be?"
 
-Because God is perfect. God doesn't break promises. God does not lie. What God began, he will finished. His great grace and love will bring us all the way home. For:
-
->Romans 8:38–39 ... no any other created thing will be able to separate us from the love of God that is in Christ Jesus our Lord.
+Because God is perfect. God doesn't break promises. God does not lie. What God began, he will finished. His great grace and love will bring us all the way home (Romans 8:38-39).
 
 You might think, "I feel so far from him. How can this be?"
 

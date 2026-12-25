@@ -26,48 +26,40 @@
 
 >1 Peter 4:10–11 Just as each one has received a gift, use it to serve others, as good stewards of the varied grace of God. If anyone speaks, let it be as one who speaks God’s words; if anyone serves, let it be from the strength God provides, so that God may be glorified through Jesus Christ in everything. To him be the glory and the power forever and ever. Amen.
 
-There is one primary ministry of the pastors. Not in counseling but of course, it might include that. Caring for the poor and the widow--as God gives grace. Not even in the administration of the church although it is good and right for the longevity and good steward of church.
+Pastors are bound to preach. It's their job. But the confession says that they aren't the only ones who may do it. Others who are **gifted and fitted by the Holy Spirit for it**, and who have been approved by the church, may and should preach, too.
 
-The one primary ministry of the pastors is to preach the word. It is to boldly proclaim the gospel of God. For:
+Look at who took the gospel to Antioch. They weren't apostles. They were ordinary believers who had been run out of town, and they couldn't stop talking about Jesus.
+
+But do notice the guardrail. The church has to approve them. A gift isn't the same thing as permission.
+
+And why does preaching matter so much?
 
 >Romans 10:14 How, then, can they call on him they have not believed in? And how can they believe without hearing about him? And how can they hear without a preacher?
 
-In the myriad of ways that God could have given his imagebearers his redemptive plan, he chose, in his grace, wisdom and good pleasure, from the moment that sin entered into the world, chose to encapsulate that plan into the oratory, spoken, proclaimed, declared, verbal word.
+God could have chosen any way that he liked to tell us how he saves. He didn't choose a song, a skit, or a program. He chose words, spoken out loud, by one person to another.
 
-Not songs.
-
-Not skits.
-
-Not programs.
-
-Not churches.
-
-Just the spoken word.
-
-Consider this:
-
-In the first instance, God spoke:
+He has always worked that way. When we fell, God spoke:
 
 >Genesis 3:14–15 So the LORD God said to the serpent: Because you have done this, you are cursed more than any livestock and more than any wild animal. You will move on your belly and eat dust all the days of your life. I will put hostility between you and the woman, and between your offspring and her offspring. He will strike your head, and you will strike his heel.
 
-In the covenants given to men, God spoke:
+When he made his covenants, God spoke:
 
 >Genesis 12:1–3 The LORD said to Abram: Go from your land, your relatives, and your father’s house to the land that I will show you. I will make you into a great nation, I will bless you, I will make your name great, and you will be a blessing. I will bless those who bless you, I will curse anyone who treats you with contempt, and all the peoples on earth will be blessed through you.
 
-In the prophecies, God spoke:
+When he sent his prophets, God spoke:
 
 >Ezekiel 36:1 “Son of man, prophesy to the mountains of Israel and say, ‘Mountains of Israel, hear the word of the LORD.
 
-In the call of repentance, God spoke:
+When it was time to repent, God spoke:
 
 >Matthew 4:17 From then on Jesus began to preach, “Repent, because the kingdom of heaven has come near.”
 
-In living, God spoke:
+When we are hungry, God speaks:
 
 >Matthew 4:4 He answered, “It is written: Man must not live on bread alone but on every word that comes from the mouth of God.”
 
-In calling us from the dead, God spoke:
+And when we were dead, God spoke:
 
 >John 11:41-43 So they removed the stone. Then Jesus raised his eyes and said, “Father, I thank you that you heard me. I know that you always hear me, but because of the crowd standing here I said this, so that they may believe you sent me.” After he said this, he shouted with a loud voice, “Lazarus, come out! ”
 
-You can have all the churches, all the programs, the fellowship, the Bible studies, all the music. But when it comes right down to it, you do not have a gathered assembly of saints on the Lord's Day without the preaching the great gospel of God. There is no other way by which we are saved.
+You can have wonderful music, great programs, and a packed building. But if nobody is preaching the gospel, then God's people are going home hungry.

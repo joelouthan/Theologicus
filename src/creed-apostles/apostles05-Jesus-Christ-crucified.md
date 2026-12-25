@@ -64,7 +64,7 @@ Make no mistake. God doesn't forgive sin because he says, "Your sins are forgive
 
 For the forgiveness of sins, there must be the shedding of blood. Without the shedding of blood--without a death for the punishment of sins--there is no forgiveness of sin (Hebrews 9:22).
 
-But here's the thing. If I died then I am still not forgiven. My death means nothing towards my holiness and righteousness before God because my life is marked with sin, wickedness and iniquity. I know this because I have broken at least one of God's commands. God's law is holy. We don't get to pick and choose which commands to follow because his law is wholly holy or not holy at all (James 2:10; Galatians 3:10).
+But here's the thing. If I died then I am still not forgiven. My death means nothing towards my holiness and righteousness before God because my life is marked with sin, wickedness, and iniquity. I know this because I have broken at least one of God's commands. God's law is holy. We don't get to pick and choose which commands to follow because his law is wholly holy or not holy at all (James 2:10; Galatians 3:10).
 
 But because I am in him and he is in me, my sins were placed on the cross more than 2,000 years ago (Romans 5:8).
 

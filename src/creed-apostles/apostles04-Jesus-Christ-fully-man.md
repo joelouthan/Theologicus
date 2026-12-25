@@ -57,7 +57,7 @@ Big facts:
 
 Why is this so important? Why was it so important for Mary to be a virgin when she conceived Christ?
 
-It was one of the many Messianic prophecies from Isaiah some 400 years before the birth of the Messiah (Isaiah 7:14).
+It was one of the many Messianic prophecies from Isaiah some 700 years before the birth of the Messiah (Isaiah 7:14).
 
 There have been times in church history where it was important that Mary was a virgin or not. One pastor exclaimed, "If we scientifically proved that Mary was not a virgin, then my faith in Christ would not waiver."
 

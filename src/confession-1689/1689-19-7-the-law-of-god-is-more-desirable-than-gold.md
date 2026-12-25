@@ -26,22 +26,28 @@
 
 >Galatians 3:21 Is the law therefore contrary to God’s promises? Absolutely not! For if the law had been granted with the ability to give life, then righteousness would certainly be on the basis of the law.
 
-Here's the great part of the law of God: we never, ever have to break his law in order to live in his grace and give grace to others. Does that make sense?
+The law and the gospel are not enemies. The confession says that they **sweetly comply** with each other. The law shows us what is good. The gospel gives us the one who did it for us, and who now does it in us.
 
-We live in the spirit of the age where so many people struggle with identity. They have taken great measures to place their identity into something not of God and against his law. But furthermore, they want the Christian endorse it as a way, to what, sign off on it?
+That means that we never have to break God's law in order to be gracious to somebody. Does that make sense?
 
-But who am I, a mere broken beggar, to sign off on your sin. Why do I need to twist the law of God in order to sear your conscience. I am just a herald and a disciple. I am just a born again son of God who does not have any such authority to do so. In other words, "Sure, I can affirm your sin", and then what? God's law is still holy and pure and still the same. My affirmation of your sin does not change the law of God. It does not change the fact that you and I are still sinners who are in desperate need of a Savior to love us, die for us, and raise us from the dead.
+We live at a time when so many people are struggling with who they are. Many of them have built their whole identity on something that God's law forbids, and they want Christians to sign off on it.
+
+But who am I to sign off on anything? I'm a broken beggar, just like you. Suppose that I say, "Sure, I affirm your sin." Then what? God's law hasn't changed. I would only have helped you to stop feeling something that you needed to feel. You and I would still be sinners who are in desperate need of a Savior.
+
+So I won't lie to you, and I won't look down on you, either. I would rather tell you about the one who loved us, died for us, and rose again.
 
 ### the Spirit of Christ subduing and enabling the will of man to do that freely and cheerfully which the will of God, revealed in the law, requireth to be done
 
 >Ezekiel 36:27 I will place my Spirit within you and cause you to follow my statutes and carefully observe my ordinances.
 
-You and I need to run to the Christ! We need to possess the Triune God. God has aptly promises, turn to me and I will give you my Son. No delay. No hesitation. No pondering. Instant giving of his only begotten Son to those sinners who need to be saved.
+Look at two words in the confession: **freely** and **cheerfully**. That is how the Spirit makes us obey. He doesn't stand over us with a whip. He changes what we *want*. The very thing that used to feel like a cage begins to feel like home.
+
+We aren't there yet. When we fail, we know where to go:
 
 >1 John 1:9 If we confess our sins, he is faithful and righteous to forgive us our sins and to cleanse us from all unrighteousness.
 
-My love, this is the only way we can live. Every since the dawn of man, we have been working tirelessly to find our own way to life. And what has our efforts produced? Backs broken. Souls crushed. Hearts torn into two. We are left lifeless, tired, lonely, and desperate.
+Ever since the garden, we have been trying to find our own way to life. And what do we have to show for it? Broken backs, crushed souls, and torn hearts. We are tired, lonely, and desperate. And Jesus says:
 
 >Matthew 11:28-30 “Come to me, all of you who are weary and burdened, and I will give you rest. Take up my yoke and learn from me, because I am lowly and humble in heart, and you will find rest for your souls. For my yoke is easy and my burden is light.”
 
-We can only find real and true rest in Christ alone. There is no other name by which we are saved.
+He has a yoke, too. He just carries it with you.

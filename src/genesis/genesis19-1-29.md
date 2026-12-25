@@ -87,9 +87,7 @@ Since he is Creator, he has certain inalienable, inviolable rights that belong t
 
 ### Second, God rules and reigns over everything 
 
-Nonetheless, God is Creator over all creation, and therefore his rights as Creator are that he alone gets to rule and reign over all creation. That is his right as Creator.
-
->Romans 9:19-21 You will say to me, therefore, “Why then does he still find fault? For who resists his will?” On the contrary, who are you, a human being, to talk back to God? Will what is formed say to the one who formed it, “Why did you make me like this?" Or has the potter no right over the clay, to make from the same lump one piece of pottery for honor and another for dishonor?
+Nonetheless, God is Creator over all creation, and therefore his rights as Creator are that he alone gets to rule and reign over all creation. That is his right as Creator (Romans 9:19-21).
 
 As his creation, we have only the rights given to us by Creator God and nothing more.
 
@@ -112,9 +110,7 @@ and does whatever he pleases.
 
 Put it this way -- he is holy, good, perfect, sinless, and righteous, and he is free to do whatever he pleases.
 
-The folly of man -- we want absolute freedom, too. "Give me that, God! I want what you have but I don't you lording over me." Mankind, because we are born of Adam, with sinful hearts running away from God, wants absolute freedom to sin. But there is no freedom in sin -- that only leads to death and the wrath of God. True freedom can be found only in Christ our Lord.
-
->John 8:34-36 Jesus responded, “Truly I tell you, everyone who commits sin is a slave of sin. A slave does not remain in the household forever, but a son does remain forever. So if the Son sets you free, you really will be free.
+The folly of man -- we want absolute freedom, too. "Give me that, God! I want what you have but I don't you lording over me." Mankind, because we are born of Adam, with sinful hearts running away from God, wants absolute freedom to sin. But there is no freedom in sin -- that only leads to death and the wrath of God. True freedom can be found only in Christ our Lord (John 8:34-36).
 
 ### Lastly, God makes demands on his creation -- it is his right as Creator 
 
@@ -132,7 +128,7 @@ They were meant to live forever. Because of their sin, they perished.
 
 ### We shall perish because we are disobedient -- by choice and by birth 
 
-Not too recently, many began debating, for what sin or sins did God destroy Sodom and Gomorrah? Growing up, especially in response to today's culture, from the Sexual Revolution onward, clearly it was the sin of sexual immorality -- specifically, homosexuality, which God calls "detestable", an abomination. (Leviticus 18:22) 
+Not too recently, many began debating, for what sin or sins did God destroy Sodom and Gomorrah? Growing up, especially in response to today's culture, from the Sexual Revolution onward, clearly it was the sin of sexual immorality -- specifically, homosexuality, which God calls "detestable", an abomination (Leviticus 18:22).
 
 ><sup>4</sup> Before they went to bed, the men of the city of Sodom, both young and old, the whole population, surrounded the house. 
 >

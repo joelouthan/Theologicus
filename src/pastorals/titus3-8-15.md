@@ -76,13 +76,13 @@ Now that you are alive, you **get** to live to God.
 
 ### Rest in Christ: Trust in the Gospel
 
-Paul, Timothy, Titus and rest of the year zero Christians could not imagine the day we live today. For these literally new Christians (because it was fraction of a lifetime ago that Christ lived, died, rose, and ascended.) Most of the people in that time could not read. If they did, it wasn't well. And many of the Apostles either insisted on scribes (Paul, Luke) or had no choice but to enlist scribes (Peter, John) to write down what they said in an letter or a book that would be known as a book of God's Holy Bible.
+Paul, Timothy, Titus, and rest of the year zero Christians could not imagine the day we live today. For these literally new Christians (because it was fraction of a lifetime ago that Christ lived, died, rose, and ascended.) Most of the people in that time could not read. If they did, it wasn't well. And many of the Apostles either insisted on scribes (Paul, Luke) or had no choice but to enlist scribes (Peter, John) to write down what they said in an letter or a book that would be known as a book of God's Holy Bible.
 
 Paper was expensive. Ink was expensive. Scribes were expensive. And that is just to get the manuscript in place. Now you have got to cross the massive, incredible Greco-Roman empire filled with a massive, huge army that will be historically famous. You think sneaking out that precious manuscript was going to be easy? Not on your life.
 
 Look at us. We send massive amounts of text to someone across the country in a blink of an eye. I can send currency to my friends in Ukraine or Kenya in a moment. Paul and co. could not imagine our world.
 
-Yet, I would suggest that they didn't have an philosophical mountain to climb. Paul, Luke, Peter, John, Matthew, Mark and the author of Hebrews did not have to fight, scrape, claw, kickback, pushback against all of social media and the barrage of information in this age where we are getting way more data but not getting smarter nor wiser.
+Yet, I would suggest that they didn't have an philosophical mountain to climb. Paul, Luke, Peter, John, Matthew, Mark, and the author of Hebrews did not have to fight, scrape, claw, kickback, pushback against all of social media and the barrage of information in this age where we are getting way more data but not getting smarter nor wiser.
 
 But even Paul says: 
 
@@ -110,9 +110,7 @@ Paul neatly sums up Matthew's passage on discipline.
 
 You don't have to go. We rather you stay. We rather you hear of Christ and what he has done for us. We rather you listen to the gospel. We rather you join us and repent of our sins and turn to Christ and rest in him forever.
 
-But division cannot be entertained, for:
-
->Ephesians 4:11-13 And he himself gave some to be apostles, some prophets, some evangelists, some pastors and teachers, 12 to equip the saints for the work of ministry, to build up the body of Christ, 13 until we all reach unity in the faith and in the knowledge of God’s Son, growing into maturity with a stature measured by Christ’s fullness.
+But division cannot be entertained (Ephesians 4:11-13).
 
 We will reach unity in faith. We won't get there with divisive people.
 
@@ -122,17 +120,13 @@ We will reach unity in faith. We won't get there with divisive people.
 
 >Romans 6:23  For the wages of sin is death, but the gift of God is eternal life in Christ Jesus our Lord.
 
-You don't have to keep going down that road. You don't have to run into death.
-
->Romans 8:1  Therefore, there is now no condemnation for those in Christ Jesus,
+You don't have to keep going down that road. You don't have to run into death (Romans 8:1).
 
 You might say, "I want to stop sinning because I find myself keep turning back to sin." 
 
->Proverbs 24:16  Though a righteous person falls seven times, he will get up, but the wicked will stumble into ruin.
-
 What did I say early? What the does God preach? Try harder? Do better? Be perfect? No! Repent of your sins and believe in Christ.
 
-Is that a one time for all time declaration? No, it is all the time. Like I asked my son, "Do you think that the righteous can only fall seven times and that's it?" He would say no. Or to mix my metaphors, "How about seven times seventy?" Or how about all the time. Repent and believe. Because Christ has done it all. Christ has you. You just got to rest in him. That's it. Read your Bible. Pray. Worship. Evangelize. Eat. Drink. Work. Write. Whatever you do, do it to the glory of his name.
+Is that a one time for all time declaration? No, it is all the time. Like I asked my son, "Do you think that the righteous can only fall seven times and that's it?" (Proverbs 24:16) He would say no. Or to mix my metaphors, "How about seven times seventy?" Or how about all the time. Repent and believe. Because Christ has done it all. Christ has you. You just got to rest in him. That's it. Read your Bible. Pray. Worship. Evangelize. Eat. Drink. Work. Write. Whatever you do, do it to the glory of his name.
 
 ## The Gospel
 

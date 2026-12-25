@@ -18,9 +18,7 @@ But I can tell you one thing: nothing of those things matter—not in the sheer 
 
 Now, the Lord’s love is strong and powerful and mighty and tender and never-ending and continuously gracious and kind and slow to anger. But we might hear these words, and because of the past hurt and trauma and broken hearts, we tend to think maybe that the Lord’s love is strong, but it is not infinitely strong. Each of us can be fooled into thinking that while the Lord’s love is tender, he might not care about what I went through because I have been hurt too bad and he didn’t stop it from happening. We might hear the Lord’s love is never-ending but why is it when I go my own way and do my own thing, God seems to be so far away from me. Or even better yet, when I did everything that God asked me to do, bad stuff keeps happening to me.
 
-I am here to advise and encourage you saints to live by faith in the Son of God who loved us, gave up his life for us, and more importantly, saved by God the Father who does not lose his children. I don’t care what happens, God the Perfect Father in heaven is not in the business of losing his kids.
-
->John 10:25–30 “I did tell you and you don’t believe,” Jesus answered them. “The works that I do in my Father’s name testify about me. But you don’t believe because you are not of my sheep. My sheep hear my voice, I know them, and they follow me. I give them eternal life, and they will never perish. No one will snatch them out of my hand. My Father, who has given them to me, is greater than all. No one is able to snatch them out of the Father’s hand. I and the Father are one.”
+I am here to advise and encourage you saints to live by faith in the Son of God who loved us, gave up his life for us, and more importantly, saved by God the Father who does not lose his children. I don’t care what happens, God the Perfect Father in heaven is not in the business of losing his kids (John 10:25-30).
 
 ## The Gospel
 
@@ -74,11 +72,7 @@ Two, you trust in the work of Jesus upon that cross and His resurrection from th
 
 Three, because you trust Christ,  your sins are forgiven. Why? His grace abounds all the more.
 
-Listen here: and God didn’t lose any of the saints in the Bible. He did not lose any of this kids. And you are the not the exception no matter how much suffering we experience. God promises we will suffer for his namesake, but that suffering will not compare to the glory that will be revealed to us. **Tribulation, or distress, or persecution, or famine, or nakedness, or danger, or sword** can do its worst. My friends, during our worst times, we might fall to the temptation of giving up or even deny Christ. Perhaps even three times:
-
->John 18:15–18 Simon Peter was following Jesus, as was another disciple. That disciple was an acquaintance of the high priest; so he went with Jesus into the high priest’s courtyard. But Peter remained standing outside by the door. So the other disciple, the one known to the high priest, went out and spoke to the girl who was the doorkeeper and brought Peter in. Then the servant girl who was the doorkeeper said to Peter, “You aren’t one of this man’s disciples too, are you?” “I am not,” he said. Now the servants and the officials had made a charcoal fire, because it was cold. They were standing there warming themselves, and Peter was standing with them, warming himself.
-
->John 18:25–27 Now Simon Peter was standing and warming himself. They said to him, “You aren’t one of his disciples too, are you?” He denied it and said, “I am not.” One of the high priest’s servants, a relative of the man whose ear Peter had cut off, said, “Didn’t I see you with him in the garden?” Peter denied it again. Immediately a rooster crowed.
+Listen here: and God didn’t lose any of the saints in the Bible. He did not lose any of this kids. And you are the not the exception no matter how much suffering we experience. God promises we will suffer for his namesake, but that suffering will not compare to the glory that will be revealed to us. **Tribulation, or distress, or persecution, or famine, or nakedness, or danger, or sword** can do its worst. My friends, during our worst times, we might fall to the temptation of giving up or even deny Christ. Perhaps even three times (John 18:15-18, 25-27).
 
 To deny Christ is a sin. Christ said it himself: 
 
@@ -90,15 +84,13 @@ There are some who give up once and fall away until their last breath. It can be
 
 Alongside of all the testimonies of the martyrs of our faith, we must also read the accounts of those Christians who, under the heaviest persecution, buckled, gave in, denied Christ to save their lives or the life of someone they love. But what the world would count as a failure, their hearts grieved, kept their faith in God and turn back to the community they once loved.
 
-We reconcile this by Christ alone. Peter denies Christ three times. How does Christ respond? By confirming Peter three times:
-
->John 21:15–19 When they had eaten breakfast, Jesus asked Simon Peter, “Simon, son of John, do you love me more than these?” “Yes, Lord,” he said to him, “you know that I love you.” “Feed my lambs,” he told him. A second time he asked him, “Simon, son of John, do you love me?” “Yes, Lord,” he said to him, “you know that I love you.” “Shepherd my sheep,” he told him. He asked him the third time, “Simon, son of John, do you love me?” Peter was grieved that he asked him the third time, “Do you love me?” He said, “Lord, you know everything; you know that I love you.” “Feed my sheep,” Jesus said. “Truly I tell you, when you were younger, you would tie your belt and walk wherever you wanted. But when you grow old, you will stretch out your hands and someone else will tie you and carry you where you don’t want to go.” He said this to indicate by what kind of death Peter would glorify God. After saying this, he told him, “Follow me.”
+We reconcile this by Christ alone. Peter denies Christ three times. How does Christ respond? By confirming Peter three times (John 21:15-19).
 
 Remember when I talked about how tribulation and distress and persecution might look different to one Christian and another? A teenage girl questions Peter and he buckled like a belt to save his own skin.
 
 Yet, Christ is more gracious than our own lack of faith. Christ is more love then when we cannot see past our own circumstances. Christ is more powerful than our weakest moments.
 
-There was a very recent time in my own life that I suffered abuse at the hands of someone claimed to love me. And when that person was no longer in my life, instead of praising God for peace, I instead turned to my own ways and *purposefully* and *intentionally* went headlong into sin--giving up God, community, calling and my life. How did God respond? He sent three people after me to speak the truth of God’s amazing love. And with each conversation, I began to once again wholly trust God, repent of all of my sins, and started immediately becoming obedient to His voice. Do you think that was me? No! That is Christ in me! That is the Holy Spirit leading and filling me. That is the sovereign grace of the Father at work in me.
+There was a very recent time in my own life that I suffered abuse at the hands of someone claimed to love me. And when that person was no longer in my life, instead of praising God for peace, I instead turned to my own ways and *purposefully* and *intentionally* went headlong into sin--giving up God, community, calling, and my life. How did God respond? He sent three people after me to speak the truth of God’s amazing love. And with each conversation, I began to once again wholly trust God, repent of all of my sins, and started immediately becoming obedient to His voice. Do you think that was me? No! That is Christ in me! That is the Holy Spirit leading and filling me. That is the sovereign grace of the Father at work in me.
 
 Listen to what I just said: I wanted to turn away from God. It was like God gave me six weeks, looked at his watch, and said, "Okay, you're coming back home" and snatched my butt back into his presence where I belong.
 

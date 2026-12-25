@@ -24,19 +24,19 @@
 
 >Philippians 3:21 He will transform the body of our humble condition into the likeness of his glorious body, by the power that enables him to subject everything to himself.
 
-There are two destinations for the imagebearers of God: either with God or under his wrath. One quote comes to mind, "There are infinite ways to get to God but only one path that is under the protection from the wrath of God, that can only be found in Jesus Christ our Lord and Savior."
+*Everybody* will be raised. That includes the people who hated God and the people who never gave him a thought. Everybody who has ever lived will stand up again. And there are only two places to go from there.
 
-So you see, death is either the first or last point of pain. First for unbelievers as they are stay under the wrath of God for their sins against God. Or last for the believers as they are finally called home to be with their Father.
+So death is one of two things. If you're outside of Christ, then it's the beginning of your pain. If you're in Christ, then it's the end of it.
+
+Octavius Winslow says it this way:
 
 >We are more than conquerors through his grace who loved us in the very circumstances that threaten to overwhelm. Fear not, then, the darkest cloud, nor the proudest waves, nor the deepest needs- in these very things you shall, through Christ, prove triumphant. Nor shrink from the battle with the "last enemy." Death received a death-wound when Christ died. You face a conquered foe. He stands at your side a crownless king, and waving a broken scepter. Your death shall be another victory over the believer's last foe. Planting your foot of faith upon his prostrate neck, you shall spring into glory, more than a conqueror, through him that loved you. Thus passing to glory in triumph, you shall go to swell the ranks of the "noble army of martyrs"- those Christian heroes of whom it is recorded, "THEY OVERCAME HIM BY THE BLOOD Of THE LAMB."[^winslow-conquerors]
 
-And then, for the believer, we will have the fullness of joy--unlimited pure real joy because we will be with our God and Savior.
+And then comes joy. It is real joy, with no bottom to it. "In your presence is abundant joy; at your right hand are eternal pleasures." (Psalm 16:11) We will never get bored with it. Nothing will ever spoil it. And our bodies will be like *his*.
 
-We will pleasures forevermore--unending bliss. Our souls will not be corrupted by sin but rather perfectly satisfied by beholding the face of our Jesus.
+That is the finish line. That is the prize. That is the end game: get to Jesus.
 
-That's the end goal, the finish line, the prize, the crown, the end game: get to Jesus.
-
-You don't think you are strong enough? No worries. It is not on yours or my feeble strength. For it is the Almighty God in his great gospel that will bring us all the way home for the glory of his name and our joy forevermore.
+You don't think that you're strong enough? No worries. It doesn't depend on your feeble strength or on mine. Almighty God is the one who will bring us all the way home, for the glory of his name and for our joy forevermore.
 
 Amen.
 

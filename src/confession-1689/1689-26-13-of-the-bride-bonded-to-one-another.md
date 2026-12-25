@@ -20,22 +20,20 @@
 
 >Ephesians 4:2–3 with all humility and gentleness, with patience, bearing with one another in love, making every effort to keep the unity of the Spirit through the bond of peace.
 
-Church folks are not perfect. And we know this. And people who have been hurt, when they have not sought to get healing by the Healer, tend to hurt others. And church is not the exception.
+This paragraph is for people who have been hurt at church and who have already done what they were supposed to do about it.
 
-When there are members of your church, who have gone through the discipline process and with their tongue confess that Jesus is Lord and they have repented of their wrongdoing, there are going to be other members who might be satisfied with their repentance. Do not balk--it might be you.
+You went to him. You took somebody with you. You told the church. And now you're waiting, and you aren't happy about how it's going. What do you do?
 
-What are we to do?
+The confession says not to blow the place up. Don't stir up trouble, and don't stop coming to worship or to the Lord's Table. **Wait upon Christ** while the church keeps working on it.
 
-The confession states it clearly: this belongs to the Lord. It is the Christ, by the mercies of the Father, and the power of the Holy Spirit, will bring each of brothers and sisters, all the way home.
+That's hard. I know that it is. People who have been hurt, and who haven't been healed, tend to hurt other people. Church people are no exception.
 
-We cannot count on our gut, intuition or "vibe check". We might not be satisfied with the outcome. And depended on the severity of the sin, their repentance might not always be good enough. 
+And sometimes, the hardest part is that the person repents. The elders have heard him, and they have welcomed him back, and you aren't satisfied. Your gut says no. But we can't go by our gut or by a "vibe check." If the church has received him, then we can't go on treating him like a Gentile and a tax collector.
 
-But what can elders do? Are they cult leaders that can excommunicate just because they feel like it? Not unless they are want to be judged by the Lord. No.
+(That doesn't mean that you have to pretend that nothing happened. Forgiving somebody isn't the same as trusting him. And if he has committed a crime, then you call the police. Nothing in this paragraph tells you to keep quiet about that.)
 
-What can members do? The elders have seen fit to welcome back these people who are walking in repentance. Should the members ostracize them and continue to treat them like Gentiles and tax collectors? Certainly not, for as far as we know, they are part of the invisible church.
+It cuts the other way, too. Elders can't throw somebody out because they feel like it. They will answer to the Lord for what they do.
 
-But here is where it all shakes down: how are we to treat other believers? Proclaim the good news of Christ.
+So how should we treat somebody who has repented? Tell him the good news of Christ. And how should we treat somebody who hasn't? You guessed it. Tell him the good news of Christ.
 
-What if the offenders did not repent? How are we to treat them? You've guessed it: proclaim the good news of Christ.
-
-Listen, Christians on the Lord's Day, not to serve or even give glory to God but first and foremost, we gather to receive the one actual thing we need that only the Father can provide: his only begotten Son, Jesus Christ, our Lord and Savior.
+We all come to church for the same reason. We come to receive the one thing that we really need, which only the Father can give: his Son, Jesus Christ our Lord.

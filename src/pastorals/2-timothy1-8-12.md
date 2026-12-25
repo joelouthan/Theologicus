@@ -33,9 +33,7 @@ I am not sure of what side you are on in whatever argument you want to be a part
 
 And you you want to know what it looks like if you are not? Either going your own way and doing your own thing or striving to do the right thing in order to get God to bless you--neither really wants God and all ways outside of Jesus Christ will send you straight to hell.
 
-But because Christ has suffered for us, so too we are going to suffer for the sake of his name:
-
->Romans 8:16-18 The Spirit himself testifies together with our spirit that we are God’s children, 17 and if children, also heirs—heirs of God and coheirs with Christ—if indeed we suffer with him so that we may also be glorified with him. 18 For I consider that the sufferings of this present time are not worth comparing with the glory that is going to be revealed to us.
+But because Christ has suffered for us, so too we are going to suffer for the sake of his name (Romans 8:16-18).
 
 We have a temporary moment here on earth. Do you want to make it easy or do you want to suffer for the sake of the gospel? Would you actually want to do something that would change the eternal destination of every one around you? That you saw that person--your family member, your friend, you spouse, your kid, you co-worker, your neighbor, your enemy--and hope and pray and ask God that you would get to see them again in the presence of God worshipping God for all of our days?
 
@@ -43,23 +41,11 @@ Don't you wish that? Don't you want that? Don't you actually put together real e
 
 You say, "I don't know how to evangelize. I don't know the Bible that well. I can't read well. I am not called to preach." Hey, these are not the only ways. 
 
-Do you know how to love one another? Start with loving your brother and sister, for:
-
->John 13:34-35 I give you a new command: Love one another. Just as I have loved you, you are also to love one another. 35 By this everyone will know that you are my disciples, if you love one another.”
-
-and
-
->John 15:12-17 “This is my command: Love one another as I have loved you. 13 No one has greater love than this: to lay down his life for his friends. 14 You are my friends if you do what I command you. 15 I do not call you servants anymore, because a servant doesn’t know what his master is doing. I have called you friends, because I have made known to you everything I have heard from my Father. 16 You did not choose me, but I chose you. I appointed you to go and produce fruit and that your fruit should remain, so that whatever you ask the Father in my name, he will give you. 17 “This is what I command you: Love one another.
-
-and
-
->1 John 4:11-14 Dear friends, if God loved us in this way, we also must love one another. 12 No one has ever seen God. If we love one another, God remains in us and his love is made complete in us. 13 This is how we know that we remain in him and he in us: He has given us of his Spirit. 14 And we have seen and we testify that the Father has sent his Son as the world’s Savior.
+Do you know how to love one another? Start with loving your brother and sister (John 13:34-35; 15:12-17; 1 John 4:11-14).
 
 Start there. Out of your love for one another will the world know that you are a disciples of Christ.
 
-Grace of God? Will of God? Power of God? Love of God? Mercies of God? Love of God? Son of God? Spirit of God to give gifts by God to minister to one another, sure. God will provide everything you need in order to do his will. Out of that overflow comes the boldness and conviction to testify and proclaim the gospel of God:
-
->1 Thessalonians 2:8 (NIV 1984) We loved you so much that we were delighted to share with you not only the gospel of God but our lives as well, because you had become so dear to us.
+Grace of God? Will of God? Power of God? Love of God? Mercies of God? Love of God? Son of God? Spirit of God to give gifts by God to minister to one another, sure. God will provide everything you need in order to do his will. Out of that overflow comes the boldness and conviction to testify and proclaim the gospel of God (1 Thessalonians 2:8).
 
 Friends, we don't become Christians until the Triune God dwells in us. We don't start getting to minister to one another until we learn to love one of another. Your best preaching and teaching and leading ain't worth jack unless you can care, feed, and love his little lambs.
 
@@ -81,9 +67,7 @@ How is anything in we do in love and ministering, caring for, thinking about, pr
 
 But God sent his Son to live and minister to others so that we might live and minister to one another.
 
->John 1:45-46 Philip found Nathanael and told him, “We have found the one Moses wrote about in the law (and so did the prophets): Jesus the son of Joseph, from Nazareth.” 46 “Can anything good come out of Nazareth?” Nathanael asked him. “Come and see,” Philip answered.
-
-God is not asking you to be perfect or have it figured it out. He is calling you to obey His Son and do what he does in the power of the Spirit. God is inviting you along with the Spirit and the Church to, "Come and see." Come and see his glory and fall more in love with God every day of your life.
+God is not asking you to be perfect or have it figured it out. He is calling you to obey His Son and do what he does in the power of the Spirit. God is inviting you along with the Spirit and the Church to, "Come and see" (John 1:45-46). Come and see his glory and fall more in love with God every day of your life.
 
 ><sup> 10 </sup> This has now been made evident through the appearing of our Savior Christ Jesus, who has abolished death and has brought life and immortality to light through the gospel.
 
@@ -101,4 +85,4 @@ Now, for those who hear the gospel in the past and believe, you heard this gospe
 
 >Romans 15:14-19 My brothers and sisters, I myself am convinced about you that you also are full of goodness, filled with all knowledge, and able to instruct one another. 15 Nevertheless, I have written to remind you more boldly on some points because of the grace given me by God 16 to be a minister of Christ Jesus to the Gentiles, serving as a priest of the gospel of God. God’s purpose is that the Gentiles may be an acceptable offering, sanctified by the Holy Spirit. 17 Therefore I have reason to boast in Christ Jesus regarding what pertains to God. 18 For I would not dare say anything except what Christ has accomplished through me by word and deed for the obedience of the Gentiles, 19 by the power of miraculous signs and wonders, and by the power of God’s Spirit. As a result, I have fully proclaimed the gospel of Christ from Jerusalem all the way around to Illyricum.
 
-Paul tells Timothy, you and me: It takes all of the Triune God to save his people from their sins. From the sovereign grace of the Father through the blood drained and broken body of his precious Son by the Almighty power of his Spirit, it wasn't easy, fast nor cheap. But to rescue you and me from death, it was all worth.
+Paul tells Timothy, you, and me: It takes all of the Triune God to save his people from their sins. From the sovereign grace of the Father through the blood drained and broken body of his precious Son by the Almighty power of his Spirit, it wasn't easy, fast nor cheap. But to rescue you and me from death, it was all worth.

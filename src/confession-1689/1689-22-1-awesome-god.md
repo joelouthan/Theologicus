@@ -39,32 +39,32 @@
 
 >Mark 12:33 And to love him with all your heart, with all your understanding, and with all your strength, and to love your neighbor as yourself, is far more important than all the burnt offerings and sacrifices.”
 
-This is the call unto all of God's creatures: worship the Lord your God. We of mankind, whom are made in the image of God and originally like Adam, a son of God, sinned against God and fell from grace unto sin--breaking the entire cosmos and continually breaking our hearts and crushing us by the weight of sin.
+Everybody worships. It's what we were made for. The confession says that even without a Bible, **the light of nature** tells us that there is a God who rules over everything, who is good, and who ought to be loved with everything that we've got.
 
-We are called to worship God and we cannot. We have failed though we have tried in our own way. In the garden, Adam and Eve exchanged the righteousness of God and the proper worship to God in exchange for their own self-righteousness and worship unto self which is sin and only leads to death.
+God doesn't *need* our praise. He isn't up there feeling lonely or insecure. We worship him because he deserves it.
 
-Nevertheless, God is no less God and no less deserving of our praise. God is not a god that is needing praise but rather the One True God maker of heaven and earth and us. By his sovereignty, he is to be worshiped and adored with everything we got.
+And we can't do it. We were made to do it, and we are too broken to do it. In the garden, Adam and Eve stopped worshiping God and began to worship themselves, and we have been doing it ever since.
 
-We cannot because everyone of us is broken and marred by sin.
+So if we are ever going to worship him rightly, then he will have to show us how, and he will have to make a way.
 
 ### But the acceptable way of worshipping the true God, is instituted by himself
 
 >Deuteronomy 12:32 Be careful to do everything I command you; do not add anything to it or take anything away from it.
 
-This law is in full counter defense and attack to the world. The world thinks they can approach God at will and in their own way. They think that there are infinite ways to God and we get to pick and choose how e get to God. It is often said, "There are infnite ways to God but the there is only one way that has the almighty divine righteous protection from his just wrath and that is under the strongest arm of the Lord Jesus Christ."
+And he has. **The acceptable way of worshipping the true God, is instituted by himself.**
 
-How are to worship God is carefully dictated by God.
+This runs against everything that the world tells us. The world says that there are infinite ways to God and that you get to pick the one that suits you. But God is a person. If you want to know what pleases somebody, then you don't guess. You ask him.
 
 ### and so limited by his own revealed will, that he may not be worshipped according to the imagination and devices of men, nor the suggestions of Satan, under any visible representations, or any other way not prescribed in the Holy Scriptures
 
 >Exodus 20:4–6 Do not make an idol for yourself, whether in the shape of anything in the heavens above or on the earth below or in the waters under the earth. Do not bow in worship to them, and do not serve them; for I, the LORD your God, am a jealous God, bringing the consequences of the fathers’ iniquity on the children to the third and fourth generations of those who hate me, but showing faithful love to a thousand generations of those who love me and keep my commands.
 
-Now, in one sense, everything that we do, we do unto the glory of God:
+People call this the **regulative principle**. In worship, we do what God has told us to do, and we don't make up the rest.
+
+There is a sense in which our whole life is worship:
 
 >1 Corinthians 10:31 So, whether you eat or drink, or whatever you do, do everything for the glory of God.
 
-In the holiest ways, we are to worship God in the way that he has specifically told us to do. We don't have to take cues from the world on what they like so we scramble trying to please the world only for the world to still not attend church. Why are we trying to entertain the world when worship is not to entertain the world but for the children of God to adore our Father in heaven and worship the King of kings.
+But when we gather as his people, he has told us what he wants. So we don't have to take our cues from the world. Churches scramble to find out what people like, they put on a show, and the people still don't come. Why are we trying to entertain the world? Worship isn't for entertaining goats. It's for feeding the sheep.
 
-As RC Sproul has said, "Church is not a place to entertain goats but to feed the sheep." How are we fed? The preaching of the word, the spoken prayers, and the singing of hymns and the declaration of what we believe. All of that is to fix our eyes on Jesus.
-
-We are called to worship God by the way God has told us to worship him.
+And how are the sheep fed? We are fed by the preaching of the Word, by prayer, by singing, and by saying out loud, together, what we believe. It's simple, and it's supposed to be. All of it is there to fix our eyes on Jesus.

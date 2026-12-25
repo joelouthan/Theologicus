@@ -32,43 +32,35 @@
 
 >Romans 3:25–26 God presented him as the mercy seat by his blood, through faith, to demonstrate his righteousness, because in his restraint God passed over the sins previously committed. God presented him to demonstrate his righteousness at the present time, so that he would be just and justify the one who has faith in Jesus.
 
-In England, October 16, 1555, there were two men, Catholic priests, named Hugh Latimer and Nicholas Ridley. They were imprisoned together under the rule of Mary I for 18 months before being led through the streets of Oxford to a heavy stake on the north side. Latimer, in his frock and cap with Ridley in his bishop's gown, marched earnestly. Some of the crowd jeered and mocked. Others, still, try to encourage and emboldened the two prisoners. After the two men embraced, prayed to God, they were then chained to the stake, back to back. Kindling was built at their feet. A satchel of gunpowder around their midsection so that they would be obliterated when the soon-to-be flames licked up.
+On October 16, 1555, two men were led out to be burned at the stake in Oxford, England. Their names were Hugh Latimer and Nicholas Ridley. Both had been ordained as priests in the Roman Catholic Church, and both had become Protestant bishops. When Queen Mary I took the throne and returned England to Rome, they were arrested, and they spent the last eighteen months of their lives as prisoners.
 
-The Queen's officers, come to give the two men one last change to recant, and repent of their heresy. They refused, but instead praised the Lord. 
+They were offered their lives if they would recant. They refused.
 
-The fire was lit.
-
-In their most desperate moment, with his loudest voice so that his friend could hear, Latimer yells to Ridley:
+At the stake, they embraced, and they prayed. Ridley encouraged the older man:
 
 >**Be of good heart, brother, for God will either assuage the fury of the flame, or else strengthen us to abide it.**
 
-The fires began to strengthen and burn their legs. But Latimer pressed on:
+They were chained to the stake, back to back. Ridley's brother-in-law hung bags of gunpowder around their necks, so that they would not have to suffer for long. Then the fire was lit, and Latimer called out to his friend:
 
 >**Be of good comfort, Master Ridley, and play the man; we shall this day light such a candle, by God’s grace, in England, as I trust shall never be put out.**
 
-When the flames reached the gunpowder, they were both annihilated--their bodies exploding into millions of pieces and quickly turned into ash. 
+Latimer died quickly. Ridley did not. The wood had been piled so high on his side that the fire burned slowly beneath him, and he suffered terribly before the flames finally reached the gunpowder.[^foxe]
 
-What was this belief that both men were willing to be imprisoned and die in the most brutal fashion--leaving behind loved ones and parishioners and friends? What was this belief that they were willing to die for?
+What did these men believe that was worth dying like that, leaving behind their loved ones, their friends, and their people?
 
-It was this doctrine: The doctrine of the atonement. And the fact that Jesus Christ, the perfect Son of God, made this sacrifice once and for all. 
+At the heart of it was this: Jesus Christ, the perfect Son of God, offered himself as a sacrifice **once**.
 
 >Hebrews 9:28 so also Christ, having been offered once to bear the sins of many, will appear a second time, not to bear sin, but to bring salvation to those who are waiting for him.
 
-These men died for the truth in Hebrews 9:28.
-
-The entire Roman Catholic church is built upon the superstition that at ever Mass, that is, ever Sunday service, the priest is able to say a few words in order to make the bread and wine of the Eucharist will be turned into the physical body and the real blood of Jesus. And because we are reasonable people with a reasonable faith, you might think, "Sure they are meaning figuratively or even spiritually?"
+They were condemned for what they believed about the Mass. The Roman Catholic Church teaches that, when the priest says the words of consecration, the bread and the wine become the actual body and blood of Christ. You might think, "Surely they mean that figuratively, or at least spiritually?" They do not:
 
 >The Council of Trent summarizes the Catholic faith by declaring: "Because Christ our Redeemer said that it was truly his body that he was offering under the species of bread, it has always been the conviction of the Church of God, and this holy Council now declares again, that by the consecration of the bread and wine there takes place a change of the whole substance of the bread into the substance of the body of Christ our Lord and of the whole substance of the wine into the substance of his blood. This change the holy Catholic Church has fittingly and properly called transubstantiation."
 >
 >[The Catechism of the Catholic Church. 1376.](http://www.scborromeo.org/ccc/para/1376.htm)
 
-Or take it from the book, *Mangiare Dio: Una storia dell’eucarestia*, which the title is translated into, *Eating God: A History of the Eucharist*, by the Italian historian Alberto Melloni.
+And why does that matter so much? Because Rome also teaches that, in the Mass, Christ is offered to God as a sacrifice for sins. To be fair, Rome does not say that Christ is killed all over again. It says that the one sacrifice of the cross is made present and offered in an unbloody way. But the letter to the Hebrews says that he was offered *once*, that his one offering has perfected his people *forever*, and that he has *sat down*. If the sacrifice is finished, then there is nothing left on the altar for a priest to offer.
 
-Why is that so important to the Roman Catholic church? For the bread and the wine to physically turn into the body and blood of Christ, the priest is then able to crucify the Son of God again and again and again for the sins of the people.
-
-Latimer and Ridley, both ordained in the Roman Catholic church. Both born again by the Spirit and both possessed the indwelling of the Triune God within them. Both had their hearts of stone removed, given God's own heart, eyes opened and minds renewed in order to look up the Scriptures and know that the Catholic Church was, in fact, going against the very word of God. It is the Roman Catholic church that is heretical.
-
-And for the doctrine of atonement--that Christ died once for all time to cover the sins of his people and to satisfy the wrath of God--Latimer and Ridley were willing to die.
+God had opened the eyes of Latimer and Ridley to see that in the Scriptures. And for that doctrine, that Christ died once for all time to pay for the sins of his people and to **fully satisfy the justice of God**, they were willing to die.
 
 ### procured reconciliation, and purchased an everlasting inheritance in the kingdom of heaven, for all those whom the Father hath given unto Him
 
@@ -76,22 +68,24 @@ And for the doctrine of atonement--that Christ died once for all time to cover t
 
 >Hebrews 9:15 Therefore, he is the mediator of a new covenant, so that those who are called might receive the promise of the eternal inheritance, because a death has taken place for redemption from the transgressions committed under the first covenant.
 
-Christ did not come to make salvation possible. For the Old Testament saints, from Adam to John the Baptist, who died before the cross, Christ died to save them. For the New Testament saints, from Stephen until Christ returns, he died for them.
+Look at the verbs: he **satisfied**, he **procured**, he **purchased**. Christ did not come to make salvation *possible*. He came to save. The Old Testament saints, who died before the cross? Christ died to save them. The saints from Pentecost until he returns? Christ died to save them.
 
-His death was satisfactory. His crucifixion was complete. His blood spilt was perfect. His body broken was enough. His sacrifice was sufficient. His atonement was all that was needed to save every single person within the family of God.
+His sacrifice was enough. His atonement is all that is needed to save every single person **whom the Father hath given unto him**.
 
-God did not look upon the annuals of time and picked the timeline where you choose him. No! Before Genesis 1:1, when the Father and the Son saw us, all he saw that we were sinning and sinning all the morning and running into death as fast as we can.
+God did not look down the corridors of time and pick the timeline in which you would choose him. If he had looked, then all he would have seen was us, sinning all the day long and running toward death as fast as we could.
 
 >Romans 5:8 But God proves his own love for us in that while we were still sinners, Christ died for us.
 
-It was there--before the foundations of the world were even form--that the Father, Son, and the Spirit set the love and affections upon you. They did this not because you were good nor because you were going to be a sinner destined unto hell but rather, they predestined you to be adopted as sons and daughters of God forever.
+Before the foundations of the world, the Father, the Son, and the Holy Spirit set their love upon you. It was not because you were good, or ever would be. It was because God is good.
 
 >Ephesians 1:4–5 For he chose us in him, before the foundation of the world, to be holy and blameless in love before him. He predestined us to be adopted as sons through Jesus Christ for himself, according to the good pleasure of his will,
 
-God loves you. God knows you were far from him. He knows that. He knows that you sin continuously all the time. He knows that you cannot be holy and good on your own. You and I are made from dust. He knows that. If he does nothing, we were doomed with Satan, demons, hell and death for all of eternity.
+God knows that you cannot be holy on your own. He knows that you are made from dust. If he had done nothing, then we would have been doomed.
 
-Yet:
+And yet:
 
 >1 John 4:9-10 (ESV) In this the love of God was made manifest among us, that God sent his only Son into the world, so that we might live through him. **In this is love, not that we have loved God but that he loved us and sent his Son to be the propitiation for our sins.**
 
-Latimer, Ridley and nearly 300 other Christian men, women, and children died during the reign of Bloody Mary because they believe that Christ came to save sinners, once and for all, and there is nothing we can do to add to his perfect and final work.
+Latimer, Ridley, and nearly 300 other men and women were burned during the reign of "Bloody Mary." They believed that Christ came to save sinners, once and for all, and that there is nothing that we can add to his perfect and finished work.
+
+[^foxe]: The story and both quotations come from John Foxe, *Acts and Monuments* (often called *Foxe's Book of Martyrs*). See "A Tale of Two Martyrs," *Christian History* 48 (1995), <https://christianhistoryinstitute.org/magazine/article/tale-of-two-martyrs>.

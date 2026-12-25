@@ -18,11 +18,9 @@ Spoiler alert: it won't go well.
 
 Dive a little bit more into theology and then you are going to have to deal with the will--both the will of man and the will of God.
 
-On the surface, we could say, "God desires all men to be saved"--which is emphatically true:
+On the surface, we could say, "God desires all men to be saved"--which is emphatically true (1 Timothy 2:1-4).
 
->1 Timothy 2:1-4 First of all, then, I urge that petitions, prayers, intercessions, and thanksgivings be made for everyone,for kings and all those who are in authority, so that we may lead a tranquil and quiet life in all godliness and dignity. This is good, and it pleases God our Savior,who wants everyone to be saved and to come to the knowledge of the truth.
-
-But what is also true is that God's will in his kindness is meant to lead you to repentance. (Romans 2:4)
+But what is also true is that God's will in his kindness is meant to lead you to repentance (Romans 2:4).
 
 Every thing in the Old Testament is a foreshadow to Christ in the New Testament. Oft quoted:
 
@@ -69,15 +67,9 @@ One thing to note: in literature, you will almost never see the hero show their 
 
 ### The will of God: promises are made and promises are kept
 
-Basic facts: God is not a liar and does not possess the ability to lie
+Basic facts: God is not a liar and does not possess the ability to lie (Titus 1:1-2; Numbers 23:19; Hebrews 6:17-19)
 
->Titus 1:1-2 Paul, a servant of God and an apostle of Jesus Christ, for the faith of God’s elect and their knowledge of the truth that leads to godliness,in the hope of eternal life that God, who cannot lie, promised before time began.
-
->Numbers 23:19 God is not a man, that he might lie, or a son of man, that he might change his mind. Does he speak and not act, or promise and not fulfill?
-
->Hebrews 6:17-19a Because God wanted to show his unchangeable purpose even more clearly to the heirs of the promise, he guaranteed it with an oath,so that through two unchangeable things, in which it is impossible for God to lie, we who have fled for refuge might have strong encouragement to seize the hope set before us. We have this hope as an anchor for the soul, firm and secure.
-
-More so, when God promises he will do something, rest assure it will be done in the way he said it would.
+More so, when God promises he will do something, rest assure it will be done in the way he said it would (2 Corinthians 1:20).
 
 To the unbeliever, that is frightening.
 
@@ -87,9 +79,7 @@ See the difference? What is the drive behind perspective?
 
 The unbeliever does not have the Triune God within them and fears everyone but God.
 
-For the believer, the possess the heart of God, the Spirit of God, the Son of God and Father God within them--they fear nothing but God.
-
->2 Corinthians 1:20 For every one of God’s promises is “Yes” in him. Therefore, through him we also say “Amen” to the glory of God.
+For the believer, the possess the heart of God, the Spirit of God, the Son of God, and Father God within them--they fear nothing but God.
 
 The unbeliever foolishly hopes that this Bible is not real, that God is not real, and God will not do what he says he will do.
 

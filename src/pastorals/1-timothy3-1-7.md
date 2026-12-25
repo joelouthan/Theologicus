@@ -77,7 +77,7 @@ I don't think that is a coincidence.
 
 >Galatians 5:22-23 But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, and self-control. The law is not against such things.
 
-These qualifications alone filters out the unqualified. These are not throwaway qualifications. I dare you to ask the Holy Spirit if He would call you self-controlled, sensible and respectable. Are you so at home? What about with your wife? What about with your kids? What about with the wait staff at your favorite restaurant?
+These qualifications alone filters out the unqualified. These are not throwaway qualifications. I dare you to ask the Holy Spirit if He would call you self-controlled, sensible, and respectable. Are you so at home? What about with your wife? What about with your kids? What about with the wait staff at your favorite restaurant?
 
 This virtues are no doubt internal but the effects of virtues from the heart always find a way to affect your relationships--in good and bad ways. If you are indeed self-controlled, people who know you will know. If you are sensible and respectable, your family and friends will instinctively be able to answer one way or another.
 
@@ -91,7 +91,7 @@ Along with "supervising" the church, there are two tasks of the elder:
 
 #### not an excessive drinker, not a bully but gentle, not quarrelsome, not greedy
 
-These are external marks of an elder. By external, I mean that these are some traits that can also be recognized by the general public at large. You might be one way in front of church folk. But what about people at the coffee shop, in the grocery stores or even online? The larger audience can bear witness on whether or not you should help oversee His church.
+These are external marks of an elder. By external, I mean that these are some traits that can also be recognized by the general public at large. You might be one way in front of church folk. But what about people at the coffee shop, in the grocery stores, or even online? The larger audience can bear witness on whether or not you should help oversee His church.
 
 #### must manage his own household competently and have his children under control with all dignity. (If anyone does not know how to manage his own household, how will he take care of God’s church?)
 

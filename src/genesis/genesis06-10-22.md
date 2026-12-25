@@ -108,9 +108,7 @@ Despite the goodness and the loving-kindness towards all of mankind, by birth an
 
 And this is unbelievers cannot see on their own: they still think that they are good solely based on what they do (or stop doing) rather than what Christ has done.
 
-And this what believers can see, although not perfectly--with bleared eyes, that anything good that they have ever done was because God is good and he has created us for good works that were prepared ahead of time by him.
-
->Ephesians 2:8-10 For you are saved by grace through faith, and this is not from yourselves; it is God’s gift— not from works, so that no one can boast. For we are his workmanship, created in Christ Jesus for good works, which God prepared ahead of time for us to do.
+And this what believers can see, although not perfectly--with bleared eyes, that anything good that they have ever done was because God is good and he has created us for good works that were prepared ahead of time by him (Ephesians 2:8-10).
 
 ### Holiness of God is revealing
 
@@ -120,9 +118,7 @@ Noah had no business being included into the plans of God. That is what it means
 
 God only shares his plans with those whom he calls friends--those who have placed their hope and trust into his Son, Jesus Christ. And his plans? Right here--the Bible. 
 
-People without God revealing Scripture and what is contained in them will never understand them on their own. I don't care what your IQ is or how many skins you got hanging on your wall. It doesn't matter.
-
->1 Corinthians 2:12 Now we have not received the spirit of the world, but the Spirit who comes from God, so that we may understand what has been freely given to us by God.
+People without God revealing Scripture and what is contained in them will never understand them on their own (1 Corinthians 2:12). I don't care what your IQ is or how many skins you got hanging on your wall. It doesn't matter.
 
 Name off the things freely given to us by God: Himself, Jesus, Spirit, grace, love, kindness, mercy, salvation--what about his word? What about the Bible? He gave us his word--but we cannot understand it unless the Spirit of God dwells in us, reveals the word to us, and if the Father wills us to maturity.
 
@@ -134,9 +130,7 @@ Name off the things freely given to us by God: Himself, Jesus, Spirit, grace, lo
 >
 ><sup> 16 </sup> You are to make a roof, finishing the sides of the ark to within eighteen inches of the roof. You are to put a door in the side of the ark. Make it with lower, middle, and upper decks. 
 
-This is not the last time we are going to receive a set of holy blueprints and instructions from God to us to show us what we must do in order to behold the Living God and his goodness. What so many people fail to understand is that they treat the Bible like these instructions to build an ark thinking that they will have joy, happiness, safety, even eternal life just by doing what the Scriptures say.
-
->John 5:39-40 You pore over the Scriptures because you think you have eternal life in them, and yet they testify about me. But you are not willing to come to me so that you may have life.
+This is not the last time we are going to receive a set of holy blueprints and instructions from God to us to show us what we must do in order to behold the Living God and his goodness. What so many people fail to understand is that they treat the Bible like these instructions to build an ark thinking that they will have joy, happiness, safety, even eternal life just by doing what the Scriptures say (John 5:39-40).
 
 The Scriptures reveal the plan of God: that is Jesus Christ. Call upon his holy name and what? You will be saved.
 
@@ -150,9 +144,7 @@ As completely, utterly, perfectly devastatingly the Flood was upon the earth, th
 
 And if had just read Luke's Gospel, this sounds super familiar. Because after being beaten and mangled to within an inch of his life and not having enough life to carry his own instrument of torture and death, Jesus takes just enough spirit strength and prophesies this future.
 
-And here is the second part of that wrath--one that lasts forever:
-
->Matthew 24:45-51 “Who then is a faithful and wise servant, whom his master has put in charge of his household, to give them food at the proper time? Blessed is that servant whom the master finds doing his job when he comes. Truly I tell you, he will put him in charge of all his possessions. But if that wicked servant says in his heart, ‘My master is delayed,’ and starts to beat his fellow servants, and eats and drinks with drunkards, that servant’s master will come on a day he does not expect him and at an hour he does not know. He will cut him to pieces and assign him a place with the hypocrites, where there will be weeping and gnashing of teeth.
+And here is the second part of that wrath--one that lasts forever (Matthew 24:45-51).
 
 Don't let anybody try to tell you that Christ never talked about hell. Christ talked about hell and eternal damnation plenty of times. If you read the Gospels and you can't see it yourself, you might want to question your own salvation.
 

@@ -31,30 +31,7 @@ But Jesus tells us to have this mindset and attitude when approaching our Good F
  - audaciously
  - almost to the point of where you think you are bugging God
 
-But guess what, you cannot "bug" nor "bother" the God of the universe whose Son actively in his mind actively holds together the molecules of the universe:
-
->Colossians 1:15-20 He is the image of the invisible God,  
->the firstborn over all creation.  
->For everything was created by him,  
->in heaven and on earth,  
->the visible and the invisible,  
->whether thrones or dominions  
->or rulers or authorities —  
->all things have been created through him and for him.  
->He is before all things,  
->and by him all things hold together.  
->He is also the head of the body, the church;  
->he is the beginning,  
->the firstborn from the dead,  
->so that he might come to have  
->first place in everything.  
->For God was pleased to have  
->all his fullness dwell in him,  
->and through him to reconcile  
->everything to himself,  
->whether things on earth or things in heaven,  
->by making peace  
->through his blood, shed on the cross.
+But guess what, you cannot "bug" nor "bother" the God of the universe whose Son actively in his mind actively holds together the molecules of the universe (Colossians 1:15-20)
 
 ... the same God of the universe who infinitely does everything and all infinite things all at the same time from past to present to future at all times infinitely and maxed out good and perfect. If he does that, does he not devote his undivided attention to you?
 
@@ -76,7 +53,7 @@ Now Paul takes that and says:
 
 >I urge that petitions, prayers, intercessions, and thanksgivings be made for everyone, for kings and all those who are in authority
 
-Go to God--audaciously, boldly--and petition, prayer, intercede and give thanks for everyone--in the Greek, that means 'everyone'--and for kings and the even the presidents, judges, and senators that you hate. You are go to God and ask God to save them so that, in heaven, they will be side by side with you, worshipping our great God together. Wouldn't that be a splendid and wonderful thing?
+Go to God--audaciously, boldly--and petition, prayer, intercede, and give thanks for everyone--in the Greek, that means 'everyone'--and for kings and the even the presidents, judges, and senators that you hate. You are go to God and ask God to save them so that, in heaven, they will be side by side with you, worshipping our great God together. Wouldn't that be a splendid and wonderful thing?
 
 ### so that we may lead a tranquil and quiet life in all godliness and dignity
 
@@ -104,9 +81,7 @@ If you do not know God in this way, ask a friend. Ask your neighbor. Read your B
 
 >Romans 6:8-11 Now if we died with Christ, we believe that we will also live with him, because we know that Christ, having been raised from the dead, will not die again. Death no longer rules over him. For the death he died, he died to sin once for all time; but the life he lives, he lives to God. So, you too consider yourselves dead to sin and alive to God in Christ Jesus.
 
-Sum this up:
-
->Romans 5:8 But God proves his own love for us in that while we were still sinners, Christ died for us.
+Sum this up: "But God proves his own love for us in that while we were still sinners, Christ died for us" (Romans 5:8).
 
 Christ gave his life for his people over 2,000 years ago. The deal is done. The sacrifice is complete. Nothing more to do. His work is complete. We are saved.
 
@@ -114,7 +89,7 @@ Christ gave his life for his people over 2,000 years ago. The deal is done. The 
 
 ### For this I was appointed a herald, an apostle (I am telling the truth; I am not lying), and a teacher of the Gentiles in faith and truth
 
-Here are big facts: this not my truth. This is not the truth that is true to me because I believe it and others may not. It is definitely not the truth of the world--which was different a 100 years ago, when I was born, 20 years ago and today.
+Here are big facts: this not my truth. This is not the truth that is true to me because I believe it and others may not. It is definitely not the truth of the world--which was different a 100 years ago, when I was born, 20 years ago, and today.
 
 This is absolute truth for all mankind for all of history because the One God who created heaven and hell and earth and you and me proclaimed it to be so and it is done.
 

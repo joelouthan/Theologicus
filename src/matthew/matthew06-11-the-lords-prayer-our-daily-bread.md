@@ -82,9 +82,7 @@ Who can give us this food that we will never go hungry again or this water so we
 
 >John 6:60 Therefore, when many of his disciples heard this, they said, “This teaching is hard. Who can accept it?”
 
-But Christ already said that his word gets taken away, choked up, or burns in the afternoon sun.
-
->Luke 8:11-14 “This is the meaning of the parable: The seed is the word of God. The seed along the path are those who have heard and then the devil comes and takes away the word from their hearts, so that they may not believe and be saved. And the seed on the rock are those who, when they hear, receive the word with joy. Having no root, these believe for a while and fall away in a time of testing. As for the seed that fell among thorns, these are the ones who, when they have heard, go on their way and are choked with worries, riches, and pleasures of life, and produce no mature fruit.
+But Christ already said that his word gets taken away, choked up, or burns in the afternoon sun (Luke 8:11-14).
 
 >Acts 17:32 When they heard about the resurrection of the dead, some began to ridicule him, but others said, “We’d like to hear from you again about this.”
 
