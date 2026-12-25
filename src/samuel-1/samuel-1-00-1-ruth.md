@@ -88,7 +88,7 @@ Pay attention to the little details here.
 
 All for what? To carry his exact purpose for his glory alone. And everything that happened prior to the birth of Christ was to bring about the birth of Christ.
 
-Because Christ alone is our portion and our lot (John 6:32-35).
+Because Christ alone is our portion and our lot (John 6:35).
 
 ### Only In His Sovereignty: is a child born
 

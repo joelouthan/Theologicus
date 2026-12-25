@@ -55,7 +55,7 @@ Yet, when the effectual, powerful, saving calling of God comes to one of his peo
 
 ><sup> 14 </sup> But as for you, continue in what you have learned and firmly believed. You know those who taught you,  <sup> 15 </sup> and you know that from infancy you have known the sacred Scriptures, which are able to give you wisdom for salvation through faith in Christ Jesus. 
 
-If you believe and trust and obey Jesus Christ, you are no longer on the path of evil people and imposters or as Paul also says, "those who live according to the flesh have their minds set on things of the flesh" (Romans 8:1-13).
+If you believe and trust and obey Jesus Christ, you are no longer on the path of evil people and imposters or as Paul also says, "those who live according to the flesh have their minds set on things of the flesh" (Romans 8:5).
 
 You are now on a new path that is to actual real life, fullness of joy, and pleasures evermore (Psalm 16:11). This is your assignment:
 

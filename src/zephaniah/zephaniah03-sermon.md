@@ -248,7 +248,7 @@ We know Jerusalem sinned the exact same way (Zephaniah 1:4)
 
 Vengeance is mine, says the Lord
 
-Don't you know, that God will do whatever it takes, in order to conquer the our enemies of our sin, Satan, demons, hell, and death -- in order to save us from our sins?
+Don't you know, that God will do whatever it takes, in order to conquer our enemies of sin, Satan, demons, hell, and death -- in order to save us from our sins?
 
 *Wait for me (Zephaniah 3:8)... I will give you a new heart and I will place my Spirit within you and cause you to follow my statutes and carefully observe my ordinances. (Ezek 36)*
 
@@ -318,7 +318,7 @@ Our repentance is not good enough
 
 That is why God gave his only begotten Son
 
-In pure grace upon grace (1 John 1:9)
+In pure grace upon grace (John 1:16; 1 John 1:9)
 
 If you have the Christ, guess what, God has given you the gift of repentance (Acts 11:18; 2 Timothy 2:25)
 

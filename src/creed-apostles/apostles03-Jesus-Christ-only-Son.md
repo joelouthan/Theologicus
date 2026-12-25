@@ -92,6 +92,6 @@ The Historic Baptist Confession starts the chapter on God with this: The Lord ou
 
 Whatever God wants to reveal about himself to us, it will not be everything about God but it will be *truly* about God and we, as his people, know him truly. Let the world say what they want about our God. But the maker of the heavens and the earth, the Almighty God, from everlasting to everlasting, belongs to his people. God belongs to me and God belongs to you. 
 
->Song of Songs 2:16 For I am my Beloved's and He is mine forever.
+>Song of Songs 6:3 For I am my Beloved's and He is mine forever.
 
 God personally belongs to me and I personally belong to him (Exodus 19:5-6; Titus 2:11-14).
