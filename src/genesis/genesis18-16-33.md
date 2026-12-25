@@ -85,7 +85,7 @@ We preach and proclaim this good news because of the love of God for us and from
 
 I am not here to teach if this is a pre-incarnate appearance of the Christ -- that's for another teaching for another day. 
 
-That is to say, that the Christ and the Spirit proceeds from the Father. I don't care what ESS/ERASers try to tell you -- there is no eternal subordination of the Son to the Father. We do get to use eisegesis--that is, read into--the God ordained structure within marriage and place that doctrine upon Triune God. That's not how that works. The word is abundantly clear that Jesus and Holy Spirit was sent out by the Father (John 3:16-17; 14:26).
+That is to say, that the Christ and the Spirit proceeds from the Father. I don't care what ESS/ERASers try to tell you -- there is no eternal subordination of the Son to the Father. We do not get to use eisegesis--that is, read into--the God ordained structure within marriage and place that doctrine upon Triune God. That's not how that works. The word is abundantly clear that Jesus and Holy Spirit was sent out by the Father (John 3:16-17; 14:26).
 
 That sending of the Son and Spirit from the Father? That started in eternity past, Ephesians 1, where the Father and the Son make a covenant to save his people from their sins. That covenant, unbreakable promise of the infallable, immutable, impassable, infinite Almighty God was then sealed from the infallable, immutable, impassable, infinite Almighty Holy Spirit.
 
