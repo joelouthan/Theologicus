@@ -20,29 +20,35 @@
 
 >Ephesians 1:3–12 Blessed is the God and Father of our Lord Jesus Christ, who has blessed us with every spiritual blessing in the heavens in Christ. For he chose us in him, before the foundation of the world, to be holy and blameless in love before him. He predestined us to be adopted as sons through Jesus Christ for himself, according to the good pleasure of his will, to the praise of his glorious grace that he lavished on us in the Beloved One. In him we have redemption through his blood, the forgiveness of our trespasses, according to the riches of his grace that he richly poured out on us with all wisdom and understanding. He made known to us the mystery of his will, according to his good pleasure that he purposed in Christ as a plan for the right time—to bring everything together in Christ, both things in heaven and things on earth in him. In him we have also received an inheritance, because we were predestined according to the plan of the one who works out everything in agreement with the purpose of his will, so that we who had already put our hope in Christ might bring praise to his glory.
 
-Before time and space began, before he created the heavens and the earth, before Genesis 1:1, God had already set his affections and love and mercies upon his precious people.
+Before time and space began, before he created the heavens and the earth, before Genesis 1:1, God had already set his affection, his love, and his mercy upon his precious people.
 
 >Psalm 90:1-2 Lord, you have been our refuge in every generation. Before the mountains were born, before you gave birth to the earth and the world, from eternity to eternity, you are God.
 
-I have heard so many weird explanations from well-intended Christians try to do their best to explain away words like predestination and foreknew when it comes to God. We don’t have a frame for knowing before existing. We don’t have a mindset of loving before we were alive. But for the God was is from everlasting to everlasting, this is who he is and nothing more nor less.
+I have heard many well-intended Christians do their best to explain away words like "predestined" and "foreknew." I understand why. We have no frame for being known before we existed. We have no category for being loved before we were alive. But God is from everlasting to everlasting. This is simply who he is.
 
-There is one thought called Molinism that attempts to bridge the omniscience and omnipotence of God and the supposed free will of Mankind. Molinism explains it this way: “God sees throughout all of time and in every timeline and see where individuals would choose Him and makes that timeline happen.” But there is a couple problems with that:
+One attempt to fit God's sovereignty together with man's free will is called Molinism. It goes something like this: before God created anything, he knew what every person would freely choose in every possible situation. Then he chose to create the world in which those people would freely choose him.
 
-First, the Bible states that we were dead in our trespasses (Ephesians 2:1). So how does a dead person able to choose God unless there is something outside of that dead person to give them life? Have you ever met a dead person who brought himself back to life? Christ did so by the Holy Spirit. How can any one else do more than that? And in this, Romans 5:8 is such a comfort:
+There are a couple of problems with that.
+
+First, the Bible says that we were dead in our trespasses. (Ephesians 2:1) You can put a dead man in any situation you like, and he will still be dead. Have you ever met a dead person who brought himself back to life? Someone outside of him has to give him life. That is why Romans 5 is such a comfort:
 
 >Romans 5:6-8 For while we were still helpless, at the right time, Christ died for the ungodly. For rarely will someone die for a just person—though for a good person perhaps someone might even dare to die. But God proves his own love for us in that while we were still sinners, Christ died for us.
 
-The Bible rightly states that we were helpless and ungodly. But God proved his love for us in that while we were still sinners, Christ died for us. Think about this: when did the crucifixion of Christ occurred? A little over two thousand years ago. When did you start sinning against God? Before or after that? Christ never looked down the corridors of time and saw that we were choosing God but rather, he looked down the corridors of time, saw that were running hard into sin and death. Titus 3 says it best:
+We were helpless. We were ungodly. And while we were still sinners, Christ died for us.
+
+Think about this: when was Christ crucified? About two thousand years ago. When did you start sinning against God? Before or after that?
+
+God did not look down the corridors of time and find us choosing him. There was nothing like that to find. Left to ourselves, we were all running hard into sin and death. Titus 3 says it best:
 
 >Titus 3:3 For we too were once foolish, disobedient, deceived, enslaved by various passions and pleasures, living in malice and envy, hateful, detesting one another.
 
-Christ saw all of that and with great joy descended into death upon the cross so that we would live!
+God knew all of that about us. And still, for the joy that lay before him, Christ endured the cross so that we would live!
 
 >Titus 3:4-7 But when the kindness of God our Savior and his love for mankind appeared, he saved us—not by works of righteousness that we had done, but according to his mercy—through the washing of regeneration and renewal by the Holy Spirit. He poured out his Spirit on us abundantly through Jesus Christ our Savior so that, having been justified by his grace, we may become heirs with the hope of eternal life.
 
-Second, the Scriptures never says “foresaw” as in “God looked into time and foresaw those who would choose him.” No, God foreknew his people.
+Second, the Scriptures never say that God "foresaw" who would choose him. They say that God *foreknew* his people. (Romans 8:29) The verse does not say that he knew something *about* them. It says that he knew *them*.
 
-Don’t overthink it. God loved his people before time began.
+Don't overthink it. God loved his people before time began.
 
 God is eternal like that.
 
@@ -50,25 +56,29 @@ God is eternal like that.
 
 >2 Timothy 1:9 He has saved us and called us with a holy calling, not according to our works, but according to his own purpose and grace, which was given to us in Christ Jesus before time began.
 
-In every instance that we could possibly fathom when it comes to God saving us, it is not because of what we have done but what God has done. Nothing we have done. Not softening our hearts. Not praying the right prayer. Not having a broken heart. Not having the right parents. Going to the right church. Not being born in a certain country. None of that. God loved you from before time began. And why? For his own purpose and grace which was given to us in Christ Jesus before time began.
+God saves us because of what he has done, never because of what we have done. Not because we softened our hearts. Not because we prayed the right prayer. Not because our hearts were broken enough. Not because we had the right parents, went to the right church, or were born in the right country. None of that.
 
-If you asked God why did you love me before time began, he told you. For his own purpose and grace which was given to us in Christ Jesus before time began.
+If you asked God, "Why did you love me before time began?" he has already told you. It was for his own purpose and grace, which was given to us in Christ Jesus before time began.
 
-We could romanticize it and try to make a feel good movie about it. But what about God has said. Is that answer good enough for you, Christian? I hope so. I hope it is balm to your wounds. I hope repairs in your broken heart. I hope that knowing God can't stop loving you due to something you did or did not do is because he never started loving you due to something you did or did not do. He loves you because he loves you.
+We could romanticize that and try to make a feel-good movie out of it. But what about what God has actually said? Is his answer good enough for you, Christian? I hope so. I hope that it is balm to your wounds. I hope that it mends your broken heart.
+
+God did not start loving you because of something you did. So he will not stop loving you because of something you did or did not do.
+
+He loves you because he loves you.
 
 ### hath chosen in Christ unto everlasting glory
 
 >1 Thessalonians 5:9 For God did not appoint us to wrath, but to obtain salvation through our Lord Jesus Christ,
 
-We could sit and argue about single and double predestination all the live long day. But predestination is not of us. That is the secret good and wise counsel and glory of God.
+We could sit and argue about single and double predestination all the livelong day. But God has not told us everything about his secret counsel, and he does not need our help with it.
 
-Do you know what we know? That he has not appointed us to wrath. All that wrath for all of our sins--past, present, and future--was poured out on Christ.
+Do you know what we *do* know? He has not appointed us to wrath. All of the wrath for all of our sins, past, present, and future, was poured out on Christ.
 
 >1 Peter 2:24 He himself bore our sins in his body on the tree; so that, having died to sins, we might live for righteousness. By his wounds you have been healed.
 
 >1 John 4:10 (ESV) In this is love, not that we have loved God but that he loved us and sent his Son to be the propitiation for our sins.
 
-Justice has been served. Death has been defeated. Sin has been paid for. And God has chosen us in Christ to be his forever.
+Justice has been served. Death has been defeated. Sin has been paid for. And God has chosen us **in Christ** to be his forever.
 
 ### out of his mere free grace and love
 
@@ -76,25 +86,33 @@ Justice has been served. Death has been defeated. Sin has been paid for. And God
 >
 >What shall we say then? Is there injustice on God's part? By no means! For he says to Moses, “I will have mercy on whom I have mercy, and I will have compassion on whom I have compassion.” So then it depends not on human will or exertion, but on God, who has mercy.
 
+**Mere** used to mean "pure" or "nothing but." God chose us out of nothing but his free grace and love.
+
+Jacob is the proof. If you have read Genesis, then you know that he was no prize. He took advantage of his brother, and he lied to his father's face. But God had set his love on Jacob before he had done anything good or bad. Jacob did not earn it beforehand, and he certainly didn't deserve it afterward.
+
+Paul knows what we want to say next: "That's not fair!" His answer is that God is showing *mercy*. Mercy is never owed to anybody.
+
 ### without any other thing in the creature as a condition or cause moving him thereunto.
 
 >John 1:12-13 (ESV) But to all who did receive him, who believed in his name, he gave the right to become children of God, who were born, not of blood nor of the will of the flesh nor of the will of man, but of God.
 
-If none of us our good, no not even one, and yet, we love God, how is that possible? Because God loved us first. He is good and the only source of good, love, mercy and compassionate. He pours out lavishly and excessively and abundantly and perfectly on us.
+If none of us is good, not even one, and yet we love God, how is that possible? It is because God loved us first. He is good. He is the only source of all goodness, love, mercy, and compassion, and he pours them out on us lavishly and abundantly.
 
-Moreso, we cannot put God into our debt. Let me explain.
+Moreover, we cannot put God into our debt. Let me explain.
 
-There is was a teaching that roared about when I was a kid and it infected many of my brothers and sisters in Christ. It was the false teaching that if you do good things, and do them right, then God will bless you. If you do them wrong, then God will curse you.
+There was a teaching that roared about when I was a kid, and it infected many of my brothers and sisters in Christ. It said that if you do good things, and you do them right, then God will bless you. If you do them wrong, then God will curse you.
 
-No one is denying there is blessing in the obeying God and curse when we sin against God. But this level of thinking was trying to "discern" the will of God and do exactly what he says. Or take the holy law of God and twist it to what it doesn't mean. "If I save myself and keep my virginity, then God will bless me with a godly spouse and we will live happily ever happy."
+No one is denying that there is blessing in obeying God and that there are consequences when we sin against him. But this teaching took God's holy law and twisted it into a deal: "If I save myself and keep my virginity, then God will bless me with a godly spouse, and we will live happily ever after."
 
-They do the work but the spouse turns out to be wicked and worthless. Addicted to porn, infidelity, anger, abuse, and eventually, divorce. They look around and know it was not suppose to be this way. But here is the folly that follows: "I did everything right."
+So they did the work. And then the spouse turned out to be wicked. Porn. Infidelity. Anger. Abuse. And eventually, divorce. They look around and know that it was not supposed to be this way. And here is the false teaching at its cruelest, because all they can say is, "But I did everything right."
 
-But don't you know that God causes his sun to rise on the evil and the good, and sends rain on the righteous and the unrighteous. (Matthew 5:45) Do you know he blesses and curses according to his most wise counsel and goodness?
+Beloved, God never made that deal. He causes his sun to rise on the evil and the good, and he sends rain on the righteous and the unrighteous. (Matthew 5:45) He gives and he withholds according to his own most wise counsel and goodness.
+
+Paul knows our next objection, too:
 
 >Romans 9:19 You will say to me, therefore, “Why then does he still find fault? For who resists his will? ”
 
-But the Creator has absolute rights over the creation. 
+But the Creator has absolute rights over his creation:
 
 >Romans 9:20-24 On the contrary, who are you, a human being, to talk back to God? Will what is formed say to the one who formed it, “Why did you make me like this? ” Or has the potter no right over the clay, to make from the same lump one piece of pottery for honor and another for dishonor? And what if God, wanting to display his wrath and to make his power known, endured with much patience objects of wrath prepared for destruction? And what if he did this to make known the riches of his glory on objects of mercy that he prepared beforehand for glory--on us, the ones he also called, not only from the Jews but also from the Gentiles?
 
@@ -102,60 +120,62 @@ But the Creator has absolute rights over the creation.
 
 ### cause moving him thereunto.
 
-In other words, we cannot put God into our debt. We don't do the right thing and move God to do our bidding. That is Paganism and God is above idolatries. For:
+In other words, we do not do the right thing and thereby move God to do our bidding. That is paganism. That is how people treat idols, and God is far above all of them. For:
 
 >Psalm 97:9 For you, LORD,  
 >are the Most High over the whole earth;  
 >you are exalted above all the gods.
 
-We do not move God or put in our debt. God does not and will never owe anybody anything ever for ever. He is the Creator of the heavens and earth.
+God does not owe anybody anything, and he never will. He is the Creator of the heavens and the earth.
 
 >Romans 4:1-5 What then will we say that Abraham, our forefather according to the flesh, has found? If Abraham was justified by works, he has something to boast about — but not before God. For what does the Scripture say? Abraham believed God, and it was credited to him for righteousness. **Now to the one who works, pay is not credited as a gift, but as something owed. But to the one who does not work, but believes on him who justifies the ungodly, his faith is credited for righteousness.**
 
-Abraham placed his faith in God and it was credited to Abraham as the righteousness of Christ.
+Abraham did not work for his righteousness and then collect his pay. He believed God, and it was credited to him for righteousness. Only then did Abraham set out to do the good works that God had prepared for him to do.
 
-From that moment, Abraham set out to do the good works that God has prepared for him to do.
+This life, this world, other people, sin, Satan, and his demons are all out to kick you upside your head and your heart. And there is one thing that you can hold on to:
 
-This life, this world, others, sin, Satan, demons are out to kick you upside your head and heart. And you cannot do anything except one thing:
+God knows all of that. He knew that you would be too weak. He knows that life is a beat-down. He knows that your faith will be tested. And you will fail. And you will sin. And you will wander.
 
-Know that God knows all of that. He knew that you were too weak. He knows life is about that beat-down. And he knows that your faith will be tested. And you will fail. And you will sin. And you will try to depart from his grace. But my glorious God will never let you go! This guarantee is absolute because he sent his only begotten Son, Jesus Christ, Son of God is God Eternal to come live and die for you so you will die and live for him with him in his maxed joy and pleasures forevermore.
+But my glorious God will never let you go!
+
+That guarantee is absolute, because he sent his only begotten Son, Jesus Christ, to live and to die for you. Now you will live with him, in his joy and his pleasures forevermore.
 
 >Ephesians 2:1-13 And you were dead in your trespasses and sins in which you previously walked according to the ways of this world, according to the ruler of the power of the air, the spirit now working in the disobedient. We too all previously lived among them in our fleshly desires, carrying out the inclinations of our flesh and thoughts, and we were by nature children under wrath as the others were also. **But God, who is rich in mercy, because of his great love that he had for us, made us alive with Christ even though we were dead in trespasses. You are saved by grace! He also raised us up with him and seated us with him in the heavens in Christ Jesus, so that in the coming ages he might display the immeasurable riches of his grace through his kindness to us in Christ Jesus. For you are saved by grace through faith, and this is not from yourselves; it is God’s gift — not from works, so that no one can boast. For we are his workmanship, created in Christ Jesus for good works, which God prepared ahead of time for us to do.** So, then, remember that at one time you were Gentiles in the flesh — called “the uncircumcised” by those called “the circumcised,” which is done in the flesh by human hands. At that time you were without Christ, excluded from the citizenship of Israel, and foreigners to the covenants of promise, without hope and without God in the world. But now in Christ Jesus, you who were far away have been brought near by the blood of Christ.
 
-This is complete conjuncture because the Scriptures are not explicit and I certainly was not there. But I always thought that before anything, the Father and the Son were in perfection expressing their love for one another and then the conversation took a turn: [^conjecture]
+What follows is complete conjecture. The Scriptures do not record this, and I certainly was not there. But I have always imagined that, before anything was made, the Father and the Son were expressing their perfect love for one another, and then the conversation took a turn: [^conjecture]
 
-Father: I love you  
-Son: I love you  
-Father: I love you so much  
-Son: I love you so much  
-Father: I had a thought  
-Son: Oh yea!  
+Father: I love you.  
+Son: I love you.  
+Father: I love you so much.  
+Son: I love you so much.  
+Father: I had a thought.  
+Son: Oh yeah?  
 Father: Do you know who I love so much?  
 Son: Alex? What about Kim?  
 Father: Yes. What about Dieter?  
-Son: Oh snap… and how about Dwayne  
-Father: and Lori  
-Son: and Jessica  
-Father: and Natsuko  
-Son: and what about…  
-Father: and what about…  
-Son: laughs  
-Father: laughs  
-Son: You know what I am thinking  
-Father: I had the same thought. *with tears in his eyes* But you know   what is going to happen?  
-Son: Yea, I know. *tears welling up* But don’t you worry, I will go get   them.  
-Father: This is hard and I will send you to save them all… but you are   going to need all the help in the world.  
-Son: I wouldn’t do it with him. Spirit, you ready?  
+Son: Oh snap... and how about Dwayne?  
+Father: And Lori.  
+Son: And Jessica.  
+Father: And Natsuko.  
+Son: And what about...  
+Father: And what about...  
+Son: *laughs*  
+Father: *laughs*  
+Son: You know what I am thinking.  
+Father: I had the same thought. *with tears in his eyes* But you know what is going to happen?  
+Son: Yeah, I know. *tears welling up* But don't you worry. I will go get them.  
+Father: This is hard, and I will send you to save them all... but you are going to need all the help in the world.  
+Son: I wouldn't do it without him. Spirit, you ready?  
 Spirit: *deeply exhales* Ready!  
 Father: I love you.  
 Son: I love you.  
 Father: I love you so much.  
 Son: I love you so much.  
 Father: Here we go!  
-Son: Let’s do this!
+Son: Let's do this!
 
 >Genesis 1:1 In the beginning God created the heavens and the earth.
 
-Beloved, you were always loved by God and he will never stop loving you. Praise be to his glorious grace forever.
+Beloved, you have always been loved by God, and he will never stop loving you. Praise be to his glorious grace forever.
 
-[^conjecture]: Let me acknowledge that God does not have passions. But tapping into the times when he grieved, disappointed, jealous and sad because of the sins of his people, I took some literary liberties here.
+[^conjecture]: The confession teaches that God is without passions (2.1), and the Father, the Son, and the Spirit share one will and never need to talk one another into anything. But the Scriptures do speak of God as grieved, jealous, and compassionate toward his people, so I took some literary liberties here.

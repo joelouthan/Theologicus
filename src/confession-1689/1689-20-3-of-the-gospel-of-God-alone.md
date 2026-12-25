@@ -22,31 +22,41 @@
 
 >Acts 16:7 When they came to Mysia, they tried to go into Bithynia, but the Spirit of Jesus did not allow them.
 
-We can read the great gospel passages like Ephesians 2 and Titus 3 and rightfully rejoice in the statement, "but God"...
+Why did you get to hear the gospel?
+
+Think about how many people have lived and died without hearing the name of Jesus. You might have been born in another century or on another continent. You weren't. Somebody told you. The confession says that this is **merely of the sovereign will and good pleasure of God**.
+
+Paul himself wanted to preach in Bithynia, and the Spirit wouldn't let him go. God had another place for him.
+
+We love the "but God" passages, and we should:
 
 >Ephesians 2:1-5 And you were dead in your trespasses and sins in which you previously walked according to the ways of this world, according to the ruler of the power of the air, the spirit now working in the disobedient. We too all previously lived among them in our fleshly desires, carrying out the inclinations of our flesh and thoughts, and we were by nature children under wrath as the others were also. But God, who is rich in mercy, because of his great love that he had for us, made us alive with Christ even though we were dead in trespasses. You are saved by grace!
 
-And
+And:
 
 >Titus 3:3-5 For we too were once foolish, disobedient, deceived, enslaved by various passions and pleasures, living in malice and envy, hateful, detesting one another. But when the kindness of God our Savior and his love for mankind appeared, he saved us —not by works of righteousness that we had done, but according to his mercy — through the washing of regeneration and renewal by the Holy Spirit.
 
-But it is not the mere God extended a hand or just appearing for us to choose him or not him but yet, it is of God alone that we are saved to God. It is "but God" and "of God". We must take hold that God, in his sovereign will and good pleasure, saved us.
+But don't miss how it happened. God didn't just hold out his hand and wait to see what we would do. He came and got us. And he had chosen when, where, and through whom we would hear about it.
 
->Genesis 6:8 Noah, however, found favor with the LORD.
-
-It was God who looked upon the wickedness of man, and in their contempt and condemnation, granted grace upon his elect few. For nothing that Noah did because the Scriptures testified:
+It has always been this way. The whole world was full of violence in the days of Noah:
 
 >Genesis 6:5-6 When the LORD saw that human wickedness was widespread on the earth and that every inclination of the human mind was nothing but evil all the time, the LORD regretted that he had made man on the earth, and he was deeply grieved.
+
+And God came to one man with his grace:
+
+>Genesis 6:8 Noah, however, found favor with the LORD.
 
 ### not being annexed by virtue of any promise to the due improvement of men's natural abilities, by virtue of common light received without it, which none ever did make, or can do so; and therefore in all ages, the preaching of the gospel has been granted unto persons and nations, as to the extent or straitening of it, in great variety, according to the counsel of the will of God
 
 >Romans 1:18–32 For God’s wrath is revealed from heaven against all godlessness and unrighteousness of people who by their unrighteousness suppress the truth, since what can be known about God is evident among them, because God has shown it to them. For his invisible attributes, that is, his eternal power and divine nature, have been clearly seen since the creation of the world, being understood through what he has made. As a result, people are without excuse. For though they knew God, they did not glorify him as God or show gratitude. Instead, their thinking became worthless, and their senseless hearts were darkened. Claiming to be wise, they became fools and exchanged the glory of the immortal God for images resembling mortal man, birds, four-footed animals, and reptiles. Therefore God delivered them over in the desires of their hearts to sexual impurity, so that their bodies were degraded among themselves. They exchanged the truth of God for a lie, and worshiped and served what has been created instead of the Creator, who is praised forever. Amen. For this reason God delivered them over to disgraceful passions. Their women exchanged natural sexual relations for unnatural ones. The men in the same way also left natural relations with women and were inflamed in their lust for one another. Men committed shameless acts with men and received in their own persons the appropriate penalty of their error. And because they did not think it worthwhile to acknowledge God, God delivered them over to a corrupt mind so that they do what is not right. They are filled with all unrighteousness, evil, greed, and wickedness. They are full of envy, murder, quarrels, deceit, and malice. They are gossips, slanderers, God-haters, arrogant, proud, boastful, inventors of evil, disobedient to parents, senseless, untrustworthy, unloving, and unmerciful. Although they know God’s just sentence—that those who practice such things deserve to die—they not only do them, but even applaud others who practice them.
 
-And we know this is the gospel of God because Paul repeats the gospel in Romans:
+Here is a question that you have probably been asked. "What about the person who has never heard? What if he does the very best that he can with what he knows? Won't God reward him?"
+
+The confession answers that in one sober line. God has never promised that. And nobody has ever done it, anyway. **None ever did make, or can do so.** Romans 1 doesn't describe people who are doing the best that they can with the light that they have. It describes people who are turning it off.
+
+That should make us very grateful, and it should make us *go*:
 
 >Romans 5:8 But God proves his own love for us in that while we were still sinners, Christ died for us.
-
-The gospel is to be proclaim throughout the entire world. Hear and obey the Great Commission of the Lord:
 
 >Matthew 28:18–20 Jesus came near and said to them, “All authority has been given to me in heaven and on earth. Go, therefore, and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, teaching them to observe everything I have commanded you. And remember, I am with you always, to the end of the age.”
 
@@ -58,6 +68,8 @@ The gospel is to be proclaim throughout the entire world. Hear and obey the Grea
 
 >Acts 1:4–8 While he was with them, he commanded them not to leave Jerusalem, but to wait for the Father’s promise. “Which,” he said, “you have heard me speak about; for John baptized with water, but you will be baptized with the Holy Spirit in a few days.” So when they had come together, they asked him, “Lord, are you restoring the kingdom to Israel at this time?” He said to them, “It is not for you to know times or periods that the Father has set by his own authority. But you will receive power when the Holy Spirit has come on you, and you will be my witnesses in Jerusalem, in all Judea and Samaria, and to the ends of the earth.”
 
-It is not dependent on us for men to believe. It is not for us to even good preachers. We just need to be obedient. We need to open our mouths and proclaim the great gospel of God. With our mouths, we lift the Son of God up so that all who casts their sins upon him shall be saved!
+God is sovereign over where the gospel goes. And look at how he sends it: with people. So don't use his sovereignty as an excuse to sit on the couch.
 
-There is no other name by which we are saved!
+It isn't up to us to make anybody believe. We don't even have to be good preachers. We just have to open our mouths and lift up the Son of God.
+
+There is no other name by which we must be saved!

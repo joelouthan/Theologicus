@@ -18,12 +18,18 @@
 
 >Luke 19:8 But Zacchaeus stood there and said to the Lord, “Look, I’ll give half of my possessions to the poor, Lord. And if I have extorted anything from anyone, I’ll pay back four times as much.”
 
-Let us not be so quick to forget! We cannot repent of our sin within our own natural power for "no one does good, no, not even one" (Romans 3:12; Psalm 14) We cannot turn to God as sons of Adam. We are wicked and depraved. Repenting of sins is a good thing but we lack the ability to do actual good in the sight of God the only good.
+This is one of the most practical sentences in the whole confession. It is our duty to repent of our **particular known sins, particularly**.
 
-But ah, look at Christ! He has come to be your God-owed obedience and he is your God perfection! And he has saved you and covers you in his righteousness. Yes, our works before God are as filthy rags. But because God has cleansed you, given you his own heart, his own Spirit, causes you to obey him because he gave you his only begotten Son, you and I, now sons of the Almighty God *get* to repent of our sins.
+It is easy to say, "Lord, forgive me for all of my sins." Nobody has ever been embarrassed by that prayer. It's a lot harder to say, "Lord, I lied to my wife this morning, and I did it to make myself look better."
 
-The Confession properly reads, "so it is every man's duty to repent of his particular known sins particularly." Do not distraught, beloved. You and I cannot repent of our sins perfectly because we were once foolish and led astray. God knows that! That is why he sent his Son not for you to try harder but to give you rest for your weary soul and your broken heart. 
+Look at Zacchaeus. He didn't say, "Mistakes were made." He knew exactly whom he had cheated, and he had a number in mind. He would pay it back four times over.
 
-We cannot come to God on our own. God has to come to us. He is so far and we are so sinful. We dare not approach the throne of grace because the gap between us and him is infinite.
+Name it. Say what it was. If you have hurt somebody, then go to that person and make it right.
 
-It will take an infinite being to cross an infinite gap to save a wretch like me. Fortunately, God is infinite, Father is God, Son is God, and the Spirit and therefore, the Triune God is infinite. He spans the gap so that you and I will eb with him forever and ever. Amen.
+But why is it that we don't? Usually, it's because we are afraid. If I say it out loud, then it is real, and God might finally be done with me.
+
+He won't be. You are not telling him something that he doesn't already know. Christ has already died for that sin, by name. That is what makes us free to be honest. We don't repent in order to get God to come near to us. The gap between us and him was infinite, and we never could have crossed it. But the infinite God has already crossed it, in his Son.
+
+So we *get* to repent. The children of God get to walk right up to their Father, say exactly what they have done, and be forgiven.
+
+And don't be distraught if you can't remember them all. You can't. That is why Christ didn't come to tell you to try harder. He came to give rest to your weary soul. Repent of what you know. He has already paid for the rest.

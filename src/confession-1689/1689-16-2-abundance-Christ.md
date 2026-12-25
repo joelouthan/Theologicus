@@ -20,29 +20,33 @@
 
 >James 2:18 But someone will say, “You have faith, and I have works.” Show me your faith without works, and I will show you faith by my works.
 
-By no means that doing good works makes one saved unto God. Keep this in mind: those who are willfully disobedient to God are not of God. And yes, I am aware that because of our fallen natures, we are judgmental towards others not ourselves and think, "Yes, those people who sin continuously and call themselves Christian when they are not."
-
-But when the morally good does good things, we often fall in the trap of "I am good because I am doing good things." But here are big facts: you obeying God and doing the works which he alone can deemed good is actual fruit of the indwelling of God in you. Can you do good deeds to serve your neighbor? Can you love your enemy? If you answer yes, then that is the work of God in you.
-
 >Matthew 7:17–18 In the same way, every good tree produces good fruit, but a bad tree produces bad fruit. A good tree can’t produce bad fruit; neither can a bad tree produce good fruit.
+
+Good works don't make you a Christian, just as apples don't make a tree into an apple tree. But if it *is* an apple tree, then sooner or later, there will be apples.
+
+That is what the confession means by **fruits and evidences**. Can you love your neighbor? Can you love your *enemy*? Where did that come from? It didn't come from you. That is the work of God in you.
+
+But be careful how you use this. We are very good at inspecting the fruit on other people's trees.
 
 ### Only Christ is Good: and by them believers manifest their thankfulness
 
 >Psalm 116:12–13 How can I repay the LORD for all the good he has done for me? I will take the cup of salvation and call on the name of the LORD.
 
-This, in turn, gives an heart of worship to God and give thanks for what he has done in you. Ezekiel 36 says it best: God has given you a new heart--his heart. Now you have new desires--desires for him and to worship him.
+How do you repay God? You can't. Look at the psalmist's answer: he takes the cup that God has given to him, and he says thank you. Good works are how the children of God say thank you with their whole lives.
+
+It wasn't always so. By nature, we don't thank God for anything:
 
 >Romans 1:18 For God’s wrath is revealed from heaven against all godlessness and unrighteousness of people who by their unrighteousness suppress the truth,
 
-And.
+And:
 
 >Romans 1:21–23 For though they knew God, they did not glorify him as God or show gratitude. Instead, their thinking became worthless, and their senseless hearts were darkened. Claiming to be wise, they became fools and exchanged the glory of the immortal God for images resembling mortal man, birds, four-footed animals, and reptiles.
 
-And.
+And:
 
 >Jeremiah 17:9 The heart is more deceitful than anything else, and incurable — who can understand it?
 
-Because we were born children of God, we have all exchanged the glory of God for the glory of ourselves. We have exchanged the right worship of the One True God to worship, adore, focus, fixed, navel-gazed, and internalize unto ourselves. But then God, only good, merciful, and lovely, looks upon your wicked heart, pulls it out and replaces it with his own.
+We had traded the glory of God for ourselves. And then God took out that heart and gave us a new one. Now we have new desires, and one of them is to thank him.
 
 ### Only Christ is Good: strengthen their assurance
 
@@ -52,13 +56,19 @@ Because we were born children of God, we have all exchanged the glory of God for
 
 >2 Peter 1:5–11 For this very reason, make every effort to supplement your faith with goodness, goodness with knowledge, knowledge with self-control, self-control with endurance, endurance with godliness, godliness with brotherly affection, and brotherly affection with love. For if you possess these qualities in increasing measure, they will keep you from being useless or unfruitful in the knowledge of our Lord Jesus Christ. The person who lacks these things is blind and shortsighted and has forgotten the cleansing from his past sins. Therefore, brothers and sisters, make every effort to confirm your calling and election, because if you do these things you will never stumble. For in this way, entry into the eternal kingdom of our Lord and Savior Jesus Christ will be richly provided for you.
 
-And you are going to see this in your life, maybe not day to day, but more "one degree of glory to another." If you stay fixed on yourself to try to determined if Christ is in you, then you will always miss it. But look back on your lifetime and see that God was always doing the work, always giving the growth, always willfully bringing you to maturity, discipling you and conforming you to the image of his Son.
+When you see God at work in your life, it encourages you. It should!
+
+But you will probably miss it if you check every day. Children don't notice that they are growing. Then they put on last year's jeans. So don't stare at today. Look back over the years, and see what God has done. He has always been at work, and he has always been the one giving the growth.
+
+(There is more about assurance in [Chapter 18](./1689-18-0-index.md).)
 
 ### Only Christ is Good: edify their brethren, adorn the profession of the gospel
 
 >Matthew 5:16 In the same way, let your light shine before others, so that they may see your good works and give glory to your Father in heaven.
 
-And this is true prophesy: that we preach the gospel of Christ to every creature to the ends of the earth because Christ is with you till the end of the age. (Mark 16:15, Matthew 28:20)
+Our good works are also for other people. They build up our brothers and sisters. And they **adorn** the gospel. They make it look as beautiful as it really is.
+
+You can't live the gospel *instead* of telling it. People need to hear it. (Mark 16:15) But if we tell them that God is love and then treat them like garbage, then why should they listen to us?
 
 ### Only Christ is Good: stop the mouths of the adversaries, and glorify God
 
@@ -68,28 +78,30 @@ And this is true prophesy: that we preach the gospel of Christ to every creature
 
 >Philippians 1:11 filled with the fruit of righteousness that comes through Jesus Christ to the glory and praise of God.
 
-And the right prophesy of what Christ has done will always silence the mouths of the adversaries--that those who would unload unspeakable burdens upon you that you cannot bear, Christ was sent to save us from our sins.
+There will always be people who say terrible things about Christians. Peter doesn't tell us to win the argument. He tells us to *do good*. A quiet life of love is very hard to argue with.
+
+And some of our adversaries are the ones who want to load us down with burdens that God never gave us. The answer to them is the same Savior who said this:
 
 >Matthew 11:28-30 “Come to me, all of you who are weary and burdened, and I will give you rest. Take up my yoke and learn from me, because I am lowly and humble in heart, and you will find rest for your souls. For my yoke is easy and my burden is light.”
-
-All the legalism and carnal wickedness will seek to destroy us. Christ has come to give us his righteousness so that can be saved unto God forever. And this is completely based on what Christ has done--not what we have done.
 
 ### Only Christ is Good: whose workmanship they are, created in Christ Jesus thereunto
 
 >Ephesians 2:8–10 For you are saved by grace through faith, and this is not from yourselves; it is God’s gift—not from works, so that no one can boast. For we are his workmanship, created in Christ Jesus for good works, which God prepared ahead of time for us to do.
 
-Look at what God has given you: salvation, grace, and faith. Now we have nothing to boast about but we get to worship God alone! We get to shower him with praise and thanksgiving.
+Read that slowly. We are not saved *by* good works. We are saved *for* good works. God made us new, he prepared the works ahead of time, and now we get to walk in them.
 
-And we need not to give God anything for he needs nothing and is not served by human hands. (Acts 17:25) All of the good works that you are to do have been ordained by God for you to do. But what is the purpose of these good works?
+So what are they for? They aren't for God. He needs nothing, and he is not served by human hands. (Acts 17:25)
 
 >Matthew 22:37-40 He said to him, “Love the Lord your God with all your heart, with all your soul, and with all your mind. This is the greatest and most important command. The second is like it: Love your neighbor as yourself. All the Law and the Prophets depend on these two commands.”
 
-Go, love your neighbor as yourself.
+Go and love your neighbor.
 
 ### Only Christ is Good: that having their fruit unto holiness they may have the end eternal life
 
 >Romans 6:22 But now, since you have been set free from sin and have become enslaved to God, you have your fruit, which results in sanctification—and the outcome is eternal life!
 
-We will never be perfect on this side of heaven. Our glory by God is given to us by God when we see God face to face. But while we are on this earth, we are forever secured unto God because everything that Christ did to save us from our sins is completed and perfectly--once and for all.
+Look at the order. We were set free. Then comes the fruit, which is holiness. And at the end is eternal life. We don't earn that life by our fruit. But the road that God has put us on does go somewhere, and it leads home.
 
-We have the Christ. Praise his holy name!
+We won't be perfect on this side of heaven. But Christ was, and everything that he did to save us is finished.
+
+Praise his holy name!

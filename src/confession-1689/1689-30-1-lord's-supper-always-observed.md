@@ -18,16 +18,14 @@
 
 >1 Corinthians 10:16–21 The cup of blessing that we bless, is it not a sharing in the blood of Christ? The bread that we break, is it not a sharing in the body of Christ? Because there is one bread, we who are many are one body, since all of us share the one bread. Consider the people of Israel. Do not those who eat the sacrifices participate in the altar? What am I saying then? That food sacrificed to idols is anything, or that an idol is anything? No, but I do say that what they sacrifice, they sacrifice to demons and not to God. I do not want you to be participants with demons! You cannot drink the cup of the Lord and the cup of demons. You cannot share in the Lord’s table and the table of demons.
 
-I will say only this: why do we go to church? Is it worship God? Yes. Is it to sit under the preaching of the word? Absolutely. Is it pray and confess and be given of assurance. All of that.
+What is the Lord's Supper *for*? The confession gives a whole list. We remember Christ's death, and we show it to each other. God uses it to strengthen our faith. He feeds us with it, and we grow. We promise ourselves to him again. And we are reminded that we belong to him and to each other.
 
-But there is one thing that the entire Lord's Day points to: we go to the service to receive the only thing that we absolutely need that can only be given by God the Father himself--that his only begotten Son, the Lord Jesus Christ.
+That's a lot for a bite of bread and a sip of wine.
 
-And we receive the Son of God in the Lord's Supper--the bread and the wine.
+So why do we go to church? To worship God? Yes. To hear the Word preached? Absolutely. To pray, to confess our sins, and to hear that we are forgiven? All of that. But everything that we do on the Lord's Day is pointing to one thing. We go to receive what only the Father can give us, and that is his Son.
 
-You are receiving the Christ.
+And at the table, he puts it into your hand. "This is for *you*."
 
-Pastors, you as ministers are given the Christ to each individual and blessing them with the Christ.
+So here is my question. Why wouldn't you do this every Sunday? The Bible doesn't tell us exactly how often, and other churches do it differently. But if somebody offered you Christ, then would you tell him, "No, thanks, I had some last month"?
 
-So my question is this: why would you not do this every Lord's Day service? You get to partake of the Christ. Would you not want it every Sunday?
-
-Give me the Christ!
+Give me Christ!

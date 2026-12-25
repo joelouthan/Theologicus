@@ -26,37 +26,41 @@
 
 >1 Peter 1:10–11 Concerning this salvation, the prophets, who prophesied about the grace that would come to you, searched and carefully investigated. They inquired into what time or what circumstances the Spirit of Christ within them was indicating when he testified in advance to the sufferings of Christ and the glories that would follow.
 
-You must consider all that is God!
+Here is a question that people have asked for centuries: if Jesus did not die until about two thousand years ago, then how was anybody saved before that?
 
-Our Lord who does not change from the outside in and the inside out:
+The confession's answer is that they were saved by the same cross. The price had not **actually** been paid yet. But the benefits of it were already being given out.
+
+Think about buying something on credit. You take it home today, and the payment comes later. Nobody calls that stealing, as long as the payment is certain. God was saving people from the days of Adam on the strength of a payment that could not fail to come.
+
+And why couldn't it fail? Because of who God is.
+
+He does not change:
 
 >Malachi 3:6 “Because I, the LORD, have not changed, you descendants of Jacob have not been destroyed.
 
-Our Lord who is all wise and all knowing and therefore is incapable of learning or discovering anything additional because he knows all things. For:
+>James 1:17 Every good and perfect gift is from above, coming down from the Father of lights, who does not change like shifting shadows.
+
+He knows all things, and he will never discover something that he had not planned for:
 
 >Isaiah 40:13–14 Who has directed the Spirit of the LORD, or who gave him counsel? Who did he consult? Who gave him understanding and taught him the paths of justice? Who taught him knowledge and showed him the way of understanding?
 
-And Triune God--Father, Spirit, and the Son--do not and have not changed. For:
-
->James 1:17 Every good and perfect gift is from above, coming down from the Father of lights, who does not change like shifting shadows.
-
-And each person of the Godhead have always been spirit. For:
+He is spirit, and he is not bound to one time and place as we are:
 
 >John 4:24 God is spirit, and those who worship him must worship in Spirit and in truth.”
 
 >Deuteronomy 4:15–16 “Diligently watch yourselves—because you did not see any form on the day the LORD spoke to you out of the fire at Horeb—so you don’t act corruptly and make an idol for yourselves in the shape of any figure: a male or female form,
 
-Now why I am driving this.
-
-Because the Son is God, spirit, eternal, and does not change, we have firmly established that while Christ did not accomplish his mission of saving his people from their sins until he died on the cross, because of all of who God is, the Son was able to communicate the virtue, efficacy, and benefit of his work to the elect in all ages. For:
-
->Hebrews 1:1 Long ago God spoke to the fathers by the prophets at different times and in different ways.
-
-And in that, because everything that God promises will absolutely come to past:
+And when he makes a promise, it is as good as done:
 
 >2 Corinthians 1:20 For every one of God’s promises is “Yes” in him. Therefore, through him we also say “Amen” to the glory of God.
 
-The salvation of Christ was going to happen whether we believe him or not. God does not operate within our confines and our limitations and our reality. He is far above our sins and our gods.
+So how did the people of God come to know about Christ before he came? God told them:
+
+>Hebrews 1:1 Long ago God spoke to the fathers by the prophets at different times and in different ways.
+
+The confession names three ways that he did it. He gave them **promises**, like the seed of the woman who would crush the serpent's head. He gave them **types**, which were living pictures of what was to come, like the rock that was struck in the wilderness so that thirsty people could drink. And he gave them **sacrifices**, one lamb after another, year after year, until John the Baptist finally pointed at a man and said, "Look, the Lamb of God!"
+
+They saw the shadow, and we see the one who cast it. But it was always Christ.
 
 ### and the Lamb slain from the foundation of the world
 
@@ -64,26 +68,24 @@ The salvation of Christ was going to happen whether we believe him or not. God d
 
 >Ephesians 1:4 (ESV) even as he chose us in him before the foundation of the world, that we should be holy and blameless before him.
 
-It is because God is absolute that before the foundations of the world were in place--before Genesis 1:1--Christ was slain. For:
+Christ was slain at one moment in history, on a hill outside of Jerusalem. But in the plan of God, that was settled before Genesis 1:1. Before there was a sinner, there was a Savior.
 
 >John 17:24 “Father, I want those you have given me to be with me where I am, so that they will see my glory, which you have given me because you loved me before the world’s foundation.
 
-Because of the Father and Son promised, we were saved. 
+Because of what the Father and the Son had promised, we were saved.
 
-Yes! Despite our fall. Despite our wickedness and our sin and out trespass and our iniquities. On our worst and best days. When we think we do good but for impure reasons. And we think we have pure reasons, and have fooled ourselves. When we respond in bitterness, gossip, anger, and lust because we have deceived ourselves that we are gods of our little worlds of sand--but we're the ones made from dust?
+Yes! Despite our fall. Despite our wickedness, our trespasses, and our iniquities. On our worst days and on our best days. When we do good for impure reasons, and when we fool ourselves into thinking that our reasons are pure. When we respond with bitterness, gossip, anger, and lust, as though we were the gods of our own little worlds of sand, and we're the ones who are made from dust.
 
-And when the fiery darts and lies and accusations and truths and temptations of the enemy and the world finds our flesh and sinks deep into our being and as the sizzling aroma of our skin reaches our nostrils and our minds, we change our minds and flee in desperation away from the only one who is good.
+And when the fiery darts of the enemy find our flesh and sink deep, his lies, his accusations, and his temptations, and we flee in desperation *away* from the only one who is good.
 
-Despite all of that, we were saved.
+Despite all of that, God had already provided the Lamb.
 
 ### being the same yesterday, and to-day and for ever
 
 >Hebrews 13:8 Jesus Christ is the same yesterday, today, and forever.
 
-Because God alone is eternally absolute and love and wise and holy and merciful and gracious.
+The Christ who saved Abraham is the Christ who saved you. He is not a kinder version of the God of the Old Testament. He is the same God, and he always has been.
 
-Because he saw our desperate state and rescued us from hell.
-
-And he decided before the moment we could have sinned.
+He saw our desperate state, and he rescued us from hell. And he had decided to do it before we could have ever sinned.
 
 He alone is God.

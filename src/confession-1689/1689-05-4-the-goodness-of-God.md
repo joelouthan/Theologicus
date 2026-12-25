@@ -22,39 +22,45 @@
 
 >Romans 11:32–34 For God has imprisoned all in disobedience so that he may have mercy on all. Oh, the depth of the riches and the wisdom and the knowledge of God! How unsearchable his judgments and untraceable his ways! For who has known the mind of the Lord? Or who has been his counselor?
 
-In this section of Chapter 5, we are finally dealing with the question that some have dared to ask:
+In this paragraph, we are finally dealing with the question that some have dared to ask:
 
 "Is God the author of sin?"
 
-But let us not be quick to forget and we need to be oft reminded: God is all powerful, all knowing, and holy, holy, holy.
+The confession will answer it. But notice where the confession begins. Before it says a single word about sin, it reminds us who God is: almighty in power, unsearchable in wisdom, and infinite in goodness.
 
-God is perfectly might, fullest of wisdom, and the only source of good.
-
-God is almighty power, unsearchable wisdom, and infinite goodness.
-
-To engage with such a titillating question of "God as author of sin?" to be aptly and forever reminder of who God is. There is no exception. 
+We need to begin there, too. If we come to this question having forgotten that God is holy, holy, holy, then we will get the answer wrong.
 
 ### so far manifest themselves in his providence
 
 >2 Samuel 24:1 The LORD’s anger burned against Israel again, and he stirred up David against them to say, “Go, count the people of Israel and Judah.”
 
-In all that he does, in whatever he does, however he provides, he does from himself who is the source of goodness.
+This is a hard verse. David's census was a sin, and the text says that God stirred him up to do it. Keep that verse in mind, because the Bible has more to say about that census.
+
+For now, hold on to this: in all that God does, he acts out of who he is. There is no moment in his providence when he stops being powerful, wise, or good.
 
 ### that his determinate counsel extendeth itself even to the first fall
 
 >1 Chronicles 21:1 Satan rose up against Israel and incited David to count the people of Israel.
 
-God himself ordained the actions of Satan:
+It is the same census. Samuel tells us that God stirred up David. Chronicles tells us that Satan did. And when it was over, David said that *he* had sinned. (2 Samuel 24:10)
+
+All three are true. Satan meant it for evil. David did it out of his own heart. And God, in his righteous anger against Israel, ruled over both of them.
+
+Satan cannot so much as move unless God gives him room:
 
 >Job 1:12 “Very well,” the LORD told Satan, “everything he owns is in your power. However, do not lay a hand on Job himself.” So Satan left the LORD’s presence.
 
-God himself knew and ordained the actions of Adam and Eve. He could have stopped their actions. He could have not created them. He could have not created the angels and thus, not created Lucifer. He could have prevented all the pain, and sin, and brokenness, and iniquity.
+This goes all the way back to **the first fall**. God knew what Adam and Eve would do, and he ordained it. He could have stopped them. He could have not created them. He could have not created the angel who became Satan. He could have prevented all of the pain, the sin, and the brokenness.
 
 ### and all other sinful actions both of angels and men
 
 >2 Kings 19:28 Because your raging against me and your arrogance have reached my ears, I will put my hook in your nose and my bit in your mouth; I will make you go back the way you came.
 
-He could have prevented my dad abusing me. He could have prevented my mom from leaving me when I was 6 never to return. He could have protected me from my stepmom. He could have protected me where my grandmother failed to do so. He could have stopped my previous failed marriages.
+The king of Assyria thought that nobody could stop him. God led him around by the nose.
+
+So God could have stopped the people who sinned against me, too.
+
+He could have prevented every bit of it.
 
 ### and that not by a bare permission
 
@@ -85,9 +91,13 @@ He could have prevented my dad abusing me. He could have prevented my mom from l
 >
 ><sup>12</sup> He humbles the spirit of leaders; he is feared by the kings of the earth.
 
-He could have. But what everybody, including myself, meant for evil, God, in his almighty power, unsearchable wisdom, and the source of all good, did not only stop the evil but ordained it for his glory and my good and the good of others.
+He could have.
 
-God is not above ordaining the worst kinds of evil if it means that his people are saved unto himself forever.
+But he did not just stand by, either. That is what the confession means when it says **not by a bare permission**. God was not in heaven wringing his hands, letting evil happen and hoping to clean it up later. What everybody, including myself, meant for evil, God ordained for his glory, for my good, and for the good of others.
+
+I know how hard that is to hear if you have been sinned against. But think about the alternative. If God only watched it happen, then your suffering had no purpose at all. The Psalm says that even human wrath will praise him.
+
+God is not above ordaining even the worst kinds of evil if it means that his people will be saved to him forever. The proof is the cross.
 
 ### which also he most wisely and powerfully boundeth, and otherwise ordereth and governeth
 
@@ -128,17 +138,37 @@ God is not above ordaining the worst kinds of evil if it means that his people a
 >
 ><sup>18</sup> doing justice for the fatherless and the oppressed so that mere humans from the earth may terrify them no more.
 
+God **boundeth** evil. He sets limits on it. It can go this far and no farther.
+
+The psalmist does not feel that at first. He asks why God is standing so far away. He watches the wicked hunt down the helpless and get away with it. If you have ever been the helpless one, then you know that prayer.
+
+But by the end, he knows this: God has seen all of it. He has taken the matter into his own hands. He is a helper of the fatherless, and he will do justice for the oppressed.
+
+No one who has ever harmed you has gotten away with it. Either Christ has borne the wrath of God for that sin, or the sinner will.
+
 ### in a manifold dispensation to his most holy ends
 
->Genesis 1:20 Then God said, “Let the water swarm with living creatures, and let birds fly above the earth across the expanse of the sky.”
+>Genesis 50:20 You planned evil against me; God planned it for good to bring about the present result—the survival of many people.
+
+**Manifold** means "many and varied." God has more ways of bringing good out of evil than we could ever count. Joseph's brothers sold him into slavery, and God used it to feed nations, including those same brothers.
+
+God's **ends** are always holy, even when the people whom he uses are not.
 
 ### yet so, as the sinfulness of their acts proceedeth only from the creatures
 
 >Isaiah 10:6–12 I will send him against a godless nation; I will command him to go against a people destined for my rage, to take spoils, to plunder, and to trample them down like clay in the streets. But this is not what he intends; this is not what he plans. It is his intent to destroy and to cut off many nations. For he says, “Aren’t all my commanders kings? Isn’t Calno like Carchemish? Isn’t Hamath like Arpad? Isn’t Samaria like Damascus? As my hand seized the kingdoms of worthless images, kingdoms whose idols exceeded those of Jerusalem and Samaria, and as I did to Samaria and its worthless images will I not also do to Jerusalem and its idols?” But when the Lord finishes all his work against Mount Zion and Jerusalem, he will say, “I will punish the king of Assyria for his arrogant acts and the proud look in his eyes.”
 
+Read that one slowly, because it answers our question. God sent Assyria against his rebellious people. Assyria was the rod in his hand. But the king of Assyria had no intention of obeying God. All he wanted was to destroy, plunder, and brag about it.
+
+It was one event with two intentions. God meant it for justice. The king meant it for his own glory. And when God had finished his work, he punished the king for his arrogance.
+
+God ordained it. The sin still came only from the sinner.
+
 ### and not from God, who, being most holy and righteous
 
 >Psalm 1:6 For the LORD watches over the way of the righteous, but the way of the wicked leads to ruin.
+
+God does not look at righteousness and wickedness and shrug. He watches over the one and brings the other to ruin. He could not do that if sin came from him.
 
 ### neither is nor can be the author or approver of sin
 
@@ -146,10 +176,12 @@ God is not above ordaining the worst kinds of evil if it means that his people a
 
 >Ecclesiastes 7:29 Only see this: I have discovered that God made people upright, but they pursued many schemes.”
 
-And if any of this does not make sense for your life or my life, consider this.
+So, is God the author of sin? No. He neither is nor can be. He does not write it, and he does not approve of it.
 
-It pleased God to ordain the sins of Judas Iscariot to betray his perfect and only begotten Jesus Christ who is always perfect innocent.  Just as he rose the Pharaoh to power and crushed in order to save Moses and his people, so to he rose his son and was pleased to crush him in order all who looked upon his Son would be saved.
+And if that does not yet make sense of your life or of mine, then consider this.
 
-God does not wink at sin. God does not turn away from our sinful thoughts and actions. God does not play both sides of the board. Yet, God ordains the sin of angels and men. God presents the objects of temptation to expose the sin that is still within our hearts. 
+It pleased God to ordain the sin of Judas Iscariot, who betrayed God's perfect, innocent, and only begotten Son. God raised up Pharaoh and brought him down in order to save his people out of Egypt. And the Lord was pleased to crush his own Son (Isaiah 53:10) so that everyone who looks to him would be saved.
 
-Evil is still evil. Good is good. Our sin is still sin against God. God is the only source of good. And in his ordination, we are here. We are here, born and broken in sin, but rescued and redeemed by the Lord Jesus Christ. Blessed be his glorious name forever.
+God does not wink at sin. God does not ignore our sinful thoughts and actions. God does not play both sides of the board. Evil is still evil. Good is still good. Our sin is still sin against God, and God is still the only source of good.
+
+And in his providence, here we are. We were born in sin and broken by it, but we have been rescued and redeemed by the Lord Jesus Christ. Blessed be his glorious name forever.

@@ -20,24 +20,12 @@
 
 >Philippians 1:1 Paul and Timothy, servants of Christ Jesus: To all the saints in Christ Jesus who are in Philippi, including the overseers and deacons.
 
-This particular exposition--I might have to put a pin in it and come back to it. This thought is too personal for me to speak about it. Perhaps, when I have cooled off and I can speak about it in a calmer fashion.
+The confession says that a church has members and officers, and that there are two kinds of officers. There are **bishops or elders**, and there are **deacons**. (*Bishop*, *elder*, and *pastor* are three names for the same job. In Acts 20, Paul sends for the *elders* and tells them that the Spirit has made them *overseers*.)
 
-But until then, I will quote Steven J. Lawson, "There needs to be less preachers and pastors, not more. We need to desperately reduce the number of pulpits and combine a lot of churches."
+Here is what I think. We need fewer pastors, not more.
 
-Depending on your church upbringing, if you were like me, who grew up megachurch evangelical, you might be tempted to think that reducing the number of small churches and combining them would be good and proper.
+You might think that this means shutting down the little churches and leaving the big ones alone. After all, look at the numbers! They must be doing something right! No. God isn't impressed by the numbers.
 
-But obviously, megachurches should not be touched because they are doing it right because look at the numbers because might makes right and majority rules.
+What I mean is that too many men have been handed the title of *pastor* because they were gifted, or because they had charisma. Nobody ever tested them against 1 Timothy 3 and Titus 1. And then they fell, and they took a lot of people down with them.
 
-God looks at none of that.
-
-I cannot speak for small churches but way too many men, mostly who have not been tested against 1 Timothy 3 and Titus 1, were given the title pastor without qualifications--due to gifting or charisma.
-
-But they were never tested so they sin grievously and fall from grace.
-
-We need less pastors not more.
-
-I have never served as a pastor. But I do know what the word says.
-
-I think we should have less pastors not more.
-
-Just pastors who have been tested against Scriptures.
+I have never served as a pastor. But I can read what the Word says. We need pastors who have been tested.

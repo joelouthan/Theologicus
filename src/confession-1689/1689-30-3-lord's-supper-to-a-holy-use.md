@@ -16,8 +16,12 @@
 
 ## A Thought
 
-In the past, I have definitely administered communion when I was not ordained by a pastor. Now that I see the Scriptures and this doctrine has been crystallized for me, I would not do that again. Similarly to what I wrote about administration and baptism, [^1] this now becomes a conviction for myself. I would not administer communion unless I was ordained by a pastor.
+In the upper room, Jesus prayed. He took bread, and he broke it. He took a cup. And he gave them both to his friends. The confession tells ministers to do the same thing. It's still ordinary bread, and it's still ordinary wine. But it has been set apart for something holy.
 
-Reminder that these are my convictions and not necessarily the convictions of other Christians.
+And notice that the ministers eat, too. They don't stand above the table. They need Christ as much as we do.
+
+In the past, I served communion when I hadn't been ordained. Now that I see what the Scriptures teach, I wouldn't do that again. It's the same conviction that I have about baptism.[^1]
+
+Those are my convictions. Other Christians may not share them.
 
 [^1]: [28.2 The Ordinances: Commission by Christ](1689-28-2-the-sacraments-commission-by-christ.md)

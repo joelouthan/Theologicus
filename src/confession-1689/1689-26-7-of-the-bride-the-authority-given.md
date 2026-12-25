@@ -24,28 +24,16 @@
 
 >2 Corinthians 2:6–8 This punishment by the majority is sufficient for that person. As a result, you should instead forgive and comfort him. Otherwise, he may be overwhelmed by excessive grief. Therefore I urge you to reaffirm your love to him.
 
-We have many people, since the sins of Adam and Eve, faught with power trying to feebly build their own little kingdoms of sand.
+Christ has given each local church everything that it needs in order to worship him and to discipline its own members. It doesn't have to get permission from a bishop or a headquarters somewhere.
 
-They have no real authority over people--just wolves who have swayed even the elect in order to devour on the little lambs of God.
+That is real authority, and it's frightening what people do with it. Ever since Adam and Eve, we have been trying to build our own little kingdoms out of sand. Some men get hold of a church and use it to devour the lambs.
 
-But the real authority of pastors is not an absolutely authority or self-given authority but only one that is assumed authority given to certain individuals by God by only what is explicitely stated in his Holy Scriptures.
+So notice the limit. Christ gave this power, and he told us how to use it. A pastor's authority goes as far as the Scriptures go, and it stops there. Anything beyond that is, as they say, above his pay grade.
 
-Anything outside of that is extra-biblical or as a common phrase used today, "above our paygrades."
+Here is one example. Many people are carrying trauma, and it has taken a huge toll on them. Some pastors are too quick to dismiss good therapy. Others try to do it themselves, without any training, and they do far more harm than good.
 
-We should not feign expertise when we have none.
+A good pastor can see that somebody is hurting. And if he isn't equipped to help, then he knows it, and he points that person to somebody who is. I would look first for a counselor who is trained in trauma and who is also a believer.[^1]
 
-In today's context, we have the onset of trauma that has taken a huge toil on the mental health of most people. 
+It takes wisdom to know where your authority ends. If you don't have it, then ask God for it. He gives it generously. (James 1:5)
 
-Some pastors foolishly open their mouths and too quickly dismissed the advantage of good, solid therapy especially counsel which is trauma-informed and practiced by a fellow believer.[^1] 
-
-Some pastors grievously which have not been properly trained take upon themselves to help someone who has experienced much trauma and end up doing way more harm than good.
-
-These are two examples of men who are at least foolish and at most, trying to do something way above their paygrade.
-
-A good pastor is one who can see the issues, see the hurt, see the trauma, and see that this person before them will need real help--something that the pastor is not equipped to do so rightfully--and points them in that good direction.
-
-God has granted us this authority and only by what is given through the Scriptures. And remember, according to James 1, there is wisdom by God which he will grant to us if we ask for it.
-
-Be wise and ask for wisdom.
-
-[^1]: Not an absolute impossibity but I would say that the road to recovery is much harder that it has to be if seeking help from someone who does not share your worldiview
+[^1]: It isn't impossible otherwise. But I think that the road to recovery is a lot harder when the person who is helping you doesn't share your worldview.

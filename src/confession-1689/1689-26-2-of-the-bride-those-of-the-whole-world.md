@@ -22,25 +22,25 @@
 
 >Acts 11:26 and when he found him he brought him to Antioch. For a whole year they met with the church and taught large numbers. The disciples were first called Christians at Antioch.
 
-Let me add to that the following verses:
+The last paragraph was about the church that only God can see. This one is about the church that *we* can see.
 
->1 John 2:2 He himself is the atoning sacrifice for our sins, and not only for ours, but also for those of the whole world.
+So whom should we call a Christian? The confession's answer is a generous one. It is everybody, anywhere in the world, who professes the gospel and tries to obey Christ. It calls them **visible saints**. It doesn't say that they have to be Reformed. It doesn't say that they have to be Baptists.
 
-And
+But it does draw two lines. The first is **errors everting the foundation**. *Everting* means *overturning*. There are mistakes, and then there are mistakes that knock the whole house down. If somebody denies that Jesus is God, or that he died and rose again for our sins, then he has denied the faith itself. The second is **unholiness of conversation**, which means a way of living that makes a lie out of what we say.
+
+Inside of those lines, we can disagree about a lot. We can argue about church government, baptism, and how to do evangelism. Those things matter. But they don't make somebody a Christian. They make him a Christian with certain convictions.
+
+Let me be blunt. Being Reformed doesn't make you any closer to God. Being in a certain denomination doesn't make you *more* saved. Being a Charismatic doesn't make you a super Christian. There is only one thing that saves anybody:
 
 >1 Timothy 2:5-6 For there is one God and one mediator between God and mankind, the man Christ Jesus, who gave himself as a ransom for all, a testimony at the proper time.
-
-In other words:
 
 >John 3:16 For God loved the world in this way: He gave his one and only Son, so that everyone who believes in him will not perish but have eternal life.
 
-We can debate doctrine and theology of non-primary order. Things like evangelism, church government, baptism, and so forth. Those things do not make someone a Christian--just a Christian with certain convictions.
+And his people are all over the world:
 
-Let me be blunt: being Reformed or Calvinist does not make one closer to God. being in a certain denomination makes you saved or more saved. Being Charismatic does not make one a super Christian. For:
+>1 John 2:2 He himself is the atoning sacrifice for our sins, and not only for ours, but also for those of the whole world.
 
->1 Timothy 2:5-6 For there is one God and one mediator between God and mankind, the man Christ Jesus, who gave himself as a ransom for all, a testimony at the proper time.
-
-So to that end, **All persons throughout the world, professing the faith of the gospel** should indeed be in a particular congregation of their choosing.
+(I talk about what "the whole world" means in [8.8](./1689-08-8-the-work-of-the-lord.md).)
 
 ### and of such ought all particular congregations to be constituted
 
@@ -48,18 +48,16 @@ So to that end, **All persons throughout the world, professing the faith of the 
 
 >Ephesians 1:20–22 He exercised this power in Christ by raising him from the dead and seating him at his right hand in the heavens—far above every ruler and authority, power and dominion, and every title given, not only in this age but also in the one to come. And he subjected everything under his feet and appointed him as head over everything for the church,
 
-My Evangelistic self dies hard. In other words, I want my particular denomination (Reformed Baptist) to be readily available so that all of my siblings can attend to "kind" of church. But that is what Christ has in store for his siblings. I want my more of churches planted everywhere.
+And those people belong in actual churches, with actual addresses.
 
-But what makes the invisible church so amazing is that, out of that, the visible church--the denominations and movements that have sprung forth from the Resurrection of our Lord Jesus Christ--is the most remarkable thing to be hold.
-
-And I know that is not the case for the entire world. And I know that we might not agree on all points. But according to the blessed creeds of the Christian (the following taken from the Nicene Creed):
+My evangelistic self dies hard. I would love to see more churches like mine planted everywhere. But Christ's family is so much bigger than my denomination, and I love that. We don't agree about everything. But for well over a thousand years, Protestants, Catholics, and Orthodox have confessed the Nicene Creed. (This is the Western form of it. The Orthodox don't say "and the Son.") We believe in the Father:
 
 >I believe in one God,  
 >the Father almighty,  
 >maker of heaven and earth,  
 >of all things visible and invisible.  
 
-... each other us--whether Protestant, Catholic, or Orthodox--are all united and completely unified under the cross of Christ:
+We believe in the Son, who came down for us, died, and got back up:
 
 >I believe in one Lord Jesus Christ,  
 >the Only Begotten Son of God,  
@@ -69,19 +67,13 @@ And I know that is not the case for the entire world. And I know that we might n
 >begotten, not made, consubstantial with the Father;  
 >through him all things were made.
 
-For all of us and our salvation:
-
 >For us men and for our salvation  
 >he came down from heaven,  
 >and by the Holy Spirit was incarnate of the Virgin Mary,  
 >and became man.  
 
-For our sake, Christ died for our sins according to the Scriptures:
-
 >For our sake he was crucified under Pontius Pilate,  
 >he suffered death and was buried,
-
-And was resurrected on the first Easter Sunday:
 
 >and rose again on the third day  
 >in accordance with the Scriptures.  
@@ -91,16 +83,18 @@ And was resurrected on the first Easter Sunday:
 >to judge the living and the dead  
 >and his kingdom will have no end.
 
-We are born again by the sheer mercies, grace, and steadfast love of our Father in heaven, through the Christ, by the born again Almighty power of the Holy Spirit:
+We believe in the Holy Spirit, who gives us life:
 
 >I believe in the Holy Spirit, the Lord, the giver of life,  
 >who proceeds from the Father and the Son,  
 >who with the Father and the Son is adored and glorified,  
 >who has spoken through the prophets.  
 
-And to that:
+And we believe that he has a people:
 
 >I believe in one, holy, catholic and apostolic Church.  
 >I confess one Baptism for the forgiveness of sins  
 >and I look forward to the resurrection of the dead  
 >and the life of the world to come. Amen.  
+
+Amen!

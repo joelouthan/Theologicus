@@ -24,37 +24,23 @@
 
 >Hebrews 6:4–5 For it is impossible to renew to repentance those who were once enlightened, who tasted the heavenly gift, who shared in the Holy Spirit, who tasted God’s good word and the powers of the coming age,
 
-You have to deal with the magnitude, vastness and the *almight* of the Lord God Almighty. Start with the Triuneness of God. Each of the persons of the Godhead--Father, Son, and Spirit--are, by themselves, the fullness of God.
+If you have been in church for longer than a moment, then you have seen this. Somebody comes in on fire. He sings, he serves, and he says all of the right things. And then, one day, he walks away from all of it. It is perplexing enough when it happens to a stranger. It breaks your heart when it is your dad, or your brother, or your child.
 
->&#91;. . .&#93; all infinite, without beginning, therefore but one God, who is not to be divided in nature and being, but distinguished by several peculiar relative properties and personal relations; which doctrine of the Trinity is the foundation of all our communion with God, and comfortable dependence on him.
->
->[1689.2.3 The Triune God](./1689-02-3-the-triune-God.md)
+How can that happen? The confession says that people can have **some common operations of the Spirit** without being saved.
 
-And when God himself, whether it be just the Father, just the Son, or just the Spirit, does anything within this material plane, there are the effectual, precise definite work of God and the effects of God on an individual or a people group.
+Think of a bomb. It will destroy its target, but the blast will also be felt for miles around it. Now, that is a terrible analogy, because God's saving power doesn't destroy. It heals and restores. But when the almighty God is at work, everybody nearby will feel it. People are drawn to it. They see lives being changed, and they want some of that. They may even be moved, convicted, and helped for a while.
 
-But when you are dealing with that amount of power--infinite, that is--you have to know that there will be residual effects of that power. Think of any sort of bomb. That bomb will destroy its intended target to be sure but the magnitude of the bomb will have residual effects on the surrounding area. And what is a bomb, even a nuclear warhead, pales in comparison to the power of God.
-
-And that is just it: every analogy I could use to try to compare to God will more than likely be a weapon of destruction. God's holy and righteous saving power is one of salvation, healing, restoration, reconciliation, and love.
-
-If you and I know that the almighty power of God will have residual effects, you and I must know that people might be attracted to that power but, hear this, for all the wrong reasons--even reasons that will lead to their destruction unless God saves them unto himself.
-
-If you have been in church for longer than a moment, you have already seen people attracted to the things of God, do the things of God, and then fall away from the holiness of God for one reason or another. Christians often are perplexed that something like this could have happened. Mostly perplexed because this falling away from grace has happened to someone they know and love--like their dad, or brother, or child.
+But they can want the gifts of God without wanting God.
 
 >Hebrews 6:4–6 For it is impossible to renew to repentance those who were once enlightened, who tasted the heavenly gift, who shared in the Holy Spirit, who tasted God’s good word and the powers of the coming age, and who have fallen away. This is because, to their own harm, they are recrucifying the Son of God and holding him up to contempt.
 
-God said they have merely tasted the heavenly gift. Christ explains this in two places:
-
->Matthew 13:20–21 And the one sown on rocky ground—this is one who hears the word and immediately receives it with joy. But he has no root and is short-lived. When distress or persecution comes because of the word, immediately he falls away.
-
-And
+They had *tasted* the heavenly gift. Jesus explained it in his parable of the soils. The rocky ground was glad to get the seed, but there was no root. And he also said this:
 
 >Matthew 7:21–23 “Not everyone who says to me, ‘Lord, Lord,’ will enter the kingdom of heaven, but only the one who does the will of my Father in heaven. On that day many will say to me, ‘Lord, Lord, didn’t we prophesy in your name, drive out demons in your name, and do many miracles in your name?’ Then I will announce to them, ‘I never knew you. Depart from me, you lawbreakers!’
 
-Christ preaches these sermons not to shake the assurance of his people but rather, to show his people the power of God. When God does something, it will come to pass. And when it does, there are affects on the fringes of that power.
+Notice that he does not say, "I used to know you." He says, "I *never* knew you."
 
-God was so merciful and kind to display his glory to all of the earth. He did this by sending his Son to die for the sins of his people. Some are effectually called by God to be saved by God. Some look at what God has done and they want the gifts and power of God but cannot stand and bear his holiness and goodness. Let the world kick them in the chest, and they fall away. Let God show them who he is, and they fall away. Let the happy times leave them for a moment, and they fallen away.
-
-But for his people, to the believer, to you and I, God saves us and holds us to the utmost.
+Christ did not say these things to shake the assurance of his people. If hearing them makes you run to him, then run! He has never turned away anybody who came. I'll say much more about falling away, and about why God's people never finally do, in [Chapter 17](./1689-17-0-index.md).
 
 ### yet not being effectually drawn by the Father, they neither will nor can truly come to Christ, and therefore cannot be saved
 
@@ -62,53 +48,43 @@ But for his people, to the believer, to you and I, God saves us and holds us to 
 
 >1 John 2:24–25 What you have heard from the beginning is to remain in you. If what you have heard from the beginning remains in you, then you will remain in the Son and in the Father. And this is the promise that he himself made to us: eternal life.
 
-And that is the hard truth we must know of God: God saves whom he will save.
+This is a hard truth. Even the people who heard Jesus say it called it hard, and many of them left. (John 6:60, 66)
 
-And immediately, one might think, "Why doesn't he just save everyone?"
+Our first question is usually, "Why doesn't God just save everyone?"
 
-But we know:
+But that question assumes that people are waiting in line to be let in. We know better:
 
 >Romans 3:10–12 as it is written: There is no one righteous, not even one. There is no one who understands; there is no one who seeks God. All have turned away; all alike have become worthless. There is no one who does what is good, not even one.
 
-And
+And:
 
 >Romans 3:23 For all have sinned and fall short of the glory of God;
 
-We have all sinned mightily and completely against the Holy One of God. That sin deserves death.
-
-We didn't know that because we are ignorant in our trespasses and sins. But God knew this because our sin is against him. And the breaking of the holy and righteous has introduced sin into his creation.
+We don't like it when our mistakes have consequences. We would rather believe that they are not that bad. But our sin is against the holy God, and it is against the people whom he made in his image. And it earns something:
 
 >For the wages of sin is death
 
-We don't our mistakes to have consequences or perhaps, ease up on the consequences. Or we want to think that our mistakes are not that bad--sometimes harmless.
-
-But our mistakes have consequences. The bigger the mistake, the more severe the consequence. When we sin, we sin against either God himself or against the creation he created in his likeness and image--mankind. Which is still sin against God ultimately.
-
-But I have some good news to this bad news:
+A better question would be, "Why does God save *anyone*?" He would have been perfectly just to leave us all where we were. But that isn't how the verse ends:
 
 >Romans 6:23 For the wages of sin is death, but the gift of God is eternal life in Christ Jesus our Lord.
 
-God knew. God knew we were far because he knows our hearts. God knew we were too far from him and we were utterly helpless in getting back to him. God knew this.
-
-God knew this and he knew that. He knew that the wages of sin is death. And he knew that we would die in our sins and be apart from him forever. He saw the wickedness of our state and then sent his Son not only to live for us but to conquer sin and hell and Satan and demons by dying for us. Not only to die for us but to resurrect back to live and conquer death for us. Not only to resurrect for us but to ascend to the heavens in power to the right hand of the Father in order to intercede for us and rule and reign over all of creation.
-
 >Romans 8:30 And those he predestined, he also called; and those he called, he also justified; and those he justified, he also glorified.
-
-So what shall we say to these things?
 
 >Romans 9:15 For he tells Moses, I will show mercy to whom I will show mercy, and I will have compassion on whom I will have compassion.
 
-God is both perfectly in kindness and in wisdom. This plan of salvation? No way could we have concocted this scheme! How do I know? If we came up with the plan of salvation, then somehow, someway, we would make ourselves the hero of the story.
+God saves whom he will save. It's mercy, and nobody has a claim on mercy. That is what makes it mercy.
 
-But in fact, we are not the hero of the story. We are the helpless ones, rotting in the dungeon of our own filth and iniquity. We are but skin and bones--it's a wonder how our manacles haven't slipped off our wrists and ankles because we are so skinny, weak, and frail. We are far from the heroes but we are the madmen, locked in a bottomless dungeon with our own feces, piss, and vomit, dwelling in the mess that we have made.
+How do I know that we didn't make this plan up? Because if we had, then we would have found some way to make ourselves the hero of the story.
 
-But you have best look at our God!
+But we are not the heroes. We are the ones who were rotting in the dungeon, skin and bones, so frail that it's a wonder that the manacles didn't slip off of our wrists. We were locked in a bottomless pit with our own feces, piss, and vomit, dwelling in the mess that we had made.
 
-For here is love:
+But look at our God!
+
+Here is love:
 
 >Genesis 3:15 I will put hostility between you and the woman, and between your offspring and her offspring. He will strike your head, and you will strike his heel.
 
-And here is love: 
+And here is love:
 
 >Matthew 1:21 She will give birth to a son, and you are to name him Jesus, because he will save his people from their sins.”
 
@@ -149,9 +125,9 @@ And here is love!
 
 >Romans 5:8 But God proves his own love for us in that while we were still sinners, Christ died for us.
 
-Christ has not come for the heroes of the story--the strong, the brave, the might!
+Christ has not come for the heroes of the story: the strong, the brave, and the mighty!
 
-Christ has come for the sick and sinner!
+Christ has come for the sick and the sinner!
 
 Christ has come to save his people!
 
@@ -163,12 +139,12 @@ Christ has come to save his people!
 
 >John 17:3 This is eternal life: that they may know you, the only true God, and the one you have sent—Jesus Christ.
 
-It is not the church nor the pastor nor denomination nor the movement nor the theology nor your parents nor your family nor your baptism in water nor your filling of the Spirit nor anything is what saves you to God.
+Nobody will be saved by being sincere about the wrong thing. That is what the confession means. A person may live a very decent life. He may follow his own religion with all of his heart. But there is only one Savior, and his name is Jesus.
 
-God alone saves us to God.
+I know how that sounds today. But if there had been any other way, then the Father would not have sent his Son to the cross.
 
-Hear these truths! Do you believe? Then you belong to Christ! That is all.
+And it cuts closer to home than we think. Your church will not save you, either. Neither will your pastor, your denomination, your theology, your parents, or your baptism. God alone saves us, through Christ alone.
 
-You cannot know the truths of God unless God reveals them to you. You cannot receive the gifts of God unless the Spirit dwells in you. You cannot proclaim and preach that Jesus is Lord unless the Triune God dwells in you.
+So, do you believe him? Do you want him? You could not know the things of God unless God had shown them to you. (1 Corinthians 2:12) You could not say from your heart that Jesus is Lord except by the Holy Spirit. (1 Corinthians 12:3)
 
-If you know these things, then rejoice for your name is written in the book of life!
+So if you believe, then rejoice! Your name is written in heaven. (Luke 10:20)

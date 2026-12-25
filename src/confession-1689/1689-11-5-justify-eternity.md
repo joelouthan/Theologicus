@@ -20,7 +20,9 @@
 
 >1 John 1:7–9 If we walk in the light as he himself is in the light, we have fellowship with one another, and the blood of Jesus his Son cleanses us from all sin. If we say, “We have no sin,” we are deceiving ourselves, and the truth is not in us. If we confess our sins, he is faithful and righteous to forgive us our sins and to cleanse us from all unrighteousness.
 
-All of the sins of the New Testament saints--that is, believers as you and I--are forgiven once and for all because Christ has died once and for all.
+If all of our sins were paid for at the cross, then why does Jesus teach us to pray, "Forgive us our debts"?
+
+Because we still sin, and God still forgives. He doesn't justify us again every time, as though we kept getting thrown out and let back in. The Judge has given his verdict, once for all. But we have a Father, too. And when his children sin, they come to him, and he forgives them.
 
 >Romans 5:8 But God proves his own love for us in that while we were still sinners, Christ died for us.
 
@@ -28,15 +30,11 @@ All of the sins of the New Testament saints--that is, believers as you and I--ar
 
 >Hebrews 9:27-28 And just as it is appointed for people to die once — and after this, judgment — so also Christ, having been offered once to bear the sins of many, will appear a second time, not to bear sin, but to bring salvation to those who are waiting for him.
 
-That death that Christ died over 2000 years ago? That happened in the past. But think about your sins in relation to time and to the cross. Did you sin before, during, or after the cross?  God did not foresaw your heart repenting and turning to him so in that, he would save you. But what God foreknew is our wicked, evil, cold, stone hearts who rejected God and wanted nothing to do with God. And them the tender mercies of God before you were born and before the creation of the world, he saved you.
-
-He saved you, on the hill called Golgotha, once and for all time.
+Christ died about two thousand years ago. So how many of your sins were still in the future when he died for them? *All* of them. God knew every one of them ahead of time. He knew the cold, stone hearts that wanted nothing to do with him. And in his tender mercy, he saved you anyway, on a hill called Golgotha, once and for all time.
 
 ### and although they can never fall from the state of justification
 
-What more can be said? Christ definitely, perfectly, completely, totally, and finally saves his people from their sins.
-
-Here's the proof.
+We can **never fall from the state of justification**. What more can be said? Here is the proof:
 
 >John 10:28 I give them eternal life, and they will never perish. No one will snatch them out of my hand.
 
@@ -68,31 +66,29 @@ What more do you need?
 
 >1 Corinthians 11:32 but when we are judged by the Lord, we are disciplined, so that we may not be condemned with the world.
 
-What? The sons of God who are in Christ Jesus still sin? How can this be?
+Christians still sin. And when we do, it matters. God is not pleased with it, and he loves us too much to leave us in it.
 
-I cannot tell you how many people whose hearts would break because they sinned against God and they begin to shake their heads and ask, "How can I be saved if I still struggle with sin?"
+But notice the word: God's **fatherly** displeasure. A judge sentences you and sends you away. A father disciplines you *because* you are his, and you are still at his table that night.
 
-Believe it or not, the Apostle Paul, who wrote more books of the Bible than any other author, who was so radically transformed by God that he changed his name and was the greatest church planter the world has every known, asked the very same question.
+I cannot tell you how many people I have known whose hearts were broken over their sin. They shake their heads and ask, "How can I be saved if I still struggle with this?"
+
+Believe it or not, the Apostle Paul asked nearly the same thing. God had radically transformed him, and he became the greatest church planter that the world has ever known. And he wrote this:
 
 >Romans 7:24 What a wretched man I am! Who will rescue me from this body of death?
 
-There is no doubt that the old man you used to be is dead in the death on Christ. For:\
+There is no doubt that the old man has been crucified with Christ:
 
 >Romans 6:6 For we know that our old self was crucified with him so that the body ruled by sin might be rendered powerless so that we may no longer be enslaved to sin,
 
-And yet, all the sons of God, formerly known as the sons of Adam and formerly known as the sons of disobedience and children of wrath, all have sin and will sin.
-
-How can this be?
+And yet we still sin. So how can you tell that you belong to him? Paul has already told us:
 
 >Romans 7:22 For in my inner self I delight in God’s law,
 
-That is it, my beloved. Know the difference between the hearts of the unbeliever and the believer. The unbeliever does not delight in the law of God. The believer does delight in the law of God.
-
-See what David sings in Psalm 119.
+That's it, my beloved. The unbeliever does not delight in God's law. The believer does. He sings about it:
 
 >Psalm 119:97 How I love your instruction! It is my meditation all day long.
 
-But listen, your heart might be broken and you might repent. But will it be broken all the way for all time? No! Will you repent sincerely enough? Of course not--you were once a slave to sin. That slave is no more because of Christ. But remember, as Martin Luther once said, "the dead man float." But because you are in Christ, and you are a child of the Father, you are going to love what he loves and hate what he hates because you have his heart. 
+Will your heart be perfectly broken over your sin? No. Will you repent sincerely enough? Of course not. But if you hate your sin and you want to please your Father, then where do you think that came from? You love what he loves because he has given you a new heart.
 
 ### and in that condition they have not usually the light of his countenance restored unto them, until they humble themselves, confess their sins, beg pardon, and renew their faith and repentance.
 
@@ -102,21 +98,21 @@ But listen, your heart might be broken and you might repent. But will it be brok
 
 >Matthew 26:75 and Peter remembered the words Jesus had spoken, “Before the rooster crows, you will deny me three times.” And he went outside and wept bitterly.
 
-There has been a call in America for revival. We pray for it and we want it for our country because this is a good thing that only God can do.
+When a Christian holds on to his sin, he does not lose his salvation. But he often loses his joy. The **light of God's countenance** seems to go out. The prayers bounce off of the ceiling. David knew what that was like. He had taken another man's wife, and he had that man killed. For months, he kept quiet about it, and it ate him alive.
+
+The way back is not complicated. Humble yourself. Confess it. Ask for forgiveness. Turn around. Look at how quickly it happens in Psalm 32: David confesses, and God forgives.
+
+People often quote this verse and pray for revival in America:
 
 >2 Chronicles 7:14  
 ><sup>14</sup> and my people, who bear my name, humble themselves, pray and seek my face, and turn from their evil ways, then I will hear from heaven, forgive their sin, and heal their land.
 
-We are counting on God who alone can do this in a people: bear his name, humble themselves, pray and seek his face, and turn from their evil ways. God must do this in us. If he does not, then we are as good as doomed.
+It is a good thing to pray for. (God said it to Israel, about their land, but he has always loved it when his people humble themselves.) And God alone can bring it about. If he doesn't work in us, then we will never humble ourselves, pray, and turn from our ways.
 
-But because Christ dwells in you, despite the sins you struggle with and will commit until Christ comes and brings you home, you have the heart of the Father, the indwelling of the Spirit and the life and death of Christ within you. Before that, there is no way you could have humbled yourself, repent, pray and turn to God. You might shed a lot of tears, worked really hard to do the right thing but none of that matters in the sight of God other than the righteousness of Christ.
+But he *is* at work in you. Even your broken heart over your sin is a gift from him. So confess it, and come home.
 
-You believe? You are in Christ. Rest in Christ. You are his forever.
-
-And know that God promises that you will look like his Son.
+And know that God has promised to make you look like his Son:
 
 >Romans 8:28–29 We know that all things work together for the good of those who love God, who are called according to his purpose. For those he foreknew he also predestined to be conformed to the image of his Son, so that he would be the firstborn among many brothers and sisters.
 
-Christ was before all things and all of his people. He is the standard bearer of perfection, holiness, joy, love, and righteousness. God will do whatever it takes to make you look like him--once and for all time. 
-
-Take joy and rest in what he is doing.
+He will do whatever it takes. Take joy, and rest in what he is doing.

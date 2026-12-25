@@ -24,19 +24,17 @@
 
 >1 Kings 21:29 “Have you seen how Ahab has humbled himself before me? I will not bring the disaster during his lifetime, because he has humbled himself before me. I will bring the disaster on his house during his son’s lifetime.”
 
-We are so prone to read passages like this or of the Philistines in 1 Samuel 5 where person or people did exact what the Lord commanded them to do. Yet, no one in their right mind would contend that King Ahab was saved. He was dully wicked and condemned before the Lord.
+Can unbelievers do good things? Of course they can. They feed the hungry, they love their children, and they run into burning buildings. The confession says that these things may be **of good use both to themselves and to others**. We should be thankful for them.
+
+But that doesn't mean that they are saved. King Ahab humbled himself, and God took notice of it. And Ahab was still a wicked king who died under God's judgment:
 
 >1 Kings 22:37-38 So the king died and was brought to Samaria. They buried the king in Samaria. Then someone washed the chariot at the pool of Samaria. The dogs licked up his blood, and the prostitutes bathed in it, according to the word of the LORD that he had spoken.
 
 >2 Kings 8:18 He walked in the ways of the kings of Israel, as the house of Ahab had done, for Ahab’s daughter was his wife. He did what was evil in the LORD’s sight.
 
-No one in their right mind would suggest that the Philistines were saved just because they seemingly obeyed God just so they could get rid of the ark of the covenant.
+When the Philistines wanted to get rid of the ark of the covenant, they sent it back with an offering to the God of Israel. (1 Samuel 6) They did more or less what they should have. Nobody thinks that they became believers.
 
-Case in point: show of hands who have ever met a Philistine. You have not. Why? God has wiped them from the face of the earth.
-
-They were not saved.
-
-Yet, a few years ago, proponents of Open Theism (think Bethel, Hillsong and the like) contended because of King Hezekiah appealed to God in a certain way, God extended his life by 15 years--it is as though God changed his mind.
+There is a trap here for Christians, too. We begin to think that if we do the right things and say the right prayer, then God will have to do what we want. Some people try to prove it with King Hezekiah. (There is even a teaching called Open Theism, which says that God doesn't know the future for certain and that he learns and changes his plans as he goes.)
 
 >2 Kings 20:1–6  
 ><sup>1</sup> In those days Hezekiah became terminally ill. The prophet Isaiah son of Amoz came and said to him, “This is what the LORD says: ‘Set your house in order, for you are about to die; you will not recover.’ ” 
@@ -51,11 +49,11 @@ Yet, a few years ago, proponents of Open Theism (think Bethel, Hillsong and the 
 >
 ><sup>6</sup> I will add fifteen years to your life.
 
-Eureka! They think. If I can do the right things and say the right prayer, then I can get God to do what I want him to do. But keep reading the 2 Kings passage:
+Eureka! He prayed the right prayer, and God changed his mind! But keep reading:
 
->?I will rescue you and this city from the grasp of the king of Assyria. I will defend this city for my sake and for the sake of my servant David.’ ”
+>I will rescue you and this city from the grasp of the king of Assyria. I will defend this city for my sake and for the sake of my servant David.’ ”
 
-God didn't do jack squat for King Hezekiah--certainly not based on what he said or did. God extended the life of Hezekiah for his own sake and for the sake of his servant David. In other words, for his own glory and the promise that he had made to King David that his Son, Jesus Christ, would rule and reign forever.
+God really did hear his prayer, and he really did see his tears. God uses our prayers. But Hezekiah had not put God in his debt. God did it for his *own* sake and for the sake of the promise that he had made to David, that one of David's sons would reign forever. That Son is Jesus.
 
 >Daniel 2:21 He changes the times and seasons;  
 >he removes kings and establishes kings.  
@@ -63,17 +61,13 @@ God didn't do jack squat for King Hezekiah--certainly not based on what he said 
 >and knowledge to those  
 >who have understanding.
 
-We should never be shocked that God would use wicked people to do his bidding so that God alone would save his people and be glorified.
-
-Just because anybody does something that God has commanded them to do does not ever put God in debt to anyone. The Creator is never in debt to his creation.
+The Creator never owes anything to his creation:
 
 >Job 35:6–8 If you sin, how does it affect God? If you multiply your transgressions, what does it do to him? If you are righteous, what do you give him, or what does he receive from your hand? Your wickedness affects a person like yourself, and your righteousness, a son of man.
 
 >Acts 17:24–25 The God who made the world and everything in it—he is Lord of heaven and earth—does not live in shrines made by hands. Neither is he served by human hands, as though he needed anything. Rather, he himself gives everyone life and breath and everything else.
 
 >Romans 4:3-5 For what does the Scripture say? Abraham believed God, and it was credited to him for righteousness. Now to the one who works, pay is not credited as a gift, but as something owed. But to the one who does not work, but believes on him who justifies the ungodly, his faith is credited for righteousness.
-
-Creation will do the will of the Father. But what have we preached time and time again: we are not saved by what we have done but everything that God has done. We are saved by grace alone through faith alone in Christ alone.
 
 ### The Grace Upon Grace of God: yet because they proceed not from a heart purified by faith
 
@@ -83,15 +77,15 @@ Creation will do the will of the Father. But what have we preached time and time
 
 >Hebrews 11:6 Now without faith it is impossible to please God, since the one who draws near to him must believe that he exists and that he rewards those who seek him.
 
-Now why is that? Why can't we be saved by our works? Why can't we prove to myself and others that I am saved by my actions?
+So what is wrong with the good works of an unbeliever? The confession gives us three answers, and the first one is that they don't come from **a heart purified by faith**.
 
->Hebrews 11:6 Now without faith it is impossible to please God, since the one who draws near to him must believe that he exists and that he rewards those who seek him.
+Cain and Abel both brought an offering. God looked at Abel's and not at Cain's. The difference was faith.
 
-You and I, born of Adam, born in our trespasses and sins, from our born stone hearts produce nothing good from us because we are not the source of good.
+Only God is good:
 
 >Luke 18:19 “Why do you call me good? ” Jesus asked him. “No one is good except God alone.
 
-We might do good things. We might know of good people. But in ourselves are not good. Whatever good we think we are doing comes from the source of good: that is God alone.
+So wherever you find something good, in anybody, you have found one of God's gifts:
 
 >James 1:17 Every good and perfect gift is from above, coming down from the Father of lights, who does not change like shifting shadows.
 
@@ -99,13 +93,13 @@ We might do good things. We might know of good people. But in ourselves are not 
 
 >1 Corinthians 13:1 If I speak human or angelic tongues but do not have love, I am a noisy gong or a clanging cymbal.
 
-And because we are not the source of good, we cannot do good because every human being born of man is born in sin and has broken the law of God.
+The second is that they aren't done **in a right manner**. You can do the right thing in the wrong way. You can give a fortune to the poor and not love a single one of them. And without love, Paul says, it's just noise.
+
+God doesn't grade on a curve:
 
 >James 2:10 For whoever keeps the entire law, and yet stumbles at one point, is guilty of breaking it all.
 
 >Galatians 3:10 For all who rely on the works of the law are under a curse, because it is written, Everyone who does not do everything written in the book of the law is cursed.
-
-We break one of God's laws, we break them all. Human justice would be injustice to punish a person for committing one crime. But this is how holiness, righteousness, love, mercy, grace, and divine justice works: God rightfully demands goodness, love, righteousness, holiness, and justice perfectly. He demands it and he will not abide by anything less than perfection.
 
 ### The Grace Upon Grace of God: nor to a right end, the glory of God
 
@@ -113,7 +107,7 @@ We break one of God's laws, we break them all. Human justice would be injustice 
 
 >Matthew 6:5 “Whenever you pray, you must not be like the hypocrites, because they love to pray standing in the synagogues and on the street corners to be seen by people. Truly I tell you, they have their reward.
 
-And into that end, God must be glorified in all. God alone will receive the glory for who he is. He cannot and will not share his glory with another.
+And the third is that they aren't done for **the glory of God**. Who is it for? Who is supposed to see it? The hypocrites gave, and they prayed. Those are good things! But they did them to be noticed, and so Jesus says that they already have their reward. That's all that they are going to get.
 
 ### The Grace Upon Grace of God: they are therefore sinful, and cannot please God, nor make a man meet to receive the grace from God
 
@@ -123,18 +117,20 @@ And into that end, God must be glorified in all. God alone will receive the glor
 
 >Titus 3:5 he saved us—not by works of righteousness that we had done, but according to his mercy—through the washing of regeneration and renewal by the Holy Spirit.
 
+So the good works of an unbeliever can't make him fit to receive God's grace. Nobody works his way up to being saved. That is hard news for anybody who is counting on having been a pretty good person. And it's wonderful news for the rest of us.
+
 ### The Grace Upon Grace of God: and yet their neglect for them is more sinful and displeasing to God
 
 >Job 21:14–15 Yet they say to God, “Leave us alone! We don’t want to know your ways. Who is the Almighty, that we should serve him, and what will we gain by pleading with him?”
 
 >Matthew 25:41–43 “Then he will also say to those on the left, ‘Depart from me, you who are cursed, into the eternal fire prepared for the devil and his angels! For I was hungry and you gave me nothing to eat; I was thirsty and you gave me nothing to drink; I was a stranger and you didn’t take me in; I was naked and you didn’t clothe me, sick and in prison and you didn’t take care of me.
 
-That is the depth and depravity of our wickedness and sin. It is not a zero sum game. *"If I do something good, that offsets the evil I once did."* Does that sound like perfection? Or *"If I might be bad--who isn't--but at least I am not as bad as this other guy."* Does that sound like that defense would satisfy the perfection of God?
+Now somebody will say, "Then why should an unbeliever do anything good at all?" Because not doing it is even worse. If your neighbor is hungry, then feed him. He is still hungry, whatever you believe.
 
-God demands perfection from his creation. Creation was good. And the apple of his eye--his imagebearers, mankind-- he declared, "Very good." Creation didn't do anything wrong but his imagebearers did. We brought in sin, we were born in sin, we live in sin, and from within ourselves is nothing good but we sin continually.
+But we can't use the good that we do in order to make up for the evil. We all try it. *"I did something good, so that cancels out the bad."* Or, *"At least I'm not as bad as that guy."* Does that sound like a defense that would satisfy a holy God?
 
-**WRETCHED MAN THAT I AM, WHO WILL SAVE ME FROM THIS BODY OF DEATH!**
+**WHAT A WRETCHED MAN I AM! WHO WILL RESCUE ME FROM THIS BODY OF DEATH?** (Romans 7:24)
 
-God the Father knew were we were sinful. He knew our wicked little stony hearts. He knew that if it was up to us, we would descend to hell at warp speed. We were dead in our trespasses and sins. That is why he sent his Son. Jesus Christ came to us and he put on flesh. As C.S. Lewis said, "It is the Son of God that became man so that you and me would become sons of the Living God."
+The Father knew our stony little hearts. He knew that if it had been left up to us, then we would have gone to hell at warp speed. That is why he sent his Son. C. S. Lewis says in *Mere Christianity* that the Son of God became a man so that men could become sons of God.
 
-The Father demanded perfection. And he got perfection because of what his Son did. And the Father is completely satisfied with us--because God, His Son, and His Spirit dwell in us.
+God demanded perfection, and he got it, from Jesus. And in him, he is completely satisfied with us.

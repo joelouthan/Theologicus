@@ -47,60 +47,54 @@
 
 >Psalm 65:2 All humanity will come to you, the one who hears prayer.
 
-It is not only due to the glory of God that we are required to worship him but we are made to worship Him. Solomon in Ecclesiastes puts it succinctly: 
+Prayer isn't only for religious people. God **requires** it **of all men**. Everybody owes him thanks.
+
+And we were made for it. Solomon says that God has put something in us that nothing else will satisfy:
 
 >Ecclesiastes 3:11 He has made everything appropriate in its time. He has also put eternity in their hearts, but no one can discover the work God has done from beginning to end.
 
-This eternity in our hearts was a hole that was filled by the Infinite God. When Adam and Eve sinned against God, His Spirit departed them, leaving a deep yearning in our hearts to be filled. That yearning that each human has is worship. By creation and by law, we are to worship God. Because of the fall and our sin, we want to worship other things.
+There is an eternity in our hearts, and we try to fill it with things that don't last. Even good things, the very gifts of God, can't do it. They give us pleasure for a while, and then they leave us wanting more.
 
 >Romans 1:21-23 For though they knew God, they did not glorify him as God or show gratitude. Instead, their thinking became worthless, and their senseless hearts were darkened. Claiming to be wise, they became fools and exchanged the glory of the immortal God for images resembling mortal man, birds, four-footed animals, and reptiles.
 
-This is what we would call the great exchange. And humans consistently will seek something, anything, even the good things of God, anything other than God to fill that eternal hole within. But everything not God is finite and temporal. It might give us pleasure or satisfaction or safety for a moment but it leaves us longing for more and more. And idols are not God and they can't give because they are not real and actually don't give the thing you crave most.
-
-Only God is real and he alone can satisfy that worship within us.
+Did you notice where that began? They didn't thank him. Ingratitude came first, and idols came after.
 
 ### But that it may be accepted, it is to be made in the name of the Son
 
 >John 14:13–14 Whatever you ask in my name, I will do it so that the Father may be glorified in the Son. If you ask me anything in my name, I will do it.
 
-And there is only one path to God. There are no other paths. No other faiths. No other religions. No other feelings. No other books or study. No other way in nature. There is no other name but the name of Jesus Christ. His name is the only name by which we are saved and it is the only name through which can truly worship God.
+So we pray in Jesus' name. That isn't a magic phrase that we tack on at the end. It means that we don't come on our own. We would never get past the door. We come because of him.
 
 ### by the help of the Spirit
 
 >Romans 8:26 In the same way the Spirit also helps us in our weakness, because we do not know what to pray for as we should, but the Spirit himself intercedes for us with inexpressible groanings.
 
-We are to worship God the Father all because of his Son, Jesus Christ our Lord. God is given all glory. The Son is the way, the truth, and the life. God has done it all. So can we just worship God on our own?
+And we can't even do *that* by ourselves. God has to give us a new heart and put his Spirit in us. (Ezekiel 36:26--27) Then the Spirit helps us to pray, even when we have no idea what to say.
 
-No! Not with out the Spirit dwelling within us.
-
-Remenber Ezekiel. God has to give us a new heart and his Spirit. And then and only thing that we can walk in his statutes and keep his commandments. We are to love and worship the Lord our God. How can we do this apart from the Spirit? The answer it is impossible to do so.
+So a prayer with no words in it is still a prayer. He knows what it means.
 
 ### according to his will
 
 >1 John 5:14 This is the confidence we have before him: If we ask anything according to his will, he hears us.
 
-And we do this according to the will of God.
-
-Now, suppose I am to take a moment and tell you the will of God for your life. The answer is worship the Lord your God, seek the Lord, and be thankful or in other way:
+Do you want to know what God's will is for your life? I can tell you. I can even show you the verse:
 
 >1 Thessalonians 5:16-18 Rejoice always, pray constantly, give thanks in everything; for this is God’s will for you in Christ Jesus.
 
-But what about this job, or am I suppose to marry this person or even get married, or this school or how many kids...
+"No, I meant this job. Should I take it? Should I marry this person? Which school? How many kids?"
 
-I don't know. You will see what God provides.
-
-But you and I are to worship God, seek his face and give thanks because he has given us his Son.
+I don't know. You'll see what God provides. But I do know that he wants you to seek his face and to thank him for his Son. So start there.
 
 ### with understanding, reverence, humility, fervency, faith, love, and perseverance; and when with others, in a known tongue
 
 >1 Corinthians 14:16–17 Otherwise, if you praise with the spirit, how will the outsider say “Amen” at your giving of thanks, since he does not know what you are saying? For you may very well be giving thanks, but the other person is not being built up.
 
-Christian worship is not mystical, voodoo, extra-spiritual, extra-secretive--that things get so weird that people visiting don't know or can't know reasonably what is going on. Perhaps they cannot understand on it a spiritual level unless they believe. But we don't talk in tongues without interpretation or we don't do weird things like fire tunnels or run around like crazy.
+Christian prayer isn't mystical voodoo. A visitor may not believe what we are saying, but he ought to be able to understand it. So we use words that people know. We don't speak in tongues with nobody there to interpret. We don't do fire tunnels. We don't run laps around the room.
 
-No! The worship of the Christian to God has to look like much like the fruit of the Spirit:
+Worship should look like the fruit of the Spirit:
 
 >Galatians 5:22-23 But the fruit of the Spirit is love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, and self-control. The law is not against such things.
 
-Some Christians may want to be more expressive. So what. They have the freedom to do so. But is it with humility, love, faith, reverence and understand? Is it with gentleness, and kindness (preachers, watch this) and with self-control?
+Some Christians are more expressive than others. So what? They have the freedom to be. Raise your hands. Cry. Say, "Amen." But is it done with humility, with love, and with reverence? Is it done with gentleness? (Preachers, pay attention to that one.) Is it done with self-control?
 
-We worship God not in the way we want but in the way he wants.
+And don't miss the last word in the list, which is **perseverance**. Keep praying. He is listening.

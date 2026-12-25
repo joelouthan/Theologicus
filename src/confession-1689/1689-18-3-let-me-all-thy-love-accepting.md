@@ -93,29 +93,29 @@
 >
 ><sup>12</sup> I will reflect on all you have done and meditate on your actions.
 
-The Christian life is full of struggles. You do not have to manufacture struggles, tribulations, and torments. You do not have to believe in conspiracy theories that the world is against you. Christ has made the abundantly clear.
+Some of you need to hear this, so I will say it slowly. **You can be a true believer and not have assurance.**
+
+It isn't part of **the essence of faith**. You can belong to Christ and **wait long** for it. You may have to **conflict with many difficulties** on the way there.
+
+Look at Psalm 88. It doesn't have a happy ending. The last word in it is about darkness. And God put it in the Bible. He wanted his people to have something to pray on the days when they feel like that. And did you notice how it begins? "LORD, God of my salvation." The man in the dark is still talking to God.
+
+The Christian life is hard. You don't have to go looking for trouble, and you don't have to believe in a conspiracy. Jesus told us:
 
 >John 16:33 I have told you these things so that in me you may have peace. You will have suffering in this world. Be courageous! I have conquered the world.”
 
-Look at the separation between unbelievers and believers:
+We live in this world, and we don't belong to it:
 
 >John 8:23-24 “You are from below,” he told them, “I am from above. You are of this world; I am not of this world. Therefore I told you that you will die in your sins. For if you do not believe that I am he, you will die in your sins.”
 
-Versus
+But:
 
 >John 17:15-16 I am not praying that you take them out of the world but that you protect them from the evil one. They are not of the world, just as I am not of the world.
 
-God spoke abundantly clear. The world has its rewards now. We cannot compare our time with the persecutions of the early century church or even doing the Reformation. It might be coming for us. We do not know yet. But you don't have to come up with some conspiracy that it seems that the world is against you--your life here is not going to be easy but toil.
+Satan is against you. The world is against you. And you can add your own sin to the list. It's easy to say, "Oh, sure, people sin against me all of the time. My manager lives to make my life difficult." Okay. But what about *your* sin? Christ has paid for it. It still makes a mess, and you will still have to ask people to forgive you.
 
-And with Satan against you, demons against you, the world against you, and guess what, sin is against you. You can be quick to say, "Well, sure, people sin against me constantly. My manager Mike just loves to make my life difficult at work--always busting my chops." Okay there. But what your own sin going against. You and I are going to sin and there are consequences for our actions here on earth.
+So we groan, as Romans 8 says, and we wait. I would love for Christ to come back right this instant! He may not. But while we are here, we live the life that we have been given, and we love God and each other.
 
-Christ paid the penalty of sin. But you and I are still call to forgive and ask for forgiveness. We are still not of this world but very much in this world.
-
-And we grown, like Romans 8 declares, inwardly as we wait eagerly with patience for the return of Christ. Oh, I pray it happens right this instance. I hope it happens in my lifetime right now.
-
-It might not. But while we are here, like aliens from another world, we live the life we are given--loving God and loving one another.
-
-But we are never alone. The Triune God has made his home in us. We are never alone. We are never without hope. We are never without God--Father, Son, and Spirit.
+And we are never alone in it.
 
 ### yet being enabled by the Spirit to know the things which are freely given him of God, he may, without extraordinary revelation, in the right use of means, attain thereunto
 
@@ -123,11 +123,11 @@ But we are never alone. The Triune God has made his home in us. We are never alo
 
 >Hebrews 6:11–12 Now we desire each of you to demonstrate the same diligence for the full assurance of your hope until the end, so that you won’t become lazy but will be imitators of those who inherit the promises through faith and perseverance.
 
-This is the real joy--not happiness based on circumstances--but real joy no matter what is going on. This is joy: that we have the same Spirit who raised Christ from the dead dwells in us and raised us up from when we were dead in our trespasses and sins. That he has secures us in God and adopts us to our Father in Christ. More so, we see the kingdom of God, we hear the words from the mouth of God, we understand the things of God, and we are in the kingdom of God.
+You don't need an **extraordinary revelation** in order to be sure. You don't have to hear a voice or have a dream. God gives assurance through ordinary things. We keep reading his Word, keep praying, keep coming to the Table, and keep showing up with his people. And somewhere along the way, it begins to sink in.
 
-Hebrews 1 declares that the Son of God, by his perfect obedience to the Father, has been made heir of everything. Guess what? Romans 8 declares that we are co-heirs with that same Son of God who has inherited everything.
+If you don't have it yet, then don't think that something is wrong with you. Keep going to where God has said that he will meet you.
 
-We are going to suffer in some way like our Christ. But we are being conformed to the image of our Christ. Those are unbreakable promises by our Father carried out in his Son by the power of the Spirit. Amen.
+And here is what he is telling you there. The same Spirit who raised Christ from the dead lives in you. You have been adopted. The Son has inherited everything, and you are his coheir. (Hebrews 1:2; Romans 8:17) God is making you look like his Son, and he won't stop.
 
 ### and therefore it is the duty of every one to give all diligence to make his calling and election sure, that thereby his heart may be enlarged in peace and joy in the Holy Spirit, in love and thankfulness to God, and in strength and cheerfulness in the duties of obedience, the proper fruits of this
 
@@ -137,9 +137,13 @@ We are going to suffer in some way like our Christ. But we are being conformed t
 
 >Psalm 119:32 I pursue the way of your commands, for you broaden my understanding.
 
-This is not a call to try to look inwardly and try to figure out if you are saved. Think about that: you are turning to yourself to see if you are saved--what, did you save yourself? Of course not. Why would you look to yourself? This is a call to turn away from self like you did when God called you and turned to the only God that can save you--Jesus Christ our Risen Lord!
+Peter tells us to **make our calling and election sure**. (2 Peter 1:10) That doesn't mean that we make it sure to *God*. He already knows. It means that we become sure of it ourselves.
 
-And guess what--since the Spirit raised you and I from death in our trespasses and sins, we are not purposeless but have a purpose and a goal: glorify God. Whatever task you are called to do, do it well. Love God and love your neighbor as yourself just as Christ did. It doesn't have to be spectacular or over the top. Your purpose is to live the life you have to the glory of his name.
+So how do we go about it? We don't do it by sitting in a room and taking our own spiritual temperature every hour. If you turn to yourself in order to find out whether you're saved, then you are asking the wrong person. Did *you* save you?
+
+We do it by turning away from ourselves, to Christ, again and again. And then we get on with the life that he has given us. Do your work well. Love the people who are in front of you. It doesn't have to be spectacular.
+
+And look at what grows out of it: **peace**, **joy**, **love**, **thankfulness**, and **cheerfulness** in obeying God. People who know that they are loved are a lot more fun to be around than people who are trying to earn it.
 
 ### far is it from inclining men to looseness
 
@@ -147,14 +151,14 @@ And guess what--since the Spirit raised you and I from death in our trespasses a
 
 >Titus 2:11–14 For the grace of God has appeared, bringing salvation for all people, instructing us to deny godlessness and worldly lusts and to live in a sensible, righteous, and godly way in the present age, while we wait for the blessed hope, the appearing of the glory of our great God and Savior, Jesus Christ. He gave himself for us to redeem us from all lawlessness and to cleanse for himself a people for his own possession, eager to do good works.
 
-We have purpose because we have the Christ. Beloved, we are going to sin. But take heart:
+"If you tell people that they're secure, then they'll just go and sin!" No. The grace of God *teaches* us to say no to our sin. Nobody who understands what it cost Jesus will say, "Great, now I can do whatever I want."
+
+We will still sin. But take heart:
 
 >1 John 1:8–2:2 If we say, “We have no sin,” we are deceiving ourselves, and the truth is not in us. If we confess our sins, he is faithful and righteous to forgive us our sins and to cleanse us from all unrighteousness. If we say, “We have not sinned,” we make him a liar, and his word is not in us. My little children, I am writing you these things so that you may not sin. But if anyone does sin, we have an advocate with the Father—Jesus Christ the righteous one. He himself is the atoning sacrifice for our sins, and not only for ours, but also for those of the whole world.
 
-When we sin, we have an advocate with the Father--Jesus Christ the righteous one. The moment you start to turn away from sin, he is already there waiting for you like the father to the prodigal son--arms wide open. We are of little faith and Christ is absolutely faithful and just. Because of Christ, we instantly forgiven by God.
+The moment that you turn toward home, he is already there, like the father of the prodigal son, with his arms wide open.
 
-"But what if I don't repent perfectly or sincerely enough?" What? Are you telling me that you, made of dirt and born of Adam, cannot in our hearts and emotions do anything good perfectly good? Don't you think the Father already knew that? That is why he sent to his Son. Don't look at yourself. Look to the Son who took every sin you were ever going to do away with him to the grave forever.
+"But what if I don't repent sincerely enough?" You mean to tell me that you, who are made of dirt and born of Adam, can't do something perfectly? Don't you think that the Father already knew that? That is why he sent his Son. Don't look at yourself. Look at the one who took every sin that you would ever commit down into the grave with him and left it there.
 
 >Romans 6:3–4 Or are you unaware that all of us who were baptized into Christ Jesus were baptized into his death? Therefore we were buried with him by baptism into death, in order that, just as Christ was raised from the dead by the glory of the Father, so we too may walk in newness of life.
-
-[^1]: William Rees, “Here is Love,” 1876.

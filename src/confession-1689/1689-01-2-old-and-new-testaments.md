@@ -26,15 +26,21 @@
 
 ### Under the name of Holy Scripture, or the Word of God written, are now contained all the books of the Old and New Testaments
 
-How did the canonization of the sixty-six books of the Bible come to being?
+How did we come to have the sixty-six books of the Bible?
 
-Without going into a lengthy, detailed history lesson, let me put it simply: what did the ministers in the first few centuries of the church preach from? They preached from the sixty-six books of the Bible. If you take a stroll through a large bookstore chain, in around the Christian book section, you might find some book catch your eye like "The Lost Gospel of Thomas" or some such.
+First, look at the confession's own words. It speaks of "the Word of God *written*." Christ is the Word made flesh. Preaching is the word proclaimed. Scripture is the word written down. And it says that these books are "*now* contained" under that name. As we saw in 1.1, God spoke at many times and in many ways, and then he had it committed to writing. Now that word has a table of contents.
 
-Let me encourage if you got the time and energy: go and read these suppose lost gospels or lost books of the Bible. But you better know your Bible well. If you know your Bible, what you will find is that these lost books will start to contradict and contrast the Bible, the ministry of Christ and the gospel of Christ. You will quickly see that they don't belong there.
+I don't want to go into a lengthy history lesson, so let me put it simply. The church did not sit down one day and vote to make these books the word of God. It *recognized* the books that already were.
 
-If you don't know your Bible well, you might be tempted to think that there is better good news than the good news that Christ has: "repent of your sin, give it over to him because it is killing you, Christ will give you his righteousness, so you might live". All you are going to get outside the Bible is do a bunch of back-breaking things, know the super secret so that you know you can really be saved. And that salvation is more dependent upon you rather that Christ--that is damnable.
+The Old Testament books were the Scriptures of Jesus and his apostles. From the earliest days, the churches read the four Gospels and Paul's letters. A handful of other books, such as Hebrews, James, 2 Peter, 2 and 3 John, Jude, and Revelation, took longer to be received everywhere. A few churches also valued books that did not belong in the canon, such as the *Shepherd of Hermas*. By 367, when Athanasius listed the books of the New Testament in his Easter letter, he named the same twenty-seven that we have today.
 
-And if you don't know your Bible well, you might be tempted to dismiss this altogether by saying, "Well, the Bible contradict itself so what does it matter." Let me consider that you, probably not a Biblical scholar, little to no knowledge of the ancient Biblical languages, are going to make such baseless claims not because you know (which you don't) but rather, is it, are you afraid of what is in this Bible might be true. Because if it is true, then you have to decide--do you want to live or do you want to die?
+Still, if you stroll through the Christian section of a large bookstore, some title like *The Gospel of Thomas* or "the lost books of the Bible" might catch your eye.
+
+Let me encourage you: if you have the time and energy, go and read these supposed lost gospels. But know your Bible well first. If you do, you will find that these books contradict the Bible, the ministry of Christ, and the gospel of Christ. You will quickly see that they don't belong there.
+
+If you don't know your Bible well, you might be tempted to think that there is better good news than the good news that Christ has: repent of your sin and give it over to him, because it is killing you, and Christ will give you his righteousness so that you might live. All you will get from the supposed lost gospels is a list of back-breaking things to do, or some super-secret knowledge that you must have before you can really be saved. That makes salvation depend more on you than on Christ, and that is damnable.
+
+Or you might be tempted to dismiss the whole thing: "Well, the Bible contradicts itself, so what does it matter?" If that is you, let me ask you a gentle but honest question. Have you studied those contradictions for yourself, or have you only heard that they are there? And could it be that some part of you is afraid that the Bible might be true? Because if it is true, then you have to decide: do you want to live, or do you want to die?
 
 >John 6:63-69 The Spirit is the one who gives life. The flesh doesn’t help at all. The words that I have spoken to you are spirit and are life. But there are some among you who don’t believe.” (For Jesus knew from the beginning those who did not believe and the one who would betray him.) He said, “This is why I told you that no one can come to me unless it is granted to him by the Father.”
 >
@@ -48,6 +54,10 @@ And if you don't know your Bible well, you might be tempted to dismiss this alto
 
 >Luke 16:29-31 But Abraham said, ‘They have Moses and the prophets; they should listen to them.’ “‘No, father Abraham,’ he said. ‘But if someone from the dead goes to them, they will repent.’ “But he told him, ‘If they don’t listen to Moses and the prophets, they will not be persuaded if someone rises from the dead.’”
 
-But there is one who returned from the dead, who breathed out the words of God by the power of the Holy Spirit from the sovereign grace and mercy of God our Father--that is, Jesus Christ our Lord.
+All sixty-six books are given by the inspiration of God. And because they come from him, they are the rule of faith and life. *Faith* is what we are to believe. *Life* is how we are to live. A rule is a measuring stick. So if you want to know whether a teaching is true or whether a path is right, this is what you hold it up against.
 
-Christ has returned from the dead. Will you repent of your sins? Will you trust and believe and live by the words of God? Will you obey the Son of God who is God for your life!
+The rich man did not think that Scripture was enough for his brothers. He wanted something more spectacular: "If someone from the dead goes to them, they will repent." Abraham told him no. Moses and the prophets are enough. If a man will not listen to them, then not even a resurrection will persuade him.
+
+And look at what happened. Someone *did* rise from the dead: Jesus Christ our Lord. On the day of his resurrection, he walked with two disciples to Emmaus. What did he do? He opened up Moses and all the Prophets and showed them himself (Luke 24:27). The risen Christ sent his people back to their Bibles.
+
+So hear him there. Will you repent of your sins? Will you trust, believe, and live by the word of God? Will you follow the Son of God, who gave his life for you?

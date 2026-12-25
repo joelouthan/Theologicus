@@ -25,7 +25,7 @@
 
 ### God, having all life, glory, goodness, blessedness, in and of himself, is alone in and unto himself
 
-I am not sure if we, Christians, still believe this or not. But for the sake of covering my bases, let me state this.
+I am not sure whether we Christians still believe this. So, for the sake of covering my bases, let me state it plainly.
 
 God does not need anything.
 
@@ -33,73 +33,65 @@ And just so we are clear:
 
 God does not need us.
 
-I could try to paint a picture of a perfectly content Father and a perfectly content Son in perfect harmonious community joined by the Holy Spirit. To be honest, it would be a feeble attempt. Because we cannot imagine such a relationship on this side of heaven.
+I could try to paint a picture of the Father and the Son, perfectly content, joined in perfect love with the Holy Spirit. To be honest, it would be a feeble attempt, because we have never seen a relationship like that on this side of heaven.
 
-I could walk into any room with any amount of people and ask for a show of hands who here has known anybody who has gotten divorced. The raised hands would be 100%. Yet, when God gave marriage to mankind, his intention and design was always forever. Never broken. Never fractured.
+I could walk into almost any room and ask for a show of hands: "Who here has known somebody who got divorced?" Nearly every hand would go up. Yet when God gave marriage to mankind, he meant it to last. Never broken. Never fractured.
 
-We cannot not imagine unbroken marriage. Sinless relationships. Complete joy-filled unions. We can't but this is all God knew forever. There was no other reality for him.
+We can hardly imagine an unbroken marriage, a sinless relationship, or a union completely filled with joy. But that is all that God has ever known within himself. For him, there has never been any other reality.
 
-And why is that. To speak about God is that we cannot simply stop at "he is good" which he is. And he is blessedness or glory or life which he is all these things. But what sets him apart from his creation is that he is the fullness of these things. And if he is truly filled to the max, perfectly with these things, then he does not need anything.
-
-And if is filled with these things--all life, glory, goodness, blessedness--then what else does he need. He certainly did not need us. R. C. Sproul says it this way:
+Why is that? Because when we speak about God, we cannot simply stop at "he is good." He *is* good. But what sets him apart from his creation is that he is the *fullness* of goodness. He has all life, all glory, all goodness, and all blessedness, in and of himself. And if he is already full, then what could we possibly add? R. C. Sproul says it this way:
 
 >“God is alone in and unto himself all-sufficient. God is all-sufficient not only in Himself, but also for Himself, in the absolute sense, needing nothing from any creature. Christians often use expressions that are well meaning but that, if analyzed carefully, approach blasphemy. For example, “I’m so glad that so-and-so allowed God to work through him,” or “Thank you for letting God work through you.” Does this mean that God cannot work through me unless I allow Him? God does not need our permission to do anything, any more than He needed Paul’s permission to appear to him on the Damascus road, or Judas’ to use him for His greater glory, or that of Balaam’s ass to speak prophetically. God is self-sufficient, both in Himself and for Himself.”[^sproul-all-sufficient]
 
 ### all-sufficient, not standing in need of any creature which he hath made, nor deriving any glory from them
 
-Often times, I have shared the story of the loss of my brother who passed away in 2020 from Stage 4 Colon Cancer. And after so much loss, you would think I would be comfortable with grieving. And been on this earth for nearly 50 years, I don't automatically grieve loss and sin and betrayal. And the reason why is because instead of grieving and sitting in that sadness and feeling the sadness, I avoid it. I avoid it like that the plague. But I turn my heart instead of the one God who can comfort me and instead turn to a much darker plague: porn.
+There was a time when I was grieving and afraid. Instead of turning my heart to the one God who could comfort me, I turned to a sin that I had known for most of my life.
 
-Summer of 2022, the perfect storm for Satan to release his barrage of temptations would come my way. My wife was going on an international trip for work. And I was at home by myself. But during this, I started experiencing a physical pain and ailment that immediately took me back to my dying brother in his pain and agony. And helping the nurse lift and turn his lifeless cancer ridden body. This little bit of physical grief struck me with fear that I, too, had cancer like my brother.
+God quickened me. It was as if my mind and heart got powered back on. I turned from my sin and repented as fast as I could.
 
-And I turned to porn like I had nearly all of my life.
+I had sinned against God, knowing full well that he alone is life, glory, goodness, and blessedness. He is holy, kind, merciful, and righteous, and I chose to sin against him.
 
-Five minutes into fulfilling my temptation, God quickened me. He brought me back to life. My mind and heart got powered on and I was made alive. I quickly dismissed my sin and repented to my God and my wife and my friends as fast as I could.
+So, in all of his glory, power, and might, how did God respond to my treasonous sin?
 
-I sinned against God knowing full well that he alone is life, goodness, blessedness and glory. He is holy, kind, and merciful, righteousness.
-
-I chose to sin against the Almighty God.
-
-In all of his glory and his power and his might, how did God respond to my treasonous sin?
-
-The Father, who has sent his Son to live and die for me, who has sent his Spirit to give me his heart secure me to him forever decided that it would be this year he would save my oldest son.
-
-And then he would save my other son--fully saving the men in my generations from my grandfather to my youngest son. He waited, in his good pleasure and grace, waited until my grandfather was 40 and my dad was 56 and myself when I was 32 to save us. But then he saves my 20 year old son and my 9 year son in a blink of an eye.
+The Father had sent his Son to live and die for me, and he had sent his Spirit to secure me to himself forever. And in the months that followed, he poured out one good gift after another on me and on the people whom I love.
 
 He gave me mercy.
 
-Oh. Because my God is good and he alone is good and he overflows with goodness, he granted me the one desire I had in my heart for the entire time I have known and loved him--
+I sinned. And God responded with goodness and mercy.
 
-He allowed me to preach his gospel for the first time ever.
-
-I sinned. And God responded with ultimate goodness and mercy.
+Please don't misunderstand me. My sin did not earn any of that, and neither did my repentance. That is the whole point. God was not paying me back for something I had given him. He needs nothing from me. He never has. He gave because he is full.
 
 This is my God.
 
 ### but only manifesting his own glory in, by, unto, and upon them
 
-And through my life, he has chosen to reveal his glory. Through ministering to others, he has shown to be tender in heart and full of compassion. By his preached word and the power of the Spirit through His Son, he has rescued his people from their sins.
+God does not *get* glory from us, as if he were running low. He *shows* his glory in us.
+
+The moon has no light of its own. It adds nothing to the sun. But on a dark night, it shines because the sun shines on it. That is what God does with his people. He has chosen to put his glory on display in the likes of you and me. When we show his tender heart to someone who is hurting, that tenderness came from him. When his word is preached and sinners are rescued, that power is his. And even when he judges the wicked, he shows the world that he is just.
 
 We have no other source for life, glory, goodness, and blessedness but God alone.
 
 ### he is the alone fountain of all being, of whom, through whom, and to whom are all things, and he hath most sovereign dominion over all creatures, to do by them, for them, or upon them, whatsoever himself pleaseth
 
-We are never to be the source of anything good because we are not.
+A fountain gives and does not need to be filled. God is the *alone* fountain. Everything that exists, and everything good about it, flows from him.
+
+We are not the source of anything good:
 
 >Romans 3:10–12 as it is written: There is no one righteous, not even one. There is no one who understands; there is no one who seeks God. All have turned away; all alike have become worthless. There is no one who does what is good, not even one.
 
-When we need to be good, we must run to the source of all good.
+So when we need goodness, we must run to the source of all good.
 
-Paul states it bluntly:
+And because everything comes from him, everything belongs to him. He may do with his creatures "whatsoever himself pleaseth." Paul states it bluntly:
 
 >Romans 9:14-18 What should we say then? Is there injustice with God? Absolutely not! For he tells Moses, I will show mercy to whom I will show mercy, and I will have compassion on whom I will have compassion. So then, it does not depend on human will or effort but on God who shows mercy. For the Scripture tells Pharaoh, I raised you up for this reason so that I may display my power in you and that my name may be proclaimed in the whole earth. So then, he has mercy on whom he wants to have mercy and he hardens whom he wants to harden.
 
-God alone gives us mercy.
+God did not owe us mercy. He gives it.
 
 So if God didn't need us, why did he create us?
 
 >1 John 4:7-10 Dear friends, let us love one another, because love is from God, and everyone who loves has been born of God and knows God. The one who does not love does not know God, because God is love. God’s love was revealed among us in this way: God sent his one and only Son into the world so that we might live through him. Love consists in this: not that we loved God, but that he loved us and sent his Son to be the atoning sacrifice for our sins.
 
->Ephesians 2:1-5 nd you were dead in your trespasses and sins in which you previously walked according to the ways of this world, according to the ruler of the power of the air, the spirit now working in the disobedient. We too all previously lived among them in our fleshly desires, carrying out the inclinations of our flesh and thoughts, and we were by nature children under wrath as the others were also. But God, who is rich in mercy, because of his great love that he had for us, made us alive with Christ even though we were dead in trespasses. You are saved by grace!
+>Ephesians 2:1-5 And you were dead in your trespasses and sins in which you previously walked according to the ways of this world, according to the ruler of the power of the air, the spirit now working in the disobedient. We too all previously lived among them in our fleshly desires, carrying out the inclinations of our flesh and thoughts, and we were by nature children under wrath as the others were also. But God, who is rich in mercy, because of his great love that he had for us, made us alive with Christ even though we were dead in trespasses. You are saved by grace!
 
 >John 3:16 For God loved the world in this way: He gave his one and only Son, so that everyone who believes in him will not perish but have eternal life.
 
@@ -111,81 +103,85 @@ He made up his mind that he was going to create us, save us, and keep us forever
 
 ### in his sight all things are open and manifest, his knowledge is infinite, infallible, and independent upon the creature
 
-When I was freshly saved by God and deeply interested in theology. How I got to the Doctrines of Grace is another story (it involves Wikipedia). But it was clear to people who were close to me that my leanings were becoming Calvinistic day after day. One particular mentor, who did not lean that way but didn't try to buffer my understanding. But on occasionally, he would give me books just to see if it would "grind my gears" as he would say it.
+God knows everything, he cannot be wrong, and he did not learn any of it from us. Not every book on the Christian shelf agrees.
 
-One particular book he threw at me was *God of the Possible: A Biblical Introduction to the Open View of God* by Greg Boyd. This was an introduction to Open Theism.
+When I was freshly saved by God, I was deeply interested in theology. How I got to the Doctrines of Grace is another story (it involves Wikipedia). But it was clear to the people who were close to me that I was becoming more Calvinistic day by day. One mentor did not lean that way, but he didn't try to stop me, either. Occasionally, though, he would hand me a book just to see if it would "grind my gears," as he would say.
 
-ChatGPT defines Open Theism as:
+One of those books was *God of the Possible: A Biblical Introduction to the Open View of God* by Greg Boyd. It was an introduction to Open Theism.
 
->Open Theism is a theological viewpoint that emphasizes the belief that God is omniscient, but that the future is not fully determined. This means that God is aware of all possible futures, but that the actions and decisions of human beings can ultimately determine which future comes to pass. This view contrasts with traditional theism, which holds that God has a specific plan for the future that will inevitably come to pass. Open Theism is also sometimes referred to as "free will theism."[^chatgpt-opentheism]
+Open Theism teaches that the future is partly open, even to God. God knows everything that *might* happen, but he does not know for certain what free people will choose, because those choices have not been made yet.
 
-Mr. Boyd introduces the concept of Open Theism by reciting the story of King Hezekiah. The Lord appeared to King Hezekiah and simply stated:
+Mr. Boyd leans on the story of King Hezekiah:
 
 >2 Kings 20:1 In those days Hezekiah became terminally ill. The prophet Isaiah son of Amoz came and said to him, “This is what the LORD says: ‘Set your house in order, for you are about to die; you will not recover.’ ”
 
-Hezekiah, in response, prays and weep bitterly for the Lord to extend his life.
+Hezekiah prays and weeps bitterly before the Lord.
 
-What doe the Lord do? He extends his life.
+And what does the Lord do? He adds fifteen years to his life.
 
-Instead of expounding the love, and the mercy, and the grace of the Almighty God to save the lives of his people, Mr. Boyd takes this passage and begins to defend his belief that, in fact, God does not know know what the future holds. And that God can be swayed and persuaded by the prayers of his people.
+Instead of praising the love, mercy, and grace of the Almighty God, Mr. Boyd takes this passage and begins to argue that God did not know for certain what the future held and that he truly changed his mind.
 
-What cannot be missed when you keep reading 2 Kings is simply how sinful and foolish King Hezekiah really was. In his pride, arrogance, folly, and stupidity, he gives the envoys of the King of Babylon all the treasures of the his palace.
+But look at what the story shows us. Isaiah's word was a warning, and God used that warning to bring Hezekiah to his knees. The prayer was not a surprise to God. It was the very means by which God had chosen to give the king what he had planned to give him. And could God promise fifteen years, to the year, if he did not know the future?
 
-The Lord our God, through the prophet Isaiah, responds in kind:
+Then keep reading. Hezekiah was one of Judah's better kings, but in his pride and folly, he shows the envoys of the king of Babylon all the treasures of his palace. Isaiah answers him:
 
 >2 Kings 20:16-18 Then Isaiah said to Hezekiah, “Hear the word of the LORD: ‘Look, the days are coming when everything in your palace and all that your predecessors have stored up until today will be carried off to Babylon; nothing will be left,’ says the LORD. ‘Some of your descendants — who come from you, whom you father — will be taken away, and they will become eunuchs in the palace of the king of Babylon.’ ”
 
-What is shocking and disturbing is Hezekiah's response to God's cursing and declaration of the consequences of his sin:
+There it is again. God does not say what *might* happen. He tells Hezekiah what will be carried off, who will be taken, and where they will serve. It would be more than a hundred years before Babylon did it.
+
+Hezekiah's response is shocking and disturbing:
 
 >2 Kings 20:19 Then Hezekiah said to Isaiah, “The word of the LORD that you have spoken is good,” for he thought, “Why not, if there will be peace and security during my lifetime? ” [^matt5-9]
 
-So why rehash King Hezekiah's folly? This historical account from 2nd Kings is not a prooftext for the heresy of open theism. This does not prove that God changes his mind and that God does change and he can change. But we have learn thus far in the 1689 that God is the fullness of goodness, blessedness, mercy, glory and life. He extended the life of Hezekiah knowing full well that Hezekiah will sin more.
+So why rehash Hezekiah's folly? Because this passage is no proof for the heresy of Open Theism. It does not show that God learns or that God changes. It shows us what we have learned so far in the 1689: God is the fullness of life, glory, goodness, and blessedness. He extended the life of Hezekiah *knowing full well* that Hezekiah would sin again.
 
-We know this because Paul wraps up the sins of all the Old Testament saints in this one passage:
+How could a holy God do that? How could he pass over the sins of Hezekiah and of all the Old Testament saints? Paul tells us:
 
 >Romans 3:21–26 But now, apart from the law, the righteousness of God has been revealed, attested by the Law and the Prophets. The righteousness of God is through faith in Jesus Christ to all who believe, since there is no distinction. **For all have sinned and fall short of the glory of God; they are justified freely by his grace through the redemption that is in Christ Jesus. God presented him as the mercy seat by his blood, through faith, to demonstrate his righteousness, because in his restraint God passed over the sins previously committed. God presented him to demonstrate his righteousness at the present time, so that he would be just and justify the one who has faith in Jesus.**
 
-Interested enough, this passage is not mentioned at all in Greg Boyd's book.
+Interestingly enough, I don't recall that passage coming up at all in Mr. Boyd's book.
 
-The truth is that God sees our hearts. All of our hearts. When God saw the hearts of his people were desperately sick and will flee far from him (Jeremiah 17:9), before the foundations of the world were formed, he set his affections on us and made a covenant with his Son that he would save us.
+The truth is that God sees our hearts. All of our hearts. He knew that they would be desperately sick (Jeremiah 17:9) and that we would run far from him. And before the foundation of the world, he set his affections on us and purposed in his Son to save us:
 
 >Ephesians 1:3–10 Blessed is the God and Father of our Lord Jesus Christ, who has blessed us with every spiritual blessing in the heavens in Christ. For he chose us in him, before the foundation of the world, to be holy and blameless in love before him. He predestined us to be adopted as sons through Jesus Christ for himself, according to the good pleasure of his will, to the praise of his glorious grace that he lavished on us in the Beloved One. In him we have redemption through his blood, the forgiveness of our trespasses, according to the riches of his grace that he richly poured out on us with all wisdom and understanding. He made known to us the mystery of his will, according to his good pleasure that he purposed in Christ as a plan for the right time—to bring everything together in Christ, both things in heaven and things on earth in him.
 
-God is not like us who are sometimes whimsical--whose mind can be changed at a whim. God is not capricious--someone who changes their mind just because they can.
+God is not whimsical, and he is not capricious. We change our minds because we find out something that we didn't know. God never finds out anything.
 
-God is steadfast in his love. God gives mercy day after day. God is so gracious, that one can only describe it as grace layered upon grace.
-
-God saw the wickedness of hearts. He knew what was going on in our hearts and in the heart of King Hezekiah. That is why He sent his Son to live and die for King Hezekiah, for you and for me.
+And that is a comfort. God will never discover something about you that makes him sorry he saved you. He knew what was in the heart of King Hezekiah, and he knows what is in ours. That is why he sent his Son to live and die for Hezekiah, for you, and for me.
 
 Praise be to our God!
 
 ### so as nothing is to him contingent or uncertain
 
-6th-century Jesuit theologian Luis de Molina attempted a way to balance the supposed free will of man with the sovereign grace of God. He proposal is that God looks down the corridors of time and selects the correct timeline where you and I believe and trust in him.
+In the sixteenth century, a Spanish Jesuit named Luis de Molina looked for a way to balance the free will of man with the sovereign grace of God. He proposed that God knows what every person would freely do in every possible situation. Then God chose to create the world in which things would turn out as he wanted. A more popular version of the idea says that God looks down the corridors of time, sees who will believe in him, and chooses them for that reason.
 
-I could entertain this notion except the word of God says otherwise:
+I could entertain these notions, except that the word of God says otherwise:
 
 >Romans 8:29 For those he foreknew he also predestined to be conformed to the image of his Son, so that he would be the firstborn among many brothers and sisters.
 
-God never foresaw us. The word says God foreknew us. God foreknew our deceit and sinfulness and treasonous acts. God knew us and in his mercy, saved us. 
+Look at what it does *not* say. It does not say that God foresaw our faith. It says that he foreknew *us*. In the Bible, to know someone is often to love and choose them. God told Israel, "I have known only you out of all the clans of the earth" (Amos 3:2). Did God not know that the other nations existed? Of course he did. He had set his love on Israel. In the same way, God knew us, with all of our deceit and treason, and in his mercy, he saved us.
 
-The world and philosophies of this world and certain theologies like Open Theism, Molinism, and cult and sects like Mormonism and Jehovah Witnessess and heresies like Arianism and Gnosticism have one thread in common: it is the feeble and wicked attempted to either lower God to be like created man or elevate created man to be like God.
+If God's choice waited on ours, then something would be "contingent or uncertain" to him after all. He would be depending on the creature. The confession says that nothing is.
 
-But true, historical, orthodox, right, and proper Christian theology is this:
+Many errors share one thread. Open Theism makes God wait to see what we will do. Arianism made the Son of God a creature. Mormonism says that God was once a man and that men may become gods. In one way or another, each of them lowers God to be more like man or raises man to be more like God.
 
->The Son of God became man so that men might become sons of God. [^packer-deathofdeath]
+But the gospel is far better than that. As C. S. Lewis put it:
 
-God is clearly not like us in so many ways. Because by the grace of God for all of mankind, we can do some of the things he does: love, and create, and give. But only because of the Lord Jesus Christ, the Son of God who is God, it is his people alone who are saved to Him and can truly worship and obey him.
+>The Son of God became a man to enable men to become sons of God.[^lewis-sons]
+
+God did not stop being God, and we do not become gods. God came down to us in the Lord Jesus Christ and adopted us. By God's common grace, all of mankind can love, create, and give in ways that reflect him. But it is his people alone, saved through his Son, who can truly worship and obey him.
 
 ### he is most holy in all his counsels, in all his works, and in all his commands
 
->Leviticus 11:45For I am the LORD, who brought you up from the land of Egypt to be your God, so you must be holy because I am holy.
+>Leviticus 11:45 For I am the LORD, who brought you up from the land of Egypt to be your God, so you must be holy because I am holy.
 
-In this, what rails against the minds, hearts, and wills of mankind is that we are utterly dependent on Someone else for everything.
+Everything that God plans is holy. Everything that God does is holy. Everything that God commands is holy. And this rails against the minds, hearts, and wills of mankind, because it means that we don't get to be our own law.
 
-In my Philosophy 101 course, the last page of Chapter 1 states something like this: "the ultimate goal of each human is autonomy."
+The last page of the first chapter of my Philosophy 101 textbook said something like this: "The ultimate goal of each human is autonomy." *Autonomy* means being a law unto yourself.
 
-Which is in the opposition of God and his creation. To that philosophical statement, the Westminster says that our actual ultimate goal is to "glorify God and enjoy him forever." For:
+That is the opposite of what we were made for. The Westminster Shorter Catechism says that man's chief end is "to glorify God, and to enjoy him forever."
+
+We were made to glorify him:
 
 >Psalm 86:9 All the nations you have made will come and bow down before you, Lord, and will honor your name.
 
@@ -199,7 +195,7 @@ Which is in the opposition of God and his creation. To that philosophical statem
 
 >Revelation 4:11 Our Lord and God, you are worthy to receive glory and honor and power, because you have created all things, and by your will they exist and were created.
 
-And
+And we were made to enjoy him:
 
 >Psalm 16:5–11 LORD, you are my portion and my cup of blessing; you hold my future. The boundary lines have fallen for me in pleasant places; indeed, I have a beautiful inheritance. I will bless the LORD who counsels me— even at night when my thoughts trouble me. I always let the LORD guide me. Because he is at my right hand, I will not be shaken. Therefore my heart is glad and my whole being rejoices; my body also rests securely. For you will not abandon me to Sheol; you will not allow your faithful one to see decay. You reveal the path of life to me; in your presence is abundant joy; at your right hand are eternal pleasures.
 
@@ -213,19 +209,19 @@ And
 
 >Revelation 21:3–4 Then I heard a loud voice from the throne: Look, God’s dwelling is with humanity, and he will live with them. They will be his peoples, and God himself will be with them and will be their God. He will wipe away every tear from their eyes. Death will be no more; grief, crying, and pain will be no more, because the previous things have passed away.
 
-Our dependance on God is not more succinctly explained then in Romans 9:
+Nowhere is our dependence on God stated more bluntly than in Romans 9:
 
 >Romans 9:18–21 So then, he has mercy on whom he wants to have mercy and he hardens whom he wants to harden. You will say to me, therefore, **“Why then does he still find fault? For who resists his will?” On the contrary, who are you, a human being, to talk back to God? Will what is formed say to the one who formed it, “Why did you make me like this?” Or has the potter no right over the clay, to make from the same lump one piece of pottery for honor and another for dishonor?**
 
-Our God is personal. He is kind and loving. He is gentle and altogether lovely. And the Creator has sovereign rights over his creation.
+Our God is personal. He is kind, loving, gentle, and altogether lovely. And as our Creator, he has sovereign rights over his creation.
 
-And when we are in sin, we think that we wish that God was the divine watchmaker, who created the heavens and the earth, "winds it up" like watch, lets it all go, and departs from his creation. In our rebellion, we want a God who will let us do want we want and leave us alone.
+When we are in sin, we wish that God were the divine watchmaker, who creates the heavens and the earth, winds them up, lets them go, and walks away. In our rebellion, we want a God who will let us do what we want and leave us alone.
 
-But for the people of God, that can never be. Continue on in Romans 9:
+But for the people of God, that can never be. Paul continues:
 
 >Romans 9:22–24 And what if God, wanting to display his wrath and to make his power known, endured with much patience objects of wrath prepared for destruction? And what if he did this to make known the riches of his glory on objects of mercy that he prepared beforehand for glory—on us, the ones he also called, not only from the Jews but also from the Gentiles?
 
-Christ alone is the Holy One of God. For his life, he has ransomed us and we were purchased with a price. For all of creation, we owe our life, existence, and breath to him. And we have failed to worship him, to obey him, to serve him, and to love him. Not only that we have failed to love others as he has loved us.
+Christ alone is the Holy One of God. With his life, he has ransomed us. We owe him our life, our existence, and our very breath, and yet we have failed to worship him, to obey him, to serve him, and to love him. We have also failed to love others as he has loved us.
 
 But here is the good news:
 
@@ -237,60 +233,62 @@ But here is the good news:
 >are the Most High over the whole earth;
 >you are exalted above all the gods.
 
-In all of the accounts of the kings of Israel and Judah, there is not a better, clearer, more explicit example of the saving power and full-out love of the Almighty God than in the account of King Manasseh.
+We owe God everything simply because he made us. So what does he do with a man who gives him nothing but evil?
 
-If you read just the 2 Kings account, you will read of wicked and depraved king and the author of 2 Kings describes his reign as:
+In all of the accounts of the kings of Israel and Judah, I don't know of a clearer example of the saving power and full-out love of the Almighty God than King Manasseh.
+
+If you read only 2 Kings, you will meet a wicked and depraved king:
 
 >2 Kings 21:16 Manasseh also shed so much innocent blood that he filled Jerusalem with it from one end to another. This was in addition to his sin that he caused Judah to commit, so that they did what was evil in the LORD’s sight.
 
-But continue reading, and when you get to 2 Chronicles, you have a few more gory details:
+Then 2 Chronicles gives us more of the gory details:
 
 >2 Chronicles 33:6 He passed his sons through the fire in Ben Hinnom Valley. He practiced witchcraft, divination, and sorcery, and consulted mediums and spiritists. He did a huge amount of evil in the LORD’s sight, angering him.
 
-This king was so wicked, that he sacrificed not one but two of his sons to a demon.
+This king was so wicked that he sacrificed his own sons to a false god.
 
-Yet, what does God declare? "Is my saving arm too short?" Is there no one that God cannot save?
+Is there anyone whom God cannot save? "Indeed, the LORD’s arm is not too weak to save" (Isaiah 59:1).
 
 >2 Chronicles 33:10-11 The LORD spoke to Manasseh and his people, but they didn’t listen. So he brought against them the military commanders of the king of Assyria. They captured Manasseh with hooks, bound him with bronze shackles, and took him to Babylon.
 
-This might seem extreme. Why would God go to such lengths to break someone? Because this passage, right here, is the precise and most accurately description of the unbeliever. Without God, we are prisoners of war. We are imprisoned by our wickedness, Satan, demons, and the world.
+This might seem extreme. Why would God go to such lengths to break someone? But look at Manasseh, bound and dragged away with hooks, because that is a picture of every unbeliever. Without God, we are prisoners of war. We are held captive by our own wickedness, by Satan, and by the world.
 
-God could have easily raised up King Manasseh as a vessel of wrath like he did with Pharaoh during the days of Moses. He could have left Manasseh to rot in prison, die, and be under the vengeful wrath and fury of Christ for all time. And there is not a person on this earth who would think that was wrong. Manasseh was wicked. Evil. Grotesque. Abomination in the sight of God and man.
+God could have made Manasseh an example, as he did with Pharaoh in the days of Moses. He could have left him to rot and die in prison and then face the wrath of God forever. And no one on this earth would have thought that it was wrong. Manasseh was wicked. Evil. Grotesque.
 
 >Titus 3:3 For we too were once foolish, disobedient, deceived, enslaved by various passions and pleasures, living in malice and envy, hateful, detesting one another.
 
-And I am just as wicked as Manasseh. In my first marriage, my first wife went to get an abortion because she could not stand the thought of having another child with me. To confirm her disgust of my presence, what do I do in response? Exactly like my original father, Adam, I stood by and did nothing. Continued in my porn addiction, slothfulness and laziness and apathy.
+And I am just as wicked as Manasseh. I have done what my first father, Adam, did. I have stood by while somebody needed me, and I did nothing.
 
-But what happens when God appears?
+But what happens when God steps in?
 
 >2 Chronicles 33:12-13 When he was in distress, he sought the favor of the LORD his God and earnestly humbled himself before the God of his ancestors. He prayed to him, and the LORD was receptive to his prayer. He granted his request and brought him back to Jerusalem, to his kingdom. So Manasseh came to know that the LORD is God.
 
-God granted Manasseh his heart and his Spirit:
+How does a man like that come to humble himself? God must do for him what he promises in Ezekiel:
 
 >Ezekiel 36:25–28 I will also sprinkle clean water on you, and you will be clean. I will cleanse you from all your impurities and all your idols. I will give you a new heart and put a new spirit within you; I will remove your heart of stone and give you a heart of flesh. I will place my Spirit within you and cause you to follow my statutes and carefully observe my ordinances. You will live in the land that I gave your ancestors; you will be my people, and I will be your God.
 
-And then and only then, could Manasseh repent and obey the Lord our God.
+Then, and only then, can a Manasseh repent and obey the Lord our God.
 
-I always assumed for most of my life that I was saved simply because I said a prayer to rescue me from hell. But an unrepentant lifetime of working in and producing pornography is sufficient evidence if I had died at any point prior to the age of 32, I would rightfully be in the bowels of hell under the continuous vengeful wrath and fury of Christ for all time in punishment for my wickedness.
+For most of my life, I assumed that I was saved simply because I had once said a prayer to be rescued from hell. But I had spent years without repentance. That was evidence enough. Had I died at any point before the age of thirty-two, I would rightfully be in hell, under the wrath of God forever, for my wickedness.
 
 But on a rainy Monday in April of 2007, this is exactly what happened:
 
 >Titus 3:4–7 But when the kindness of God our Savior and his love for mankind appeared, he saved us—not by works of righteousness that we had done, but according to his mercy—through the washing of regeneration and renewal by the Holy Spirit. He poured out his Spirit on us abundantly through Jesus Christ our Savior so that, having been justified by his grace, we may become heirs with the hope of eternal life.
 
-Nothing I have done or was or ever could be should have warranted God to even look my way. But not only see me, but to take pity on me, reached out to my rotting corpse of life, and grant me life? That is a grace that I cannot fathom. Make it make sense to me! The Almighty God, who created the heavens, earth, and hell, who is without equal. Who alone has honor and praise and power and might. Who along is holy, blameless, sinless, perfection, righteous, and just. Whose steadfast love never ceases and his mercies never come to and end. Who is abounding in grace...
+Nothing that I had done, or was, or ever could be should have made God even look my way. But he did not only see me. He took pity on me, reached down to the rotting corpse of my life, and made me alive. That is a grace that I cannot fathom. Make it make sense to me! The Almighty God, who created the heavens and the earth, who is without equal, who alone deserves honor, praise, power, and might, who alone is holy, blameless, righteous, and just, whose steadfast love never ceases, whose mercies never come to an end, and who abounds in grace...
 
-... for me, the chief of sinners. The vilest of who walks among us.
+...for me, the chief of sinners. The vilest man I know.
 
 He saved me.
 
 In his holiness and loveliness, he saved me.
 
+What do I owe him? "Whatsoever worship, service, or obedience" he asks of me. I owed it to him already because he made me. Now I owe it to him twice over because he bought me. And I have never been so glad to be in anyone's debt.
+
 Therefore, I will forever praise his holy name. Amen.
 
-[^chatgpt-opentheism]: ChatGPT, response to "Could you explain to me Open Theism, please?," OpenAI, January 9, 2023, <https://chat.openai.com/chat>.
+[^lewis-sons]: C. S. Lewis, *Mere Christianity*, book 4, chapter 5.
 
 [^matt5-9]: The quintessential difference between peacekeeping and peacemaking. See Matthew 5:9. But I digress. 
-
-[^packer-deathofdeath]: J. I. Packer, "Introductory Essay," in John Owen, *The Death of Death in the Death of Christ*.
 
 [^sproul-all-sufficient]: R. C. Sproul, *Truths We Confess: A Systematic Exposition of the Westminster Confession of Faith*, rev. ed. (Orlando: Reformation Trust, 2019), 55–57.

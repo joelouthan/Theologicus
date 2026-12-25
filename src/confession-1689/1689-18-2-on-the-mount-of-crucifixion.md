@@ -53,11 +53,13 @@
 
 >Romans 8:23-25 Not only that, but we ourselves who have the Spirit as the firstfruits — we also groan within ourselves, eagerly waiting for adoption, the redemption of our bodies. Now in this hope we were saved, but hope that is seen is not hope, because who hopes for what he sees? Now if we hope for what we do not see, we eagerly wait for it with patience.
 
-This faith is grounded not upon well-wishing nor senseless hope nor the conjuring up of a positive attitude, but upon the historic life and death and resurrection and ascension of our Lord Jesus Christ.
+Assurance isn't wishful thinking. It isn't having a positive attitude, and it isn't crossing your fingers. The confession calls it an **infallible assurance of faith**. It can be that sure because of what it stands on.
 
-To do deny the historicity of Christ is a fool's errand. Not even the staunchest, most militant atheist would deny the existance of Jesus of Nazareth. It would be the equivalent of saying the earth is flat. No one wants to be foolish.
+It stands on something that happened. Jesus of Nazareth really lived, he really died, and he really rose again. Even atheist historians will tell you that he lived and was crucified. And our hope is in *him*.
 
-So this faith and hope is grounded upon, based upon, rooted in, centered upon and the object is Jesus Christ. Let me take one further step: we are not saved upon the faith in Christ but in Christ. Do you get the distinction? So many people want to believe--to believe in believe. But just to believe is not enough. We believe in Christ Jesus because God gave us the faith to believe in his Son so would not perish but have everlasting life.
+Let me take that one step further. We aren't saved by our faith in our faith. So many people believe in believing. But faith is only as good as what it is resting on. You can have tremendous faith in thin ice, and you will still get wet.
+
+The confession gives us three places to look, and they come in the right order.
 
 ### founded on the blood and righteousness of Christ revealed in the Gospel
 
@@ -67,13 +69,13 @@ So this faith and hope is grounded upon, based upon, rooted in, centered upon an
 
 >Hebrews 10:22-23 let us draw near with a true heart in full assurance of faith, with our hearts sprinkled clean from an evil conscience and our bodies washed in pure water. Let us hold on to the confession of our hope without wavering, since he who promised is faithful.
 
-Sounds familiar?
+**First, look at Christ.** Our assurance is *founded* on his blood and his righteousness. That is the foundation, and everything else in this paragraph sits on top of it.
+
+Has he died? Has he risen? Has God promised to receive everybody who comes to him? Then come to him. He has done everything that needed to be done, just as he had promised:
 
 >Ezekiel 36:25-27 I will also sprinkle clean water on you, and you will be clean. I will cleanse you from all your impurities and all your idols. I will give you a new heart and put a new spirit within you; I will remove your heart of stone and give you a heart of flesh. I will place my Spirit within you and cause you to follow my statutes and carefully observe my ordinances.
 
-Look at what God has done in his Son, Jesus Christ, for you. He has shed his blood and you are covered with his righteousness alone.
-
-Do you see? You cannot simply believe in believe but you must trust the Risen Lord. How do you trust Him? How can we do this since we are infinitely far from God and we cannot work not one good deed to move one step closer to his glory. How can we do this?
+If you have doubts, then start here and not with yourself. For every look that you take at your own heart, take a thousand looks at Christ.
 
 ### and also upon the inward evidence of those graces of the Spirit unto which promises are made
 
@@ -81,27 +83,23 @@ Do you see? You cannot simply believe in believe but you must trust the Risen Lo
 
 >John 3:3 Jesus replied, “Truly I tell you, unless someone is born again, he cannot see the kingdom of God.”
 
-You must be born again.
+**Second, look at what the Spirit has done in you.** Has something changed? Do you want things that you never used to want? You didn't do that. A person has to be born again before he will even want to come to God:
 
 >Romans 10:13 For everyone who calls on the name of the Lord will be saved.
 
-All have been command to repent of sins and call upon the name of Jesus. But all have sinned and fallen short of the glory of God.
-
-For you to repent and trust in Christ, you must be born again. You must be made new. You must be sprinkled clean by God. You must be given a new heart by God. You must be given the Holy Spirit by God. Then and only then can you come to the Father!
-
-That is why what Christ said was such a locked in guarantee:
-
 >Luke 11:9-13 “So I say to you, ask, and it will be given to you. Seek, and you will find. Knock, and the door will be opened to you. For everyone who asks receives, and the one who seeks finds, and to the one who knocks, the door will be opened. What father among you, if his son asks for a fish, will give him a snake instead of a fish? Or if he asks for an egg, will give him a scorpion? If you then, who are evil, know how to give good gifts to your children, how much more will the heavenly Father give the Holy Spirit to those who ask him? ”
 
-If you turn from your sins, turn to God, run to God, and ask for God, you are going to get God. I am not the guarantee of such of a promise but the Son of God who is God is the guarantee of such a promise--the object of our faith!
+If you have asked him for himself, then he has not turned you down.
 
-He says you are going to get God every time! Why? You are a son of God!
+This is the good kind of self-examination. You aren't looking inside of yourself for a savior. You are looking for his fingerprints.
 
 ### and on the testimony of the Spirit of adoption, witnessing with our spirits that we are the children of God
 
 >Romans 8:15–16 For you did not receive a spirit of slavery to fall back into fear. Instead, you received the Spirit of adoption, by whom we cry out, “Abba, Father!” The Spirit himself testifies together with our spirit that we are God’s children,
 
-You belong to God our Father--the Father of lights who will not change his mind about you. Never!
+**Third, listen to the Spirit.** He testifies with our spirit that we are God's children. I can't fully explain that to you. It is more than an argument. It is what happens when you are reading the Bible, or praying, or sitting in church, and you find yourself crying out, "Father!", and meaning it.
+
+And your Father won't change his mind about you:
 
 >James 1:17-18 Every good and perfect gift is from above, coming down from the Father of lights, who does not change like shifting shadows. By his own choice, he gave us birth by the word of truth so that we would be a kind of firstfruits of his creatures.
 
@@ -109,14 +107,14 @@ You belong to God our Father--the Father of lights who will not change his mind 
 
 >1 John 3:1–3 See what great love the Father has given us that we should be called God’s children—and we are! The reason the world does not know us is that it didn’t know him. Dear friends, we are God’s children now, and what we will be has not yet been revealed. We know that when he appears, we will be like him because we will see him as he is. And everyone who has this hope in him purifies himself just as he is pure.
 
-You want to know how you know you are saved? You believe and trust in Christ. You understand his precious word. You repent of your sins.
+People worry that if you tell Christians that they are secure, then they will get proud and lazy. The confession says that real assurance does the opposite. It keeps the heart **both humble and holy**. If I had saved myself, then I would have something to brag about. But I was a great sinner, and I was *carried*.
 
-And you might push back and reply, "Yea, but I am not perfect in these things. I don't perfectly repent of my sins because I keep committing the same sins. I read the Bible but not often and I don't understand it fully. I believe in the Christ; help me with my unbelief!"
+"But I'm not very good at any of this. I repent, and then I commit the same sin again. I don't read my Bible very often, and when I do, I don't understand it all. I believe; help my unbelief!"
 
-I know you are not perfect in these things that we have been commanded to do! We were born sons of Adam. God knows all things and God already knew this about you and me. He knows we are made of dust and he took pity on us. If it was up to us to get to him, we would perish along the way.
+(Do you know who prayed that last one? It was a desperate father, and Jesus answered him. Mark 9:24)
 
-That is why he sent his only begotten Son to live and die, and sent his Spirit raise us from the dead and give us life, and the Father gives us mercy and adopts us into his family.
+I know that you aren't perfect. God knows it, too. He knows that we are made of dust. If it had been up to us to get to him, then we would have perished along the way.
 
-I am a great, great sinner and Christ is the perfect Savior of my soul and the lover of my heart forevermore.
+That is why he sent his only begotten Son to live and to die for us, and his Spirit to make us alive.
 
-[^1]: William Rees, “Here is Love,” 1876.
+I am a great, great sinner. And Christ is the perfect Savior of my soul and the lover of my heart forevermore.

@@ -19,6 +19,8 @@
 
 ## A Thought
 
+Let's walk through the points.
+
 ### The Holy Scripture is the only sufficient, certain, and infallible rule of all saving knowledge, faith, and obedience
 
 >2 Timothy 3:15–17 and you know that from infancy you have known the sacred Scriptures, which are able to give you wisdom for salvation through faith in Christ Jesus. All Scripture is inspired by God and is profitable for teaching, for rebuking, for correcting, for training in righteousness, so that the man of God may be complete, equipped for every good work.
@@ -29,7 +31,20 @@
 
 >Ephesians 2:20 built on the foundation of the apostles and prophets, with Christ Jesus himself as the cornerstone.
 
-TODO write about this main point - MAKE THE MAIN THING THE MAIN THING
+This is the main thing, so let's keep it the main thing. The confession opens with three words about Scripture: sufficient, certain, and infallible.
+
+**Sufficient.** Scripture is enough. Paul told Timothy that the sacred Scriptures are able to give wisdom for salvation, and that they make the man of God "complete, equipped for every good work." Complete. Every good work. What is left over that God forgot to tell us? Nothing that we need for saving knowledge, faith, and obedience.
+
+**Certain.** We are not left guessing. Isaiah's people were tempted to go looking for a word somewhere else, and the prophet sent them back to God's instruction and testimony. Where that word is refused, there is no dawn.
+
+**Infallible.** Scripture cannot fail because the God who breathed it out cannot fail. It will not mislead you about who he is, what you are, or what Christ has done.
+
+And notice the word *only*. We have other good gifts: pastors, creeds, commentaries, conscience, and common sense. We should thank God for every one of them. But none of them is the rule. They are measured by the rule.
+
+The rich man in Jesus' story wanted something more for his brothers. He wanted a man to come back from the dead and warn them. Abraham's answer was that they already had what they needed: Moses and the prophets. If they would not listen to the Scriptures, not even a resurrection would persuade them.
+
+God has given us his word. It is enough.
+
 ### although the light of nature, and the works of creation and providence do so far manifest the goodness, wisdom, and power of God, as to leave men inexcusable
 
 >Romans 2:14–15 So, when Gentiles, who do not by nature have the law, do what the law demands, they are a law to themselves even though they do not have the law. They show that the work of the law is written on their hearts. Their consciences confirm this. Their competing thoughts either accuse or even excuse them
@@ -42,29 +57,37 @@ TODO write about this main point - MAKE THE MAIN THING THE MAIN THING
 
 >Romans 2:1 Therefore, every one of you who judges is without excuse. For when you judge another, you condemn yourself, since you, the judge, do the same things.
 
-In an CNN Interview, Richard Dawkins was asked what he would say if he met God after his death:
+In a CNN interview, Richard Dawkins was asked what he would say if he met God after his death:
 
 >What's going to happen when I die, if I met god in the unlikely event after I died, I think the first thing I would say is well, which one are you? Are you Zeus? Are you Thor? Are you Baal? Are you Mithras? Are you Yahweh? Which god are you?
 
-Which is a bit peculiar, to say the least. But that bit of end-of-life banter with the Holy Almighty God is leading up to what Dawkins really wants to ask, and I quote:
+Which is a bit peculiar, to say the least. But that bit of end-of-life banter with the Holy Almighty God leads up to what Dawkins really wants to ask, and I quote:
 
 >And why did you take such great pains to conceal yourself and to hide away from us?[^dawkins-red-chair]
 
-TODO Rewrite from the perspective of general revelation not special revelation
+But God did not hide himself. Not even close.
 
-But God did not hide himself. Not even close. I would even give Mr. Dawkins a fair shake if Christ came in as a nobody and left as a nobody and then all of sudden myth after myths started coming up about some son of a carpenter in the Palestinian Middle East some 2000 years ago.
+Look up. The heavens have been declaring the glory of God every day and every night of Mr. Dawkins's life. Paul says that God's eternal power and divine nature "have been clearly seen since the creation of the world, being understood through what he has made." Clearly seen. Not hinted at. Not hidden behind a curtain. Mr. Dawkins has spent his career studying what God has made, and all of it has been preaching to him the whole time.
 
-Christ came in as a nobody, this is true. Yet, it pleased the Father by the power of the Spirit to reveal God in the flesh--his only begotten Son, Jesus Christ, Son of God who is God:
+Then look within. From Adam onward, God has written the work of his law on our hearts. We know that some things are right and some things are wrong. We prove it every time we judge somebody else for doing what we do ourselves.
 
->John 1:14–15 The Word became flesh and dwelt among us. We observed his glory, the glory as the one and only Son from the Father, full of grace and truth. 
+So why does God seem hidden? Paul answers that, too. We "suppress the truth." The trouble is not that God has failed to speak but that we don't want to hear him. We would rather say that God does not exist, or that he is not who he says he is, so that we can keep on doing what is right in our own eyes. That is our natural-born state.
 
-Starting with Genesis and ending with Malachi, over 200 prophecies about the upcoming Messiah:
+And this is not only Mr. Dawkins's problem. All of humankind--you, me, and Mr. Dawkins included--are without excuse.
 
-TODO Cite "Over 200 prophecies about the upcoming Messiah"
+### yet are they not sufficient to give that knowledge of God and his will which is necessary unto salvation
 
->Indeed, we have all received grace upon grace from his fullness, for the law was given through Moses; grace and truth came through Jesus Christ.
+>1 Corinthians 1:21 For since, in God’s wisdom, the world did not know God through wisdom, God was pleased to save those who believe through the foolishness of what is preached.
 
-Christ, born of a virgin, into a know-nothing family, in a know-nothing back-country town of Bethlehem.
+All of creation bears witness that there is a God, yet creation cannot give us saving knowledge. You and I are not going to stand at the Grand Canyon and behold its breathtaking majesty, or look up at the sun, moon, and stars, and think, "Wow, I am filled with sin, and I need the God who made all of this to send his Son to live and die for me so that I might live unto him." No!
+
+How do we know that we are born sinners in need of a Savior? How do we know that the One Holy God, maker of the heavens and the earth, gives grace upon grace, new mercies every morning, and steadfast love that never ceases?
+
+This beautiful truth is found in the word of God--the Holy Scriptures. There we learn that God did far more than leave his fingerprints on creation. He came to us himself:
+
+>John 1:14 The Word became flesh and dwelt among us. We observed his glory, the glory as the one and only Son from the Father, full of grace and truth.
+
+The Old Testament had promised him, prophecy after prophecy. When he came, he came without any of the splendor we would have expected. He was born of a virgin, into a poor family, in the little town of Bethlehem.
 
 >Isaiah 53:1-2 Who has believed what we have heard?  
 >And to whom has the arm of the LORD been revealed?  
@@ -74,55 +97,41 @@ Christ, born of a virgin, into a know-nothing family, in a know-nothing back-cou
 >or majesty that we should look at him,  
 >no appearance that we should desire him.
 
-All of humankind, you, me, and Mr. Dawkins, included are without excuse. From Adam onwards, God has written his moral law upon our hearts. Despite our born sin nature and our own sin, we try to suppress that God exist or God is not who he says he is why? So that we can do sin more--so that we can do what is right in our own eyes. That is our natural born state.
+He came looking like a nobody. Yet nobody has ever left a mark on history like Jesus of Nazareth. To deny that he lived, you would have to set aside not only the Bible but also Roman and Jewish writers, such as Tacitus and Josephus, who had no interest in promoting the Christian faith.
 
-But God, fully perfect, fully good, fully holy, and fully merciful and love, did what for the world? Sent his only begotten Son.
-
-And for all the atheism and agnosticism and suppression of the truth that the sons of Adam try to come up with, no one in their right mind can deny the historical Jesus of Nazereth. You wouldn't just be denying the Bible but the historical records of the greatest empire of all time: the Greco-Roman Empire. 
+But even the bare facts of history cannot save. We need God to tell us what those facts mean:
 
 >John 1:18 No one has ever seen God. The one and only Son, who is himself God and is at the Father’s side—he has revealed him.
 
 >John 3:16 For God loved the world in this way: He gave his one and only Son, so that everyone who believes in him will not perish but have eternal life.
 
-We are without excuse.
-
-### yet are they not sufficient to give that knowledge of God and his will which is necessary unto salvation
-
->1 Corinthians 1:21 For since, in God’s wisdom, the world did not know God through wisdom, God was pleased to save those who believe through the foolishness of what is preached.
-
-Even though all of the creation bears witness that there is a God, all the general revelation cannot give saving knowledge. You and I are not going to go to the Grand Canyon and behold its breathtakingly majesty or look up to the sun, moon, and stars and think, "Wow I am filled with sin and I need this God who made all of this to send his Son to live and die for me so that I might die and live unto him." No!
-
-How do we know that we are born sinners in need a Savior? How do we know that there is the One Holy God, maker of the heavens and earth, who is gives grace upon grace, new mercies every day, and steadfast love that never ceases? How can we know these things?
-
-This beautiful truth can only be found in the word of God--the Holy Scriptures.
-
-But you and I know that the Bible is not a mere literary text--although it contains all kinds of literature. But it cannot be compared to any man-created, man-written texts like the Odyssey, the works of Shakespeare, the Book of Mormon, and the Quran.
+You and I know that the Bible is not a mere literary text, although it contains all kinds of literature. It cannot be compared to any book that comes from man alone, whether the *Odyssey*, the works of Shakespeare, the Book of Mormon, or the Quran.
 
 >2 Timothy 3:16-17 All Scripture is inspired by God and is profitable for teaching, for rebuking, for correcting, for training in righteousness, so that the man of God may be complete, equipped for every good work.
 
-This Bible, all sixty-six books contain thereof, are completely, perfectly inspired by the Holy Spirit that work through some 40+ authors, through their mind, written abilities, and the like to give us the written word we have today.
+The Holy Spirit worked through some forty authors--through their minds, their experience, and their own ways of writing--to give us the sixty-six books we have today. Every word of them is *breathed out* by God.
 
-If this book, made up sixty-six books, is inspired by God, *breathed out* by God, do you think that mankind, in our born sin nature and we by nature continuously sin against God, can understand this book?
+If this book is breathed out by God, can we, who are born in sin and by nature sin against God, understand it on our own?
 
-What if have the highest IQ? What if we have the greatest education? Scratch that, what about the greatest Christian education--from preschool, to the finest private Christian School, to the best Bible College, to the most conservative theological Seminary and spent a lifetime doing nothing but study the word of God? Maybe we can understand the word of God on our own--if we just tried hard enough?
+What if we have the highest IQ? What if we have the greatest education? Scratch that. What about the greatest *Christian* education--from preschool, to the finest private Christian school, to the best Bible college, to the most conservative theological seminary--and then a lifetime of doing nothing but studying the word of God? Could we understand it on our own if we just tried hard enough?
 
-We, who know and believe the gospel, know for a fact it is not dependent on man to understand God but it is on the mercies and grace of God to reveal himself to man for us to understand Him.
+We who know and believe the gospel know that this does not depend on man. It depends on the mercy and grace of God, who reveals himself to us so that we may understand him.
 
 >1 Corinthians 2:12–14 **Now we have not received the spirit of the world, but the Spirit who comes from God, so that we may understand what has been freely given to us by God.** We also speak these things, not in words taught by human wisdom, but in those taught by the Spirit, explaining spiritual things to spiritual people. But the person without the Spirit does not receive what comes from God’s Spirit, because it is foolishness to him; he is not able to understand it since it is evaluated spiritually.
 
-What has been freely given to us by God? life, provision, his Son, his Spirit, his Scriptures just to name a few.
+What has been freely given to us by God? Life, provision, his Son, his Spirit, and his Scriptures, just to name a few.
 
 So think on this:
 
 >Ephesians 2:8-9 For you are saved by grace through faith, and this is not from yourselves; it is God’s gift— not from works, so that no one can boast.
 
-What is God's gift in this passage? Is it Grace? Faith? Salvation? The answer is yes. D, all of the above.
+What is God's gift in this passage? Is it grace? Faith? Salvation? The answer is yes. D, all of the above.
 
-So how does God allows you to understand his Scriptures? 
+So how does God bring you to understand his Scriptures?
 
 >Ezekiel 36:26-27 I will give you a new heart and put a new spirit within you; I will remove your heart of stone and give you a heart of flesh. I will place my Spirit within you and cause you to follow my statutes and carefully observe my ordinances.
 
-For you to know and embrace the salvation of God, God must first give you a new heart and His Spirit and not a moment before. Until God gives us his own heart, his Spirit dwelling in us, his Son's righteousness for our sin, renews our mind, opens our eyes, unplugs our ears and quickens the tongue so that you and I can now understand God and his wonderful works.
+For you to know and embrace the salvation of God, God must first give you a new heart and his Spirit, and not a moment before. He covers our sin with his Son's righteousness, renews our minds, opens our eyes, unplugs our ears, and loosens our tongues so that we can know him and tell of his wonderful works.
 
 To know God is a supernatural work of God in his people. There are no exceptions to this.
 
@@ -130,23 +139,17 @@ To know God is a supernatural work of God in his people. There are no exceptions
 
 >Hebrews 1:1 Long ago God spoke to our ancestors by the prophets at different times and in different ways.
 
-Don't be put off by the old-school word, 'sundry'. It just means "different times".
+Don't be put off by the old-school words. "Sundry" just means "various," and "divers manners" means "different ways." At various times and in different ways, God revealed himself to his people.
 
-In various times and manners, God did reveal himself, through the various priests, prophets, kings, and ordinary folk, but he did not do so continuously.
+God spoke to Moses from a burning bush and to Elijah in a soft whisper. He spoke through dreams and visions, through priests, prophets, and kings, and through ordinary folk. But he did not do so continuously.
 
-For example, take the prophet, Jeremiah, and look at the verse ones of every chapter:
+Take the prophet Jeremiah, for example. Again and again in his book, we read words like these: "The word of the LORD came to me."
 
-- "The word of the LORD came to me"
-- "The Lord says"
-- "The word of the Lord came to Jeremiah..."
+What did Jeremiah do in between the times that God spoke to him? He lived his life and waited on the Lord to speak. God did not say everything at once. He spoke when he chose to speak, and then Jeremiah carried that word to the people.
 
-In between the times that God spoke to Jeremiah, what did Jeremiah do? He went about his ordinary business. Living his life. Waited on the Lord to speak. Not all at one time but when God chose to speak so that Jeremiah could convey the will of God for the peoples of the earth.
-
-God in his own time, according to his own will, for his own glory reveal his will to his people through whomever and whatever he might be pleased.
+God, in his own time, according to his own will, and for his own glory, revealed his will to his people through whomever and whatever he was pleased to use.
 
 ### and afterward for the better preserving and propagating of the truth, and for the more sure establishment and comfort of the church against the corruption of the flesh, and the malice of Satan, and of the world, to commit the same wholly unto writing
-
-TODO must discuss "to commit the same wholly unto writing"
 
 >Proverbs 22:19–21 I have instructed you today—even you— so that your confidence may be in the LORD. Haven’t I written for you thirty sayings about counsel and knowledge, in order to teach you true and reliable words, so that you may give a dependable report to those who sent you?
 
@@ -154,27 +157,31 @@ TODO must discuss "to commit the same wholly unto writing"
 
 >Romans 15:4 For whatever was written in the past was written for our instruction, so that we may have hope through endurance and through the encouragement from the Scriptures.
 
->Matthew 4:4–10 He answered, “It is written: Man must not live on bread alone but on every word that comes from the mouth of God.” Then the devil took him to the holy city, had him stand on the pinnacle of the temple, and said to him, “If you are the Son of God, throw yourself down. For it is written: He will give his angels orders concerning you, and they will support you with their hands so that you will not strike your foot against a stone.” Jesus told him, “It is also written: Do not test the Lord your God.” Again, the devil took him to a very high mountain and showed him all the kingdoms of the world and their splendor. And he said to him, “I will give you all these things if you will fall down and worship me.” Then Jesus told him, “Go away, Satan! For it is written: Worship the Lord your God, and serve only him.”
-
 >Isaiah 8:19–20 When they say to you, “Inquire of the mediums and the spiritists who chirp and mutter,” shouldn’t a people inquire of their God? Should they inquire of the dead on behalf of the living? Go to God’s instruction and testimony! If they do not speak according to this word, there will be no dawn for them.
 
-But now we have the Christ, Son of God, who is God. God the Father, decided, in one history changing moment, revealed his only begotten Son--the Hebrew-Scriptures-concealed Messiah and Savior of the world alongside the New Testament-revealed Worthy Lamb Who was Slain.
+Why did God have it written down? The confession gives us two reasons.
 
-Glory, glory to Him alone!
+**To preserve and propagate the truth.** Our memories fail. Stories change as they are passed from one person to the next. But what is written can be copied, carried, checked, and read aloud a thousand years later on the other side of the world. That is why Luke wrote "in an orderly sequence" for Theophilus: so that he would *know the certainty* of what he had been taught.
+
+**To establish and comfort the church.** We have three enemies: our own flesh, Satan, and the world. All three of them lie to us, and all three want us to doubt what God has said. So God gave us his word in a form we can return to. When our Lord was tempted in the wilderness, how did he answer the devil? Three times he said, "It is written" (Matthew 4:1–11). If the Son of God stood on what was written, then so can we.
+
+And notice the word *wholly*. God did not write down part of what we need and leave the rest to float around in secret traditions. He committed it wholly unto writing.
+
+At the center of all that writing is Jesus Christ, the Messiah who was promised in the Old Testament and revealed in the New as the Worthy Lamb Who Was Slain.
+
+Glory, glory to him alone!
 
 You want to know something that should blow your mind?
 
 >Romans 1:16 For I am not ashamed of the gospel, because it is the power of God for salvation to everyone who believes, first to the Jew, and also to the Greek.
 
-Look at the verse carefully. Does it say "the information about the gospel is the power of God for salvation" or does it say, "the gospel is the power of God for salvation?"
+Look at the verse carefully. Does it say that *information about* the gospel is the power of God for salvation? No. It says that the gospel *is* the power of God for salvation.
 
-God was going to save his people from their sins. The people were too weak to save themselves. But God himself will come to save him. That is when the Father sent His Son, Jesus Christ, born of the Virgin Mary, to live and die as we ought but failed to do so. If you believe what Christ says, repent your sins to him, and trust in Him, you shall be saved. End of the story. Nothing more. Nothing less. That is the gospel.
+God was going to save his people from their sins. The people were too weak to save themselves, so God himself came to save them. The Father sent his Son, Jesus Christ, born of the Virgin Mary, to live the life we ought to have lived and to die the death we deserved to die. If you believe what Christ says, repent of your sins, and trust in him, you shall be saved. End of story. Nothing more. Nothing less. That is the gospel.
 
-And yet the gospel was not an object that was to be held and pass down for generations. It was not like the royal family that Christ had to marry a woman and his wife birth a child and that child begat a child where the gospel must continue on like a king and would die if the king had no heir. Surely, Christ is the son of David but when Christ was born, that was it. End of the line. The Perfect King has come. The throne of the kingdom of God is now perfectly filled by the Son of Man who perfectly lived.
+And the gospel does not depend on us to keep it alive. It is not like an earthly royal family, where the line dies out if the king has no heir. When Christ, the Son of David, was born, that was the end of the line. The Perfect King has come, and his throne will never be empty again.
 
-The gospel was given to one another by preaching it. The gospel was given to one another by writing it down and passing it on. The gospel, however imperfectly we share it with our words, **is** the power of God in salvation for those who believe, to the Jew first and also the Greek. For in the gospel, the righteousness of God is revealed from faith to faith, as it is written, "The righteous shall live by faith!"
-
-And the word of God lives forever. Burn all the Bibles and destroy all of the Internet and it will live forever. But the Bible is not of this world. It is the breathed out words of the Almighty Creator God of the Universe.
+So God's people have handed on the gospel by preaching it and by writing it down. However imperfectly we share it, the gospel **is** the power of God for salvation to everyone who believes, first to the Jew and also to the Greek. Tyrants have burned Bibles, and still the word of God stands. The God who breathed it out has seen to it that it would be kept.
 
 ### which maketh the Holy Scriptures to be most necessary
 
@@ -182,86 +189,62 @@ And the word of God lives forever. Burn all the Bibles and destroy all of the In
 
 >2 Peter 1:19 We also have the prophetic word strongly confirmed, and you will do well to pay attention to it, as to a lamp shining in a dark place, until the day dawns and the morning star rises in your hearts.
 
-People keep thinking that the Bible is not necessary. Christians, especially today in the age of information, take it for granted. But the Bible is most necessary for faith. You can scour the internet and find people who came to faith by a dream by God. And I am not here to argue against that. But why is true and why people come to Christ is the power of God in the gospel that is written down and kept in our hearts throughout the history of mankind.
+People keep thinking that the Bible is not necessary. Even Christians take it for granted, especially in the age of information. But the Bible is most necessary for faith.
 
-To have and preserve faith in Christ makes the holy Scriptures most necessary.
+You can scour the internet and find people who say that they came to faith through a dream from God. I am not here to argue against that. But what saves anyone, however God got their attention, is the gospel of Jesus Christ, and the place where God has given us that gospel, pure and entire, is the Holy Scriptures.
 
-Christian, want to debate on this. Try living your life for a week, completely stripped of the Holy Scriptures, and tell me where your mind and heart is at.
+Christian, do you want to debate this? Try living your life for a week completely stripped of the Holy Scriptures. Then tell me where your mind and heart are.
 
-Some of you can tell me that because most of us don't engage in the word of God outside a pretty instagram post for months. I am not here to condemn you nor shame you. But without the Bread of Life, how do you expect to live?
+Some of you could tell me right now, because many of us can go for months without engaging the word of God outside of a pretty Instagram post. I am not here to condemn you or to shame you. But without the Bread of Life, how do you expect to live?
 
 ### those former ways of God's revealing his will unto his people being now ceased
 
 >Hebrews 1:1–2 Long ago God spoke to our ancestors by the prophets at different times and in different ways. In these last days, he has spoken to us by his Son. God has appointed him heir of all things and made the universe through him.
 
-I grew up Charismatic and with that, I grew up knowing that the gifts of the Spirit were infinite and given to each believer so that we would minister to others and love our neighbor as ourselves. This command is like loving God with our hearts. (Matthew 22:37–40)
+Here is where the confession has been heading. God used to speak in many ways. Now he has spoken by his Son, and the testimony to his Son has been written down. Those former ways have ceased, not because God has gone silent but because he has said what he came to say. What could be added to Christ?
 
-Here is the thing: I have accepted a lot of Charismatic doctrine as belief. Granted, I was not born again when I was in Charismatic churches--I was not saved and did not have the Triune God dwelling in me--therefore, I could not understand nor believe any doctrine that I heard or read.
+I grew up Charismatic. I grew up being taught that the gifts of the Spirit were given to each believer, without limit, so that we could minister to one another and love our neighbor as ourselves. I accepted a lot of Charismatic doctrine. Granted, I was not born again when I was in those churches. I did not have the Triune God dwelling in me, so I could not truly understand or believe any of the doctrine that I heard or read.
 
-It was not until several years ago, I started to take my common beliefs about Charismatic doctrine and press that up against the Bible because we are instructed to do. Most known spiritual gifts I could teach from the Bible. All spiritual gifts are not of us but of the Spirit. Gifts of healing and miracles are not of us but of God alone. [^strawman] So that is easily taught from the Bible.
+Years later, I started to take my beliefs about Charismatic doctrine and press them up against the Bible, because we are instructed to do so. Most of the well-known spiritual gifts I could teach from the Bible, as long as I kept one thing clear: the gifts are not of us but of the Spirit. Healing and miracles do not come from us but from God alone.[^strawman]
 
-TODO Rewrite this below
-
-There is one gift that irked me: prophecy. In most Charismatic circles, it is taught as either a word of encouragement or all the way into soothsaying and fortune-telling. But what does the word of God say about prophecy?
-
->1 Corinthians 14:3 But the person who prophesies speaks to people for their strengthening, encouragement, and consolation.
-
->1 Corinthians 14:31 For you can all prophesy one by one, so that everyone may learn and everyone may be encouraged.
-
-And
-
->1 Corinthians 13:8–10 Love never ends. But as for prophecies, they will come to an end; as for tongues, they will cease; as for knowledge, it will come to an end. For we know in part, and we prophesy in part, but when the perfect comes, the partial will come to an end.
-
-Any Charismatic could quote you 1 Corinthians chapters 12 to 14. But the following passage is what captured my attention:
+But there was one gift that irked me: prophecy. In most of the Charismatic circles I knew, prophecy could mean anything from a word of encouragement all the way to soothsaying and fortune-telling. This was the passage that captured my attention:
 
 >1 Thessalonians 5:19-21 Don’t stifle the Spirit. Don’t despise prophecies, but test all things. Hold on to what is good.
 
-I have heard this used by Charismatic don't stifle the Spirit and don't despise prophecies. But in all the years I have seen prophecy done, I have never seen a prophecy given that was tested against the word of God.
+I have often heard Charismatics quote the first part: don't stifle the Spirit, and don't despise prophecies. But in all the years that I saw prophecy done, I never once saw a prophecy tested against the word of God.
 
-Old Testament prophecy is easy to test. If the prophecy does not come true, then the prophet is a false prophet. But remember, ultimately, all of the Old Testament was prophesying about the coming Messiah.
+The Old Testament took that testing seriously. If a prophet spoke in the Lord's name and his word did not come true, then the Lord had not spoken (Deuteronomy 18:22). And, ultimately, all of the Old Testament was pointing to the coming Messiah.
 
 Since Christ has come to save his people from their sins, what of prophecy now?
 
-Prophecy in the Old Testament was literally the preaching of the word given to man by God. That prophetic word is now written in the Bible. Since Christ has come, all prophecy and prophesying is now the preaching of the word of God. It is literally preaching what Christ has done for us.
+I believe that, for us, prophesying is the preaching of the word of God. The Old Testament prophets preached the word that God gave them. That prophetic word is now written in the Bible. So when a preacher opens the Scriptures and proclaims what Christ has done for us, he is doing the prophets' work with the prophets' own words. I am not the first to say so. The Puritan William Perkins called his book on preaching *The Art of Prophesying*.
 
-In other words, in the absolute sense of the word, prophesying is the preaching of the gospel of God.
-
-Go back and read every NT passage about prophecy and prophesying and see if it still stands up to the test.
+See how well this fits:
 
 >1 Corinthians 14:3 But the person who prophesies speaks to people for their strengthening, encouragement, and consolation.
 
-Preaching of the word of God and the preaching of the gospel done right is this! It is the strengthening, encouragement, and consolation of the saints.
+Preaching the gospel strengthens, encourages, and consoles the saints.
 
 >1 Corinthians 14:31 For you can all prophesy one by one, so that everyone may learn and everyone may be encouraged.
 
-Preaching of the word of God and the preaching of the gospel done right is this! It is the learning and encouragement of the saints.
+Under the preaching of the word, the saints learn and are encouraged.
 
 >1 Corinthians 13:8–10 Love never ends. But as for prophecies, they will come to an end; as for tongues, they will cease; as for knowledge, it will come to an end. For we know in part, and we prophesy in part, but when the perfect comes, the partial will come to an end.
 
-Preaching of the word of God and the preaching of the gospel done right is this! There will be a day when preaching will come to an end because we will behold the face of our sweet Savior!
+There will be a day when even preaching will come to an end because we will behold the face of our sweet Savior!
 
->1 Thessalonians 5:19-21 Don’t stifle the Spirit. Don’t despise prophecies, but test all things. Hold on to what is good.
+And preaching can be tested. If you preach the word of God and rightly proclaim the gospel, then your people can hold your sermon up against the open Bible in their laps. In other words, you are not out here giving sports analogies, life-coaching tips, business wisdom, a TED talk, or advice on how to live your best life. No! We preach Christ crucified! (1 Corinthians 1:23)
 
-Preaching of the word of God and the preaching of the gospel done right is this! Preach the word of God and proclaim the gospel rightly and your people can easily test your preaching against the word. In other words, you are not out here giving sport analogies, life coaching tips, business wisdom, some kind of TED talk or how to live your best life. No! We are to preach Christ crucified! (1 Corinthians 1:23)
-
-And surely, I am not the only one who discovered this. I stand on the shoulders of the giants before me. 
-
-TODO CITE "Because this is how the Church has defined prophecy since the Apostles."
-
-For them, prophecy in the NT church was always preaching. It does not make sense otherwise.
-
-And just how important is preaching? For we know that:
+Just how important is preaching?
 
 >Romans 10:17 So faith comes from what is heard, and what is heard comes through the message about Christ.
 
-Just how important is preaching the word of God, the full counsel of God, and the gospel of our risen Christ.
-
-Christ, in his preaching at Satan, said this:
+And when Satan tempted Christ, he answered:
 
 >Matthew 4:4 He answered, “It is written: Man must not live on bread alone but on every word that comes from the mouth of God.”
 
-In other words, the word of God--the Bible--is the mouth of God. God has spoken and has done so in his word. Are we listening?
+We live on every word that comes from the mouth of God, and he has given us those words in the Scriptures. God has spoken. Are we listening?
 
-[^strawman]: I do hate this seemingly strawman argument from Cessationists against the Charismatics because no Charismatic would claim that they are the ones who healed the sick or performed miracles. If they did make that claim, they would be false shepherds. But I digress.
+[^strawman]: In fairness to Charismatics, I don't care for the argument that they claim to heal the sick by their own power. No sound Charismatic would say that. It is God who heals, and anyone who claims that power for himself is a false shepherd.
 
 [^dawkins-red-chair]: Richard Dawkins, "Red Chair Interview," CNN, September 5, 2012, video, <https://www.cnn.com/videos/living/2012/09/05/orig-red-chair-richard-dawkins.cnn>.

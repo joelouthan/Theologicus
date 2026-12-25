@@ -22,37 +22,35 @@
 
 >1 Peter 1:5 You are being guarded by God’s power through faith for a salvation that is ready to be revealed in the last time.
 
-My dearest siblings, it not any good thing that you have done since Christ dwells in you that proves you are saved. The fact that you believe upon the risen Christ, looked upon him, and be saved. The fact that you can do those things? That proves that you are born again.
+After the last paragraph, you might want to give up on good works altogether. If even my best is stained, then why bother?
+
+*Yet notwithstanding.* This is one of the kindest paragraphs in the confession. God has accepted *you* in Christ. And because he has accepted you, he accepts your works, too.
+
+Notice the order again. He doesn't accept you because of your works. He accepts your works because of *you*, and he accepts you because of his Son.
+
+How do you know that you have been accepted? You believe:
 
 >1 John 5:1 Everyone who believes that Jesus is the Christ has been born of God, and everyone who loves the Father also loves the one born of him.
 
 >1 Corinthians 2:12 Now we have not received the spirit of the world, but the Spirit who comes from God, so that we may understand what has been freely given to us by God.
 
-Can you read the Bible and understand that the his word is all about the only begotten Son of God? Can you read the Bible and accept the good news that "Mary has bore a son and we call his name Jesus for he has saved us from our sins"? But you might say, "But I don't understand all of the Bible. There are some things that are too difficult to understand?"
-
-That is true. Look at what Peter says about Paul's writings:
+"But there is so much of the Bible that I don't understand!" That's all right. Peter had trouble with some of Paul's letters:
 
 >2 Peter 3:15–16 Also, regard the patience of our Lord as salvation, just as our dear brother Paul has written to you according to the wisdom given to him. He speaks about these things in all his letters. There are some matters that are hard to understand. The untaught and unstable will twist them to their own destruction, as they also do with the rest of the Scriptures.
 
-There are some matters that are hard to understand--that is true. But what is clear--Jesus has saved us from our sins. You understand that. You believe that. You have been born again.
+Some things are hard to understand. But this isn't one of them: Jesus came to save us from our sins. Do you believe that? Then you have been born again. You are God's child, and you are a coheir with his Son. Your Father owns the cattle on a thousand hills. (Psalm 50:10) The Spirit who raised Christ from the dead lives in you.
 
-NOW, because you have born again, guess what? You are a son of God. You are his adopted child. You are co-heir with the Son who has inherited everything. 
-
-Our Blessed Father is Creator of the Universe. To say he owns the cattle on a thousands hills is an understatement of a lifetime. But it is true. And our Eldest Brother is the King of king and Lord of lords. And the exact same Spirit that raised Christ from the dead has raised you from death unto life and now dwells in you.
-
-Now what? What are going to do about it?
+Now, what are you going to do about it?
 
 >Ephesians 2:10 For we are his workmanship, created in Christ Jesus for good works, which God prepared ahead of time for us to do.
 
 >1 Corinthians 3:9 For we are God’s coworkers. You are God’s field, God’s building.
 
-Don't serve God. He needs nothing from us. He is not served by human hands. What did Christ say? Loving your neighbor is the same as loving God. 
+God doesn't need anything from you. But your neighbor does:
 
 >Matthew 22:36-40 “Teacher, which command in the law is the greatest? ” He said to him, “Love the Lord your God with all your heart, with all your soul, and with all your mind. This is the greatest and most important command. <bgy>The second is like it</bgy>: Love your neighbor as yourself. All the Law and the Prophets depend on these two commands.”
 
-Now you get to go do good things and those things are pleasing to God because you are in Christ and Christ is in you and the Father has said it multiple times over, "This is my beloved Son in whom I am well pleased."
-
-That's you because you are in Christ. Go and love others.
+So go and do good things. And they will *please* your Father, because you are in Christ, and he is well pleased with his Son.
 
 ### The Covering of Christ: not as though they were in this life wholly unblamable and unreprovable in God’s sight, but that he, looking upon them in his Son, is pleased to accept and reward that which is sincere, although accompanied with many weaknesses and imperfections.
 
@@ -62,33 +60,33 @@ That's you because you are in Christ. Go and love others.
 
 >Hebrews 6:10 For God is not unjust; he will not forget your work and the love you demonstrated for his name by serving the saints—and by continuing to serve them.
 
-Listen to me. What I have to say doesn't pertain to unbelievers--they do not believe the good news because they are dead in their trespasses and sins. That cannot believe because they do not possess the Triune God.
+I'm a father, and so I understand this one. When your child brings you a picture that he has drawn, you don't get out a red pen. You don't point out that the dog has five legs. You love it, and you put it up on the wall.
 
-I speak to those Christians who would flat out deny the perfect atonement of the Lord Jesus Christ. So many in church want to take away the sting of the death of the Son of God. They would say, "God can simply forgive sins. Jesus did it while he was walking the earth. Christ did not have to die. Christ was the mere victim of circumstance. He died for an unjust cause."
+God isn't fooled. The confession says that our works are **accompanied with many weaknesses and imperfections**, and he sees every one of them. But he looks at them **in his Son**, and he is **pleased to accept and reward that which is sincere**.
 
-To those Christian, let me ask, why are you giving me bad news? From the bottom of my heart, I say this in love, you are giving me the worst news I have ever heard.
+*Reward!* He gives us the grace to do it, he forgives what is wrong with it, and then he rewards us for it.
 
-It is so convincing that God can forgive sins by merely speaking the words. As though our God is some sort of a magician and says, "hocus pocus." I would believe that bad news if it was not for the word of God:
+How can a holy God do that? He can do it because Christ has really paid for our sins. Some Christians have told me that God can simply forgive us and that Jesus didn't have to die. I say this from the bottom of my heart, and in love: that is the worst news that I have ever heard. If my sins weren't really paid for, then I will always have to wonder when they are going to come up again.
 
 >Hebrews 9:22 According to the law almost everything is purified with blood, and without the shedding of blood there is no forgiveness.
 
-The harsh reality is that we have all sinned and fallen short of the glory of God. In the Old Testament, God gave the command of sacrificing animals to cover the sins of the people. Even followed to the letter, the blood of animals was not the thing that took away sins. It was a foreshadowing of the perfect sacrifice of the Son of God.
-
 >Hebrews 10:4 For it is impossible for the blood of bulls and goats to take away sins.
 
-Everything that God did prior to the revealing of the Messiah was a foreshadow of what would it take to wash away the sins of his people.
+The animal sacrifices could only point ahead to him:
 
 >Romans 3:21-26 But now, apart from the law, the righteousness of God has been revealed, attested by the Law and the Prophets. The righteousness of God is through faith in Jesus Christ to all who believe, since there is no distinction. For all have sinned and fall short of the glory of God. They are justified freely by his grace through the redemption that is in Christ Jesus. God presented him as an atoning sacrifice in his blood, received through faith, to demonstrate his righteousness, because in his restraint God passed over the sins previously committed. God presented him to demonstrate his righteousness at the present time, so that he would be righteous and declare righteous the one who has faith in Jesus.
 
 >John 12:32-33 As for me, if I am lifted up from the earth I will draw all people to myself.” He said this to indicate what kind of death he was about to die.
 
-And
+And:
 
 >John 3:14-15 “Just as Moses lifted up the snake in the wilderness, so the Son of Man must be lifted up, so that everyone who believes in him may have eternal life.
 
-It is not the mere words of God that forgives sins. The Almighty Creator of heaven and hell put on full display his glory in giving his only begotten Son within the confines of the history of mankind. Not even the most ignorant fool could deny the historical life, death, resurrection, and ascension of the Lord Jesus Christ. And it was in the promises of God and satisfaction of God by the Son of God that washed away the sins of his people.
+It's as the old hymn "Before the Throne of God Above" puts it:
 
 >Because the sinless Savior died,
 >My sinful soul is counted free;
 >For God, the Just, is satisfied
 >To look on Him and pardon me.
+
+So yes, God is pleased with your small, clumsy, half-finished good works. Go and do some more of them.

@@ -24,9 +24,11 @@
 
 >Isaiah 53:5–6 But he was pierced because of our rebellion, crushed because of our iniquities; punishment for our peace was on him, and we are healed by his wounds. We all went astray like sheep; we all have turned to our own way; and the LORD has punished him for the iniquity of us all.
 
-This is the crux of the gospel. The point. The main focus. The tip of the spear. And here it is: the payment and the cost of our born sinful state and the sins that we have committed and will have committed against the Holy Triune God is our death. That punishment lies in the eternal wrath that is hell which was made for Satan and fallen angels.
+This is the crux of the gospel. This is the tip of the spear.
 
-The only way to pay that debt is to die. But because of our sin against, our death cannot begin to hope to pay for what we have done against God. Our sin makes our death and sacrifice worthless.
+We owe a debt. We were born in sin, we have sinned, and we have sinned against the holy, Triune God. The payment for that is death, and then the eternal wrath of God.
+
+And we have no way to pay it:
 
 >Psalm 51:4–5 Against you—you alone—I have sinned and done this evil in your sight. So you are right when you pass sentence; you are blameless when you judge. Indeed, I was guilty when I was born; I was sinful when my mother conceived me.
 
@@ -34,33 +36,37 @@ The only way to pay that debt is to die. But because of our sin against, our dea
 
 >Galatians 3:10 For all who rely on the works of the law are under a curse, because it is written, Everyone who does not do everything written in the book of the law is cursed.
 
+You can't pay off a debt with money that you don't have. Everything that we could offer is already stained by the very thing that we owe for. That is why hell doesn't end. The debt is never paid off.
+
+But Christ paid it. Look at the words that the confession piles up: he **fully** discharged the debt. He made a **proper, real, and full satisfaction** to God's justice. He did it **in their stead**, in our place. There is no balance left on the account. When he said, "It is finished," he meant it.
+
 ### yet, inasmuch as he was given by the Father for them, and his obedience and satisfaction accepted in their stead, and both freely, not for anything in them
 
-When God knew our heart, he did not know a heart that was soft and tender towards him but that was cold and harden against him. We are rebellious against our Creator.
+God did not do this because of **anything in** us. He looked at our hearts, and he did not see anything that was soft or tender toward him.
+
+We were foolish and enslaved:
 
 >Titus 3:3 For we too were once foolish, disobedient, deceived, enslaved by various passions and pleasures, living in malice and envy, hateful, detesting one another.
 
-We are dead in our sins and trespasses.
+We were dead:
 
 >Ephesians 2:1-2 And you were dead in your trespasses and sins in which you previously lived according to the ways of this world, according to the ruler of the power of the air, the spirit now working in the disobedient.
 
-We are enemies of God.
+We were his enemies:
 
 >Colossians 1:21 Once you were alienated and hostile in your minds expressed in your evil actions.
 
-God did not see anything good in us.
+Not one of us was any different:
 
 >Romans 3:10-12 as it is written: There is no one righteous, not even one. There is no one who understands; there is no one who seeks God. All have turned away; all alike have become worthless. There is no one who does what is good, not even one.
 
-How can we be saved? How can we be spared from the wrath that is to come? How can a sinner be set from debt of death that is owed to God? How can we be justified?
+So how could we ever be spared from the wrath to come?
 
-God knew our hearts. God saw our actions. God knew this. God knews this and he sent his Son to live for us so we would not die and to die for us so we can live unto him forever.
-
-God bore the just wrath that was properly and rightfully due to us and instead poured it all completely and perfectly upon his Son:
+God knew all of this about us, and he sent his Son. The Father **gave** him for us, and the Father **accepted** what he did in our place. The wrath that was rightfully ours was poured out on Christ:
 
 >2 Corinthians 5:21 He made the one who did not know sin to be sin for us, so that in him we might become the righteousness of God.
 
-In other words, for the people of God, God gave up his Son to us so that we would have God forever:
+God gave up his Son for us so that we would have God forever:
 
 >Romans 8:32 He did not even spare his own Son but gave him up for us all. How will he not also with him grant us everything?
 
@@ -74,19 +80,17 @@ In other words, for the people of God, God gave up his Son to us so that we woul
 
 >Ephesians 2:7 so that in the coming ages he might display the immeasurable riches of his grace through his kindness to us in Christ Jesus.
 
-In God saving us, we are not owed anything. We have done nothing to earn God's grace, favor, love, and salvation. 
+If God had ignored our sin, then he would not be just. If he had only punished it, then we would never have known his grace. At the cross, we see the **exact justice** and the **rich grace** of God, both at full strength. Neither one had to give way to the other.
+
+And nobody can say that God owed it to him:
 
 >Romans 4:4-5 Now to the one who works, pay is not credited as a gift, but as something owed. But to the one who does not work, but believes on him who justifies the ungodly, his faith is credited for righteousness.
 
-How can a sinner put God in their debt when we are the carriers of the debt. We are the one who owes God. And nothing we have is worth anything to the God who has everything and needs nothing.
-
-All we have done is evil against him, we have blasphemed his holy name, we have sinned against him and him alone. And because we have sinned against others people, that is, the ones who bear the image of the Triune God, that is even more we have sinned against God.
-
-All the sin in all of creation has been ulimately and totally against the Holy Creator--the one who is without sin.
+How could we put God in our debt when *we* are the debtors? We have nothing that he needs. All that we have done is sin against him. Even when we have sinned against other people, we have sinned against the ones who bear his image, and so we have sinned against him.
 
 >Romans 7:24 What a wretched man I am! Who will rescue me from this body of death?
 
-Jesus Christ is his name. He alone is the name above all names. Blessed Redeemer. The Living Word. He alone is Emmanuel--God who is with us.
+Jesus Christ is his name. He is the name above all names. The Blessed Redeemer. The Living Word. Emmanuel, God with us.
 
 Blessed be his glorious name forever.
 

@@ -18,36 +18,30 @@
 
 ## A Thought
 
-Get on social media, especially boards like Reddit, filled with anonymous users, and on the subject of church, they will be quick to give their opinion on what the church ought to do.
+Get on social media, especially a site like Reddit where nobody has to use his real name, and bring up the church. Everybody will be quick to tell you what it ought to be doing. "Be more inclusive!" "Let women be pastors!" "Feed the poor!"
 
-"Be more inclusive!" "Females need to be pastors." "Feed and care for the poor." Do more of the things that world thinks to be doing.
+Will they come to church if we do those things? Not necessarily.
 
-Will you come to church? Not necessarily.
+Christians do it, too. We all have our preferences.
 
-A study of Scripture would informed the reader that the church is about three things only. The world wants the church to do certain things. Heck, believers have their own preferences and will let you know what the church should be doing.
+But what does *Christ* tell his church to do? He is the **only lawgiver**. When you look at what his ministers are sent to do, it comes down to three things.
 
-But what does the church do?
-
-Preach Christ and him crucified:
+They preach Christ, and him crucified:
 
 >1 Corinthians 1:21–23 For since, in God’s wisdom, the world did not know God through wisdom, God was pleased to save those who believe through the foolishness of what is preached. For the Jews ask for signs and the Greeks seek wisdom, but we preach Christ crucified, a stumbling block to the Jews and foolishness to the Gentiles.
 
-The world wants us to do these things. Other good intended believers want us to do certain things. But minister are called to preached the word of God.
-
-And I said there were three things total. Here are the other two:
-
-Baptize:
+They baptize:
 
 >Matthew 28:19–20 Go, therefore, and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit, teaching them to observe everything I have commanded you. And remember, I am with you always, to the end of the age.”
 
-Communion:
+And they serve his supper:
 
 >1 Corinthians 11:26 For as often as you eat this bread and drink the cup, you proclaim the Lord’s death until he comes.
 
-Too simple? Maybe. But these are the command of Christ for his church. 
+(Yes, we take care of the poor, too. That is part of loving each other. See [27.2](./1689-27-2-communion-of-the-saints-cattle-on-a-thousand-hills.md).)
 
-These three things--preaching, baptizing, and giving communion--if we do these three things, then this will break down the gates of hell.
+This chapter is about the last two, baptism and the Lord's Supper. The confession calls them **ordinances of positive and sovereign institution**. That means that we wouldn't have figured them out on our own. We do them because Christ told us to. And nobody gets to add another one, or to take one away, or to say that we don't need them anymore. They are for the church **to the end of the world**.
 
-Too simple? Because it is in our natural born hearts that it is not enough. From the garden, we want to add more onto what God says so it feels better to us. But God is perfect and what he gives is perfect and what he says is perfect and what he does is perfect.
+Is that too simple? It feels that way. Ever since the garden, we have wanted to add something to what God has said. We don't believe that it could be enough.
 
-Do these things, church, and you will see the gates of Hades fall like the walls of Jericho.
+It's enough. Do these things, church, and watch the gates of Hades fall like the walls of Jericho.

@@ -22,15 +22,15 @@
 
 >1 Corinthians 1:2 To the church of God at Corinth, to those sanctified in Christ Jesus, called as saints, with all those in every place who call on the name of Jesus Christ our Lord—both their Lord and ours.
 
-I write this particular note on the way home from my uncle's funeral. My wife asked me, "Was he a Christian?" I responded, "I can tell you that he was not not a Christian." Today's eulogy spoke about a man who gave generously of his time and money and effort, not only in his local community but in communities worldwide. He was so kind, wise, thoughtful, and gentle to those around him and those to his kids.
+Suppose that somebody has died, and everybody at the funeral says the same thing. He was kind. He was generous with his time and his money. He was gentle with his kids. And on the way home, somebody asks you, "Was he a Christian?"
 
-Where his heart was at, I could not tell you by his outward actions. All I know he was a good man who did good things for those around him. But from the people who loved and adore (count me among them) he was most certainly not wicked.
+Can you tell from that? Good men do good things, and it doesn't always mean that they know Christ. And some who do know him are quiet about it.
 
-I make that point to say--we cannot judge whether or not the Triune God dwells in the heart of man based on morality along. Perhaps someone may not be outwardly evangelical--that is to say they did not speak often or boldly about their Lord God. That is okay. (Trying to make that a thing is not a thing--Evangelicalism.)
+So we have to be humble here. The confession says that church members should be saints **visibly**. We go by what we can see: what somebody says that he believes, and how he walks. We can't see any further than that, and we don't have to.
 
-But when a man is worthless--a term God uses in his word to describe wicked, deceitful, evil people--we know for a fact that they are a Christian.
+But sometimes, what we can see is a warning. I have known men who could talk beautifully about God, and they fooled a lot of people. And they lived as if he didn't exist. When somebody confronted them, they were like Adam. They blamed everybody else. You might get an apology, but what it really meant was, "I'm bored with this. Can we please move on?"
 
-I have met many men who can wax eloquently enough to fool outsiders and some believers that they know God and love him. But their actions would boldly and assuredly state that they did not believe God nor did they believe he even existed. For they remained unrepentantly in their folly and wicked ways. When you dare appoach them about their actions, they, much like their orignal father, Adam, are so quick to blame others for the way they are and never taking ownership for themselves. They might apologized but it is a stock response and the heart behind it is always, "I am bored of this--can we just move past this please?".
+I can't see their hearts, either. But a church shouldn't call that a credible profession of faith.
 
 ### and do willingly consent to walk together, according to the appointment of Christ; giving up themselves to the Lord, and one to another, by the will of God, in professed subjection to the ordinances of the Gospel
 
@@ -40,16 +40,14 @@ I have met many men who can wax eloquently enough to fool outsiders and some bel
 
 >2 Corinthians 9:13 Because of the proof provided by this ministry, they will glorify God for your obedient confession of the gospel of Christ, and for your generosity in sharing with them and with everyone.
 
-As a Reformed Baptist, I count myself as someone who was once an Evangelical but no longer so. I define Evangelical as someone who is bought into Evangelicalism--that is, someone who looks inwardly continuously and constantly to see if they are Christian and they, in turn, put that burden on others and judge them accordingly. As Reformed Baptist, I can no longer abide in that sort of back-breaking ideaology.
+Look at the word **willingly**. Nobody is drafted into a church. We give ourselves, first to the Lord and then to each other. That is what church membership is. It is a promise. You are saying, "These are my people. I'm going to walk with them, and they're going to walk with me."
 
-But there is one thing I do apprecciate my Evangelical siblings is this one notion of the grace of the Lord Jesus Christ and it is this: where people are at now is not where they will end up.
+As a Reformed Baptist, I used to be an Evangelical, and I'm not one anymore. By that, I mean somebody who is always looking inward to see whether he is really a Christian, and who then puts that burden on everybody else. I can't live like that anymore. It breaks your back.
 
-Those who were saved from our sins--we were once dead in our trespasses and sins. Titus 3 rightly called us "once foolish, led astray, enslaved to various passions and pleasures &#91;. . .&#93; hating ourselves and hating one another." And there are many who first tasted the sweetness of the Holy Spirit many years ago only to stray from God today.
+But there is one thing that I still love about my Evangelical siblings. They never forget that where somebody is now is not necessarily where he will end up.
 
-But our God is not only all merciful but all powerful. I speak of these worthless people and that might bring someone you know to mind--someone who fits that description. You might see them in their wickedness and hatred and think, 'Surely, there is no way they would get to God." Based on our flesh, our born state, on our inheritance from Adam, you would be correct--for we are destined to hell to suffer the wrath of Christ for all of eternal.
+We were all once "foolish, disobedient, deceived, enslaved." (Titus 3:3) You may have somebody in mind, and you may be thinking, "There's no way. Not him." And if it were up to him, then you'd be right.
 
-It is going to take something outside of ourselves--someone who is far more powerful and far more loving--to reach in, change us from the inside out, give us life, and call us "his son."
+It is going to take somebody from outside of him, who is far more powerful and far more loving, to reach in, make him alive, and call him a son.
 
-And this God would have to be not only outside of ourselves in order to change our destiny to hell, but he would have to be outside of our time in order to change our destiny by predestining us to himself before the foundation of the world.
-
-You think there are some are so wicked, they will surely perish. I count myself as one of them as chief of all sinners. And yet, praise be to God that Christ alone came to save sinners.
+And God does that. Do you think that some people are too wicked to be saved? I was one of them. And praise be to God, Christ came to save sinners.

@@ -22,6 +22,8 @@
 
 >Romans 14:4 Who are you to judge another’s household servant? Before his own Lord he stands or falls. And he will stand, because the Lord is able to make him stand.
 
+These may be the most famous words in the chapter: **God alone is Lord of the conscience.** Not your pastor. Not your church. Not the government. Not your mother. And not me.
+
 ### and hath left it free from the doctrines and commandments of men which are in any thing contrary to his word, or not contained in it
 
 >Acts 4:19, 29 Peter and John answered them, “Whether it’s right in the sight of God for us to listen to you rather than to God, you decide . . .” . . . “And now, Lord, consider their threats, and grant that your servants may speak your word with all boldness . . .”
@@ -30,9 +32,21 @@
 
 >Matthew 15:9 They worship me in vain, teaching as doctrines human commands.”
 
+God has told us what he requires, and nobody else gets to add to it. If a human rule goes *against* his Word, then we must not obey it. And if somebody makes up a rule that *isn't in* his Word and says that God demands it, then we are free from that, too.
+
+God's law doesn't cover every single thing that we do. Whom should you marry? The Bible tells us to marry a believer of the opposite sex. (2 Corinthians 6:14; Genesis 2:24) But how do you find that person? Arranged marriages? Dating apps? A blind date with somebody who your friend swears is perfect for you? God hasn't said.
+
+How should you earn a living? As long as it isn't immoral, do it for the glory of God.
+
 ### So that to believe such doctrines, or obey such commands out of conscience, is to betray true liberty of conscience
 
 >Colossians 2:20, 22–23 If you died with Christ to the elements of this world, why do you live as if you still belonged to the world? Why do you submit to regulations . . . ? All these regulations refer to what is destined to perish by being used up; they are human commands and doctrines. Although these have a reputation for wisdom by promoting self-made religion, false humility, and severe treatment of the body, they are not of any value in curbing self-indulgence.
+
+So what happens when you let somebody else rule your conscience? You **betray** your own freedom.
+
+Take alcohol. Drinking it isn't a sin. Getting drunk is. If a brother doesn't drink, because his conscience won't let him, then don't you dare push a glass at him. And if a brother can enjoy a beer and thank God for it, then don't you dare tell him that he's sinning. Either way, you would be trying to sit in God's chair.
+
+Or take baptism. As a Baptist, my conscience can't bear to baptize my children before they believe. A Presbyterian's conscience can't bear to keep his newborn from it. We are both trying to obey the Scriptures, and we can't both be right. But I must not force him to go against his conscience, and he must not force me to go against mine. That would be a sin.
 
 ### and the requiring of an implicit faith, an absolute and blind obedience, is to destroy liberty of conscience and reason also
 
@@ -40,24 +54,14 @@
 
 >2 Corinthians 1:24 I do not mean that we lord it over your faith, but we are workers with you for your joy, because you stand firm in your faith.
 
-We have the perfect law of God that has commanded us to obey perfectly. And because our original father, Adam, sinned and disobeyed the law of God, we are born in sin and thus can only sin from birth. We cannot perfectly obey the law of God because we have disobeyed the law of God and therefore broken the law of God. 
+**Implicit faith** means believing something only because the church says so, without knowing what it is or why. **Blind obedience** is just what it sounds like.
 
-And maybe we fool ourselves that we have done something good in the sight of God but God sees all the way to your mind, soul, and heart. God knows the source of the good things we do and know it is sin against him.
+Any leader who demands those from you is asking for something that belongs to God. Look at Paul. He was an *apostle*, and he said that he didn't lord it over anybody's faith. He worked with them for their joy.
 
-But God has not left us to suffer and die.
+And notice that the confession says that blind obedience destroys **reason also**. God gave you a mind. He isn't honored when you turn it off at the church door.
+
+I have wondered whether we get unity backward. We try to get everybody to act the same, and then we call it unity. But what really unites us is that we all belong to the same Lord, who bought us at the same price:
 
 >Romans 5:8 But God proves his own love for us in that while we were still sinners, Christ died for us.
 
-In his great love for us, God saw our terrible state and sent his Son to live and die for us so that we would die and live unto him forever.
-
-To that end, the law of God does not cover every single aspect of what we do.
-
-Whom to marry? Other than explicitly commanded to marry believers of the opposite gender (2 Corinthians 6:14; Matthew 19:5; Genesis 2:24), God does not instruct on how to do it. Arranged marriages? Dating apps? Blind dates setup by your friend who thinks this one is so perfect for you? No explicit instruction.
-
-How to earn a living? So long as it is not unlawful or immoral and whatever you do, you do to the glory of God.
-
-Let's go one step further: baptism. Shall we baptize babies or believers? Shall we sprinkle water or dunk them into a body of water. As a Baptist, my conscience cannot bear to sprinkle my children before God saves them. For a Presbyterian, they cannot bear to think of not bringing their newborns to the next possible Sunday Service to present their child unto the Lord in the sight of the church. Both views are convicted by Scriptures. But since the Lord is the Lord of the conscience, both the Baptist and the Presbyterian--the credo and the paedobaptist--can only do what our conscience allows. To force one to do the other is a sin. Plain and simple.
-
-What about alcohol? Drinking and consuming alcohol is not a sin. But to try to get a believer to drink when they have abstain from alcohol pierces their conscience and therefore is a sin. And in reverse is true: to forbid the drinking of alcohol on a believer whom has no issue drinking is a sin.
-
-The conscience is a result of the power of God freeing his sons to enjoy the goodness of God. Where to go to church, what songs to sing, what passages to preach--all is bear down on the conscience of the believer. Dare I say, instead of trying to get believers to act and believe the same in order to falsely unify believers together, but rather, would it not be our consciences, dictated by Scriptures, empowered to understand by the Spirit, by the precious life and death of His Son given to us by God that actually unify us?
+If he is the Lord of my conscience, and he is the Lord of yours, then we can sit at the same table.

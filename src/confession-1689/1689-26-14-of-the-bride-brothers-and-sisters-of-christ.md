@@ -24,20 +24,20 @@
 
 >Psalm 122:6 Pray for the well-being of Jerusalem: “May those who love you be secure;
 
-If I had said it once, I will say it a million times: you want to do the most for your brothers and sisters? Pray.
+If I have said it once, then I will say it a million times. Do you want to do the most that you can for your brothers and sisters? Pray.
 
 <figure style="text-align: center;">
-   <img src="deadlift-franco-columbu.jpg" style="display: block; float: none; margin: auto; width: 600px;" alt="Franco Columbu deadlifting 657lbs">
-   <figcaption style="font-style: italic; text-align: center;">Grip it and rip it: Franco Columbu deadlifting 675 like it's his dang job</figcaption>
+   <img src="deadlift-franco-columbu.jpg" style="display: block; float: none; margin: auto; width: 600px;" alt="Franco Columbu deadlifting">
+   <figcaption style="font-style: italic; text-align: center;">Grip it and rip it: Franco Columbu deadlifting like it's his dang job</figcaption>
 </figure>
 
-For the gym bros and sisters out there: prayer is the deadlift of the spiritual world. You want to move the most weight with the simpliest movement? Pray.
+For the gym bros and sisters out there, prayer is the deadlift of the spiritual world. Do you want to move the most weight with the simplest movement? Pray.
 
-My grandma was the tiniest woman. I could easily one arm press her above my head. But when it came to matters of the spiritual, she out-prayed me on my best day. How do I know this? I saw this little woman pray every day since I was a baby.
+My grandma was the tiniest woman. I could easily have pressed her over my head with one arm. But on my best day, she could out-pray me. I know, because I watched that little woman pray every day from the time that I was a baby.
 
-I saw her pray her husband into the kingdom. Then my dad. Then me. Then my son.
+I saw her pray her husband into the kingdom. Then it was my dad. Then it was me. Then it was my son.
 
-Four generations of wicked, depraved, chief of sinners--hating ourselves and hating one another (Titus 3:3). But my God used my grandma to pray us in. So when the goodness of God appeared and saved us, everybody who knew her knew it had to be the Lord our God.
+That's four generations of wicked men, all of us "hateful, detesting one another." (Titus 3:3) And God used my grandma to pray us in. When he saved us, everybody who knew her knew that it had to have been him.
 
 ### in all places, and upon all occasions to further every one within the bounds of their places and callings, in the exercise of their gifts and graces, so the churches, when planted by the providence of God, so as they may enjoy opportunity and advantage for it, ought to hold communion among themselves, for their peace, increase of love, and mutual edification
 
@@ -45,18 +45,18 @@ Four generations of wicked, depraved, chief of sinners--hating ourselves and hat
 
 >3 John 8–10 Therefore, we ought to support such people so that we can be coworkers with the truth. I wrote something to the church, but Diotrephes, who loves to have first place among them, does not receive our authority. This is why, if I come, I will remind him of the works he is doing, slandering us with malicious words. And he is not satisfied with that! He not only refuses to welcome fellow believers, but he even stops those who want to do so and expels them from the church.
 
-I am not here to guilt you into praying more. We all have not prayed as we should. Christ is the perfect example of prayer. He would break away on a whim to spend time with the Father. But God knows we don't pray. That is why it is the Triune God at work to pray with us and for us. How?
+We don't only pray for the people in our own church. We are to pray for **all the churches**. And when we can, we should know each other, help each other, and send people to each other. Paul sent Phoebe to Rome with a letter that said, in effect, "She's one of ours. Take care of her."
 
-First, the Spirit intercedes for us.
+So the church down the street isn't your competition. When God fills it, thank him. When it's in trouble, pray for it, and ask what you can do.
+
+I'm not here to guilt you into praying more. None of us prays as we should. Jesus did. He would slip away, all of the time, just to be with his Father. And God knows that we don't. So he helps us:
 
 >Romans 8:26–27 In the same way the Spirit also helps us in our weakness, because we do not know what to pray for as we should, but the Spirit himself intercedes for us with inexpressible groanings. And he who searches our hearts knows the mind of the Spirit, because he intercedes for the saints according to the will of God.
 
-So the Almighty Spirit, who is God, prays for us. And if that is not enough, it is the Christ who prays for us as well:
+The Spirit prays for us. And if that weren't enough, then the Son does, too:
 
 >Romans 8:34 Who is the one who condemns? Christ Jesus is the one who died, but even more, has been raised; he also is at the right hand of God and intercedes for us.
 
-So what is prayer? How can we pray for our brothers and sisters? Prayer is speaking to the Father in heaven. Christ's Father and our Father. His God and our God. (John 20:17)
+You may feel as though your words aren't good enough. You may not know what to say. Cheer up. When you pray, you are never praying alone.
 
-But dear saint, I know you feel like your words are not enough or you don't know how to pray. But cheer up, you are never alone. For it is the same Triune God that dwells in you and raised you from the dead is the same God who prays and intercedes with you.
-
-Blessed be his holy name forever.
+Blessed be his holy name forever!

@@ -33,11 +33,17 @@
 
 >Exodus 20:8 Remember the Sabbath day, to keep it holy:
 
+God worked for six days, and then he rested. He didn't rest because he was tired. He was showing us how to live.
+
+The confession says that one day in seven belongs to God, and that this is for **all men, in all ages**. It isn't one of those laws that belonged only to Israel. It goes all of the way back to creation, before there was an Israel, and it is right there in the Ten Commandments.
+
 ### which from the beginning of the world to the resurrection of Christ was the last day of the week, and from the resurrection of Christ was changed into the first day of the week, which is called the Lord's day
 
 >1 Corinthians 16:1–2 Now about the collection for the saints: Do the same as I instructed the Galatian churches. On the first day of the week, each of you is to set something aside and save in keeping with how he is prospering, so that no collections will need to be made when I come.
 
 >Acts 20:7 On the first day of the week, we assembled to break bread. Paul spoke to them, and since he was about to depart the next day, he kept on talking until midnight.
+
+So why don't we go to church on Saturday? Because something happened on a Sunday. Jesus got up. And from then on, his people have gathered on the first day of the week.
 
 ### and is to be continued to the end of the world as the Christian Sabbath, the observation of the last day of the week being abolished.
 
@@ -49,10 +55,10 @@
 
 >John 20:1 On the first day of the week Mary Magdalene came to the tomb early, while it was still dark. She saw that the stone had been removed from the tomb.
 
-The life, death, descent, and resurrection of the Christ was the greatest event in all of history. This cannot be overstated. When Christ fulfilled the law of God, he fulfilled the law of the Sabbath. It was on the Sabbath that we rest and trust in Christ. And now that the Sabbath is the first day of the week, Sunday, because of the resurrection of the Christ, we rest and trust in God because we know where our rest comes from: Jesus Christ.
+By the end of the New Testament, the day has a name. John calls it **the Lord's day**.
 
-Sunday is the Lord's Day and it is the Sabbath day. Therefore, we worship Christ and we get to rest from six days of work.
+I love how the order has changed. Under the old covenant, you worked for six days, and then you rested. Now the week *begins* with rest. We don't work our way up to it. Christ has already finished the work, and we start from there.
 
-This is not a punishment, a burden, or "have to do" but rather, because the Father has given us the Christ, we get all of these wonderful gifts--his Word, his Spirit, everything. In that, we get to worship God. In that, we get to rest from our work. We trust in the Christ and now we are saved by Christ to God.
+So this isn't a punishment. It isn't a burden, and it isn't a "have to." The Father has given us his Son, and he has thrown in a day off every week in order to enjoy him. We *get* to worship. We *get* to rest.
 
 Praise be to God!

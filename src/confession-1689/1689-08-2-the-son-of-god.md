@@ -22,27 +22,17 @@
 
 >Galatians 4:4 When the time came to completion, God sent his Son, born of a woman, born under the law,
 
-I am writing this particular exposition on 1689 Chapter 9 Paragraph 2 on April 21, 2023. Why is that important?
+Read that opening line of the confession slowly. Before it says a single word about the manger, it says that Jesus is **very and eternal God**, **of one substance and equal** with the Father. He did not become God. He did not become *less* than God when he came to us, either. God the Son **took upon him man's nature**. He added our nature to himself. He got hungry. He got tired. He wept.
 
-Back on February 9, 2023, I posted my expositing on the [1689 2.3 Of The Triune God](./1689-02-3-the-triune-God.md#who-is-not-to-be-divided-in-nature-and-being-but-distinguished-by-several-peculiar-relative-properties-and-personal-relations). In that exposition, I wrote:
+This matters because of a teaching called the Eternal Subordination (or Submission) of the Son, or ESS. It says that the Son has been under the authority of the Father from all eternity. I wrote against it in [2.3 The Triune God](./1689-02-3-the-triune-God.md). I called it false teaching, and I still do.
 
->There is a new-old heresy being circulated around that fired up about ten years ago then sort of fizzled like a fart in church, called the Eternal Submission of the Son (ESS). Those who are spouting out such nonsense are always those who fall so far into hard **Complementarianism** camp (those who believe genders of mankind are different but equal) that they are indistinguishable from Patriarchy (men are always right and women need to shut up and stay quiet.) There one verse that they have built their house of cards upon is 1 Corinthians 11:3.
->
->Now, I hope you can tell from reading the last paragraph, that I have zero grace towards people who keep teaching *ESS* like it is a real and Biblical thing. Those are false teachers and I will not stand for it. Come into my church shooting that nonsense and you will be handled promptly and according. (Not a threat but a fact.)
+Churches still teach it, and people get hurt when they do. But I am not here to divide Christ's church. Christ is the Bridegroom. He alone opens and closes the doors of his churches as he sees fit, because he alone is the Head Pastor.
 
-Little did I know that what I was writing ended up being prophetic. At the same time I posted that, I am sad to say that my former church, a large Evangelical non-denomination, had made a hard pivot into not only preaching and teaching ESS but go as far as to double-down on the heretic doctrine. This heresy, in my former church, has already disqualified my best friend from leadership because he, being a former church planter, an ordained pastor and a well-educated, Ph. D from a conservative Baptist seminary, would not affirm ESS as true. My friend could not affirm ESS as true because it is not true. It is crap. It is a heresy because the Bible does not teach it. It is outside the Bible.
+This is why we need confessions. We need the work of the brothers and sisters who came before us and tirelessly worked out how to say what the Bible teaches. Creeds and confessions never replace the authority of the Bible. That strawman is tired and dead. Please put it to rest.
 
-Everything in my flesh wants to fire shots. Everything in me wants to call that church to repent of their false teaching, apologize and tell them to change course today. And because I am not here to divide his church, I sit and grieve for my friends who still attend that church.
+I am not a well-learned scholar. So I am utterly dependent on those who have already done the work and who point me back to Christ. And what they say, in both Chapter 2 and Chapter 8, is that the Son is *equal* to the Father. We cannot use the Trinity to invent a new hierarchy for men and women.
 
-This is the humble reminder that Christ is the Bridegroom. Christ alone will open and close the doors of his church where he sees fit because he alone is the Head Pastor.
-
-In the last month of praying for my precious friends, one friend, whom another I call a best friend still faithfully attends that church. I prayed that God would do something, anything to spare him from that heretic teaching. But in God's provision, this same friend is considering moving to my part of the country. God is in the business of answering prayers.
-
-This is why we need Confessions. We need the work of those who came before us hundreds of years ago who tirelessly worked out the details of the right orthodox Christian doctrine. Confessions and Creeds never supersede the authority of the Bible--that strawman argument is tired and dead. Please put it to rest.
-
-The 1689, both in Chapters 2 and 8, carefully and clearly lays out the doctrine of the Trinity. I am not a well-learned scholar. I graduated high school with a 1.70 GPA. So I am utterly dependent on my brothers and sisters before me who has done the work to point me back to Christ. We cannot use the Doctrine of the Trinity to invent new hierarchal in dealing with male and females. 
-
-I will not waste one byte of data, not one bit of ink speaking about this heresy. I am here to the preach Christ and him crucified.
+That is enough about that. I would rather preach Christ, and him crucified.
 
 ### yet without sin
 
@@ -52,23 +42,21 @@ I will not waste one byte of data, not one bit of ink speaking about this heresy
 
 >Hebrews 4:15 For we do not have a high priest who is unable to sympathize with our weaknesses, but one who has been tempted in every way as we are, yet without sin.
 
-Since Christ was not born of Adam because he was conceived by the Holy Spirit, he did not get Adam's sinful nature. Christ alone was born into the world without sin. That is why is the Perfect Spotless Lamb of God. That is why his death is worthy to cleanse us from our sins.
+Christ took on everything that it means to be human, except for sin. He is truly our brother, a real descendant of Adam through his mother. (Luke 3:23--38) But he was conceived by the Holy Spirit and not in the ordinary way, so he did not inherit Adam's guilt or Adam's sinful nature. That is why he is the perfect, spotless Lamb of God. That is why his death can cleanse us from our sins.
 
-If one person bore witness to Christ committed one sin, then the cultish belief surrounding a carpenter's son from Galilee over 2,000 would be nothing more than a night time story or at least, worth a couple books with the Apocrypha.
+If Christ had committed even one sin, then he would have needed a savior himself. The story of a carpenter's son from Galilee would be nothing more than a bedtime story.
 
-But the truth is that no one bore witness to the sins of Jesus because he committed none.
+And who would have known? His family. Surely, if anybody could have testified that Jesus sinned, then it was the brothers who grew up with him.
 
-Take this all the way. Surely, the family of Jesus bore witness.
-
-His half-brother, James, who went on to pen the Epistle of his name. This is what the famous Roman historian, Josephus, wrote of James, the brother of Jesus:
+At first, his brothers did not believe in him. (John 7:5) But then the risen Christ appeared to his brother James. (1 Corinthians 15:7) James went on to lead the church in Jerusalem and to write the letter that bears his name. Here is what the Jewish historian Josephus wrote about how his life ended:
 
 >Ananus, who, as we have told you already, took the high priesthood, was a bold man in his temper, and very insolent; he was also of the sect of the Sadducees, who are very rigid in judging offenders, above all the rest of the Jews, as we have already observed; when, therefore, Ananus was of this disposition, he thought he had now a proper opportunity (to exercise his authority). Festus was now dead, and Albinus was but upon the road; so he assembled the Sanhedrin of judges, and brought before them the brother of Jesus, who was called Christ, whose name was James, and some others, (or, some of his companions); and when he had formed an accusation against them as breakers of the law, he delivered them to be stoned
 >
->Flavius Josephus: Antiquities of the Jews, Book 20, Chapter 9, 1, based on the translation of Louis H. Feldman, The Loeb Classical Library.
+>Flavius Josephus, *Antiquities of the Jews*, 20.9.1, trans. William Whiston.
 
-Have you met of one sibling in all of the history of the world who willing let themselves be killed in the name of their brother who claimed to be Son of God who is God? Never in the their right mind.
+Do you have a brother or a sister? What would it take for you to believe that they were the sinless Son of God? And then what would it take for you to die for it?
 
-Yet, all the disciples of Christ laid their lives down in order for the gospel of their Christ reached to ends of the world.
+James was not the only one. Early Christian tradition tells us that nearly all of the apostles were killed for preaching this same Christ.
 
 ### being conceived by the Holy Spirit in the womb of the Virgin Mary, the Holy Spirit coming down upon her: and the power of the Most High overshadowing her; and so was made of a woman of the tribe of Judah, of the seed of Abraham and David according to the Scriptures
 
@@ -76,9 +64,13 @@ Yet, all the disciples of Christ laid their lives down in order for the gospel o
 
 >Matthew 1:1 An account of the genealogy of Jesus Christ, the Son of David, the Son of Abraham:
 
-Christ, never taking on the nature of Adam, but conceived righteously by the Holy Spirit from the sovereign grace of the Father, to be perfectly born of as the double-son of David. This is to say, Christ is the Son of David by adoption by Joseph and the Son of David by nature through Mary. This is to fulfill the covenant that God made with David:
+The confession piles up the details here: a virgin, **the tribe of Judah**, **the seed of Abraham and David**. Why does his family tree matter? Because God had made promises, and he keeps them down to the last name.
+
+He had promised Abraham that all the nations would be blessed through his offspring. And he had promised David a son who would reign forever. Jesus is that Son of David twice over: by adoption through Joseph and by birth through Mary.
 
 >2 Samuel 7:11-16 “ ‘The LORD declares to you: The LORD himself will make a house for you. When your time comes and you rest with your ancestors, I will raise up after you your descendant, who will come from your body, and I will establish his kingdom. He is the one who will build a house for my name, and I will establish the throne of his kingdom forever. I will be his father, and he will be my son. When he does wrong, I will discipline him with a rod of men and blows from mortals. But my faithful love will never leave him as it did when I removed it from Saul, whom I removed from before you. Your house and kingdom will endure before me forever, and your throne will be established forever.’ ”
+
+Look at how God did it. No man could take the credit for this child. Mary did not bring it about. She received it. From beginning to end, our salvation is something that God does.
 
 ### so that two whole, perfect, and distinct natures were inseparably joined together in one person, without conversion, composition, or confusion; which person is very God and very man, yet one Christ, the only mediator between God and man
 
@@ -88,16 +80,24 @@ Christ, never taking on the nature of Adam, but conceived righteously by the Hol
 
 >1 Timothy 2:5 For there is one God and one mediator between God and mankind, the man Christ Jesus,
 
-God is immutable--that is God does not change. Not inside out. Not outside in. God is the same yesterday, today, and tomorrow.
+God is immutable. He does not change, not from the inside out and not from the outside in. God is invisible. God is spirit. And yet the Son of God was born with ten fingers and ten toes, and people could see him and touch him.
 
-But yet, herein lies the mystery of the Christ. Because Christ is fully God. He is spirit. He is invisible because God is immutable, spirit, and invisible. And yet, the Son became Jesus Christ, very much flesh, very much visible and at first glance, very much changed.
+Did he change? No. When the Son became flesh, he did not stop being anything that he had always been. All of his glory, might, wisdom, goodness, and love remained. He did not trade his divinity for humanity. He took humanity to himself.
 
-But the Son of God changed nothing about himself in order to take on the flesh to become fully man. All his glory, might, wisdom, goodness, and love which he was simply and in whole, remained unchanged as he took on the flesh as Jesus Christ, the Son of God and the son of Mary and Joseph. He takes this on and he will never discard it. It pleased him to do so. A quick examination of the Gospels and you will soon see that his favorite title for himself was the Son of Man.
+The confession gives us three words to keep us from getting this wrong:
 
-And we know he has never discard his flesh, for:
+- **Without conversion**: his divinity did not turn into humanity, and his humanity did not turn into divinity.
+- **Without composition**: he is not half God and half man, put together out of two parts.
+- **Without confusion**: the two natures were not blended into some third thing.
+
+He is one person. He is fully God. He is fully man. If he were not man, then he could not have died in our place. If he were not God, then his death could not have saved us.
+
+And he has never set his humanity aside. His favorite title for himself was the Son of Man. After he rose from the dead, he still had the scars:
 
 >John 20:27 Then he said to Thomas, “Put your finger here and look at my hands. Reach out your hand and put it into my side. Don’t be faithless, but believe.”
 
+And when the saints in glory overcome their enemy, it is still by the blood that he shed as a man:
+
 >Revelation 12:11 They conquered him by the blood of the Lamb and by the word of their testimony; for they did not love their lives to the point of death.
 
-Jesus Christ is our Savior forever. Amen.
+There is a man in heaven right now, and he is God. Jesus Christ is our Savior forever. Amen.

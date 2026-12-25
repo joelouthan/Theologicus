@@ -8,9 +8,7 @@
 
 <!-- toc -->
 
-## [Foreword](1689-0-foreword.md)
-
-## [Introduction](1689-0-introduction.md)
+## Foreword
 
 To the Judicial and Impartial Reader,
 
@@ -34,9 +32,9 @@ Adopted by the Ministers and Messengers of the general assembly which met in Lon
 
 <hr style="clear:both;">
 
-## [Chapter I. Of The Holy Scriptures](1689-01-0-index.md)
+## Chapter I. Of The Holy Scriptures
 
-### [1.1 The Holy Scriptures](1689-01-1-the-holy-scriptures.md)
+### 1.1 The Holy Scriptures
 
 The Holy Scripture is the only sufficient, certain, and infallible rule of all saving knowledge, faith, and obedience, although the light of nature, and the works of creation and providence do so far manifest the goodness, wisdom, and power of God, as to leave men inexcusable; yet are they not sufficient to give that knowledge of God and his will which is necessary unto salvation. Therefore it pleased the Lord at sundry times and in divers manners to reveal himself, and to declare that his will unto his church; and afterward for the better preserving and propagating of the truth, and for the more sure establishment and comfort of the church against the corruption of the flesh, and the malice of Satan, and of the world, to commit the same wholly unto writing; which maketh the Holy Scriptures to be most necessary, those former ways of God's revealing his will unto his people being now ceased.
 
@@ -66,7 +64,7 @@ The Holy Scripture is the only sufficient, certain, and infallible rule of all s
 
 >2 Peter 1:19–20  We also have the prophetic word strongly confirmed, and you will do well to pay attention to it, as to a lamp shining in a dark place, until the day dawns and the morning star rises in your hearts. Above all, you know this: No prophecy of Scripture comes from the prophet’s own interpretation,
 
-### [1.2 The Old and New Testaments of Holy Scripture](1689-01-2-old-and-new-testaments.md)
+### 1.2 The Old and New Testaments of Holy Scripture
 
 Under the name of Holy Scripture, or the Word of God written, are now contained all the books of the Old and New Testaments, which are these:
 
@@ -78,7 +76,7 @@ All of which are given by the inspiration of God, to be the rule of faith and li
 
 >2 Timothy 3:16  All Scripture is inspired by God and is profitable for teaching, for rebuking, for correcting, for training in righteousness,
 
-### [1.3 The Apocrypha of Holy Scripture](1689-01-3-the-apocrypha-of-holy-scripture.md)
+### 1.3 The Apocrypha of Holy Scripture
 
 The books commonly called Apocrypha, not being of divine inspiration, are no part of the canon or rule of the Scripture, and, therefore, are of no authority to the church of God, nor to be any otherwise approved or made use of than other human writings.
 
@@ -86,7 +84,7 @@ The books commonly called Apocrypha, not being of divine inspiration, are no par
 
 >Romans 3:2 Considerable in every way. First, they were entrusted with the very words of God.
 
-### [1.4 The Authority of Holy Scripture](1689-01-4-the-authority-of-holy-scripture.md)
+### 1.4 The Authority of Holy Scripture
 
 The authority of the Holy Scripture, for which it ought to be believed, dependeth not upon the testimony of any man or church, but wholly upon God (who is truth itself), the author thereof; therefore it is to be received because it is the Word of God.
 
@@ -98,7 +96,7 @@ The authority of the Holy Scripture, for which it ought to be believed, dependet
 
 >1 John 5:9  If we accept human testimony, God’s testimony is greater, because it is God’s testimony that he has given about his Son.
 
-### [1.5 The Inward Work of the Holy Spirit Concerning the Scriptures](1689-01-5-the-inward-work-of-Holy-Spirit-concerning-scripture.md)
+### 1.5 The Inward Work of the Holy Spirit Concerning the Scriptures
 
 We may be moved and induced by the testimony of the church of God to an high and reverent esteem of the Holy Scriptures; and the heavenliness of the matter, the efficacy of the doctrine, and the majesty of the style, the consent of all the parts, the scope of the whole (which is to give all glory to God), the full discovery it makes of the only way of man's salvation, and many other incomparable excellencies, and entire perfections thereof, are arguments whereby it doth abundantly evidence itself to be the Word of God; yet notwithstanding, our full persuasion and assurance of the infallible truth, and divine authority thereof, is from the inward work of the Holy Spirit bearing witness by and with the Word in our hearts.
 
@@ -108,7 +106,7 @@ We may be moved and induced by the testimony of the church of God to an high and
 
 >1 John 2:20, 27 But you have an anointing from the Holy One, and all of you know the truth. . . . As for you, the anointing you received from him remains in you, and you don’t need anyone to teach you. Instead, his anointing teaches you about all things and is true and is not a lie; just as it has taught you, remain in him.
 
-### [1.6 The Whole Counsel of God Within Scripture](1689-01-6-the-whole-counsel-of-god.md)
+### 1.6 The Whole Counsel of God Within Scripture
 
 The whole counsel of God concerning all things necessary for his own glory, man's salvation, faith and life, is either expressly set down or necessarily contained in the Holy Scripture: unto which nothing at any time is to be added, whether by new revelation of the Spirit, or traditions of men. Nevertheless, we acknowledge the inward illumination of the Spirit of God to be necessary for the saving understanding of such things as are revealed in the Word, and that there are some circumstances concerning the worship of God, and government of the church, common to human actions and societies, which are to be ordered by the light of nature and Christian prudence, according to the general rules of the Word, which are always to be observed.
 
@@ -124,7 +122,7 @@ The whole counsel of God concerning all things necessary for his own glory, man'
 
 >1 Corinthians 14:26, 40 What then, brothers and sisters? Whenever you come together, each one has a hymn, a teaching, a revelation, a tongue, or an interpretation. Everything is to be done for building up. . . . But everything is to be done decently and in order.
 
-### [1.7 The Clarity of Holy Scripture for Salvation](1689-01-7-the-clarity-of-scripture-for-salvation.md)
+### 1.7 The Clarity of Holy Scripture for Salvation
 
 All things in Scripture are not alike plain in themselves, nor alike clear unto all; yet those things which are necessary to be known, believed and observed for salvation, are so clearly propounded and opened in some place of Scripture or other, that not only the learned, but the unlearned, in a due use of ordinary means, may attain to a sufficient understanding of them.
 
@@ -134,7 +132,7 @@ All things in Scripture are not alike plain in themselves, nor alike clear unto 
 
 >Psalm 119:130  The revelation of your words brings light and gives understanding to the inexperienced.
 
-### [1.8 The Preservation and Translation of Holy Scripture](1689-01-8-the-inspiration-of-God-on-scripture.md)
+### 1.8 The Preservation and Translation of Holy Scripture
 
 The Old Testament in Hebrew (which was the native language of the people of God of old), and the New Testament in Greek (which at the time of the writing of it was most generally known to the nations), being immediately inspired by God, and by his singular care and providence kept pure in all ages, are therefore authentic; so as in all controversies of religion, the church is finally to appeal to them. But because these original tongues are not known to all the people of God, who have a right unto, and interest in the Scriptures, and are commanded in the fear of God to read and search them, therefore they are to be translated into the vulgar language of every nation unto which they come, that the Word of God dwelling plentifully in all, they may worship him in an acceptable manner, and through patience and comfort of the Scriptures may have hope.
 
@@ -150,7 +148,7 @@ The Old Testament in Hebrew (which was the native language of the people of God 
 
 >Colossians 3:16 Let the word of Christ dwell richly among you, in all wisdom teaching and admonishing one another through psalms, hymns, and spiritual songs, singing to God with gratitude in your hearts.
 
-### [1.9 The Interpretation of Holy Scripture](1689-01-9-the-interpretation-of-holy-scripture.md)
+### 1.9 The Interpretation of Holy Scripture
 
 The infallible rule of interpretation of Scripture is the Scripture itself; and therefore when there is a question about the true and full sense of any Scripture (which is not manifold, but one), it must be searched by other places that speak more clearly.
 
@@ -158,7 +156,7 @@ The infallible rule of interpretation of Scripture is the Scripture itself; and 
 
 >Acts 15:15–16 And the words of the prophets agree with this, as it is written: After these things I will return and rebuild David’s fallen tent. I will rebuild its ruins and set it up again,
 
-### [1.10 The Supreme Judge: Holy Scripture](1689-01-10-the-supreme-judge.md)
+### 1.10 The Supreme Judge: Holy Scripture
 
 The supreme judge, by which all controversies of religion are to be determined, and all decrees of councils, opinions of ancient writers, doctrines of men, and private spirits, are to be examined, and in whose sentence we are to rest, can be no other but the Holy Scripture delivered by the Spirit, into which Scripture so delivered, our faith is finally resolved.
 
@@ -168,9 +166,9 @@ The supreme judge, by which all controversies of religion are to be determined, 
 
 >Acts 28:23 After arranging a day with him, many came to him at his lodging. From dawn to dusk he expounded and testified about the kingdom of God. He tried to persuade them about Jesus from both the Law of Moses and the Prophets.
 
-## [Chapter II. Of God and the Holy Trinity](1689-02-0-index.md)
+## Chapter II. Of God and the Holy Trinity
 
-### [2.1 The Attributes of God](1689-02-1-the-attributes-of-God.md)
+### 2.1 The Attributes of God
 
 The Lord our God is but one only living and true God; whose subsistence is in and of himself, infinite in being and perfection; whose essence cannot be comprehended by any but himself; a most pure spirit, invisible, without body, parts, or passions, who only hath immortality, dwelling in the light which no man can approach unto; who is immutable, immense, eternal, incomprehensible, almighty, every way infinite, most holy, most wise, most free, most absolute; working all things according to the counsel of his own immutable and most righteous will for his own glory; most loving, gracious, merciful, long-suffering, abundant in goodness and truth, forgiving iniquity, transgression, and sin; the rewarder of them that diligently seek him, and withal most just and terrible in his judgments, hating all sin, and who will by no means clear the guilty.
 
@@ -226,7 +224,7 @@ The Lord our God is but one only living and true God; whose subsistence is in an
 
 >Nahum 1:2–3 The LORD is a jealous and avenging God; the LORD takes vengeance and is fierce in wrath. The LORD takes vengeance against his foes; he is furious with his enemies. The LORD is slow to anger but great in power; the LORD will never leave the guilty unpunished. His path is in the whirlwind and storm, and clouds are the dust beneath his feet.
 
-### [2.2 The Sufficiency of God](1689-02-2-the-sufficiency-of-God.md)
+### 2.2 The Sufficiency of God
 
 God, having all life, glory, goodness, blessedness, in and of himself, is alone in and unto himself all-sufficient, not standing in need of any creature which he hath made, nor deriving any glory from them, but only manifesting his own glory in, by, unto, and upon them; he is the alone fountain of all being, of whom, through whom, and to whom are all things, and he hath most sovereign dominion over all creatures, to do by them, for them, or upon them, whatsoever himself pleaseth; in his sight all things are open and manifest, his knowledge is infinite, infallible, and independent upon the creature, so as nothing is to him contingent or uncertain; he is most holy in all his counsels, in all his works, and in all his commands; to him is due from angels and men, whatsoever worship, service, or obedience, as creatures they owe unto the Creator, and whatever he is further pleased to require of them.
 
@@ -258,7 +256,7 @@ God, having all life, glory, goodness, blessedness, in and of himself, is alone 
 
 >Revelation 5:12–14 They said with a loud voice, Worthy is the Lamb who was slaughtered to receive power and riches and wisdom and strength and honor and glory and blessing! I heard every creature in heaven, on earth, under the earth, on the sea, and everything in them say, Blessing and honor and glory and power be to the one seated on the throne, and to the Lamb, forever and ever! The four living creatures said, “Amen,” and the elders fell down and worshiped.
 
-### [2.3 The Triune God](1689-02-3-the-triune-God.md)
+### 2.3 The Triune God
 
 In this divine and infinite Being there are three subsistences, the Father, the Word or Son, and Holy Spirit, of one substance, power, and eternity, each having the whole divine essence, yet the essence undivided: the Father is of none, neither begotten nor proceeding; the Son is eternally begotten of the Father; the Holy Spirit proceeding from the Father and the Son; all infinite, without beginning, therefore but one God, who is not to be divided in nature and being, but distinguished by several peculiar relative properties and personal relations; which doctrine of the Trinity is the foundation of all our communion with God, and comfortable dependence on him.
 
@@ -280,9 +278,9 @@ In this divine and infinite Being there are three subsistences, the Father, the 
 
 >Galatians 4:6 And because you are sons, God sent the Spirit of his Son into our hearts, crying, “Abba, Father!”
 
-## [Chapter III. Of God's Decree](1689-03-0-index.md)
+## Chapter III. Of God's Decree
 
-### [3.1 The Sovereignty of God](1689-03-1-the-sovereignty-of-God.md)
+### 3.1 The Sovereignty of God
 
 God hath decreed in himself, from all eternity, by the most wise and holy counsel of his own will, freely and unchangeably, all things, whatsoever comes to pass; yet so as thereby is God neither the author of sin nor hath fellowship with any therein; nor is violence offered to the will of the creature, nor yet is the liberty or contingency of second causes taken away, but rather established; in which appears his wisdom in disposing all things, and power and faithfulness in accomplishing his decree.
 
@@ -306,7 +304,7 @@ God hath decreed in himself, from all eternity, by the most wise and holy counse
 
 >Ephesians 1:3–5 Blessed is the God and Father of our Lord Jesus Christ, who has blessed us with every spiritual blessing in the heavens in Christ. For he chose us in him, before the foundation of the world, to be holy and blameless in love before him. He predestined us to be adopted as sons through Jesus Christ for himself, according to the good pleasure of his will,
 
-### [3.2 The Decretive Will of God](1689-03-2-the-decretive-will-of-God.md)
+### 3.2 The Decretive Will of God
 
 Although God knoweth whatsoever may or can come to pass, upon all supposed conditions, yet hath he not decreed anything, because he foresaw it as future, or as that which would come to pass upon such conditions.
 
@@ -314,7 +312,7 @@ Although God knoweth whatsoever may or can come to pass, upon all supposed condi
 
 >Romans 9:11, 13, 16, 18 For though her sons had not been born yet or done anything good or bad, so that God’s purpose according to election might stand . . . As it is written: I have loved Jacob, but I have hated Esau.**God’s Selection Is Just . . . So then, it does not depend on human will or effort but on God who shows mercy. . . . So then, he has mercy on whom he wants to have mercy and he hardens whom he wants to harden.
 
-### [3.3 The Predestination & Foreordination of God](1689-03-3-the-predestination-of-God.md)
+### 3.3 The Predestination & Foreordination of God
 
 By the decree of God, for the manifestation of his glory, some men and angels are predestinated, or foreordained to eternal life through Jesus Christ, to the praise of his glorious grace; others being left to act in their sin to their just condemnation, to the praise of his glorious justice.
 
@@ -332,7 +330,7 @@ By the decree of God, for the manifestation of his glory, some men and angels ar
 
 >Jude 4 For some people, who were designated for this judgment long ago, have come in by stealth; they are ungodly, turning the grace of our God into sensuality and denying Jesus Christ, our only Master and Lord.
 
-### [3.4 The Certainty of God](1689-03-4-the-certainty-of-God.md)
+### 3.4 The Certainty of God
 
 These angels and men thus predestinated and foreordained, are particularly and unchangeably designed, and their number so certain and definite, that it cannot be either increased or diminished.
 
@@ -340,7 +338,7 @@ These angels and men thus predestinated and foreordained, are particularly and u
 
 >John 13:18 “I’m not speaking about all of you; I know those I have chosen. But the Scripture must be fulfilled: The one who eats my bread has raised his heel against me.
 
-### [3.5 The Election of God](1689-03-5-the-election-of-God.md)
+### 3.5 The Election of God
 
 Those of mankind that are predestinated to life, God, before the foundation of the world was laid, according to his eternal and immutable purpose, and the secret counsel and good pleasure of his will, hath chosen in Christ unto everlasting glory, out of his mere free grace and love, without any other thing in the creature as a condition or cause moving him thereunto.
 
@@ -358,7 +356,7 @@ Those of mankind that are predestinated to life, God, before the foundation of t
 
 >Ephesians 2:5, 12 made us alive with Christ even though we were dead in trespasses. You are saved by grace! . . . At that time you were without Christ, excluded from the citizenship of Israel, and foreigners to the covenants of promise, without hope and without God in the world.
 
-### [3.6 The Free Purpose of the Will of God](1689-03-6-the-free-purpose-of-the-will-of-God.md)
+### 3.6 The Free Purpose of the Will of God
 
 As God hath appointed the elect unto glory, so he hath, by the eternal and most free purpose of his will, foreordained all the means thereunto; wherefore they who are elected, being fallen in Adam, are redeemed by Christ, are effectually called unto faith in Christ, by his Spirit working in due season, are justified, adopted, sanctified, and kept by his power through faith unto salvation; neither are any other redeemed by Christ, or effectually called, justified, adopted, sanctified, and saved, but the elect only.
 
@@ -380,7 +378,7 @@ As God hath appointed the elect unto glory, so he hath, by the eternal and most 
 
 >John 6:64 But there are some among you who don’t believe.” (For Jesus knew from the beginning those who did not believe and the one who would betray him.)
 
-### [3.7 The Mercies of God](1689-03-7-the-mercies-of-God.md)
+### 3.7 The Mercies of God
 
 The doctrine of the high mystery of predestination is to be handled with special prudence and care, that men attending the will of God revealed in his Word, and yielding obedience thereunto, may, from the certainty of their effectual vocation, be assured of their eternal election; so shall this doctrine afford matter of praise, reverence, and admiration of God, and of humility, diligence, and abundant consolation to all that sincerely obey the gospel.
 
@@ -398,9 +396,9 @@ The doctrine of the high mystery of predestination is to be handled with special
 
 >Luke 10:20 However, don’t rejoice that the spirits submit to you, but rejoice that your names are written in heaven.”
 
-## [Chapter IV. On Creation](1689-04-0-index.md)
+## Chapter IV. On Creation
 
-### [4.1 The Manifestation of the Glory of God](1689-04-1-creation-the-manifestation-of-the-glory-of-God.md)
+### 4.1 The Manifestation of the Glory of God
 
 In the beginning it pleased God the Father, Son, and Holy Spirit, for the manifestation of the glory of his eternal power, wisdom, and goodness, to create or make the world, and all things therein, whether visible or invisible, in the space of six days, and all very good.
 
@@ -416,7 +414,7 @@ In the beginning it pleased God the Father, Son, and Holy Spirit, for the manife
 
 >Genesis 1:31 God saw all that he had made, and it was very good indeed. Evening came and then morning: the sixth day.
 
-### [4.2 The Imagebearers of God](1689-04-2-the-imagebearers-of-God.md)
+### 4.2 The Imagebearers of God
 
 After God had made all other creatures, he created man, male and female, with reasonable and immortal souls, rendering them fit unto that life to God for which they were created; being made after the image of God, in knowledge, righteousness, and true holiness; having the law of God written in their hearts, and power to fulfil it, and yet under a possibility of transgressing, being left to the liberty of their own will, which was subject to change.
 
@@ -432,7 +430,7 @@ After God had made all other creatures, he created man, male and female, with re
 
 >Genesis 3:6 The woman saw that the tree was good for food and delightful to look at, and that it was desirable for obtaining wisdom. So she took some of its fruit and ate it; she also gave some to her husband, who was with her, and he ate it.
 
-### [4.3 The Law of God](1689-04-3-the-law-of-God.md)
+### 4.3 The Law of God
 
 Besides the law written in their hearts, they received a command not to eat of the tree of knowledge of good and evil, which whilst they kept, they were happy in their communion with God, and had dominion over the creatures.
 
@@ -440,9 +438,9 @@ Besides the law written in their hearts, they received a command not to eat of t
 
 >Genesis 1:26, 28 Then God said, “Let us make man in our image, according to our likeness. They will rule the fish of the sea, the birds of the sky, the livestock, the whole earth, and the creatures that crawl on the earth.” . . . God blessed them, and God said to them, “Be fruitful, multiply, fill the earth, and subdue it. Rule the fish of the sea, the birds of the sky, and every creature that crawls on the earth.”
 
-## [Chapter V. Of Divine Providence](1689-05-0-index.md)
+## Chapter V. Of Divine Providence
 
-### [5.1 The Governance of All Things](1689-05-1-the-governance-of-all-things.md)
+### 5.1 The Governance of All Things
 
 God the good Creator of all things, in His infinite power and wisdom does uphold, direct, dispose, and govern all creatures and things, from the greatest even to the least, by His most wise and holy providence, to the end for the which they were created, according unto His infallible foreknowledge, and the free and immutable counsel of His own will; to the praise of the glory of His wisdom, power, justice, infinite goodness, and mercy.
 
@@ -458,7 +456,7 @@ God the good Creator of all things, in His infinite power and wisdom does uphold
 
 >Ephesians 1:11 In him we have also received an inheritance, because we were predestined according to the plan of the one who works out everything in agreement with the purpose of his will,
 
-### [5.2 The Causes of All Things](1689-05-2-the-causes-of-all-things.md)
+### 5.2 The Causes of All Things
 
 Although in relation to the foreknowledge and decree of God, the first cause, all things come to pass immutably and infallibly; so that there is not anything befalls any by chance, or without his providence; yet by the same providence he ordereth them to fall out according to the nature of second causes, either necessarily, freely, or contingently.
 
@@ -468,7 +466,7 @@ Although in relation to the foreknowledge and decree of God, the first cause, al
 
 >Genesis 8:22 As long as the earth endures, seedtime and harvest, cold and heat, summer and winter, and day and night will not cease.”
 
-### [5.3 The Freedom of God](1689-05-3-the-freedom-of-God.md)
+### 5.3 The Freedom of God
 
 God, in his ordinary providence maketh use of means, yet is free to work without, above, and against them at his pleasure.
 
@@ -482,7 +480,7 @@ God, in his ordinary providence maketh use of means, yet is free to work without
 
 >Daniel 3:27 When the satraps, prefects, governors, and the king’s advisers gathered around, they saw that the fire had no effect on the bodies of these men: not a hair of their heads was singed, their robes were unaffected, and there was no smell of fire on them.
 
-### [5.4 The Goodness of God](1689-05-4-the-goodness-of-God.md)
+### 5.4 The Goodness of God
 
 The almighty power, unsearchable wisdom, and infinite goodness of God, so far manifest themselves in his providence, that his determinate counsel extendeth itself even to the first fall, and all other sinful actions both of angels and men; and that not by a bare permission, which also he most wisely and powerfully boundeth, and otherwise ordereth and governeth, in a manifold dispensation to his most holy ends; yet so, as the sinfulness of their acts proceedeth only from the creatures, and not from God, who, being most holy and righteous, neither is nor can be the author or approver of sin.
 
@@ -498,7 +496,7 @@ The almighty power, unsearchable wisdom, and infinite goodness of God, so far ma
 
 >Psalm 10 LORD, why do you stand so far away? Why do you hide in times of trouble? In arrogance the wicked relentlessly pursue their victims; let them be caught in the schemes they have devised. For the wicked one boasts about his own cravings; the one who is greedy curses and despises the LORD. In all his scheming, the wicked person arrogantly thinks, “There’s no accountability, since there’s no God.” His ways are always secure; your lofty judgments have no effect on him; he scoffs at all his adversaries. He says to himself, “I will never be moved— from generation to generation I will be without calamity.” Cursing, deceit, and violence fill his mouth; trouble and malice are under his tongue. He waits in ambush near settlements; he kills the innocent in secret places. His eyes are on the lookout for the helpless; he lurks in secret like a lion in a thicket. He lurks in order to seize a victim; he seizes a victim and drags him in his net. So he is oppressed and beaten down; helpless people fall because of the wicked one’s strength. He says to himself, “God has forgotten; he hides his face and will never see.” Rise up, LORD God! Lift up your hand. Do not forget the oppressed. Why has the wicked person despised God? He says to himself, “You will not demand an account.” But you yourself have seen trouble and grief, observing it in order to take the matter into your hands. The helpless one entrusts himself to you; you are a helper of the fatherless. Break the arm of the wicked, evil person, until you look for his wickedness, but it can’t be found. The LORD is King forever and ever; the nations will perish from his land. LORD, you have heard the desire of the humble; you will strengthen their hearts. You will listen carefully, doing justice for the fatherless and the oppressed so that mere humans from the earth may terrify them no more.
 
->Genesis 1:20 Then God said, “Let the water swarm with living creatures, and let birds fly above the earth across the expanse of the sky.”
+>Genesis 50:20 You planned evil against me; God planned it for good to bring about the present result—the survival of many people.
 
 >Isaiah 10:6–7, 12 I will send him against a godless nation; I will command him to go against a people destined for my rage, to take spoils, to plunder, and to trample them down like clay in the streets. But this is not what he intends; this is not what he plans. It is his intent to destroy and to cut off many nations. . . . But when the Lord finishes all his work against Mount Zion and Jerusalem, he will say, “I will punish the king of Assyria for his arrogant acts and the proud look in his eyes.”
 
@@ -506,7 +504,7 @@ The almighty power, unsearchable wisdom, and infinite goodness of God, so far ma
 
 >1 John 2:16 For everything in the world—the lust of the flesh, the lust of the eyes, and the pride in one’s possessions—is not from the Father, but is from the world.
 
-### [5.5 The Discipline of God](1689-05-5-the-discipline-of-God.md)
+### 5.5 The Discipline of God
 
 The most wise, righteous, and gracious God doth oftentimes leave for a season his own children to manifold temptations and the corruptions of their own hearts, to chastise them for their former sins, or to discover unto them the hidden strength of corruption and deceitfulness of their hearts, that they may be humbled; and to raise them to a more close and constant dependence for their support upon himself; and to make them more watchful against all future occasions of sin, and for other just and holy ends. So that whatsoever befalls any of his elect is by his appointment, for his glory, and their good.
 
@@ -516,7 +514,7 @@ The most wise, righteous, and gracious God doth oftentimes leave for a season hi
 
 >Romans 8:28 We know that all things work together for the good of those who love God, who are called according to his purpose.
 
-### [5.6 The Rendering of God](1689-05-6-the-rendering-of-God.md)
+### 5.6 The Rendering of God
 
 As for those wicked and ungodly men whom God, as the righteous judge, for former sin doth blind and harden; from them he not only withholdeth his grace, whereby they might have been enlightened in their understanding, and wrought upon their hearts; but sometimes also withdraweth the gifts which they had, and exposeth them to such objects as their corruption makes occasion of sin; and withal, gives them over to their own lusts, the temptations of the world, and the power of Satan, whereby it comes to pass that they harden themselves, under those means which God useth for the softening of others.
 
@@ -542,7 +540,7 @@ As for those wicked and ungodly men whom God, as the righteous judge, for former
 
 >1 Peter 2:7–8 So honor will come to you who believe; but for the unbelieving, The stone that the builders rejected— this one has become the cornerstone, and A stone to stumble over, and a rock to trip over. They stumble because they disobey the word; they were destined for this.
 
-### [5.7 The Goodness of God](1689-05-7-the-goodness-of-God.md)
+### 5.7 The Goodness of God
 
 As the providence of God doth in general reach to all creatures, so after a more special manner it taketh care of his church, and disposeth of all things to the good thereof.
 
@@ -552,9 +550,9 @@ As the providence of God doth in general reach to all creatures, so after a more
 
 >Isaiah 43:3–5 For I am the LORD your God, the Holy One of Israel, and your Savior. I have given Egypt as a ransom for you, Cush and Seba in your place. Because you are precious in my sight and honored, and I love you, I will give people in exchange for you and nations instead of your life. Do not fear, for I am with you; I will bring your descendants from the east, and gather you from the west.
 
-## [Chapter VI: Of the Fall of Man, Of Sin, And of the Punishment Thereof](1689-06-0-index.md)
+## Chapter VI: Of the Fall of Man, Of Sin, And of the Punishment Thereof
 
-### [6.1 The Fall of Mankind](1689-06-1-the-fall-of-mankind.md)
+### 6.1 The Fall of Mankind
 
 Although God created man upright and perfect, and gave him a righteous law, which had been unto life had he kept it, and threatened death upon the breach thereof, yet he did not long abide in this honour; Satan using the subtlety of the serpent to subdue Eve, then by her seducing Adam, who, without any compulsion, did willfully transgress the law of their creation, and the command given unto them, in eating the forbidden fruit, which God was pleased, according to his wise and holy counsel to permit, having purposed to order it to his own glory.
 
@@ -564,7 +562,7 @@ Although God created man upright and perfect, and gave him a righteous law, whic
 
 >2 Corinthians 11:3 But I fear that, as the serpent deceived Eve by his cunning, your minds may be seduced from a sincere and pure devotion to Christ.
 
-### [6.2 The Death of Mankind](1689-06-2-the-death-of-mankind.md)
+### 6.2 The Death of Mankind
 
 Our first parents, by this sin, fell from their original righteousness and communion with God, and we in them whereby death came upon all: all becoming dead in sin, and wholly defiled in all the faculties and parts of soul and body.
 
@@ -580,7 +578,7 @@ Our first parents, by this sin, fell from their original righteousness and commu
 
 >Romans 3:10–19 as it is written: There is no one righteous, not even one. There is no one who understands; there is no one who seeks God. All have turned away; all alike have become worthless. There is no one who does what is good, not even one. Their throat is an open grave; they deceive with their tongues. Vipers’ venom is under their lips. Their mouth is full of cursing and bitterness. Their feet are swift to shed blood; ruin and wretchedness are in their paths, and the path of peace they have not known. There is no fear of God before their eyes. Now we know that whatever the law says, it speaks to those who are subject to the law, so that every mouth may be shut and the whole world may become subject to God’s judgment.
 
-### [6.3 The Corruption of Mankind](1689-06-3-the-corruption-of-mankind.md)
+### 6.3 The Corruption of Mankind
 
 They being the root, and by God's appointment, standing in the room and stead of all mankind, the guilt of the sin was imputed, and corrupted nature conveyed, to all their posterity descending from them by ordinary generation, being now conceived in sin, and by nature children of wrath, the servants of sin, the subjects of death, and all other miseries, spiritual, temporal, and eternal, unless the Lord Jesus set them free.
 
@@ -602,7 +600,7 @@ They being the root, and by God's appointment, standing in the room and stead of
 
 >1 Thessalonians 1:10 and to wait for his Son from heaven, whom he raised from the dead—Jesus, who rescues us from the coming wrath.
 
-### [6.4 The Inclination of Mankind](1689-06-4-the-inclination-of-mankind.md)
+### 6.4 The Inclination of Mankind
 
 From this original corruption, whereby we are utterly indisposed, disabled, and made opposite to all good, and wholly inclined to all evil, do proceed all actual transgressions.
 
@@ -614,7 +612,7 @@ From this original corruption, whereby we are utterly indisposed, disabled, and 
 
 >Matthew 15:19 For from the heart come evil thoughts, murders, adulteries, sexual immoralities, thefts, false testimonies, slander.
 
-### [6.5 The Nature of Mankind](1689-06-5-the-nature-of-mankind.md)
+### 6.5 The Nature of Mankind
 
 The corruption of nature, during this life, doth remain in those that are regenerated; and although it be through Christ pardoned and mortified, yet both itself, and the first motions thereof, are truly and properly sin.
 
@@ -630,9 +628,9 @@ The corruption of nature, during this life, doth remain in those that are regene
 
 >Galatians 5:17 For the flesh desires what is against the Spirit, and the Spirit desires what is against the flesh; these are opposed to each other, so that you don’t do what you want.
 
-## [Chapter VII. Of God's Covenant](1689-07-0-index.md)
+## Chapter VII. Of God's Covenant
 
-### [7.1 The Infiniteness of Righteousness](1689-07-1-the-infiniteness-of-righteousness.md)
+### 7.1 The Infiniteness of Righteousness
 
 The distance between God and the creature is so great, that although reasonable creatures do owe obedience to him as their creator, yet they could never have attained the reward of life but by some voluntary condescension on God's part, which he hath been pleased to express by way of covenant.
 
@@ -640,7 +638,7 @@ The distance between God and the creature is so great, that although reasonable 
 
 >Job 35:7–8 If you are righteous, what do you give him, or what does he receive from your hand? Your wickedness affects a person like yourself, and your righteousness, a son of man.
 
-### [7.2 The Covenant of Grace](1689-07-2-the-covenant-of-grace.md)
+### 7.2 The Covenant of Grace
 
 Moreover, man having brought himself under the curse of the law by his fall, it pleased the Lord to make a covenant of grace, wherein he freely offereth unto sinners life and salvation by Jesus Christ, requiring of them faith in him, that they may be saved; and promising to give unto all those that are ordained unto eternal life, his Holy Spirit, to make them willing and able to believe.
 
@@ -662,7 +660,7 @@ Moreover, man having brought himself under the curse of the law by his fall, it 
 
 >Psalm 110:3 Your people will volunteer on your day of battle. In holy splendor, from the womb of the dawn, the dew of your youth belongs to you.
 
-### [7.3 The Preaching of the First Gospel](1689-07-3-the-preaching-of-the-first-gospel.md)
+### 7.3 The Preaching of the First Gospel
 
 This covenant is revealed in the gospel; first of all to Adam in the promise of salvation by the seed of the woman, and afterwards by farther steps, until the full discovery thereof was completed in the New Testament; and it is founded in that eternal covenant transaction that was between the Father and the Son about the redemption of the elect; and it is alone by the grace of this covenant that all the posterity of fallen Adam that ever were saved did obtain life and blessed immortality, man being now utterly incapable of acceptance with God upon those terms on which Adam stood in his state of innocency.
 
@@ -684,9 +682,9 @@ This covenant is revealed in the gospel; first of all to Adam in the promise of 
 
 >John 8:56 Your father Abraham rejoiced to see my day; he saw it and was glad.”
 
-## [Chapter VIII. Of Christ the Mediator](1689-08-0-index.md)
+## Chapter VIII. Of Christ the Mediator
 
-### [8.1 The Pleasure of God](1689-08-1-the-pleasure-of-god.md)
+### 8.1 The Pleasure of God
 
 It pleased God, in His eternal purpose, to choose and ordain the Lord Jesus, his only begotten Son, according to the covenant made between them both, to be the mediator between God and man; the prophet, priest, and king; head and saviour of the church, the heir of all things, and judge of the world; unto whom he did from all eternity give a people to be his seed and to be by him in time redeemed, called, justified, sanctified, and glorified.
 
@@ -714,7 +712,7 @@ It pleased God, in His eternal purpose, to choose and ordain the Lord Jesus, his
 
 >Romans 8:30 And those he predestined, he also called; and those he called, he also justified; and those he justified, he also glorified.
 
-### [8.2 The Son of God](1689-08-2-the-son-of-god.md)
+### 8.2 The Son of God
 
 The Son of God, the second person in the Holy Trinity, being very and eternal God, the brightness of the Father's glory, of one substance and equal with him who made the world, who upholdeth and governeth all things he hath made, did, when the fullness of time was come, take upon him man's nature, with all the essential properties and common infirmities thereof, yet without sin; being conceived by the Holy Spirit in the womb of the Virgin Mary, the Holy Spirit coming down upon her: and the power of the Most High overshadowing her; and so was made of a woman of the tribe of Judah, of the seed of Abraham and David according to the Scriptures; so that two whole, perfect, and distinct natures were inseparably joined together in one person, without conversion, composition, or confusion; which person is very God and very man, yet one Christ, the only mediator between God and man.
 
@@ -736,7 +734,7 @@ The Son of God, the second person in the Holy Trinity, being very and eternal Go
 
 >1 Timothy 2:5 For there is one God and one mediator between God and mankind, the man Christ Jesus,
 
-### [8.3 The Son of Man](1689-08-3-the-son-of-man.md)
+### 8.3 The Son of Man
 
 The Lord Jesus, in his human nature thus united to the divine, in the person of the Son, was sanctified and anointed with the Holy Spirit above measure, having in Him all the treasures of wisdom and knowledge; in whom it pleased the Father that all fullness should dwell, to the end that being holy, harmless, undefiled, and full of grace and truth, he might be throughly furnished to execute the office of mediator and surety; which office he took not upon himself, but was thereunto called by his Father; who also put all power and judgement in his hand, and gave him commandment to execute the same.
 
@@ -764,7 +762,7 @@ The Lord Jesus, in his human nature thus united to the divine, in the person of 
 
 >Acts 2:36 “Therefore let all the house of Israel know with certainty that God has made this Jesus, whom you crucified, both Lord and Messiah.”
 
-### [8.4 The Cross of Christ](1689-08-4-the-cross-of-christ.md)
+### 8.4 The Cross of Christ
 
 This office the Lord Jesus did most willingly undertake, which that he might discharge he was made under the law, and did perfectly fulfil it, and underwent the punishment due to us, which we should have borne and suffered, being made sin and a curse for us; enduring most grievous sorrows in his soul, and most painful sufferings in his body; was crucified, and died, and remained in the state of the dead, yet saw no corruption: on the third day he arose from the dead with the same body in which he suffered, with which he also ascended into heaven, and there sitteth at the right hand of his Father making intercession, and shall return to judge men and angels at the end of the world.
 
@@ -814,7 +812,7 @@ This office the Lord Jesus did most willingly undertake, which that he might dis
 
 >2 Peter 2:4 For if God didn’t spare the angels who sinned but cast them into hell and delivered them in chains of utter darkness to be kept for judgment;
 
-### [8.5 The Slaying of the Lamb](1689-08-5-the-slaying-of-the-lamb.md)
+### 8.5 The Slaying of the Lamb
 
 The Lord Jesus, by his perfect obedience and sacrifice of himself, which he through the eternal Spirit once offered up unto God, hath fully satisfied the justice of God, procured reconciliation, and purchased an everlasting inheritance in the kingdom of heaven, for all those whom the Father hath given unto Him.
 
@@ -828,7 +826,7 @@ The Lord Jesus, by his perfect obedience and sacrifice of himself, which he thro
 
 >Hebrews 9:15 Therefore, he is the mediator of a new covenant, so that those who are called might receive the promise of the eternal inheritance, because a death has taken place for redemption from the transgressions committed under the first covenant.
 
-### [8.6 The Eternalness of the Messiah](1689-08-6-the-eternalness-of-the-messiah.md)
+### 8.6 The Eternalness of the Messiah
 
 Although the price of redemption was not actually paid by Christ till after his incarnation, yet the virtue, efficacy, and benefit thereof were communicated to the elect in all ages, successively from the beginning of the world, in and by those promises, types, and sacrifices wherein he was revealed, and signified to be the seed which should bruise the serpent's head; and the Lamb slain from the foundation of the world, being the same yesterday, and to-day and for ever.
 
@@ -842,7 +840,7 @@ Although the price of redemption was not actually paid by Christ till after his 
 
 >Hebrews 13:8 Jesus Christ is the same yesterday, today, and forever.
 
-### [8.7 The Two Natures of Jesus](1689-08-7-the-two-natures-of-jesus.md)
+### 8.7 The Two Natures of Jesus
 
 Christ, in the work of mediation, acteth according to both natures, by each nature doing that which is proper to itself; yet by reason of the unity of the person, that which is proper to one nature is sometimes in Scripture, attributed to the person denominated by the other nature.
 
@@ -850,7 +848,7 @@ Christ, in the work of mediation, acteth according to both natures, by each natu
 
 >Acts 20:28 Be on guard for yourselves and for all the flock of which the Holy Spirit has appointed you as overseers, to shepherd the church of God, which he purchased with his own blood.
 
-### [8.8 The Work of the Lord](1689-08-8-the-work-of-the-lord.md)
+### 8.8 The Work of the Lord
 
 To all those for whom Christ hath obtained eternal redemption, he doth certainly and effectually apply and communicate the same, making intercession for them; uniting them to himself by his Spirit, revealing unto them, in and by his Word, the mystery of salvation, persuading them to believe and obey, governing their hearts by his Word and Spirit, and overcoming all their enemies by his almighty power and wisdom, in such manner and ways as are most consonant to his wonderful and unsearchable dispensation; and all of free and absolute grace, without any condition foreseen in them to procure it.
 
@@ -878,13 +876,13 @@ To all those for whom Christ hath obtained eternal redemption, he doth certainly
 
 >Ephesians 1:8 that he richly poured out on us with all wisdom and understanding.
 
-### [8.9 The Office of the Mediator](1689-08-9-the-office-of-the-mediator.md)
+### 8.9 The Office of the Mediator
 
 This office of mediator between God and man is proper only to Christ, who is the prophet, priest, and king of the church of God; and may not be either in whole, or any part thereof, transferred from him to any other.
 
 >1 Timothy 2:5 For there is one God and one mediator between God and mankind, the man Christ Jesus,
 
-### [8.10 The Prophet, Priest and King](1689-08-10-the-prophet-priest-and-king.md)
+### 8.10 The Prophet, Priest and King
 
 This number and order of offices is necessary; for in respect of our ignorance, we stand in need of his prophetical office; and in respect of our alienation from God, and imperfection of the best of our services, we need his priestly office to reconcile us and present us acceptable unto God; and in respect to our averseness and utter inability to return to God, and for our rescue and security from our spiritual adversaries, we need his kingly office to convince, subdue, draw, uphold, deliver, and preserve us to his heavenly kingdom.
 
@@ -900,9 +898,9 @@ This number and order of offices is necessary; for in respect of our ignorance, 
 
 >Luke 1:74–75 since we have been rescued from the hand of our enemies, to serve him without fear in holiness and righteousness in his presence all our days.
 
-## [Chapter IX. Of Free Will](1689-09-0-index.md)
+## Chapter IX. Of Free Will
 
-### [9.1 The Freedom of the Will](1689-09-1-the-freedom-of-the-will.md)
+### 9.1 The Freedom of the Will
 
 God hath endued the will of man with that natural liberty and power of acting upon choice, that it is neither forced, nor by any necessity of nature determined to do good or evil.
 
@@ -912,7 +910,7 @@ God hath endued the will of man with that natural liberty and power of acting up
 
 >Deuteronomy 30:19 I call heaven and earth as witnesses against you today that I have set before you life and death, blessing and curse. Choose life so that you and your descendants may live,
 
-### [9.2 The Power of the Will](1689-09-2-the-power-of-the-will.md)
+### 9.2 The Power of the Will
 
 Man, in his state of innocency, had freedom and power to will and to do that which was good and well-pleasing to God, but yet was unstable, so that he might fall from it.
 
@@ -920,7 +918,7 @@ Man, in his state of innocency, had freedom and power to will and to do that whi
 
 >Genesis 3:6 The woman saw that the tree was good for food and delightful to look at, and that it was desirable for obtaining wisdom. So she took some of its fruit and ate it; she also gave some to her husband, who was with her, and he ate it.
 
-### [9.3 The Bondage of the Will](1689-09-3-the-bondage-of-the-will.md)
+### 9.3 The Bondage of the Will
 
 Man, by his fall into a state of sin, hath wholly lost all ability of will to any spiritual good accompanying salvation; so as a natural man, being altogether averse from that good, and dead in sin, is not able by his own strength to convert himself, or to prepare himself thereunto.
 
@@ -934,7 +932,7 @@ Man, by his fall into a state of sin, hath wholly lost all ability of will to an
 
 >John 6:44 No one can come to me unless the Father who sent me draws him, and I will raise him up on the last day.
 
-### [9.4 The Rescue of the Will](1689-09-4-the-rescue-of-the-will.md)
+### 9.4 The Rescue of the Will
 
 When God converts a sinner, and translates him into the state of grace, he freeth him from his natural bondage under sin, and by his grace alone enables him freely to will and to do that which is spiritually good; yet so as that by reason of his remaining corruptions, he doth not perfectly, nor only will, that which is good, but doth also will that which is evil.
 
@@ -946,15 +944,15 @@ When God converts a sinner, and translates him into the state of grace, he freet
 
 >Romans 7:15, 18–19, 21, 23 For I do not understand what I am doing, because I do not practice what I want to do, but I do what I hate. . . . For I know that nothing good lives in me, that is, in my flesh. For the desire to do what is good is with me, but there is no ability to do it. For I do not do the good that I want to do, but I practice the evil that I do not want to do. . . . So I discover this law: When I want to do what is good, evil is present with me. . . . but I see a different law in the parts of my body, waging war against the law of my mind and taking me prisoner to the law of sin in the parts of my body.
 
-### [9.5 The Glorification of the Will](1689-09-5-the-glorification-of-the-will.md)
+### 9.5 The Glorification of the Will
 
 This will of man is made perfectly and immutably free to good alone in the state of glory only.
 
 >Ephesians 4:13 until we all reach unity in the faith and in the knowledge of God’s Son, growing into maturity with a stature measured by Christ’s fullness.
 
-## [Chapter X. Of Effectual Calling](1689-10-0-index.md)
+## Chapter X. Of Effectual Calling
 
-### [10.1 The Calling of God at Us](1689-10-1-the-calling-of-god-at-us.md)
+### 10.1 The Calling of God at Us
 
 Those whom God hath predestinated unto life, he is pleased in his appointed, and accepted time, effectually to call, by his Word and Spirit, out of that state of sin and death in which they are by nature, to grace and salvation by Jesus Christ; enlightening their minds spiritually and savingly to understand the things of God; taking away their heart of stone, and giving unto them a heart of flesh; renewing their wills, and by his almighty power determining them to that which is good, and effectually drawing them to Jesus Christ; yet so as they come most freely, being made willing by his grace.
 
@@ -984,7 +982,7 @@ Those whom God hath predestinated unto life, he is pleased in his appointed, and
 
 >Song of Solomon 1:4 Take me with you—let’s hurry. Oh, that the king would bring me to his chambers. We will rejoice and be glad in you; we will celebrate your caresses more than wine. It is only right that they adore you.
 
-### [10.2 The Calling of God Outside of Us](1689-10-2-the-calling-of-god-outside-of-us.md)
+### 10.2 The Calling of God Outside of Us
 
 This effectual call is of God's free and special grace alone, not from anything at all foreseen in man, nor from any power or agency in the creature, being wholly passive therein, being dead in sins and trespasses, until being quickened and renewed by the Holy Spirit; he is thereby enabled to answer this call, and to embrace the grace offered and conveyed in it, and that by no less power than that which raised up Christ from the dead.
 
@@ -1000,13 +998,13 @@ This effectual call is of God's free and special grace alone, not from anything 
 
 >Ephesians 1:19–20 and what is the immeasurable greatness of his power toward us who believe, according to the mighty working of his strength. He exercised this power in Christ by raising him from the dead and seating him at his right hand in the heavens—
 
-### [10.3 The Calling of God Independent of Us](1689-10-3-the-calling-of-god-independent-of-us.md)
+### 10.3 The Calling of God Independent of Us
 
 Elect infants dying in infancy are regenerated and saved by Christ through the Spirit; who worketh when, and where, and how he pleases; so also are all elect persons, who are incapable of being outwardly called by the ministry of the Word.
 
 >John 3:3, 5–6 Jesus replied, “Truly I tell you, unless someone is born again, he cannot see the kingdom of God.” . . . Jesus answered, “Truly I tell you, unless someone is born of water and the Spirit, he cannot enter the kingdom of God. Whatever is born of the flesh is flesh, and whatever is born of the Spirit is spirit.”
 
-### [10.4 The Calling of God Not By Us](1689-10-4-the-calling-of-god-not-by-us.md)
+### 10.4 The Calling of God Not By Us
 
 Others not elected, although they may be called by the ministry of the Word, and may have some common operations of the Spirit, yet not being effectually drawn by the Father, they neither will nor can truly come to Christ, and therefore cannot be saved: much less can men that receive not the Christian religion be saved; be they never so diligent to frame their lives according to the light of nature and the law of that religion they do profess.
 
@@ -1026,9 +1024,9 @@ Others not elected, although they may be called by the ministry of the Word, and
 
 >John 17:3 This is eternal life: that they may know you, the only true God, and the one you have sent—Jesus Christ.
 
-## [Chapter XI. Of Justification](1689-11-0-index.md)
+## Chapter XI. Of Justification
 
-### [11.1 How Does God Justify Sinners? God Cleanses Us From All Unrighteousness](1689-11-1-justify-cleanses.md)
+### 11.1 How Does God Justify Sinners? God Cleanses Us From All Unrighteousness
 
 Those whom God effectually calleth, he also freely justifieth, not by infusing righteousness into them, but by pardoning their sins, and by accounting and accepting their persons as righteous; not for anything wrought in them, or done by them, but for Christ's sake alone; not by imputing faith itself, the act of believing, or any other evangelical obedience to them, as their righteousness; but by imputing Christ's active obedience unto the whole law, and passive obedience in his death for their whole and sole righteousness by faith, which faith they have not of themselves; it is the gift of God.
 
@@ -1052,7 +1050,7 @@ Those whom God effectually calleth, he also freely justifieth, not by infusing r
 
 >Romans 5:17 If by the one man’s trespass, death reigned through that one man, how much more will those who receive the overflow of grace and the gift of righteousness reign in life through the one man, Jesus Christ.
 
-### [11.2 How Does God Justify Sinners? God Gives Faith](1689-11-2-justify-faith.md)
+### 11.2 How Does God Justify Sinners? God Gives Faith
 
 Faith thus receiving and resting on Christ and his righteousness, is the alone instrument of justification; yet it is not alone in the person justified, but is ever accompanied with all other saving graces, and is no dead faith, but worketh by love.
 
@@ -1062,7 +1060,7 @@ Faith thus receiving and resting on Christ and his righteousness, is the alone i
 
 >James 2:17, 22, 26 In the same way faith, if it does not have works, is dead by itself. . . . You see that faith was active together with his works, and by works, faith was made complete . . . For just as the body without the spirit is dead, so also faith without works is dead.
 
-### [11.3 How Does God Justify Sinners? God Gives His Son](1689-11-3-justify-son.md)
+### 11.3 How Does God Justify Sinners? God Gives His Son
 
 Christ, by his obedience and death, did fully discharge the debt of all those that are justified; and did, by the sacrifice of himself in the blood of his cross, undergoing in their stead the penalty due unto them, make a proper, real, and full satisfaction to God's justice in their behalf; yet, inasmuch as he was given by the Father for them, and his obedience and satisfaction accepted in their stead, and both freely, not for anything in them, their justification is only of free grace, that both the exact justice and rich grace of God might be glorified in the justification of sinners.
 
@@ -1084,7 +1082,7 @@ Christ, by his obedience and death, did fully discharge the debt of all those th
 
 >Ephesians 2:7 so that in the coming ages he might display the immeasurable riches of his grace through his kindness to us in Christ Jesus.
 
-### [11.4 How Does God Justify Sinners? God Gives His Spirit](1689-11-4-justify-spirit.md)
+### 11.4 How Does God Justify Sinners? God Gives His Spirit
 
 God did from all eternity decree to justify all the elect, and Christ did in the fullness of time die for their sins, and rise again for their justification; nevertheless, they are not justified personally, until the Holy Spirit doth in time due actually apply Christ unto them.
 
@@ -1102,7 +1100,7 @@ God did from all eternity decree to justify all the elect, and Christ did in the
 
 >Titus 3:4–7 But when the kindness of God our Savior and his love for mankind appeared, he saved us—not by works of righteousness that we had done, but according to his mercy—through the washing of regeneration and renewal by the Holy Spirit. He poured out his Spirit on us abundantly through Jesus Christ our Savior so that, having been justified by his grace, we may become heirs with the hope of eternal life.
 
-### [11.5 How Does God Justify Sinners? God Gives Eternity](1689-11-5-justify-eternity.md)
+### 11.5 How Does God Justify Sinners? God Gives Eternity
 
 God doth continue to forgive the sins of those that are justified, and although they can never fall from the state of justification, yet they may, by their sins, fall under God's fatherly displeasure; and in that condition they have not usually the light of his countenance restored unto them, until they humble themselves, confess their sins, beg pardon, and renew their faith and repentance.
 
@@ -1120,7 +1118,7 @@ God doth continue to forgive the sins of those that are justified, and although 
 
 >Matthew 26:75 and Peter remembered the words Jesus had spoken, “Before the rooster crows, you will deny me three times.” And he went outside and wept bitterly.
 
-### [11.6 How Does God Justify Sinners? God Saves All](1689-11-6-justify-saves.md)
+### 11.6 How Does God Justify Sinners? God Saves All
 
 The justification of believers under the Old Testament was, in all these respects, one and the same with the justification of believers under the New Testament.
 
@@ -1128,7 +1126,7 @@ The justification of believers under the Old Testament was, in all these respect
 
 >Romans 4:22–24 Therefore, it was credited to him for righteousness. Now it was credited to him was not written for Abraham alone, but also for us. It will be credited to us who believe in him who raised Jesus our Lord from the dead.
 
-## [Chapter XII. Of Adoption](1689-12-0-index.md)
+## Chapter XII. Of Adoption
 
 All those that are justified, God vouchsafed, in and for the sake of his only Son Jesus Christ, to make partakers of the grace of adoption, by which they are taken into the number, and enjoy the liberties and privileges of the children of God, have his name put upon them, receive the spirit of adoption, have access to the throne of grace with boldness, are enabled to cry Abba, Father, are pitied, protected, provided for, and chastened by him as by a Father, yet never cast off, but sealed to the day of redemption, and inherit the promises as heirs of everlasting salvation.
 
@@ -1168,9 +1166,9 @@ All those that are justified, God vouchsafed, in and for the sake of his only So
 
 >Hebrews 6:12 so that you won’t become lazy but will be imitators of those who inherit the promises through faith and perseverance.
 
-## [Chapter XIII. Of Sanctification](1689-13-0-index.md)
+## Chapter XIII. Of Sanctification
 
-### [13.1 What God Does: The Father Conforms Us](1689-13-1-God-does-conforms.md)
+### 13.1 What God Does: The Father Conforms Us
 
 They who are united to Christ, effectually called, and regenerated, having a new heart and a new spirit created in them through the virtue of Christ's death and resurrection, are also farther sanctified, really and personally, through the same virtue, by his Word and Spirit dwelling in them; the dominion of the whole body of sin is destroyed, and the several lusts of it are more and more weakened and mortified, and they more and more quickened and strengthened in all saving graces, to the practice of all true holiness, without which no man shall see the Lord.
 
@@ -1194,7 +1192,7 @@ They who are united to Christ, effectually called, and regenerated, having a new
 
 >Colossians 1:11 being strengthened with all power, according to his glorious might, so that you may have great endurance and patience, joyfully
 
-### [13.2 What God Does: The Christ Lived and Died for Us](1689-13-2-God-does-lived-and-died.md)
+### 13.2 What God Does: The Christ Lived and Died for Us
 
 This sanctification is throughout the whole man, yet imperfect in this life; there abides still some remnants of corruption in every part, wherefrom arises a continual and irreconcilable war; the flesh lusting against the Spirit, and the Spirit against the flesh.
 
@@ -1208,7 +1206,7 @@ This sanctification is throughout the whole man, yet imperfect in this life; the
 
 >1 Peter 2:11 Dear friends, I urge you as strangers and exiles to abstain from sinful desires that wage war against the soul.
 
-### [13.3 What God Does: The Spirit Makes Us Fully Alive](1689-13-3-God-does-fully-alive.md)
+### 13.3 What God Does: The Spirit Makes Us Fully Alive
 
 In which war, although the remaining corruption for a time may much prevail, yet, through the continual supply of strength from the sanctifying Spirit of Christ, the regenerate part does overcome; and so the saints grow in grace, perfecting holiness in the fear of God, pressing after an heavenly life, in evangelical obedience to all the commands which Christ as Head and King, in his Word has prescribed to them.
 
@@ -1222,9 +1220,9 @@ In which war, although the remaining corruption for a time may much prevail, yet
 
 >2 Corinthians 7:1 So then, dear friends, since we have these promises, let us cleanse ourselves from every impurity of the flesh and spirit, bringing holiness to completion in the fear of God.
 
-## [Chapter XIV. Of Saving Faith](1689-14-0-index.md)
+## Chapter XIV. Of Saving Faith
 
-### [14.1 What God Gives: The Grace of Faith](1689-14-1-God-gives-grace-of-faith.md)
+### 14.1 What God Gives: The Grace of Faith
 
 The grace of faith, whereby the elect are enabled to believe to the saving of their souls, is the work of the Spirit of Christ in their hearts, and is ordinarily wrought by the ministry of the Word; by which also, and by the administration of baptism and the Lord's supper, prayer, and other means appointed of God, it is increased and strengthened.
 
@@ -1240,7 +1238,7 @@ The grace of faith, whereby the elect are enabled to believe to the saving of th
 
 >Acts 20:32 “And now I commit you to God and to the word of his grace, which is able to build you up and to give you an inheritance among all who are sanctified.
 
-### [14.2 What God Gives: The Promise in His Word](1689-14-2-God-gives-promise-in-his-word.md)
+### 14.2 What God Gives: The Promise in His Word
 
 By this faith a Christian believeth to be true whatsoever is revealed in the Word for the authority of God himself, and also apprehendeth an excellency therein above all other writings and all things in the world, as it bears forth the glory of God in his attributes, the excellency of Christ in his nature and offices, and the power and fullness of the Holy Spirit in his workings and operations: and so is enabled to cast his soul upon the truth thus believed; and also acteth differently upon that which each particular passage thereof containeth; yielding obedience to the commands, trembling at the threatenings, and embracing the promises of God for this life and that which is to come; but the principal acts of saving faith have immediate relation to Christ, accepting, receiving, and resting upon him alone for justification, sanctification, and eternal life, by virtue of the covenant of grace.
 
@@ -1266,7 +1264,7 @@ By this faith a Christian believeth to be true whatsoever is revealed in the Wor
 
 >Acts 15:11 On the contrary, we believe that we are saved through the grace of the Lord Jesus in the same way they are.”
 
-### [14.3 What God Gives: God](1689-14-3-God-gives-God.md)
+### 14.3 What God Gives: God
 
 This faith, although it be different in degrees, and may be weak or strong, yet it is in the least degree of it different in the kind or nature of it, as is all other saving grace, from the faith and common grace of temporary believers; and therefore, though it may be many times assailed and weakened, yet it gets the victory, growing up in many to the attainment of a full assurance through Christ, who is both the author and finisher of our faith.
 
@@ -1288,15 +1286,15 @@ This faith, although it be different in degrees, and may be weak or strong, yet 
 
 >Hebrews 12:2 keeping our eyes on Jesus, the pioneer and perfecter of our faith. For the joy that lay before him, he endured the cross, despising the shame, and sat down at the right hand of the throne of God.
 
-## [Chapter XV. Of Repentance Unto Life and Salvation](1689-15-0-index.md)
+## Chapter XV. Of Repentance Unto Life and Salvation
 
-### [15.1 God Gives More: Repentance](1689-15-1-God-gives-more-repentance.md)
+### 15.1 God Gives More: Repentance
 
 Such of the elect as are converted at riper years, having sometime lived in the state of nature, and therein served divers lusts and pleasures, God in their effectual calling giveth them repentance unto life.
 
 >Titus 3:3–7 For we too were once foolish, disobedient, deceived, enslaved by various passions and pleasures, living in malice and envy, hateful, detesting one another. But when the kindness of God our Savior and his love for mankind appeared, he saved us—not by works of righteousness that we had done, but according to his mercy—through the washing of regeneration and renewal by the Holy Spirit. He poured out his Spirit on us abundantly through Jesus Christ our Savior so that, having been justified by his grace, we may become heirs with the hope of eternal life.
 
-### [15.2 God Gives More: Renewal](1689-15-2-God-gives-more-renewal.md)
+### 15.2 God Gives More: Renewal
 
 Whereas there is none that doth good and sinneth not, and the best of men may, through the power and deceitfulness of their corruption dwelling in them, with the prevalency of temptation, fall into great sins and provocations; God hath, in the covenant of grace, mercifully provided that believers so sinning and falling be renewed through repentance unto salvation.
 
@@ -1304,7 +1302,7 @@ Whereas there is none that doth good and sinneth not, and the best of men may, t
 
 >Luke 22:31–32 “Simon, Simon, look out. Satan has asked to sift you like wheat. But I have prayed for you that your faith may not fail. And you, when you have turned back, strengthen your brothers.”
 
-### [15.3 God Gives More: Spirit](1689-15-3-God-gives-more-spirit.md)
+### 15.3 God Gives More: Spirit
 
 This saving repentance is an evangelical grace, whereby a person, being by the Holy Spirit made sensible of the manifold evils of his sin, doth, by faith in Christ, humble himself for it with godly sorrow, detestation of it, and self-abhorrency, praying for pardon and strength of grace, with a purpose and endeavour, by supplies of the Spirit, to walk before God unto all well-pleasing in all things.
 
@@ -1320,7 +1318,7 @@ This saving repentance is an evangelical grace, whereby a person, being by the H
 
 >Psalm 119:128 I carefully follow all your precepts and hate every false way.
 
-### [15.4 God Gives More: Ongoing](1689-15-4-God-gives-more-ongoing.md)
+### 15.4 God Gives More: Ongoing
 
 As repentance is to be continued through the whole course of our lives, upon the account of the body of death, and the motions thereof, so it is every man's duty to repent of his particular known sins particularly.
 
@@ -1328,7 +1326,7 @@ As repentance is to be continued through the whole course of our lives, upon the
 
 >1 Timothy 1:13, 15 even though I was formerly a blasphemer, a persecutor, and an arrogant man. But I received mercy because I acted out of ignorance in unbelief . . . This saying is trustworthy and deserving of full acceptance: “Christ Jesus came into the world to save sinners”—and I am the worst of them.
 
-### [15.5 God Gives More: Preservation](1689-15-5-God-gives-more-preservation.md)
+### 15.5 God Gives More: Preservation
 
 Such is the provision which God hath made through Christ in the covenant of grace for the preservation of believers unto salvation; that although there is no sin so small but it deserves damnation; yet there is no sin so great that it shall bring damnation on them that repent; which makes the constant preaching of repentance necessary.
 
@@ -1338,9 +1336,9 @@ Such is the provision which God hath made through Christ in the covenant of grac
 
 >Isaiah 55:7 Let the wicked one abandon his way and the sinful one his thoughts; let him return to the LORD, so he may have compassion on him, and to our God, for he will freely forgive.
 
-## [Chapter XVI. Of Good Works](1689-16-0-index.md)
+## Chapter XVI. Of Good Works
 
-### [16.1 God Gives Abundantly: Goodness](1689-16-1-abundance-goodness.md)
+### 16.1 God Gives Abundantly: Goodness
 
 Good works are only such as God has commanded in his Holy Word, and not such as without the warrant thereof are devised by men out of blind zeal, or upon any pretense of good intentions.
 
@@ -1352,7 +1350,7 @@ Good works are only such as God has commanded in his Holy Word, and not such as 
 
 >Isaiah 29:13 The Lord said: These people approach me with their speeches to honor me with lip-service, yet their hearts are far from me, and human rules direct their worship of me.
 
-### [16.2 God Gives Abundantly: Christ](1689-16-2-abundance-Christ.md)
+### 16.2 God Gives Abundantly: Christ
 
 These good works, done in obedience to God’s commandments, are the fruits and evidences of a true and lively faith; and by them believers manifest their thankfulness, strengthen their assurance, edify their brethren, adorn the profession of the gospel, stop the mouths of the adversaries, and glorify God, whose workmanship they are, created in Christ Jesus thereunto, that having their fruit unto holiness they may have the end eternal life.
 
@@ -1380,7 +1378,7 @@ These good works, done in obedience to God’s commandments, are the fruits and 
 
 >Romans 6:22 But now, since you have been set free from sin and have become enslaved to God, you have your fruit, which results in sanctification—and the outcome is eternal life!
 
-### [16.3 God Gives Abundantly: Spirit](1689-16-3-abundance-Spirit.md)
+### 16.3 God Gives Abundantly: Spirit
 
 Their ability to do good works is not all of themselves, but wholly from the Spirit of Christ; and that they may be enabled thereunto, besides the graces they have already received, there is necessary an actual influence of the same Holy Spirit, to work in them and to will and to do of his good pleasure; yet are they not hereupon to grow negligent, as if they were not bound to perform any duty, unless upon a special motion of the Spirit, but they ought to be diligent in stirring up the grace of God that is in them.
 
@@ -1396,7 +1394,7 @@ Their ability to do good works is not all of themselves, but wholly from the Spi
 
 >Isaiah 64:7 No one calls on your name, striving to take hold of you. For you have hidden your face from us and made us melt because of our iniquity.
 
-### [16.4 God Gives Abundantly: Truly](1689-16-4-abundance-truly.md)
+### 16.4 God Gives Abundantly: Truly
 
 They who in their obedience attain to the greatest height which is possible in this life, are so far from being able to supererogate, and to do more than God requires, as that they fall short of much which in duty they are bound to do.
 
@@ -1406,7 +1404,7 @@ They who in their obedience attain to the greatest height which is possible in t
 
 >Luke 17:10 In the same way, when you have done all that you were commanded, you should say, ‘We are unworthy servants; we’ve only done our duty.’ ”
 
-### [16.5 God Gives Abundantly: Salvation](1689-16-5-abundance-salvation.md)
+### 16.5 God Gives Abundantly: Salvation
 
 We cannot by our best works merit pardon of sin or eternal life at the hand of God, by reason of the great disproportion that is between them and the glory to come, and the infinite distance that is between us and God, whom by them we can neither profit nor satisfy for the debt of our former sins; but when we have done all we can, we have done but our duty, and are unprofitable servants; and because they are good they proceed from his Spirit, and as they are wrought by us they are defiled and mixed with so much weakness and imperfection, that they cannot endure the severity of God’s punishment.
 
@@ -1422,7 +1420,7 @@ We cannot by our best works merit pardon of sin or eternal life at the hand of G
 
 >Psalm 43:2 For you are the God of my refuge. Why have you rejected me? Why must I go about in sorrow because of the enemy’s oppression?
 
-### [16.6 God Gives Abundantly: Righteousness](1689-16-6-abundance-righteousness.md)
+### 16.6 God Gives Abundantly: Righteousness
 
 Yet notwithstanding the persons of believers being accepted through Christ, their good works also are accepted in him; not as though they were in this life wholly unblamable and unreprovable in God’s sight, but that he, looking upon them in his Son, is pleased to accept and reward that which is sincere, although accompanied with many weaknesses and imperfections.
 
@@ -1436,7 +1434,7 @@ Yet notwithstanding the persons of believers being accepted through Christ, thei
 
 >Hebrews 6:10 For God is not unjust; he will not forget your work and the love you demonstrated for his name by serving the saints—and by continuing to serve them.
 
-### [16.7 God Gives Abundantly: Grace](1689-16-7-abundance-grace.md)
+### 16.7 God Gives Abundantly: Grace
 
 Works done by unregenerate men, although for the matter of them they may be things which God commands, and of good use both to themselves and to others; yet because they proceed not from a heart purified by faith, nor are done in a right manner according to the Word, nor to a right end, the glory of God, they are therefore sinful, and cannot please God, nor make a man meet to receive the grace from God, and yet their neglect for them is more sinful and displeasing to God.
 
@@ -1468,9 +1466,9 @@ Works done by unregenerate men, although for the matter of them they may be thin
 
 >Matthew 25:41–43 “Then he will also say to those on the left, ‘Depart from me, you who are cursed, into the eternal fire prepared for the devil and his angels! For I was hungry and you gave me nothing to eat; I was thirsty and you gave me nothing to drink; I was a stranger and you didn’t take me in; I was naked and you didn’t clothe me, sick and in prison and you didn’t take care of me.
 
-## [Chapter XVII. Of the Perseverance of the Saints](1689-17-0-index.md)
+## Chapter XVII. Of the Perseverance of the Saints
 
-### [17.1 Our God Saves: By His Power](1689-17-1-power-of-God.md)
+### 17.1 Our God Saves: By His Power
 
 Those whom God hath accepted in the beloved, effectually called and sanctified by his Spirit, and given the precious faith of his elect unto, can neither totally nor finally fall from the state of grace, but shall certainly persevere therein to the end, and be eternally saved, seeing the gifts and callings of God are without repentance, whence he still begets and nourisheth in them faith, repentance, love, joy, hope, and all the graces of the Spirit unto immortality; and though many storms and floods arise and beat against them, yet they shall never be able to take them off that foundation and rock which by faith they are fastened upon; notwithstanding, through unbelief and the temptations of Satan, the sensible sight of the light and love of God may for a time be clouded and obscured from them, yet he is still the same, and they shall be sure to be kept by the power of God unto salvation, where they shall enjoy their purchased possession, they being engraven upon the palm of his hands, and their names having been written in the book of life from all eternity.
 
@@ -1488,7 +1486,7 @@ Those whom God hath accepted in the beloved, effectually called and sanctified b
 
 >Malachi 3:6 “Because I, the LORD, have not changed, you descendants of Jacob have not been destroyed.
 
-### [17.2 Our God Saves: By His Will](1689-17-2-will-of-God.md)
+### 17.2 Our God Saves: By His Will
 
 This perseverance of the saints depends not upon their own free will, but upon the immutability of the decree of election, flowing from the free and unchangeable love of God the Father, upon the efficacy of the merit and intercession of Jesus Christ and union with him, the oath of God, the abiding of his Spirit, and the seed of God within them, and the nature of the covenant of grace; from all which ariseth also the certainty and infallibility thereof.
 
@@ -1506,7 +1504,7 @@ This perseverance of the saints depends not upon their own free will, but upon t
 
 >Jeremiah 32:40 “I will make a permanent covenant with them: I will never turn away from doing good to them, and I will put fear of me in their hearts so they will never again turn away from me.
 
-### [17.3 Our God Saves: All in His Son](1689-17-3-Son-of-God.md)
+### 17.3 Our God Saves: All in His Son
 
 And though they may, through the temptation of Satan and of the world, the prevalency of corruption remaining in them, and the neglect of means of their preservation, fall into grievous sins, and for a time continue therein, whereby they incur God's displeasure and grieve his Holy Spirit, come to have their graces and comforts impaired, have their hearts hardened, and their consciences wounded, hurt and scandalize others, and bring temporal judgments upon themselves, yet shall they renew their repentance and be preserved through faith in Christ Jesus to the end.
 
@@ -1524,9 +1522,9 @@ And though they may, through the temptation of Satan and of the world, the preva
 
 >Luke 22:32, 61–62 “But I have prayed for you that your faith may not fail. And you, when you have turned back, strengthen your brothers.” . . . Then the Lord turned and looked at Peter. So Peter remembered the word of the Lord, how he had said to him, “Before the rooster crows today, you will deny me three times.” And he went outside and wept bitterly.
 
-## [Chapter XVIII. Of the Assurance of Grace and Salvation](1689-18-0-index.md)
+## Chapter XVIII. Of the Assurance of Grace and Salvation
 
-### [18.1 Here is Love: Certainly Assured by Christ](1689-18-1-here-is-love.md)
+### 18.1 Here is Love: Certainly Assured by Christ
 
 Although temporary believers, and other unregenerate men, may vainly deceive themselves with false hopes and carnal presumptions of being in the favour of God and state of salvation, which hope of theirs shall perish; yet such as truly believe in the Lord Jesus, and love him in sincerity, endeavouring to walk in all good conscience before him, may in this life be certainly assured that they are in the state of grace, and may rejoice in the hope of the glory of God, which hope shall never make them ashamed.
 
@@ -1542,7 +1540,7 @@ Although temporary believers, and other unregenerate men, may vainly deceive the
 
 >Romans 5:2, 5 We have also obtained access through him by faith into this grace in which we stand, and we boast in the hope of the glory of God. . . . This hope will not disappoint us, because God’s love has been poured out in our hearts through the Holy Spirit who was given to us.
 
-### [18.2 On the Mount of Crucifixion: Upon the Blood of Christ](1689-18-2-on-the-mount-of-crucifixion.md)
+### 18.2 On the Mount of Crucifixion: Upon the Blood of Christ
 
 This certainty is not a bare conjectural and probable persuasion grounded upon a fallible hope, but an infallible assurance of faith founded on the blood and righteousness of Christ revealed in the Gospel; and also upon the inward evidence of those graces of the Spirit unto which promises are made, and on the testimony of the Spirit of adoption, witnessing with our spirits that we are the children of God; and, as a fruit thereof, keeping the heart both humble and holy.
 
@@ -1556,7 +1554,7 @@ This certainty is not a bare conjectural and probable persuasion grounded upon a
 
 >1 John 3:1–3 See what great love the Father has given us that we should be called God’s children—and we are! The reason the world does not know us is that it didn’t know him. Dear friends, we are God’s children now, and what we will be has not yet been revealed. We know that when he appears, we will be like him because we will see him as he is. And everyone who has this hope in him purifies himself just as he is pure.
 
-### [18.3 Let Me All Thy Love Accepting: The Spirit is Given Freely to Us](1689-18-3-let-me-all-thy-love-accepting.md)
+### 18.3 Let Me All Thy Love Accepting: The Spirit is Given Freely to Us
 
 This infallible assurance doth not so belong to the essence of faith, but that a true believer may wait long, and conflict with many difficulties before he be partaker of it; yet being enabled by the Spirit to know the things which are freely given him of God, he may, without extraordinary revelation, in the right use of means, attain thereunto: and therefore it is the duty of every one to give all diligence to make his calling and election sure, that thereby his heart may be enlarged in peace and joy in the Holy Spirit, in love and thankfulness to God, and in strength and cheerfulness in the duties of obedience, the proper fruits of this assurance;—so far is it from inclining men to looseness.
 
@@ -1582,7 +1580,7 @@ This infallible assurance doth not so belong to the essence of faith, but that a
 
 >Titus 2:11–12, 14 For the grace of God has appeared, bringing salvation for all people, instructing us to deny godlessness and worldly lusts and to live in a sensible, righteous, and godly way in the present age . . . He gave himself for us to redeem us from all lawlessness and to cleanse for himself a people for his own possession, eager to do good works.
 
-### [18.4 In Thy Truth Thou Dost Direct Me: We Can Never Be Separate From The Love of God](1689-18-4-in-thy-truth.md)
+### 18.4 In Thy Truth Thou Dost Direct Me: We Can Never Be Separate From The Love of God
 
 True believers may have the assurance of their salvation divers ways shaken, diminished, and intermitted; as by negligence in preserving of it, by falling into some special sin which woundeth the conscience and grieveth the Spirit; by some sudden or vehement temptation, by God's withdrawing the light of his countenance, and suffering even such as fear him to walk in darkness and to have no light, yet are they never destitute of the seed of God and life of faith, that love of Christ and the brethren, that sincerity of heart and conscience of duty out of which, by the operation of the Spirit, this assurance may in due time be revived, and by the which, in the meantime, they are preserved from utter despair.
 
@@ -1606,9 +1604,9 @@ True believers may have the assurance of their salvation divers ways shaken, dim
 
 >Lamentations 3:26–31 It is good to wait quietly for salvation from the LORD. It is good for a man to bear the yoke while he is still young. Let him sit alone and be silent, for God has disciplined him. Let him put his mouth in the dust— perhaps there is still hope. Let him offer his cheek to the one who would strike him; let him be filled with disgrace. For the Lord will not reject us forever.
 
-## [Chapter XVIX. Of the Law of God](1689-19-0-index.md)
+## Chapter XIX. Of the Law of God
 
-### [19.1 The Instruction Of The Lord Is Perfect](1689-19-1-the-instruction-of-the-lord-is-perfect.md)
+### 19.1 The Instruction Of The Lord Is Perfect
 
 God gave to Adam a law of universal obedience written in his heart, and a particular precept of not eating the fruit of the tree of knowledge of good and evil; by which he bound him and all his posterity to personal, entire, exact, and perpetual obedience; promised life upon the fulfilling, and threatened death upon the breach of it, and endued him with power and ability to keep it.
 
@@ -1620,7 +1618,7 @@ God gave to Adam a law of universal obedience written in his heart, and a partic
 
 >Galatians 3:10, 12 For all who rely on the works of the law are under a curse, because it is written, Everyone who does not do everything written in the book of the law is cursed.** . . . But the law is not based on faith; instead, the one who does these things will live by them.**
 
-### [19.2 The Testimony Of The Lord Is Trustworthy](1689-19-2-the-testimony-of-the-lord-is-trustworthy.md)
+### 19.2 The Testimony Of The Lord Is Trustworthy
 
 The same law that was first written in the heart of man continued to be a perfect rule of righteousness after the fall, and was delivered by God upon Mount Sinai, in ten commandments, and written in two tables, the four first containing our duty towards God, and the other six, our duty to man.
 
@@ -1628,7 +1626,7 @@ The same law that was first written in the heart of man continued to be a perfec
 
 >Deuteronomy 10:4 Then on the day of the assembly, the LORD wrote on the tablets what had been written previously, the Ten Commandments that he had spoken to you on the mountain from the fire. The LORD gave them to me,
 
-### [19.3 The Precepts Of The Lord Are Right](1689-19-3-the-precepts-of-the-lord-are-right.md)
+### 19.3 The Precepts Of The Lord Are Right
 
 Besides this law, commonly called moral, God was pleased to give to the people of Israel ceremonial laws, containing several typical ordinances, partly of worship, prefiguring Christ, his graces, actions, sufferings, and benefits; and partly holding forth divers instructions of moral duties, all which ceremonial laws being appointed only to the time of reformation, are, by Jesus Christ the true Messiah and only law-giver, who was furnished with power from the Father for that end abrogated and taken away.
 
@@ -1642,13 +1640,13 @@ Besides this law, commonly called moral, God was pleased to give to the people o
 
 >Ephesians 2:14, 16 For he is our peace, who made both groups one and tore down the dividing wall of hostility. In his flesh . . . He did this so that he might reconcile both to God in one body through the cross by which he put the hostility to death.
 
-### [19.4 The Command Of The Lord Is Radiant](1689-19-4-the-command-of-the-lord-is-radiant.md)
+### 19.4 The Command Of The Lord Is Radiant
 
 To them also he gave sundry judicial laws, which expired together with the state of that people, not obliging any now by virtue of that institution; their general equity only being of moral use.
 
 >1 Corinthians 9:8–10 Am I saying this from a human perspective? Doesn’t the law also say the same thing? For it is written in the law of Moses, Do not muzzle an ox while it treads out grain. Is God really concerned about oxen? Isn’t he really saying it for our sake? Yes, this is written for our sake, because he who plows ought to plow in hope, and he who threshes should thresh in hope of sharing the crop.
 
-### [19.5 The Fear Of The Lord Is Pure](1689-19-5-the-fear-of-the-lord-is-pure.md)
+### 19.5 The Fear Of The Lord Is Pure
 
 The moral law doth for ever bind all, as well justified persons as others, to the obedience thereof, and that not only in regard of the matter contained in it, but also in respect of the authority of God the Creator, who gave it; neither doth Christ in the Gospel any way dissolve, but much strengthen this obligation.
 
@@ -1664,7 +1662,7 @@ The moral law doth for ever bind all, as well justified persons as others, to th
 
 >Romans 3:31 Do we then nullify the law through faith? Absolutely not! On the contrary, we uphold the law.
 
-### [19.6 The Ordinances Of The Lord Are Reliable](1689-19-6-the-ordinances-of-the-lord-are-reliable.md)
+### 19.6 The Ordinances Of The Lord Are Reliable
 
 Although true believers be not under the law as a covenant of works, to be thereby justified or condemned, yet it is of great use to them as well as to others, in that as a rule of life, informing them of the will of God and their duty, it directs and binds them to walk accordingly; discovering also the sinful pollutions of their natures, hearts, and lives, so as examining themselves thereby, they may come to further conviction of, humiliation for, and hatred against, sin; together with a clearer sight of the need they have of Christ and the perfection of his obedience; it is likewise of use to the regenerate to restrain their corruptions, in that it forbids sin; and the threatenings of it serve to shew what even their sins deserve, and what afflictions in this life they may expect for them, although freed from the curse and unallayed rigour thereof. The promises of it likewise shew them God's approbation of obedience, and what blessings they may expect upon the performance thereof, though not as due to them by the law as a covenant of works; so as man's doing good and refraining from evil, because the law encourageth to the one and deterreth from the other, is no evidence of his being under the law and not under grace.
 
@@ -1684,7 +1682,7 @@ Although true believers be not under the law as a covenant of works, to be there
 
 >1 Peter 3:8–13 Finally, all of you be like-minded and sympathetic, love one another, and be compassionate and humble, not paying back evil for evil or insult for insult but, on the contrary, giving a blessing, since you were called for this, so that you may inherit a blessing. For the one who wants to love life and to see good days, let him keep his tongue from evil and his lips from speaking deceit, and let him turn away from evil and do what is good. Let him seek peace and pursue it, because the eyes of the Lord are on the righteous and his ears are open to their prayer. But the face of the Lord is against those who do what is evil. Who then will harm you if you are devoted to what is good?
 
-### [19.7 The Law Of God Is More Desirable Than Gold](1689-19-7-the-law-of-god-is-more-desirable-than-gold.md)
+### 19.7 The Law Of God Is More Desirable Than Gold
 
 Neither are the aforementioned uses of the law contrary to the grace of the Gospel, but do sweetly comply with it, the Spirit of Christ subduing and enabling the will of man to do that freely and cheerfully which the will of God, revealed in the law, requireth to be done.
 
@@ -1692,9 +1690,9 @@ Neither are the aforementioned uses of the law contrary to the grace of the Gosp
 
 >Ezekiel 36:27 I will place my Spirit within you and cause you to follow my statutes and carefully observe my ordinances.
 
-## [Chapter XX. Of the Gospel and the Extent of Grace Thereof](1689-20-0-index.md)
+## Chapter XX. Of the Gospel and the Extent of Grace Thereof
 
-### [20.1 Of The Gospel: From Everlasting to Everlasting](1689-20-1-of-the-gospel-from-everlasting-to-everlasting.md)
+### 20.1 Of The Gospel: From Everlasting to Everlasting
 
 The covenant of works being broken by sin, and made unprofitable unto life, God was pleased to give forth the promise of Christ, the seed of the woman, as the means of calling the elect, and begetting in them faith and repentance; in this promise the gospel, as to the substance of it, was revealed, and is therein effectual for the conversion and salvation of sinners.
 
@@ -1702,7 +1700,7 @@ The covenant of works being broken by sin, and made unprofitable unto life, God 
 
 >Revelation 13:8 All those who live on the earth will worship it, everyone whose name was not written from the foundation of the world in the book of life of the Lamb who was slaughtered.
 
-### [20.2 Of The Gospel: The Seed of the Woman](1689-20-2-of-the-gospel-revealed-in-the-word-of-God.md)
+### 20.2 Of The Gospel: The Seed of the Woman
 
 This promise of Christ, and salvation by him, is revealed only by the Word of God; neither do the works of creation or providence, with the light of nature, make discovery of Christ, or of grace by him, so much as in a general or obscure way; much less that men destitute of the revelation of Him by the promise or gospel, should be enabled thereby to attain saving faith or repentance.
 
@@ -1720,7 +1718,7 @@ This promise of Christ, and salvation by him, is revealed only by the Word of Go
 
 >Isaiah 60:2–3 For look, darkness will cover the earth, and total darkness the peoples; but the LORD will shine over you, and his glory will appear over you. Nations will come to your light, and kings to your shining brightness.
 
-### [20.3 Of The Gospel: Only Begotten Son](1689-20-3-of-the-gospel-of-God-alone.md)
+### 20.3 Of The Gospel: Only Begotten Son
 
 The revelation of the gospel unto sinners, made in divers times and by sundry parts, with the addition of promises and precepts for the obedience required therein, as to the nations and persons to whom it is granted, is merely of the sovereign will and good pleasure of God; not being annexed by virtue of any promise to the due improvement of men's natural abilities, by virtue of common light received without it, which none ever did make, or can do so; and therefore in all ages, the preaching of the gospel has been granted unto persons and nations, as to the extent or straitening of it, in great variety, according to the counsel of the will of God.
 
@@ -1730,7 +1728,7 @@ The revelation of the gospel unto sinners, made in divers times and by sundry pa
 
 >Romans 1:18–32 For God’s wrath is revealed from heaven against all godlessness and unrighteousness of people who by their unrighteousness suppress the truth, since what can be known about God is evident among them, because God has shown it to them. For his invisible attributes, that is, his eternal power and divine nature, have been clearly seen since the creation of the world, being understood through what he has made. As a result, people are without excuse. For though they knew God, they did not glorify him as God or show gratitude. Instead, their thinking became worthless, and their senseless hearts were darkened. Claiming to be wise, they became fools and exchanged the glory of the immortal God for images resembling mortal man, birds, four-footed animals, and reptiles. Therefore God delivered them over in the desires of their hearts to sexual impurity, so that their bodies were degraded among themselves. They exchanged the truth of God for a lie, and worshiped and served what has been created instead of the Creator, who is praised forever. Amen. For this reason God delivered them over to disgraceful passions. Their women exchanged natural sexual relations for unnatural ones. The men in the same way also left natural relations with women and were inflamed in their lust for one another. Men committed shameless acts with men and received in their own persons the appropriate penalty of their error. And because they did not think it worthwhile to acknowledge God, God delivered them over to a corrupt mind so that they do what is not right. They are filled with all unrighteousness, evil, greed, and wickedness. They are full of envy, murder, quarrels, deceit, and malice. They are gossips, slanderers, God-haters, arrogant, proud, boastful, inventors of evil, disobedient to parents, senseless, untrustworthy, unloving, and unmerciful. Although they know God’s just sentence—that those who practice such things deserve to die—they not only do them, but even applaud others who practice them.
 
-### [20.4 Of The Gospel: The Just Shall Live By Faith](1689-20-4-of-the-gospel-the-just-shall-live-by-faith.md)
+### 20.4 Of The Gospel: The Just Shall Live By Faith
 
 Although the gospel be the only outward means of revealing Christ and saving grace, and is, as such, abundantly sufficient thereunto; yet that men who are dead in trespasses may be born again, quickened or regenerated, there is moreover necessary an effectual insuperable work of the Holy Spirit upon the whole soul, for the producing in them a new spiritual life; without which no other means will effect their conversion unto God.
 
@@ -1744,9 +1742,9 @@ Although the gospel be the only outward means of revealing Christ and saving gra
 
 >2 Corinthians 4:4, 6 In their case, the god of this age has blinded the minds of the unbelievers to keep them from seeing the light of the gospel of the glory of Christ, who is the image of God. . . . For God who said, “Let light shine out of darkness,” has shone in our hearts to give the light of the knowledge of God’s glory in the face of Jesus Christ.
 
-## [Chapter XXI. Of Christian Liberty and Liberty of Conscience](1689-21-0-index.md)
+## Chapter XXI. Of Christian Liberty and Liberty of Conscience
 
-### [21.1 Free Indeed: Sons of God](1689-21-1-free-indeed-sons-of-god.md)
+### 21.1 Free Indeed: Sons of God
 
 The liberty which Christ hath purchased for believers under the gospel, consists in their freedom from the guilt of sin, the condemning wrath of God, the rigour and curse of the law, and in their being delivered from this present evil world, bondage to Satan, and dominion of sin, from the evil of afflictions, the fear and sting of death, the victory of the grave, and everlasting damnation: as also in their free access to God, and their yielding obedience unto Him, not out of slavish fear, but a child-like love and willing mind. All which were common also to believers under the law for the substance of them; but under the New Testament the liberty of Christians is further enlarged, in their freedom from the yoke of a ceremonial law, to which the Jewish church was subjected, and in greater boldness of access to the throne of grace, and in fuller communications of the free Spirit of God, than believers under the law did ordinarily partake of.
 
@@ -1776,7 +1774,7 @@ The liberty which Christ hath purchased for believers under the gospel, consists
 
 >Hebrews 10:19–21 Therefore, brothers and sisters, since we have boldness to enter the sanctuary through the blood of Jesus—he has inaugurated for us a new and living way through the curtain (that is, through his flesh)—and since we have a great high priest over the house of God,
 
-### [21.2 Free Indeed: Power of God](1689-21-2-free-indeed-power-of-god.md)
+### 21.2 Free Indeed: Power of God
 
 God alone is Lord of the conscience, and hath left it free from the doctrines and commandments of men which are in any thing contrary to his word, or not contained in it. So that to believe such doctrines, or obey such commands out of conscience, is to betray true liberty of conscience; and the requiring of an implicit faith, an absolute and blind obedience, is to destroy liberty of conscience and reason also.
 
@@ -1796,7 +1794,7 @@ God alone is Lord of the conscience, and hath left it free from the doctrines an
 
 >2 Corinthians 1:24 I do not mean that we lord it over your faith, but we are workers with you for your joy, because you stand firm in your faith.
 
-### [21.3 Free Indeed: Righteousness of God](1689-21-3-free-indeed-righteousness-of-god.md)
+### 21.3 Free Indeed: Righteousness of God
 
 They who upon pretence of Christian liberty do practice any sin, or cherish any sinful lust, as they do thereby pervert the main design of the grace of the gospel to their own destruction, so they wholly destroy the end of Christian liberty, which is, that being delivered out of the hands of all our enemies, we might serve the Lord without fear, in holiness and righeousness before Him, all the days of our lives.
 
@@ -1806,9 +1804,9 @@ They who upon pretence of Christian liberty do practice any sin, or cherish any 
 
 >2 Peter 2:18, 21 For by uttering boastful, empty words, they seduce, with fleshly desires and debauchery, people who have barely escaped from those who live in error. . . . For it would have been better for them not to have known the way of righteousness than, after knowing it, to turn back from the holy command delivered to them.
 
-## [Chapter XXII. Of Religious Worship and the Sabbath Day](1689-22-0-index.md)
+## Chapter XXII. Of Religious Worship and the Sabbath Day
 
-### [22.1 Worship God Alone: Awesome God](1689-22-1-awesome-god.md)
+### 22.1 Worship God Alone: Awesome God
 
 The light of nature shews that there is a God, who hath lordship and sovereignty over all; is just, good and doth good unto all; and is therefore to be feared, loved, praised, called upon, trusted in, and served, with all the heart and all the soul, and with all the might. But the acceptable way of worshipping the true God, is instituted by himself, and so limited by his own revealed will, that he may not be worshipped according to the imagination and devices of men, nor the suggestions of Satan, under any visible representations, or any other way not prescribed in the Holy Scriptures.
 
@@ -1820,7 +1818,7 @@ The light of nature shews that there is a God, who hath lordship and sovereignty
 
 >Exodus 20:4–6 Do not make an idol for yourself, whether in the shape of anything in the heavens above or on the earth below or in the waters under the earth. Do not bow in worship to them, and do not serve them; for I, the LORD your God, am a jealous God, bringing the consequences of the fathers’ iniquity on the children to the third and fourth generations of those who hate me, but showing faithful love to a thousand generations of those who love me and keep my commands.
 
-### [22.2 Worship God Alone: We Will Worship the Lamb of Glory](1689-22-2-we-will-worship-the-lamb-of-glory.md)
+### 22.2 Worship God Alone: We Will Worship the Lamb of Glory
 
 Religious worship is to be given to God the Father, Son, and Holy Spirit, and to him alone; not to angels, saints, or any other creatures; and since the fall, not without a mediator, nor in the mediation of any other but Christ alone.
 
@@ -1840,7 +1838,7 @@ Religious worship is to be given to God the Father, Son, and Holy Spirit, and to
 
 >1 Timothy 2:5 For there is one God and one mediator between God and mankind, the man Christ Jesus,
 
-### [22.3 Worship God Alone: Give Thanks](1689-22-3-give-thanks.md)
+### 22.3 Worship God Alone: Give Thanks
 
 Prayer, with thanksgiving, being one part of natural worship, is by God required of all men. But that it may be accepted, it is to be made in the name of the Son, by the help of the Spirit, according to his will; with understanding, reverence, humility, fervency, faith, love, and perseverance; and when with others, in a known tongue.
 
@@ -1856,7 +1854,7 @@ Prayer, with thanksgiving, being one part of natural worship, is by God required
 
 >1 Corinthians 14:16–17 Otherwise, if you praise with the spirit, how will the outsider say “Amen” at your giving of thanks, since he does not know what you are saying? For you may very well be giving thanks, but the other person is not being built up.
 
-### [22.4 Worship God Alone: Pray](1689-22-4-pray.md)
+### 22.4 Worship God Alone: Pray
 
 Prayer is to be made for things lawful, and for all sorts of men living, or that shall live hereafter; but not for the dead, nor for those of whom it may be known that they have sinned the sin unto death.
 
@@ -1868,7 +1866,7 @@ Prayer is to be made for things lawful, and for all sorts of men living, or that
 
 >1 John 5:16 If anyone sees a fellow believer committing a sin that doesn’t lead to death, he should ask, and God will give life to him—to those who commit sin that doesn’t lead to death. There is sin that leads to death. I am not saying he should pray about that.
 
-### [22.5 Worship God Alone: Holy, Holy, Holy](1689-22-5-holy-holy-holy.md)
+### 22.5 Worship God Alone: Holy, Holy, Holy
 
 The reading of the Scriptures, preaching, and hearing the Word of God, teaching and admonishing one another in psalms, hymns, and spiritual songs, singing with grace in our hearts to the Lord; as also the administration of baptism, and the Lord's supper, are all parts of religious worship of God, to be performed in obedience to him, with understanding, faith, reverence, and godly fear; moreover, solemn humiliation, with fastings, and thanksgivings, upon special occasions, ought to be used in an holy and religious manner.
 
@@ -1894,7 +1892,7 @@ The reading of the Scriptures, preaching, and hearing the Word of God, teaching 
 
 >Psalm 107 Give thanks to the LORD, for he is good; his faithful love endures forever. Let the redeemed of the LORD proclaim that he has redeemed them from the power of the foe and has gathered them from the lands— from the east and the west, from the north and the south. Some wandered in the desolate wilderness, finding no way to a city where they could live. They were hungry and thirsty; their spirits failed within them. Then they cried out to the LORD in their trouble; he rescued them from their distress. He led them by the right path to go to a city where they could live. Let them give thanks to the LORD for his faithful love and his wondrous works for all humanity. For he has satisfied the thirsty and filled the hungry with good things. Others sat in darkness and gloom— prisoners in cruel chains— because they rebelled against God’s commands and despised the counsel of the Most High. He broke their spirits with hard labor; they stumbled, and there was no one to help. Then they cried out to the LORD in their trouble; he saved them from their distress. He brought them out of darkness and gloom and broke their chains apart. Let them give thanks to the LORD for his faithful love and his wondrous works for all humanity. For he has broken down the bronze gates and cut through the iron bars. Fools suffered affliction because of their rebellious ways and their iniquities. They loathed all food and came near the gates of death. Then they cried out to the LORD in their trouble; he saved them from their distress. He sent his word and healed them; he rescued them from their traps. Let them give thanks to the LORD for his faithful love and his wondrous works for all humanity. Let them offer thanksgiving sacrifices and announce his works with shouts of joy. Others went to sea in ships, conducting trade on the vast water. They saw the LORD’s works, his wondrous works in the deep. He spoke and raised a stormy wind that stirred up the waves of the sea. Rising up to the sky, sinking down to the depths, their courage melting away in anguish, they reeled and staggered like a drunkard, and all their skill was useless. Then they cried out to the LORD in their trouble, and he brought them out of their distress. He stilled the storm to a whisper, and the waves of the sea were hushed. They rejoiced when the waves grew quiet. Then he guided them to the harbor they longed for. Let them give thanks to the LORD for his faithful love and his wondrous works for all humanity. Let them exalt him in the assembly of the people and praise him in the council of the elders. He turns rivers into desert, springs into thirsty ground, and fruitful land into salty wasteland, because of the wickedness of its inhabitants. He turns a desert into a pool, dry land into springs. He causes the hungry to settle there, and they establish a city where they can live. They sow fields and plant vineyards that yield a fruitful harvest. He blesses them, and they multiply greatly; he does not let their livestock decrease. When they are diminished and are humbled by cruel oppression and sorrow, he pours contempt on nobles and makes them wander in a trackless wasteland. But he lifts the needy out of their suffering and makes their families multiply like flocks. The upright see it and rejoice, and all injustice shuts its mouth. Let whoever is wise pay attention to these things and consider the LORD’s acts of faithful love.
 
-### [22.6 Worship God Alone: I Exalt Thee](1689-22-6-i-exalt-thee.md)
+### 22.6 Worship God Alone: I Exalt Thee
 
 Neither prayer nor any other part of religious worship, is now under the gospel, tied unto, or made more acceptable by any place in which it is performed, or towards which it is directed; but God is to be worshipped everywhere in spirit and in truth; as in private families daily, and in secret each one by himself; so more solemnly in the public assemblies, which are not carelessly nor wilfully to be neglected or forsaken, when God by his word or providence calleth thereunto.
 
@@ -1916,7 +1914,7 @@ Neither prayer nor any other part of religious worship, is now under the gospel,
 
 >Acts 2:42 They devoted themselves to the apostles’ teaching, to the fellowship, to the breaking of bread, and to prayer.
 
-### [22.7 Worship God Alone: Jesus The Name Above All Names](1689-22-7-jesus-name-above-all-names.md)
+### 22.7 Worship God Alone: Jesus The Name Above All Names
 
 As it is the law of nature, that in general a proportion of time, by God's appointment, be set apart for the worship of God, so by his Word, in a positive moral, and perpetual commandment, binding all men, in all ages, he hath particularly appointed one day in seven for a sabbath to be kept holy unto him, which from the beginning of the
 
@@ -1930,7 +1928,7 @@ world to the resurrection of Christ was the last day of the week, and from the r
 
 >Revelation 1:10 I was in the Spirit on the Lord’s day, and I heard a loud voice behind me like a trumpet
 
-### [22.8 Worship God Alone: Still](1689-22-8-still.md)
+### 22.8 Worship God Alone: Still
 
 The sabbath is then kept holy unto the Lord, when men, after a due preparing of their hearts, and ordering their common affairs aforehand, do not only observe an holy rest all day, from their own works, words and thoughts, about their worldly employment and recreations, but are also taken up the whole time in the public and private exercises of his worship, and in the duties of necessity and mercy.
 
@@ -1940,7 +1938,7 @@ The sabbath is then kept holy unto the Lord, when men, after a due preparing of 
 
 >Matthew 12:1–13 At that time Jesus passed through the grainfields on the Sabbath. His disciples were hungry and began to pick and eat some heads of grain. When the Pharisees saw this, they said to him, “See, your disciples are doing what is not lawful to do on the Sabbath.” He said to them, “Haven’t you read what David did when he and those who were with him were hungry: how he entered the house of God, and they ate the bread of the Presence—which is not lawful for him or for those with him to eat, but only for the priests? Or haven’t you read in the law that on Sabbath days the priests in the temple violate the Sabbath and are innocent? I tell you that something greater than the temple is here. If you had known what this means, I desire mercy and not sacrifice, you would not have condemned the innocent. For the Son of Man is Lord of the Sabbath.” Moving on from there, he entered their synagogue. There he saw a man who had a shriveled hand, and in order to accuse him they asked him, “Is it lawful to heal on the Sabbath?” He replied to them, “Who among you, if he had a sheep that fell into a pit on the Sabbath, wouldn’t take hold of it and lift it out? A person is worth far more than a sheep; so it is lawful to do what is good on the Sabbath.” Then he told the man, “Stretch out your hand.” So he stretched it out, and it was restored, as good as the other.
 
-## [Chapter XXIII. Of Lawful Oaths and Vows](1689-23-0-index.md)
+## Chapter XXIII. Of Lawful Oaths and Vows
 
 ### 23.1 Oath: The Witness of God
 
@@ -1996,7 +1994,7 @@ A vow, which is not to be made to any creature, but to God alone, is to be made 
 
 >Matthew 19:11 He responded, “Not everyone can accept this saying, but only those to whom it has been given.
 
-## [Chapter XXIV. Of the Civil Magistrate](1689-24-0-index.md)
+## Chapter XXIV. Of the Civil Magistrate
 
 ### 24.1 Of the Civil Magistrate: King of Kings
 
@@ -2024,7 +2022,7 @@ Civil magistrates being set up by God for the ends aforesaid; subjection, in all
 
 >1 Timothy 2:1–2 First of all, then, I urge that petitions, prayers, intercessions, and thanksgivings be made for everyone, for kings and all those who are in authority, so that we may lead a tranquil and quiet life in all godliness and dignity.
 
-## [Chapter XXV. Of Marriage](1689-25-0-index.md)
+## Chapter XXV. Of Marriage
 
 ### 25.1 From the Bridegroom: Marriage is Between One Man & One Woman
 
@@ -2068,9 +2066,9 @@ Marriage ought not to be within the degrees of consanguinity or affinity, forbid
 
 >1 Corinthians 5:1 It is actually reported that there is sexual immorality among you, and the kind of sexual immorality that is not even tolerated among the Gentiles—a man is sleeping with his father’s wife.
 
-## [Chapter XXVI. Of the Church](1689-26-0-index.md)
+## Chapter XXVI. Of the Church
 
-### [26.1 Of The Bride: We Are The Body of Christ](1689-26-1-of-the-bride-we-are-the-body-of-christ.md)
+### 26.1 Of The Bride: We Are The Body of Christ
 
 The catholic or universal church, which (with respect to the internal work of the Spirit and truth of grace) may be called invisible, consists of the whole number of the elect, that have been, are, or shall be gathered into one, under Christ, the head thereof; and is the spouse, the body, the fulness of him that filleth all in all.
 
@@ -2082,7 +2080,7 @@ The catholic or universal church, which (with respect to the internal work of th
 
 >Ephesians 5:23, 27, 32 because the husband is the head of the wife as Christ is the head of the church. He is the Savior of the body. . . . He did this to present the church to himself in splendor, without spot or wrinkle or anything like that, but holy and blameless. . . . This mystery is profound, but I am talking about Christ and the church.
 
-### [26.2 Of The Bride: Those of the Whole World](1689-26-2-of-the-bride-those-of-the-whole-world.md)
+### 26.2 Of The Bride: Those of the Whole World
 
 All persons throughout the world, professing the faith of the gospel, and obedience unto God by Christ according unto it, not destroying their own profession by any errors everting the foundation, or unholiness of conversation, are and may be called visible saints; and of such ought all particular congregations to be constituted.
 
@@ -2094,7 +2092,7 @@ All persons throughout the world, professing the faith of the gospel, and obedie
 
 >Ephesians 1:20–22 He exercised this power in Christ by raising him from the dead and seating him at his right hand in the heavens—far above every ruler and authority, power and dominion, and every title given, not only in this age but also in the one to come. And he subjected everything under his feet and appointed him as head over everything for the church,
 
-### [26.3 Of The Bride: The Shepherd Knows His Sheep](1689-26-3-of-the-bride-the-shepherd-knows-his-sheep.md)
+### 26.3 Of The Bride: The Shepherd Knows His Sheep
 
 The purest churches under heaven are subject to mixture and error; and some have so degenerated as to become no churches of Christ, but synagogues of Satan; nevertheless Christ always hath had, and ever shall have a kingdom in this world, to the end thereof, of such as believe in him, and make profession of his name.
 
@@ -2116,7 +2114,7 @@ The purest churches under heaven are subject to mixture and error; and some have
 
 >Revelation 12:17 So the dragon was furious with the woman and went off to wage war against the rest of her offspring—those who keep the commands of God and hold firmly to the testimony about Jesus.
 
-### [26.4 Of The Bride: The Head Pastor](1689-26-4-of-the-bride-the-head-pastor.md)
+### 26.4 Of The Bride: The Head Pastor
 
 The Lord Jesus Christ is the Head of the church, in whom, by the appointment of the Father, all power for the calling, institution, order or government of the church, is invested in a supreme and sovereign manner; neither can the Pope of Rome in any sense be head thereof, but is that antichrist, that man of sin, and son of perdition, that exalteth himself in the church against Christ, and all that is called God; whom the Lord shall destroy with the brightness of his coming.
 
@@ -2128,7 +2126,7 @@ The Lord Jesus Christ is the Head of the church, in whom, by the appointment of 
 
 >2 Thessalonians 2:2–9 not to be easily upset or troubled, either by a prophecy or by a message or by a letter supposedly from us, alleging that the day of the Lord has come. Don’t let anyone deceive you in any way. For that day will not come unless the apostasy comes first and the man of lawlessness is revealed, the man doomed to destruction. He opposes and exalts himself above every so-called god or object of worship, so that he sits in God’s temple, proclaiming that he himself is God. Don’t you remember that when I was still with you I used to tell you about this? And you know what currently restrains him, so that he will be revealed in his time. For the mystery of lawlessness is already at work, but the one now restraining will do so until he is out of the way, and then the lawless one will be revealed. The Lord Jesus will destroy him with the breath of his mouth and will bring him to nothing at the appearance of his coming. The coming of the lawless one is based on Satan’s working, with every kind of miracle, both signs and wonders serving the lie,
 
-### [26.5 Of The Bride: The Calling of His People](1689-26-5-of-the-bride-the-calling-of-his-people.md)
+### 26.5 Of The Bride: The Calling of His People
 
 In the execution of this power wherewith he is so intrusted, the Lord Jesus calleth out of the world unto himself, through the ministry of his word, by his Spirit, those that are given unto him by his Father, that they may walk before him in all the ways of obedience, which he prescribeth to them in his word. Those thus called, he commandeth to walk together in particular societies, or churches, for their mutual edification, and the due performance of that public worship, which he requireth of them in the world.
 
@@ -2140,7 +2138,7 @@ In the execution of this power wherewith he is so intrusted, the Lord Jesus call
 
 >Matthew 18:15–20 “If your brother sins against you, go tell him his fault, between you and him alone. If he listens to you, you have won your brother. But if he won’t listen, take one or two others with you, so that by the testimony of two or three witnesses every fact may be established. If he doesn’t pay attention to them, tell the church. If he doesn’t pay attention even to the church, let him be like a Gentile and a tax collector to you. Truly I tell you, whatever you bind on earth will have been bound in heaven, and whatever you loose on earth will have been loosed in heaven. Again, truly I tell you, if two of you on earth agree about any matter that you pray for, it will be done for you by my Father in heaven. For where two or three are gathered together in my name, I am there among them.”
 
-### [26.6 Of The Bride: The Good Trees](1689-26-6-of-the-bride-the-good-trees.md)
+### 26.6 Of The Bride: The Good Trees
 
 The members of these churches are saints by calling, visibly manifesting and evidencing (in and by their profession and walking) their obedience unto that call of Christ; and do willingly consent to walk together, according to the appointment of Christ; giving up themselves to the Lord, and one to another, by the will of God, in professed subjection to the ordinances of the Gospel.
 
@@ -2154,7 +2152,7 @@ The members of these churches are saints by calling, visibly manifesting and evi
 
 >2 Corinthians 9:13 Because of the proof provided by this ministry, they will glorify God for your obedient confession of the gospel of Christ, and for your generosity in sharing with them and with everyone.
 
-### [26.7 Of The Bride: The Authority Given](1689-26-7-of-the-bride-the-authority-given.md)
+### 26.7 Of The Bride: The Authority Given
 
 To each of these churches thus gathered, according to his mind declared in his word, he hath given all that power and authority, which is in any way needful for their carrying on that order in worship and discipline, which he hath instituted for them to observe; with commands and rules for the due and right exerting, and executing of that power.
 
@@ -2166,7 +2164,7 @@ To each of these churches thus gathered, according to his mind declared in his w
 
 >2 Corinthians 2:6–8 This punishment by the majority is sufficient for that person. As a result, you should instead forgive and comfort him. Otherwise, he may be overwhelmed by excessive grief. Therefore I urge you to reaffirm your love to him.
 
-### [26.8 Of The Bride: The Members Gathered](1689-26-8-of-the-bride-the-members-gathered.md)
+### 26.8 Of The Bride: The Members Gathered
 
 A particular church, gathered and completely organized according to the mind of Christ, consists of officers and members; and the officers appointed by Christ to be chosen and set apart by the church (so called and gathered), for the peculiar administration of ordinances, and execution of power or duty, which he intrusts them with, or calls them to, to be continued to the end of the world, are bishops or elders, and deacons.
 
@@ -2174,7 +2172,7 @@ A particular church, gathered and completely organized according to the mind of 
 
 >Philippians 1:1 Paul and Timothy, servants of Christ Jesus: To all the saints in Christ Jesus who are in Philippi, including the overseers and deacons.
 
-### [26.9 Of The Bride: The Laying On of Hands](1689-26-9-of-the-bride-the-laying-on-of-hands.md)
+### 26.9 Of The Bride: The Laying On of Hands
 
 The way appointed by Christ for the calling of any person, fitted and gifted by the Holy Spirit, unto the office of bishop or elder in a church, is, that he be chosen thereunto by the common suffrage of the church itself; and solemnly set apart by fasting and prayer, with imposition of hands of the eldership of the church, if there be any before constituted therein; and of a deacon that he be chosen by the like suffrage, and set apart by prayer, and the like imposition of hands.
 
@@ -2184,7 +2182,7 @@ The way appointed by Christ for the calling of any person, fitted and gifted by 
 
 >Acts 6:3, 5–6 Brothers and sisters, select from among you seven men of good reputation, full of the Spirit and wisdom, whom we can appoint to this duty. . . . This proposal pleased the whole company. So they chose Stephen, a man full of faith and the Holy Spirit, and Philip, Prochorus, Nicanor, Timon, Parmenas, and Nicolaus, a convert from Antioch. They had them stand before the apostles, who prayed and laid their hands on them.
 
-### [26.10 Of The Bride: The Work of the Minister](1689-26-10-of-the-bride-the-work-of-the-minister.md)
+### 26.10 Of The Bride: The Work of the Minister
 
 The work of pastors being constantly to attend the service of Christ, in his churches, in the ministry of the word and prayer, with watching for their souls, as they that must give an account to Him; it is incumbent on the churches to whom they minister, not only to give them all due respect, but also to communicate to them of all their good things according to their ability, so as they may have a comfortable supply, without being themselves entangled in secular affairs; and may also be capable of exercising hospitality towards others; and this is required by the law of nature, and by the express order of our Lord Jesus, who hath ordained that they that preach the Gospel should live of the Gospel.
 
@@ -2202,7 +2200,7 @@ The work of pastors being constantly to attend the service of Christ, in his chu
 
 >1 Corinthians 9:6–14 Or do only Barnabas and I have no right to refrain from working? Who serves as a soldier at his own expense? Who plants a vineyard and does not eat its fruit? Or who shepherds a flock and does not drink the milk from the flock? Am I saying this from a human perspective? Doesn’t the law also say the same thing? For it is written in the law of Moses, Do not muzzle an ox while it treads out grain. Is God really concerned about oxen? Isn’t he really saying it for our sake? Yes, this is written for our sake, because he who plows ought to plow in hope, and he who threshes should thresh in hope of sharing the crop. If we have sown spiritual things for you, is it too much if we reap material benefits from you? If others have this right to receive benefits from you, don’t we even more? Nevertheless, we have not made use of this right; instead, we endure everything so that we will not hinder the gospel of Christ. Don’t you know that those who perform the temple services eat the food from the temple, and those who serve at the altar share in the offerings of the altar? In the same way, the Lord has commanded that those who preach the gospel should earn their living by the gospel.
 
-### [26.11 Of The Bride: The Prophecy of the Word](1689-26-11-of-the-bride-the-prophecy-of-the-word.md)
+### 26.11 Of The Bride: The Prophecy of the Word
 
 Although it be incumbent on the bishops or pastors of the churches, to be instant in preaching the word, by way of office, yet the work of preaching the word is not so peculiarly confined to them but that others also gifted and fitted by the Holy Spirit for it, and approved and called by the church, may and ought to perform it.
 
@@ -2210,7 +2208,7 @@ Although it be incumbent on the bishops or pastors of the churches, to be instan
 
 >1 Peter 4:10–11 Just as each one has received a gift, use it to serve others, as good stewards of the varied grace of God. If anyone speaks, let it be as one who speaks God’s words; if anyone serves, let it be from the strength God provides, so that God may be glorified through Jesus Christ in everything. To him be the glory and the power forever and ever. Amen.
 
-### [26.12 Of The Bride: Saved To One Another](1689-26-12-of-the-bride-saved-to-one-another.md)
+### 26.12 Of The Bride: Saved To One Another
 
 As all believers are bound to join themselves to particular churches, when and where they have opportunity so to do; so all that are admitted unto the privileges of a church, are also under the censures and government thereof, according to the rule of Christ.
 
@@ -2218,7 +2216,7 @@ As all believers are bound to join themselves to particular churches, when and w
 
 >2 Thessalonians 3:6, 14–15 Now we command you, brothers and sisters, in the name of our Lord Jesus Christ, to keep away from every brother or sister who is idle and does not live according to the tradition received from us. . . . If anyone does not obey our instruction in this letter, take note of that person; don’t associate with him, so that he may be ashamed. Yet don’t consider him as an enemy, but warn him as a brother.
 
-### [26.13 Of The Bride: Bonded to One Another](1689-26-13-of-the-bride-bonded-to-one-another.md)
+### 26.13 Of The Bride: Bonded to One Another
 
 No church members, upon any offence taken by them, having performed their duty required of them towards the person they are offended at, ought to disturb any church-order, or absent themselves from the assemblies of the church, or administration of any ordinances, upon the account of such offence at any of their fellow members, but to wait upon Christ, in the further proceeding of the church.
 
@@ -2226,7 +2224,7 @@ No church members, upon any offence taken by them, having performed their duty r
 
 >Ephesians 4:2–3 with all humility and gentleness, with patience, bearing with one another in love, making every effort to keep the unity of the Spirit through the bond of peace.
 
-### [26.14 Of The Bride: Brothers & Sisters of Christ](1689-26-14-of-the-bride-brothers-and-sisters-of-christ.md)
+### 26.14 Of The Bride: Brothers & Sisters of Christ
 
 As each church, and all the members of it, are bound to pray continually for the good and prosperity of all the churches of Christ, in all places, and upon all occasions to further every one within the bounds of their places and callings, in the exercise of their gifts and graces, so the churches, when planted by the providence of God, so as they may enjoy opportunity and advantage for it, ought to hold communion among themselves, for their peace, increase of love, and mutual edification.
 
@@ -2238,7 +2236,7 @@ As each church, and all the members of it, are bound to pray continually for the
 
 >3 John 8–10 Therefore, we ought to support such people so that we can be coworkers with the truth. I wrote something to the church, but Diotrephes, who loves to have first place among them, does not receive our authority. This is why, if I come, I will remind him of the works he is doing, slandering us with malicious words. And he is not satisfied with that! He not only refuses to welcome fellow believers, but he even stops those who want to do so and expels them from the church.
 
-### [26.15 Of The Bride: Peace of God](1689-26-15-of-the-bride-peace-of-god.md)
+### 26.15 Of The Bride: Peace of God
 
 In cases of difficulties or differences, either in point of doctrine or administration, wherein either the churches in general are concerned, or any one church, in their peace, union, and edification; or any member or members of any church are injured, in or by any proceedings in censures not agreeable to truth and order: it is according to the mind of Christ, that many churches holding communion together, do, by their messengers, meet to consider, and give their advice in or about that matter in difference, to be reported to all the churches concerned; howbeit these messengers assembled, are not intrusted with any church-power properly so called; or with any jurisdiction over the churches themselves, to exercise any censures either over any churches or persons; or to impose their determination on the churches or officers.
 
@@ -2248,9 +2246,9 @@ In cases of difficulties or differences, either in point of doctrine or administ
 
 >1 John 4:1 Dear friends, do not believe every spirit, but test the spirits to see if they are from God, because many false prophets have gone out into the world.
 
-## [Chapter XXVII. Of the Communion of Saints](1689-27-0-index.md)
+## Chapter XXVII. Of the Communion of Saints
 
-### [27.1 Communion of the Saints: Co-Heirs](1689-27-1-communion-of-the-saints-co-heirs.md)
+### 27.1 Communion of the Saints: Co-Heirs
 
 All saints that are united to Jesus Christ, their head, by his Spirit, and faith, although they are not made thereby one person with him, have fellowship in his graces, sufferings, death, resurrection, and glory; and, being united to one another in love, they have communion in each others gifts and graces, and are obliged to the performance of such duties, public and private, in an orderly way, as do conduce to their mutual good, both in the inward and outward man.
 
@@ -2276,7 +2274,7 @@ All saints that are united to Jesus Christ, their head, by his Spirit, and faith
 
 >Galatians 6:10 Therefore, as we have opportunity, let us work for the good of all, especially for those who belong to the household of faith.
 
-### [27.2 Communion of the Saints: Cattle On A Thousand Hills](1689-27-2-communion-of-the-saints-cattle-on-a-thousand-hills.md)
+### 27.2 Communion of the Saints: Cattle On A Thousand Hills
 
 Saints by profession are bound to maintain an holy fellowship and communion in the worship of God, and in performing such other spiritual services as tend to their mutual edification; as also in relieving each other in outward things according to their several abilities, and necessities; which communion, according to the rule of the gospel, though especially to be exercised by them, in the relation wherein they stand, whether in families, or churches, yet, as God offereth opportunity, is to be extended to all the household of faith, even all those who in every place call upon the name of the Lord Jesus; nevertheless their communion one with another as saints, doth not take away or infringe the title or propriety which each man hath in his goods and possessions.
 
@@ -2294,9 +2292,9 @@ Saints by profession are bound to maintain an holy fellowship and communion in t
 
 >Ephesians 4:28 Let the thief no longer steal. Instead, he is to do honest work with his own hands, so that he has something to share with anyone in need.
 
-## [Chapter XXVIII. Of Baptism and the Lord's Supper](1689-28-0-index.md)
+## Chapter XXVIII. Of Baptism and the Lord's Supper
 
-### [28.1 The Ordinances: Appointed by Christ](1689-28-1-the-sacraments-appointed-by-christ.md)
+### 28.1 The Ordinances: Appointed by Christ
 
 Baptism and the Lord's Supper are ordinances of positive and sovereign institution, appointed by the Lord Jesus, the only lawgiver, to be continued in his church to the end of the world.
 
@@ -2304,7 +2302,7 @@ Baptism and the Lord's Supper are ordinances of positive and sovereign instituti
 
 >1 Corinthians 11:26 For as often as you eat this bread and drink the cup, you proclaim the Lord’s death until he comes.
 
-### [28.2 The Ordinances: Commission by Christ](1689-28-2-the-sacraments-commission-by-christ.md)
+### 28.2 The Ordinances: Commission by Christ
 
 These holy appointments are to be administered by those only who are qualified and thereunto called, according to the commission of Christ.
 
@@ -2312,9 +2310,9 @@ These holy appointments are to be administered by those only who are qualified a
 
 >1 Corinthians 4:1 A person should think of us in this way: as servants of Christ and managers of the mysteries of God.
 
-## [Chapter XXVIX. Of Baptism](1689-29-0-index.md)
+## Chapter XXIX. Of Baptism
 
-### [29.1 Baptism: Death to Life](1689-29-1-baptism-death-to-life.md)
+### 29.1 Baptism: Death to Life
 
 Baptism is an ordinance of the New Testament, ordained by Jesus Christ, to be unto the party baptized, a sign of his fellowship with him, in his death and resurrection; of his being engrafted into him; of remission of sins; and of giving up into God, through Jesus Christ, to live and walk in newness of life.
 
@@ -2332,7 +2330,7 @@ Baptism is an ordinance of the New Testament, ordained by Jesus Christ, to be un
 
 >Romans 6:4 Therefore we were buried with him by baptism into death, in order that, just as Christ was raised from the dead by the glory of the Father, so we too may walk in newness of life.
 
-### [29.2 Baptism: Freed from Sin](1689-29-2-baptism-freed-from-sin.md)
+### 29.2 Baptism: Freed from Sin
 
 Those who do actually profess repentance towards God, faith in, and obedience to, our Lord Jesus Christ, are the only proper subjects of this ordinance.
 
@@ -2346,7 +2344,7 @@ Those who do actually profess repentance towards God, faith in, and obedience to
 
 >Acts 18:8 Crispus, the leader of the synagogue, believed in the Lord, along with his whole household. Many of the Corinthians, when they heard, believed and were baptized.
 
-### [29.3 Baptism: In the Name of God](1689-29-3-baptism-in-the-name-of-god.md)
+### 29.3 Baptism: In the Name of God
 
 The outward element to be used in this ordinance is water, wherein the party is to be baptized, in the name of the Father, and of the Son, and of the Holy Spirit.
 
@@ -2354,7 +2352,7 @@ The outward element to be used in this ordinance is water, wherein the party is 
 
 >Acts 8:38 So he ordered the chariot to stop, and both Philip and the eunuch went down into the water, and he baptized him.
 
-### [29.4 Baptism: Immersion](1689-29-4-baptism-immersion.md)
+### 29.4 Baptism: Immersion
 
 Immersion, or dipping of the person in water, is necessary to the due administration of this ordinance.
 
@@ -2362,9 +2360,9 @@ Immersion, or dipping of the person in water, is necessary to the due administra
 
 >John 3:23 John also was baptizing in Aenon near Salim, because there was plenty of water there. People were coming and being baptized,
 
-## [Chapter XXX. Of the Lord's Supper](1689-30-0-index.md)
+## Chapter XXX. Of the Lord's Supper
 
-### [30.1 Lord's Supper: Always Observed](1689-30-1-lord's-supper-always-observed.md)
+### 30.1 Lord's Supper: Always Observed
 
 The supper of the Lord Jesus was instituted by him the same night wherein he was betrayed, to be observed in his churches, unto the end of the world, for the perpetual remembrance, and shewing forth the sacrifice of himself in his death, confirmation of the faith of believers in all the benefits thereof, their spiritual nourishment, and growth in him, their further engagement in, and to all duties which they owe to him; and to be a bond and pledge of their communion with him, and with each other.
 
@@ -2372,7 +2370,7 @@ The supper of the Lord Jesus was instituted by him the same night wherein he was
 
 >1 Corinthians 10:16–17, 21 The cup of blessing that we bless, is it not a sharing in the blood of Christ? The bread that we break, is it not a sharing in the body of Christ? Because there is one bread, we who are many are one body, since all of us share the one bread. . . . You cannot drink the cup of the Lord and the cup of demons. You cannot share in the Lord’s table and the table of demons.
 
-### [30.2 Lord's Supper: In Remembrance](1689-30-2-lord's-supper-in-remembrance-.md)
+### 30.2 Lord's Supper: In Remembrance
 
 In this ordinance Christ is not offered up to his Father, nor any real sacrifice made at all for remission of sin of the quick or dead, but only a memorial of that one offering up of himself by himself upon the cross, once for all; and a spiritual oblation of all possible praise unto God for the same. So that the popish sacrifice of the mass, as they call it, is most abominable, injurious to Christ's own sacrifice the alone propitiation for all the sins of the elect.
 
@@ -2382,13 +2380,13 @@ In this ordinance Christ is not offered up to his Father, nor any real sacrifice
 
 >Matthew 26:26–27 As they were eating, Jesus took bread, blessed and broke it, gave it to the disciples, and said, “Take and eat it; this is my body.” Then he took a cup, and after giving thanks, he gave it to them and said, “Drink from it, all of you.
 
-### [30.3 Lord's Supper: To A Holy Use](1689-30-3-lord's-supper-to-a-holy-use.md)
+### 30.3 Lord's Supper: To A Holy Use
 
 The Lord Jesus hath, in this ordinance, appointed his ministers to pray, and bless the elements of bread and wine, and thereby to set them apart from a common to a holy use, and to take and break the bread; to take the cup, and, they communicating also themselves, to give both to the communicants.
 
 >1 Corinthians 11:23–26 For I received from the Lord what I also passed on to you: On the night when he was betrayed, the Lord Jesus took bread, and when he had given thanks, broke it, and said, “This is my body, which is for you. Do this in remembrance of me.” In the same way also he took the cup, after supper, and said, “This cup is the new covenant in my blood. Do this, as often as you drink it, in remembrance of me.” For as often as you eat this bread and drink the cup, you proclaim the Lord’s death until he comes.
 
-### [30.4 Lord's Supper: For His People](1689-30-4-lord's-supper-for-his-people.md)
+### 30.4 Lord's Supper: For His People
 
 The denial of the cup to the people, worshipping the elements, the lifting them up, or carrying them about for adoration, and reserving them for any pretended religious use, are all contrary to the nature of this ordinance, and to the institution of Christ.
 
@@ -2398,7 +2396,7 @@ The denial of the cup to the people, worshipping the elements, the lifting them 
 
 >Exodus 20:4–5 Do not make an idol for yourself, whether in the shape of anything in the heavens above or on the earth below or in the waters under the earth. Do not bow in worship to them, and do not serve them; for I, the LORD your God, am a jealous God, bringing the consequences of the fathers’ iniquity on the children to the third and fourth generations of those who hate me,
 
-### [30.5 Lord's Supper: Outward Elements](1689-30-5-lord's-supper-outward-elements.md)
+### 30.5 Lord's Supper: Outward Elements
 
 The outward elements in this ordinance, duly set apart to the use ordained by Christ, have such relation to him crucified, as that truly, although in terms used figuratively, they are sometimes called by the names of the things they represent, to wit, the body and blood of Christ, albeit, in substance and nature, they still remain truly and only bread and wine, as they were before.
 
@@ -2406,7 +2404,7 @@ The outward elements in this ordinance, duly set apart to the use ordained by Ch
 
 >1 Corinthians 11:26–28 For as often as you eat this bread and drink the cup, you proclaim the Lord’s death until he comes. So, then, whoever eats the bread or drinks the cup of the Lord in an unworthy manner will be guilty of sin against the body and blood of the Lord. Let a person examine himself; in this way let him eat the bread and drink from the cup.
 
-### [30.6 Lord's Supper: Bread & Wine](1689-30-6-lord's-supper-bread-and-wine.md)
+### 30.6 Lord's Supper: Bread & Wine
 
 That doctrine which maintains a change of the substance of bread and wine, into the substance of Christ's body and blood, commonly called transubstantiation, by consecration of a priest, or by any other way, is repugnant not to Scripture alone, but even to common sense and reason, overthroweth the nature of the ordinance, and hath been, and is, the cause of manifold superstitions, yea, of gross idolatries.
 
@@ -2416,7 +2414,7 @@ That doctrine which maintains a change of the substance of bread and wine, into 
 
 >1 Corinthians 11:24–25 and when he had given thanks, broke it, and said, “This is my body, which is for you. Do this in remembrance of me.” In the same way also he took the cup, after supper, and said, “This cup is the new covenant in my blood. Do this, as often as you drink it, in remembrance of me.”
 
-### [30.7 Lord's Supper: Belongs to Believers](1689-30-7-lord's-supper-belongs-to-believers.md)
+### 30.7 Lord's Supper: Belongs to Believers
 
 Worthy receivers, outwardly partaking of the visible elements in this ordinance, do then also inwardly by faith, really and indeed, yet not carnally and corporally, but spiritually receive, and feed upon Christ crucified, and all the benefits of his death; the body and blood of Christ being then not corporally or carnally, but spiritually present to the faith of believers in that ordinance, as the elements themselves are to their outward senses.
 
@@ -2424,7 +2422,7 @@ Worthy receivers, outwardly partaking of the visible elements in this ordinance,
 
 >1 Corinthians 11:23–26 For I received from the Lord what I also passed on to you: On the night when he was betrayed, the Lord Jesus took bread, and when he had given thanks, broke it, and said, “This is my body, which is for you. Do this in remembrance of me.” In the same way also he took the cup, after supper, and said, “This cup is the new covenant in my blood. Do this, as often as you drink it, in remembrance of me.” For as often as you eat this bread and drink the cup, you proclaim the Lord’s death until he comes.
 
-### [30.8 Lord's Supper: Does Not Belong to Unbelievers](1689-30-8-lord's-supper-does-not-belong-to-unbelievers.md)
+### 30.8 Lord's Supper: Does Not Belong to Unbelievers
 
 All ignorant and ungodly persons, as they are unfit to enjoy communion with Christ, so are they unworthy of the Lord's table, and cannot, without great sin against him, while they remain such, partake of these holy mysteries, or be admitted thereunto; yea, whosoever shall receive unworthily, are guilty of the body and blood of the Lord, eating and drinking judgment to themselves.
 
@@ -2434,9 +2432,9 @@ All ignorant and ungodly persons, as they are unfit to enjoy communion with Chri
 
 >Matthew 7:6 Don’t give what is holy to dogs or toss your pearls before pigs, or they will trample them under their feet, turn, and tear you to pieces.
 
-## [Chapter XXXI. Of the State of Man After Death, and of the Resurrection of the Dead](1689-31-0-index.md)
+## Chapter XXXI. Of the State of Man After Death, and of the Resurrection of the Dead
 
-### [31.1 Made From Dust: Return to Dust](1689-31-1-made-from-dust-return-to-dust.md)
+### 31.1 Made From Dust: Return to Dust
 
 The bodies of men after death return to dust, and see corruption; but their souls, which neither die nor sleep, having an immortal subsistence, immediately return to God who gave them. The souls of the righteous being then made perfect in holiness, are received into paradise, where they are with Christ, and behold the face of God in light and glory, waiting for the full redemption of their bodies; and the souls of the wicked are cast into hell; where they remain in torment and utter darkness, reserved to the judgment of the great day; besides these two places, for souls separated from their bodies, the Scripture acknowledgeth none.
 
@@ -2460,7 +2458,7 @@ The bodies of men after death return to dust, and see corruption; but their soul
 
 >Luke 16:23–24 And being in torment in Hades, he looked up and saw Abraham a long way off, with Lazarus at his side. ‘Father Abraham!’ he called out, ‘Have mercy on me and send Lazarus to dip the tip of his finger in water and cool my tongue, because I am in agony in this flame!’
 
-### [31.2 Made From Dust: Raised to God](1689-31-2-made-from-dust-raised-to-god.md)
+### 31.2 Made From Dust: Raised to God
 
 At the last day, such of the saints as are found alive, shall not sleep, but be changed; and all the dead shall be raised up with the selfsame bodies, and none other; although with different qualities, which shall be united again to their souls forever.
 
@@ -2472,7 +2470,7 @@ At the last day, such of the saints as are found alive, shall not sleep, but be 
 
 >1 Corinthians 15:42–43 So it is with the resurrection of the dead: Sown in corruption, raised in incorruption; sown in dishonor, raised in glory; sown in weakness, raised in power;
 
-### [31.3 Made From Dust: Glorified By God](1689-31-3-made-from-dust-glorified-by-god.md)
+### 31.3 Made From Dust: Glorified By God
 
 The bodies of the unjust shall, by the power of Christ, be raised to dishonour; the bodies of the just, by his Spirit, unto honour, and be made conformable to his own glorious body.
 
@@ -2482,9 +2480,9 @@ The bodies of the unjust shall, by the power of Christ, be raised to dishonour; 
 
 >Philippians 3:21 He will transform the body of our humble condition into the likeness of his glorious body, by the power that enables him to subject everything to himself.
 
-## [Chapter XXXII. Of the Last Judgement](1689-32-0-index.md)
+## Chapter XXXII. Of the Last Judgement
 
-### [32.1 The Quick & The Dead: Judgment Day](1689-32-1-the-quick-and-the-dead-judgment-day.md)
+### 32.1 The Quick & The Dead: Judgment Day
 
 God hath appointed a day wherein he will judge the world in righteousness, by Jesus Christ; to whom all power and judgment is given of the Father; in which day, not only the apostate angels shall be judged, but likewise all persons that have lived upon the earth shall appear before the tribunal of Christ, to give an account of their thoughts, words, and deeds, and to receive according to what they have done in the body, whether good or evil.
 
@@ -2506,7 +2504,7 @@ God hath appointed a day wherein he will judge the world in righteousness, by Je
 
 >Matthew 25:32–46 All the nations will be gathered before him, and he will separate them one from another, just as a shepherd separates the sheep from the goats. He will put the sheep on his right and the goats on the left. Then the King will say to those on his right, ‘Come, you who are blessed by my Father; inherit the kingdom prepared for you from the foundation of the world. “ ‘For I was hungry and you gave me something to eat; I was thirsty and you gave me something to drink; I was a stranger and you took me in; I was naked and you clothed me; I was sick and you took care of me; I was in prison and you visited me.’ “Then the righteous will answer him, ‘Lord, when did we see you hungry and feed you, or thirsty and give you something to drink? When did we see you a stranger and take you in, or without clothes and clothe you? When did we see you sick, or in prison, and visit you?’ “And the King will answer them, ‘Truly I tell you, whatever you did for one of the least of these brothers and sisters of mine, you did for me.’ “Then he will also say to those on the left, ‘Depart from me, you who are cursed, into the eternal fire prepared for the devil and his angels! For I was hungry and you gave me nothing to eat; I was thirsty and you gave me nothing to drink; I was a stranger and you didn’t take me in; I was naked and you didn’t clothe me, sick and in prison and you didn’t take care of me.’ “Then they too will answer, ‘Lord, when did we see you hungry, or thirsty, or a stranger, or without clothes, or sick, or in prison, and not help you?’ “Then he will answer them, ‘Truly I tell you, whatever you did not do for one of the least of these, you did not do for me.’ “And they will go away into eternal punishment, but the righteous into eternal life.”
 
-### [32.2 The Quick & The Dead: Manifestation of His Glory](1689-32-2-the-quick-and-the-dead-manifestation-of-his-glory.md)
+### 32.2 The Quick & The Dead: Manifestation of His Glory
 
 The end of God's appointing this day, is for the manifestation of the glory of his mercy, in the eternal salvation of the elect; and of his justice, in the eternal damnation of the reprobate, who are wicked and disobedient; for then shall the righteous go into everlasting life, and receive that fulness of joy and glory with everlasting rewards, in the presence of the Lord; but the wicked, who know not God, and obey not the gospel of Jesus Christ, shall be cast aside into everlasting torments, and punished with everlasting destruction, from the presence of the Lord, and from the glory of his power.
 
@@ -2522,7 +2520,7 @@ The end of God's appointing this day, is for the manifestation of the glory of h
 
 >2 Thessalonians 1:7–10 and to give relief to you who are afflicted, along with us. This will take place at the revelation of the Lord Jesus from heaven with his powerful angels, when he takes vengeance with flaming fire on those who don’t know God and on those who don’t obey the gospel of our Lord Jesus. They will pay the penalty of eternal destruction from the Lord’s presence and from his glorious strength on that day when he comes to be glorified by his saints and to be marveled at by all those who have believed, because our testimony among you was believed.
 
-### [32.3 The Quick & The Dead: Come Lord Jesus--Amen](1689-32-3-the-quick-and-the-dead-come-lord-jesus-amen.md)
+### 32.3 The Quick & The Dead: Come Lord Jesus--Amen
 
 As Christ would have us to be certainly persuaded that there shall be a day of judgment, both to deter all men from sin, and for the greater consolation of the godly in their adversity, so will he have the day unknown to men, that they may shake off all carnal security, and be always watchful, because they know not at what hour the Lord will come, and may ever be prepared to say, Come Lord Jesus; come quickly. Amen.
 
@@ -2536,29 +2534,29 @@ As Christ would have us to be certainly persuaded that there shall be a day of j
 
 >Revelation 22:20 He who testifies about these things says, “Yes, I am coming soon.” Amen! Come, Lord Jesus!
 
-## [Closing Statement & Signatories](1689-closing.md)
+## Closing Statement & Signatories
 
-We the MINISTERS, and MESSENGERS of, and concerned for upwards of, one hundred BAPTIZED CHURCHES, in England and Wales (denying Arminianisim), being met together in London, from the third of the seventh month to the eleventh of the same, 1689, to consider of some things that might be for the glory of God, and the good of these congregations, have thought meet (for the satisfaction of all other Christians that differ from us in the point of Baptism) to recommend to their perusal the confession of our faith, which confession we own, as containing the doctrine of our faith and practice, and do desire that the members of our churches respectively do furnish themselves therewith.
+We the MINISTERS, and MESSENGERS of, and concerned for upwards of, one hundred BAPTIZED CHURCHES, in England and Wales (denying Arminianism), being met together in London, from the third of the seventh month to the eleventh of the same, 1689, to consider of some things that might be for the glory of God, and the good of these congregations, have thought meet (for the satisfaction of all other Christians that differ from us in the point of Baptism) to recommend to their perusal the confession of our faith, which confession we own, as containing the doctrine of our faith and practice, and do desire that the members of our churches respectively do furnish themselves therewith.
 
 Hansard Knollys, Pastor, Broken Wharf, London  
 William Kiffin, Pastor, Devonshire-square, London  
 John Harris, Pastor, Joiner's Hall, London  
 William Collins, Pastor, Petty France, London  
-Hurcules Collins, Pastor, Wapping, London  
+Hercules Collins, Pastor, Wapping, London  
 Robert Steed, Pastor, Broken Wharf, London  
 Leonard Harrison, Pastor, Limehouse, London  
 George Barret, Pastor, Mile End Green, London  
 Isaac Lamb, Pastor, Pennington-street, London  
 Richard Adams, Minister, Shad Thames, Southwark  
 Benjamin Keach, Pastor, Horse-lie-down, Southwark  
-Andrew Gifford, Pastor, Bristol, Frvars, Som. & Glouc.  
+Andrew Gifford, Pastor, Bristol, Fryars, Som. & Glouc.  
 Thomas Vaux, Pastor, Broadmead, Som. & Glouc.  
 Thomas Winnel, Pastor, Taunton, Som. & Glouc.  
 James Hitt, Preacher, Dalwood, Dorset  
 Richard Tidmarsh, Minister, Oxford City, Oxon  
 William Facey, Pastor, Reading, Berks  
-Samuel Buttall, Minister, Plymouth,  
-Devon Christopher Price, Minister, Abergayenny, Monmouth  
+Samuel Buttall, Minister, Plymouth, Devon  
+Christopher Price, Minister, Abergavenny, Monmouth  
 Daniel Finch, Minister, Kingsworth, Herts  
 John Ball, Tiverton, Devon  
 Edmond White, Pastor, Evershall, Bedford  

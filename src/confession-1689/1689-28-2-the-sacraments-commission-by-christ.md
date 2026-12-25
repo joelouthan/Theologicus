@@ -18,24 +18,20 @@
 
 ## A Thought
 
-A couple of years ago, my two youngest kids, professed their faith in the Lord Jesus Christ. **LOOK AT GOD!** And we had ample time to discuss what that looks like and what baptism in water looks like.[^1]
+A couple of years ago, my two youngest kids professed their faith in the Lord Jesus Christ. **LOOK AT GOD!** We had plenty of time to talk about what that meant and about what baptism is.[^1]
 
-On our church's baptism Sunday in May--Memorial Day weekend, the weekend before summer. Some reason, it dropped to 64ºF. I told my kids, "if it is too cold, we can do this in August." Neither brother nor sister gave him--this deal was getting done.
+Our church's baptism Sunday was on Memorial Day weekend, right before the summer. And for some reason, it dropped to 64ºF. I told my kids, "If it's too cold, then we can do this in August." Neither one of them would budge. This deal was getting done.
 
-And because I grew up Evangelical, non-denomination, I naturally assumed that I would be the ones baptizing them.
+I grew up in nondenominational, Evangelical churches. So I just assumed that I would be the one who baptized them.
 
-Ah, it was not so. My pastor simply said, "It must be the ministers." And although, I got to stay in the pool with them, I was not the one baptizing them. And I got to say, it hurt my heart a lot.
+Ah, it was not to be. My pastor simply told me, "It has to be the ministers." I got to stay in the pool with them. But I didn't get to do it. And I've got to say, it hurt my heart a lot.
 
-But it wasn't until I saw the Scriptures and knew that it is God that appointment not just anybody but certain men to give baptism and to give communion. Qualified men who are in high moral standing. They do not need to fit the qualifications of the elder or deacon but they can't be too far off the mark.
+Then I looked at the Scriptures. Christ gave this job to his ministers. The confession says that it is for those **who are qualified and thereunto called**. It isn't because their hands are magic. It's because of what is happening.
 
-Also, we must consider baptism and communion--it is literal God giving you and doing for you what you cannot do for yourself. At all.
-
-Communion is you coming absolutely empty handed but with your sins to God and what does he give you? His only begotten Son, Jesus Christ, in his body as bread and blood as wine.
-
-In the exact same way, baptism is the visible representation of God washing away your sins. Can you wash away your sins? Can you dunk yourself and raise yourself up from the water? Baptism the visible representation of Romans 6.
+In baptism and in the Lord's Supper, you don't do anything. Something is done *for* you. You come to the table with empty hands and with your sins, and Christ gives you himself. And you can't baptize yourself. Can you wash away your own sins? Can you bury yourself and then raise yourself up? Somebody has to put you under, and somebody has to bring you back up:
 
 >Romans 6:6-10 For we know that our old self was crucified with him so that the body ruled by sin might be rendered powerless so that we may no longer be enslaved to sin, since a person who has died is freed from sin. Now if we died with Christ, we believe that we will also live with him, because we know that Christ, having been raised from the dead, will not die again. Death no longer rules over him. For the death he died, he died to sin once for all time; but the life he lives, he lives to God.
 
-And looking back on that day, I am glad it was not their dad that baptized them--to lest anyone thinks you can be born into the right family and be saved. But it was a minister of God--the same ministers who give communion and the same ministers who preach Christ and him crucified every Lord's Day are the same ministers who baptizes you in the name of the Father, Son, and the Holy Spirit.
+And now, when I look back on that day, I'm glad that it wasn't their dad who baptized them. Nobody should ever think that you can be saved by being born into the right family. It was a minister of Christ. The same ministers who preach Christ to them every Sunday, and who give them his supper, baptized them in the name of the Father, and of the Son, and of the Holy Spirit.
 
-[^1]: Our church meets in the basement of an office building--so no baptistery. Their professions of faith came during the winter so we could not do it anybody's pool.
+[^1]: Our church meets in the basement of an office building, so there is no baptistery. And they had professed their faith during the winter, so we couldn't use anybody's pool.

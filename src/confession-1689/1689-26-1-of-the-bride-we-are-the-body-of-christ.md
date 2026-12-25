@@ -30,29 +30,31 @@
 
 >Ephesians 5:23–32 because the husband is the head of the wife as Christ is the head of the church. He is the Savior of the body. Now as the church submits to Christ, so also wives are to submit to their husbands in everything. Husbands, love your wives, just as Christ loved the church and gave himself for her to make her holy, cleansing her with the washing of water by the word. He did this to present the church to himself in splendor, without spot or wrinkle or anything like that, but holy and blameless. In the same way, husbands are to love their wives as their own bodies. He who loves his wife loves himself. For no one ever hates his own flesh but provides and cares for it, just as Christ does for the church, since we are members of his body. For this reason a man will leave his father and mother and be joined to his wife, and the two will become one flesh. This mystery is profound, but I am talking about Christ and the church.
 
-I have some shocking news for some of you. I hope you are sitting down for this big facts.
+I have some shocking news for some of you. I hope that you're sitting down.
 
-1. Your church and our church does not wholly consist of the elect of God.
-2. To that end, that Methodist church down the street or the Catholics across town--I assure you that they have saved ones in their congregations.
+1. Not everybody in your church belongs to Christ. That goes for my church, too.
+2. There are people who do belong to him in the Methodist church down the street. And there are some in the Catholic church across town.
 
-The hubris and folly of mankind is the sinful belief that somehow we are the ones who both have it right and we wholly own the absolute truth to salvation and holy living unto God.
-
-Yet, nothing man except for one man has done that can guarantee perfect salvation within their organization.
+We love to think that *we* are the ones who got it right. But no church has ever been able to guarantee that everybody in it is saved. There is only one man who saves perfectly:
 
 >Matthew 1:21 She will give birth to a son, and you are to name him Jesus, because he will save his people from their sins.”
 
-Because of this man, Jesus Christ, Son of God who is God, is the only one who has planned everything perfectly and executed everything perfectly in order to what? Save his people from their sins.
+He knows exactly who his people are. That is what the confession means by the **invisible** church. It's invisible to *us*. It is everybody who has ever been saved, everybody who is saved right now, and everybody who will be, all gathered into one under Christ. When we say in the creed that we believe in "the holy catholic church," this is what we mean. *Catholic* just means *universal*.
 
-By right declaration of the historical creeds, it is his Church--the holy apostolic and catholic church--is perfectly whole and perfectly saved not by any of his members has done but what Christ has done for them.
+It is Christ's Bride. And she is perfectly whole and perfectly safe. That isn't because of anything that her members have done. It's because of what he has done for them:
 
 >Revelation 12:10–11 Then I heard a loud voice in heaven say, The salvation and the power and the kingdom of our God and the authority of his Christ have now come, because the accuser of our brothers and sisters, who accuses them before our God day and night, has been thrown down. They conquered him by the blood of the Lamb and by the word of their testimony; for they did not love their lives to the point of death.
 
-For all of our theories, theologies, and non-primary doctrines may convict us, teach us, train us up, swell our hearts in worship, and points us to Christ--but that information does not save us into his arm, his adoption, and into his abode. It is only those whom God has loved before the foundation of the world, has sprinkle clean from our sins, exchanged his heart for ours, and desposited his Spirit within us and clothes us with his Son's righteous robe--only then can we respond to the commands of God to look up his Son, Jesus Christ, and be saved today!
+Good theology can teach us and warm our hearts. But it can't save us. You could pass any theological pop quiz that I gave you and still not know God. There won't be a quiz at the door.
+
+God loved his people before the foundation of the world. He washes them, he gives them new hearts, and he covers them with his Son's righteousness. And then they look up:
 
 >John 3:14–15 “Just as Moses lifted up the snake in the wilderness, so the Son of Man must be lifted up, so that everyone who believes in him may have eternal life.
 
-This might be a moment now that you have realized that you have only merely had passing knowledge of God but did not know him. You might be able to pass a theological pop quiz but you must realize there is no quiz to pass to go into heaven.
+Maybe you're realizing right now that you have known a lot *about* him and have never known *him*. Then don't wait:
 
 >2 Corinthians 6:2 For he says: At an acceptable time I listened to you, and in the day of salvation I helped you. See, now is the acceptable time; now is the day of salvation!
 
-Today, wherever you are at, lift your eyes upon Jesus and it will be in this moment that you will be saved not just once but once and for all. Amen.
+Lift up your eyes to Jesus, wherever you are, and you will be saved. And you will be saved once and for all.
+
+Amen.

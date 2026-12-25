@@ -20,16 +20,16 @@
 
 >Exodus 20:4–5 Do not make an idol for yourself, whether in the shape of anything in the heavens above or on the earth below or in the waters under the earth. Do not bow in worship to them, and do not serve them; for I, the LORD your God, am a jealous God, bringing the consequences of the fathers’ iniquity on the children to the third and fourth generations of those who hate me,
 
-The argument here is simple: the Lord's Supper is a simple meal for his people. It does not need lots of grandstanding. It is a meal to remember what he has done for us.
+The Lord's Supper is a simple meal for God's people. But people can't seem to leave it alone.
 
->The denial of the cup to the people
+By the time of the Reformation, the church had turned it into something else. The priest drank the wine, and the people only got the bread. That is what **the denial of the cup** means. The bread was lifted up so that people could worship it, and it was carried through the streets.
 
-At this present time, my local church is going through a church disciplinary issue where, unless the people involved repent of their sin and turn back to Christ, they will be denied communion by the minsters of my church.
+But Jesus said, "Drink from it, *all of you*." (Matthew 26:27) He didn't say to bow down to it, and he didn't say to put it in a box. He said to take it, to eat it, and to drink it.
 
-This is different from arbitrary denial of communion to people--like a church version of duck, duck, goose. This is not how that works.
+So nobody gets to keep the cup from you if Christ has invited you.
 
-To deny the cup and the bread to believers is a gravely serious matter--only when you are in unrepentant sin will you be denied. 
+Now, there is a time when a church does keep somebody from the table. That is church discipline, and it's a different thing. It is for somebody who is in serious sin and who refuses to repent. It's a grave matter. It isn't a church version of duck, duck, goose. And the hope is always that he will come back.
 
-Are you a child of God? Did you corporately repent of yours sins with the rest of the church? You do not have to look inward to see if you are clean. You need to raise your eyss and look upon the Christ who was quicker-than-light forgiven you of all your sins and cleansed you of all unrighteousness.
+But if you are a child of God, and you hate your sin and have confessed it, then please don't stay in your seat. You don't have to look inside of yourself to see whether you're clean enough. Lift up your eyes, and look at Christ, who has already forgiven you.
 
-Take the bread. Take the wine. This is what God has given you--his only begotten Son, Jesus Christ.
+Take the bread. Take the wine. They are for you.

@@ -22,21 +22,25 @@
 
 >Colossians 1:21 Once you were alienated and hostile in your minds as expressed in your evil actions.
 
-We, as humans, as the only sons of Adam, cannot hope on our best day, be able to approach the holy throne of God. We are infected, tinctured, shaped, molded, and developed in sin by sin.
+As sons and daughters of Adam, we cannot hope, even on our best day, to approach the holy throne of God. We were conceived in sin, and we have been shaped by sin ever since.
+
+The confession uses three words. We are **indisposed** to good, which means that we don't want it. We are **disabled**, which means that we can't do it. And we are **opposite** to it, which means that we are actually against it. We are not neutral people who sometimes make bad choices.
 
 >So sin cannot approach God, and God cannot tolerate sin.[^stott-sin-cannot-approach]
 
-John Stott further expounds five ways in which God and sin cannot coexist together:
+John Stott goes on to give five pictures from the Bible that show how God and sin cannot exist together:
 
-- **God is *high* above our sin** - He is above wickedness.
-- **God is *far* from our sin** - He is does not tolerate it
-- **God is the light that exposes sin** - the darkness cannot overcome God's light
-- **God is the fire that burns sin** - he is a consuming fire that refines his people as many times as he wants to 
-- lastly, **God is "vomits" and rejects sin** - when he comes into his world, sin cannot infect him. His being rejects the thought and vomits it out of himself
+- **God is *high* above our sin.** He is exalted over all wickedness.
+- **God is *far* from our sin.** He does not let it come near him.
+- **God is the *light* that exposes sin.** Nothing can hide from him in the dark.
+- **God is the *fire* that burns sin.** He is a consuming fire.
+- **God *vomits* sin out.** He is so disgusted by it that he rejects it, the way a body rejects poison.
 
-In other words, for the children of Adam, we cannot just simply breach the gap between us and God. That distance is infinite. Infinite minus one step or a billion steps is still infinite. That is how far we are from God because of sin.
+So we cannot simply cross the gap between us and God. The distance is infinite. Infinity minus one step is still infinity. Infinity minus a billion steps is still infinity. No amount of walking on our part will ever make it any shorter.
 
-Sin has broken so much that I am not sure if all the books in the world could adequately describe the complete effects of sin. Only God knows the full, devastating effects of sin upon his creation.
+Somebody would have to come to us from the other side. And he did.
+
+I am not sure that all the books in the world could adequately describe what sin has broken. Only God knows the full, devastating effects of sin upon his creation.
 
 ### do proceed all actual transgressions
 
@@ -44,10 +48,16 @@ Sin has broken so much that I am not sure if all the books in the world could ad
 
 >Matthew 15:19 For from the heart come evil thoughts, murders, adulteries, sexual immoralities, thefts, false testimonies, slander.
 
-From this corruption, all we do is sin. Now, you might push back and say, "Unbelievers give and do good works all the time. Are you saying that they are not good?" In terms of salvation and gaining favor with God. No. Not in the least bit.
+There are two things here, and the confession puts them in order. First, there is the **original corruption**, the sinful nature that we were born with. Then there are the **actual transgressions**, the sins that we commit. The second comes out of the first. An apple tree is not an apple tree because it grows apples. It grows apples because it is an apple tree.
+
+Now, you might push back and say, "Unbelievers do good things all the time. Are you saying that those things are not good?"
+
+They feed the hungry. They love their children. They run into burning buildings. All of that is a kindness from God to the rest of us, and we should be thankful for it. But if you are asking whether any of it can earn salvation or gain favor with God, then the answer is no. Not in the least bit.
 
 >Isaiah 64:6 All of us have become like something unclean, and all our righteous acts are like a polluted garment; all of us wither like a leaf, and our iniquities carry us away like the wind.
 
-All of our good and righteous acts are filthy rags before a holy God. Why is that? Because whatever good we attempt to do is born out of corruption. It is never done from a pure source of good. Remember, God alone is the pure source of goodness. He alone does good.
+Why are even our righteous acts like a polluted garment before a holy God? Because whatever good we attempt comes out of a corrupted heart. It is never done purely out of love for God and for his glory. Even our best water comes through a dirty pipe.
+
+God alone is the pure source of goodness. If there is going to be any true good in us, then he will have to put it there.
 
 [^stott-sin-cannot-approach]: John R. W. Stott, *The Cross of Christ*, 20th anniversary ed. (Downers Grove, IL: IVP Books, 2006), 107–11.

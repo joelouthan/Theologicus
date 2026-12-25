@@ -58,9 +58,13 @@
 
 >1 Timothy 2:5 For there is one God and one mediator between God and mankind, the man Christ Jesus,
 
-First and foremost, we are to worship the Triune God by and of and through the begotten Son of God, that is, the Lord Jesus Christ Our Savior. There is no other name by which we are saved. There is no other name that we have free and untethered access the Father. There is no other way to worship God without Christ. To do so without Christ is all in vain.
+This paragraph answers two questions. *Whom* do we worship? And *how* do we get to him?
 
-How do we know that our way to the Father is only through the Christ? Look at the first encounter of the first worshipper of our Risen Christ:
+We worship God the Father, God the Son, and God the Holy Spirit, and nobody else. We don't worship angels. When John fell down in front of one, the angel all but shouted at him to get up. We don't worship saints. They would be the first ones to tell us to stop.
+
+And we come through Christ. Ever since the fall, we have needed a mediator, and there is only one. We don't need to go through Mary, a saint, or a priest. There is no other name that gives us free access to the Father.
+
+How do I know? Look at the first person who ever worshiped the risen Christ:
 
 >John 20:11–18  
 ><sup>11</sup> But Mary stood outside the tomb, crying. As she was crying, she stooped to look into the tomb. 
@@ -79,12 +83,16 @@ How do we know that our way to the Father is only through the Christ? Look at th
 >
 ><sup>18</sup> Mary Magdalene went and announced to the disciples, “I have seen the Lord!” And she told them what he had said to her.
 
-Go and tell them, Mary. Proclaim this good news: that Christ have completely bridged all of eternity. The gap between us and God was infinite. We know this because we felt this gaping hole that is in our hearts and we continually try to fill it with everything but God. We build towers. We build grand gatherings. We carve our own idols. We turn to our own lusts. And we are left in despair. The gap was infinitely wide and we are so finite because we are created creatures broken and marred by sin. 
+Did you hear that? "*My* Father and *your* Father. *My* God and *your* God."
+
+Go and tell them, Mary!
+
+The gap between God and us was infinite. We have all felt it. It's that hole that we keep trying to fill. We build towers. We carve idols. We chase after whatever we lust for. And it's never enough, because we are finite, and the hole isn't.
 
 >Titus 3:3–5 For we too were once foolish, disobedient, deceived, enslaved by various passions and pleasures, living in malice and envy, hateful, detesting one another. But when the kindness of God our Savior and his love for mankind appeared, he saved us—not by works of righteousness that we had done, but according to his mercy—through the washing of regeneration and renewal by the Holy Spirit.
 
-Christ is the Infinite God that bridges the infinite gap between finite sinners and the Infinite Father sealed by the Infinite Spirit. Christ alone is the mediator between the children of God and God our Father.
+It took an infinite God to cross an infinite gap. Jesus Christ is God, and he is man, and he holds on to both sides. That is what a mediator is.
 
-That is why whatever we do, whatever and however we glorify God, it is always in the strongest name of the Son of God. And his name is the Lord Jesus Christ.
+So whatever we bring to God, we bring it in the strongest name that there is. And his name is the Lord Jesus Christ.
 
 Amen.
