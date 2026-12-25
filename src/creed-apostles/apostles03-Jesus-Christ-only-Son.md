@@ -59,13 +59,7 @@ The 1689 confesses:
 
 >the Son is eternally begotten of the Father
 
->John 3:16 For God loved the world in this way: He gave his one and only Son, so that everyone who believes in him will not perish but have eternal life.
-
->John 1:14 The Word became flesh and dwelt among us. We observed his glory, the glory as the one and only Son from the Father, full of grace and truth.
-
->John 8:28-29 So Jesus said to them, “When you lift up the Son of Man, then you will know that I am he, and that I do nothing on my own. But just as the Father taught me, I say these things. The one who sent me is with me. He has not left me alone, because I always do what pleases him.”
-
-The Gospel of John drips with the most complete, thorough description of the only begotten Son of God the Father.
+The Gospel of John drips with the most complete, thorough description of the only begotten Son of God the Father (John 1:14; 3:16; 8:28-29).
 
 The Apostle Paul wraps up the Gospel of John in this way:
 
@@ -100,10 +94,4 @@ Whatever God wants to reveal about himself to us, it will not be everything abou
 
 >Song of Songs 2:16 For I am my Beloved's and He is mine forever.
 
-God personally belongs to me and I personally belong to him. For:
-
->Exodus 19:5-6 Now if you will carefully listen to me and keep my covenant, you will be my own possession out of all the peoples, although the whole earth is mine, and you will be my kingdom of priests and my holy nation.’ These are the words that you are to say to the Israelites.”
-
-And
-
->Titus 2:11-14 For the grace of God has appeared, bringing salvation for all people, instructing us to deny godlessness and worldly lusts and to live in a sensible, righteous, and godly way in the present age, while we wait for the blessed hope, the appearing of the glory of our great God and Savior, Jesus Christ. He gave himself for us to redeem us from all lawlessness and to cleanse for himself a people for his own possession, eager to do good works.
+God personally belongs to me and I personally belong to him (Exodus 19:5-6; Titus 2:11-14).

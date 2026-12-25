@@ -49,22 +49,7 @@ Christ has returned from the dead. Will you repent of your sins? Will you trust 
 
 ### yet notwithstanding, our full persuasion and assurance of the infallible truth, and divine authority thereof, is from the inward work of the Holy Spirit bearing witness by and with the Word in our hearts
 
-But it is only dependent on God who wills us to understanding and maturity:
-
->Hebrews 5:11–6:3  
-><sup>11</sup> We have a great deal to say about this, and it is difficult to explain, since you have become too lazy to understand. 
->
-><sup>12</sup> Although by this time you ought to be teachers, you need someone to teach you the basic principles of God’s revelation again. You need milk, not solid food. 
->
-><sup>13</sup> Now everyone who lives on milk is inexperienced with the message about righteousness, because he is an infant. 
->
-><sup>14</sup> But solid food is for the mature—for those whose senses have been trained to distinguish between good and evil. 
->
-><sup>1</sup> Therefore, let us leave the elementary teaching about Christ and go on to maturity, not laying again a foundation of repentance from dead works, faith in God, 
->
-><sup>2</sup> teaching about ritual washings, laying on of hands, the resurrection of the dead, and eternal judgment. 
->
-><sup>3</sup> And we will do this if God permits.
+But it is only dependent on God who wills us to understanding and maturity (Hebrews 5:11-6:3).
 
 ### Everything that God has said in his word is true
 
