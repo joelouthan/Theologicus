@@ -59,7 +59,7 @@ the whole earth is full of his glory!”
 
 ## Our Response
 
-How do we know this to be the glory of God? Jesus said so (John 12:41).
+How do we know this to be the glory of God? John said so (John 12:41).
 
 Praise God for his perfection and glory.
 
