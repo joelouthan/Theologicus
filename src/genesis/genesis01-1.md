@@ -12,7 +12,7 @@
 
 ## The Support
 
-You would think that when you about to study Genesis, that the first study you are about to do is something about Creation. Almost. But to be honest, we are not just there yet.
+You would think that when you are about to study Genesis, the first study you are about to do is something about Creation. Almost. But to be honest, we are not just there yet.
 
 Before the heavens and the earth were formed, before the mountains took shape and the oceans were filled, before time and space were created, from everlasting to everlasting there is one God.
 
@@ -20,17 +20,17 @@ What was God doing before he created the heavens and the earth? In other words, 
 
 ## God
 
-### Before we even came about, God had everything he needed--he was not in need of anything more
+### Before we even came about, God had everything he needed—he was not in need of anything more
 
 >John 10:25-30 “I did tell you and you don’t believe,” Jesus answered them. “The works that I do in my Father’s name testify about me. But you don’t believe because you are not of my sheep. My sheep hear my voice, I know them, and they follow me. I give them eternal life, and they will never perish. No one will snatch them out of my hand. My Father, who has given them to me, is greater than all. No one is able to snatch them out of the Father’s hand. I and the Father are one.”
 
 >John 17:1-5 Jesus spoke these things, looked up to heaven, and said, “Father, the hour has come. Glorify your Son so that the Son may glorify you, since you gave him authority over all people, so that he may give eternal life to everyone you have given him. This is eternal life: that they may know you, the only true God, and the one you have sent —Jesus Christ. I have glorified you on the earth by completing the work you gave me to do. Now, Father, glorify me in your presence with that glory I had with you before the world existed.
 
-To say "relationship" and "community" to describe the Triune God does not do it justice. It feels incomplete--I think mostly so because here on earth, we have never experienced perfect relationships and community with one another. Those concepts and words are marred, tainted, and infected with sin and wickedness.
+To say "relationship" and "community" to describe the Triune God does not do it justice. It feels incomplete—I think mostly so because here on earth, we have never experienced perfect relationships and community with one another. Those concepts and words are marred, tainted, and infected with sin and wickedness.
 
 But not so with God.
 
-The best way I have ever heard this explained was my old professor, Dr. Sinclair Ferguson, who loosely quoting Augustine, explained it this way:
+The best way I have ever heard this explained was by my old professor, Dr. Sinclair Ferguson, who, loosely quoting Augustine, explained it this way:
 
 "You, me, and one other person can be in the same room but we have three minds, wills, and spirits, along with three physical bodies. While the Father, the Son, and the Holy Spirit can be in the same room, three distinct and different people but share one mind, one heart, one will, and one spirit."
 
@@ -40,11 +40,11 @@ Look how Christ explained it:
 
 And
 
->I and the Father are one.
+> the Father and I are one.
 
-That is an insane thought. Never mind the fact that first century Jews saw that statement as utter blasphemous. But any mind from any time period would take that statement as nuts and insane. I am one with God? Looney.
+That is an insane thought. Never mind the fact that first-century Jews saw that statement as utterly blasphemous. But any mind, in any time period, would take that statement as nuts and insane. Am I one with God? Looney.
 
-But just because we can't wrap our minds around the concept of being one, doesn't mean it is not for real.
+But just because we can't wrap our minds around the concept of being one doesn't mean it is not for real.
 
 We will get there by the grace of God alone. Until then, the Father will conform us to the image of his Son so that he might be the firstborn among his siblings. (Romans 8:29)
 
@@ -65,13 +65,13 @@ We will get there by the grace of God alone. Until then, the Father will conform
 
 >Romans 5:6-8 For while we were still helpless, at the right time, Christ died for the ungodly. For rarely will someone die for a just person—though for a good person perhaps someone might even dare to die. But God proves his own love for us in that while we were still sinners, Christ died for us.
 
-I have heard so many weird explanations from well-intended Christians try to do their best to explain away words like predestination and foreknew when it comes to God. We don't have a frame for knowing before existing. We don't have a mindset of loving before we were alive. But for the God was is from everlasting to everlasting, this is who he is and nothing more nor less.
+I have heard so many weird explanations from well-intentioned Christians trying to do their best to explain away words like predestination and foreknew when it comes to God. We don't have a frame for knowing before existing. We don't have a mindset of loving before we were alive. But for the God who is from everlasting to everlasting, this is who he is and nothing more nor less.
 
-There is one thought called Molinism that attempts to bridge the omniscience and omnipotence of God and the supposed free will of Mankind. Molinism explains it this way: "God sees throughout all of time and in every timeline and see where individuals would choose Him and makes that timeline happen." But there is a couple problems with that:
+There is a thought called Molinism that attempts to bridge God's omniscience and omnipotence with the supposed free will of Mankind. Molinism explains it this way: "God sees throughout all of time and in every timeline and see where individuals would choose Him and makes that timeline happen." But there are a couple problems with that:
 
-First, the Bible states that we were dead in our trespasses. So how does a dead person able to choose God unless there is something outside of that dead person to give them life? Have you ever met a dead person who brought himself back to life? Christ did so by the Holy Spirit. How can any one else do more than that? And in this, Romans 5:8 is such a comfort (Romans 5:6-8).
+First, the Bible states that we were dead in our trespasses. So how is a dead person able to choose God unless there is something outside of that dead person to give them life? Have you ever met a dead person who brought himself back to life? Christ did so by the Holy Spirit. How can anyone else do more than that? In this, Romans 5:8 is a great comfort (Romans 5:6-8).
 
-The Bible rightly states that we were helpless and ungodly. But God proved his love for us in that while we were still sinners, Christ died for us. Think about this: when did the crucifixion of Christ occurred? A little over two thousand years ago. When did you start sinning against God? Before or after that? Christ never looked down the corridors of time and saw that we were choosing God but rather, he looked down the corridors of time, saw that were running hard into sin and death. Titus 3 says it best:
+The Bible rightly states that we were helpless and ungodly. But God proved his love for us in that while we were still sinners, Christ died for us. Think about this: when did the crucifixion of Christ occur? A little over two thousand years ago. When did you start sinning against God? Before or after that? Christ never looked down the corridors of time and saw that we were choosing God, but rather, he looked down the corridors of time, saw that we were running hard into sin and death. Titus 3 says it best:
 
 >Titus 3:3 For we too were once foolish, disobedient, deceived, enslaved by various passions and pleasures, living in malice and envy, hateful, detesting one another.
 
@@ -79,35 +79,35 @@ Christ saw all of that and with great joy descended into death upon the cross so
 
 >Titus 3:4-7 But when the kindness of God our Savior and his love for mankind appeared, he saved us—not by works of righteousness that we had done, but according to his mercy—through the washing of regeneration and renewal by the Holy Spirit. He poured out his Spirit on us abundantly through Jesus Christ our Savior so that, having been justified by his grace, we may become heirs with the hope of eternal life.
 
-Second, the Scriptures never says "foresaw" as in "God looked into time and foresaw those who would choose him."  No, God foreknew his people.
+Second, the Scriptures never say "foresaw" as in "God looked into time and foresaw those who would choose him."  No, God foreknew his people.
 
 Don't overthink it. God loved his people before time began.
 
 God is eternal like that.
 
-This is complete conjuncture because the Scriptures are not explicit and I certainly was not there. But I always thought that before anything, the Father and the Son were in perfection expressing their love for one another and then the conversation took a turn:
+This is complete conjecture because the Scriptures are not explicit and I certainly was not there. But I always thought that before anything, the Father and the Son were in perfection expressing their love for one another, and then the conversation took a turn:
 
 Father: I love you  
 Son: I love you  
 Father: I love you so much  
 Son: I love you so much  
 Father: I had a thought  
-Son: Oh yea!  
+Son: Oh yeah!  
 Father: Do you know who I love so much?  
 Son: Alex? What about Kim?  
 Father: Yes. What about Dieter?  
 Son: Oh snap... and how about Dwayne  
-Father: and Lori  
-Son: and Jessica  
-Father: and Natsuko  
-Son: and what about...  
-Father: and what about...  
+Father: And Lori  
+Son: And Jessica  
+Father: And Natsuko  
+Son: And what about...  
+Father: And what about...  
 Son: *laughs*  
 Father: *laughs*  
 Son: You know what I am thinking  
-Father: I had the same thought. *With tears in his eyes* But you know what is going to happen?  
-Son: Yea, I know. *Tears welling up* But don't you worry, I will go get them.  
-Father: This is hard and I will send you to save them all... but you are going to need all the help in the world.  
+Father: I had the same thought. *With tears in his eyes*. But you know what is going to happen?  
+Son: Yeah, I know. *Tears welling up*. But don't you worry, I will go get them.  
+Father: This is hard, and I will send you to save them all... but you are going to need all the help in the world.  
 Son: I wouldn't do it with Him. Spirit, you ready?  
 Spirit: *deeply exhales* Ready!  
 Father: I love you.  
@@ -121,11 +121,11 @@ Son: Let's do this!
 
 ## His Gospel
 
-God, who is love and is the only one who can properly define what love is, in his perfection from eternity past to the eternity future, always had those who believed and trust in his Son.
+God, who is love and is the only one who can properly define what love is, in his perfection from eternity past to the eternity future, always had those who believed and trusted in his Son.
 
-If you believe and trust his Son, then before Genesis 1:1 even happen, God affectionately, passionately, perfectly, definitely loved you and loved you before everything.
+If you believe and trust his Son, then before Genesis 1:1 even happened, God affectionately, passionately, perfectly, definitely loved you and loved you before everything.
 
-You now have eyes to see, ears to hear, mind to think, and a new heart with new desires. You have the same Spirit in you that raised Christ Jesus from the dead.
+You now have eyes to see, ears to hear, a mind to think, and a new heart with new desires. You have the same Spirit in you that raised Christ Jesus from the dead.
 
 You are not just a physical body walking around merely existing. You are now fully and truly alive.
 
@@ -133,8 +133,8 @@ You are not just a physical body walking around merely existing. You are now ful
 
 What is ours to do?
 
-Figure out who is the elect and not the elect? Nope! That mystery does not belong to us.
+Figure out who is the elect and who is not the elect? Nope! That mystery does not belong to us.
 
-Break our theology and the English language trying to make two concepts of sovereignty and the freedom of the will of dead people and make them compatible? Nope. God makes it clear for what we are to know. We don't get to fully know God--our finite minds cannot possible comprehend him on that level. But because of the perfect life and perfect death of Christ our Lord, we get to *truly* know him.
+Break our theology and the English language trying to make two concepts of sovereignty and the freedom of the will of dead people and make them compatible? Nope. God makes it clear for what we are to know. We don't get to fully know God—our finite minds cannot possibly comprehend him on that level. But because of the perfect life and perfect death of Christ our Lord, we get to *truly* know him.
 
-What we get do: repent of our sins and put our trust in the Mighty One who saves.
+What we get to do: repent of our sins and put our trust in the Mighty One who saves.
