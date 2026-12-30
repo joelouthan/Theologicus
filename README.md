@@ -15,7 +15,8 @@ of my only, only Lord Jesus.
 - v3.6 (2025 Dec 13) [Christ Came to Save Sinners](doctrine-christ-saves/index.html)
 - v3.5.1 (2025 May 16) Migrated "Resources" feature to [Bibliography](bibliography/index.md)
 - v3.5 (2025 Mar 5) [Praying Through Psalms](psalms/)
-- v3.4 (2025 Jan 19) [1689 Second London Baptist Confession](confession-1689/index.md)
+- ~v3.4 (2025 Jan 19) [1689 Second London Baptist Confession](confession-1689/index.md)~
+  - Removed because no longer Reformed Baptist
 - v3.3.2 (2024 Apr 10) Port 1689 to [submodule](https://github.com/joelouthan/theologicus-1689) <img src="icon-git.png" alt="Icon - Git" width="15">
 - v3.3.1 (2024 Jan 7) [Swift port](https://github.com/joelouthan/com.theologicus) <img src="icon-swift.png" alt="Icon - Swiftui" width="15">
 - v3.3 (2023 Jul 16) [Apostles' Creed](creed-apostles/index.md)
